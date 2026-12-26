@@ -5271,18 +5271,12 @@
     "start": "+2024-12-01T00:00:00Z"
    },
    {
-    "id": "Q7934206",
-    "en": "Ahmed al-Sharaa",
-    "ar": "أحمد الشرع",
-    "fr": "Ahmed el-Charaa",
-    "desc": "President of Syria since 2025",
-    "sitelinks": 83,
-    "wiki_en": "Ahmed al-Sharaa",
     "position": "De facto Leader of Syria",
     "position_id": "Q140385394",
     "start": "+2024-12-08T00:00:00Z",
     "end": "+2025-01-29T00:00:00Z",
-    "born": 1982
+    "en": "De facto Leader of Syria",
+    "note": "by office only (E25)"
    },
    {
     "id": "Q131377413",
@@ -5515,17 +5509,11 @@
     "born": 1975
    },
    {
-    "id": "Q7934206",
-    "en": "Ahmed al-Sharaa",
-    "ar": "أحمد الشرع",
-    "fr": "Ahmed el-Charaa",
-    "desc": "President of Syria since 2025",
-    "sitelinks": 83,
-    "wiki_en": "Ahmed al-Sharaa",
     "position": "President of Syria",
     "position_id": "Q648464",
     "start": "+2025-01-29T00:00:00Z",
-    "born": 1982
+    "en": "President of Syria",
+    "note": "by office only (E25)"
    },
    {
     "id": "Q132124672",
