@@ -15,12 +15,12 @@
   ],
   "own": [
     "/course/<slug>/",
-    "/door/<slug>/",
+    "/gate/<slug>/",
     "/script/<slug>/"
   ],
   "standsFor": {
     "period": "/course/<slug>/",
-    "story": "/door/<slug>/",
+    "story": "/gate/<slug>/",
     "topic:script": "/script/<slug>/"
   },
   "lists": "/az/",
@@ -83,12 +83,12 @@
   "reducedMotion": "every movement is replaced by an immediate change",
   "themes": {
     "light": {
-      "ground": "#E9E4D8",
+      "ground": "#DFDCD4",
       "link": "#1D6746",
       "surfaces": [
         {
           "name": "ground",
-          "ground": "#E9E4D8",
+          "ground": "#DFDCD4",
           "text": [
             "#23201C",
             "#57514A",
@@ -123,12 +123,12 @@
             "#FFFFFF"
           ],
           "ui": [
-            "#E9E4D8"
+            "#DFDCD4"
           ]
         }
       ],
       "tokens": {
-        "ground": "#E9E4D8",
+        "ground": "#DFDCD4",
         "ground2": "#2A2C2F",
         "ink": "#23201C",
         "ink2": "#57514A",
@@ -144,7 +144,7 @@
         "focus_on_ground2": "#7FD3AA",
         "visited_on_ground2": "#C9D39A",
         "accent_on_ground2": "#C9A227",
-        "focus_on_accent": "#E9E4D8"
+        "focus_on_accent": "#DFDCD4"
       }
     },
     "dark": {

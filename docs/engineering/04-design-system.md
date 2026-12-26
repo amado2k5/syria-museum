@@ -21,7 +21,7 @@ choice is kept on the visitor's device and sent nowhere.
 
 | Token | Light | Dark |
 |---|---|---|
-| `ground` | `#E9E4D8` | `#212325` |
+| `ground` | `#DFDCD4` | `#212325` |
 | `ground2` | `#2A2C2F` | `#303336` |
 | `ink` | `#23201C` | `#EAE5DA` |
 | `ink2` | `#57514A` | `#B5AFA3` |
@@ -37,7 +37,7 @@ choice is kept on the visitor's device and sent nowhere.
 | `focus_on_ground2` | `#7FD3AA` | `#8EDDB6` |
 | `visited_on_ground2` | `#C9D39A` | `#D3DCA6` |
 | `accent_on_ground2` | `#C9A227` | `#D4AF37` |
-| `focus_on_accent` | `#E9E4D8` | `#212325` |
+| `focus_on_accent` | `#DFDCD4` | `#212325` |
 
 ### 1.1 Contrast
 
@@ -47,13 +47,13 @@ in a style sheet that no surface lists.
 
 | Theme | Surface | Colour | Value | On | Ratio | Needs |
 |---|---|---|---|---|---|---|
-| light | ground | ink | `#23201C` | `#E9E4D8` | 12.78 | 4.5 |
-| light | ground | ink2 | `#57514A` | `#E9E4D8` | 6.17 | 4.5 |
-| light | ground | link | `#1D6746` | `#E9E4D8` | 5.37 | 4.5 |
-| light | ground | visited | `#4F5A2E` | `#E9E4D8` | 5.84 | 4.5 |
-| light | ground | rule | `#857C6D` | `#E9E4D8` | 3.25 | 3 |
-| light | ground | focus | `#1D6746` | `#E9E4D8` | 5.37 | 3 |
-| light | ground | accent | `#8F6F1F` | `#E9E4D8` | 3.71 | 3 |
+| light | ground | ink | `#23201C` | `#DFDCD4` | 11.84 | 4.5 |
+| light | ground | ink2 | `#57514A` | `#DFDCD4` | 5.72 | 4.5 |
+| light | ground | link | `#1D6746` | `#DFDCD4` | 4.97 | 4.5 |
+| light | ground | visited | `#4F5A2E` | `#DFDCD4` | 5.41 | 4.5 |
+| light | ground | rule | `#857C6D` | `#DFDCD4` | 3.00 | 3 |
+| light | ground | focus | `#1D6746` | `#DFDCD4` | 4.97 | 3 |
+| light | ground | accent | `#8F6F1F` | `#DFDCD4` | 3.44 | 3 |
 | light | ground2 | ink | `#EDE8DC` | `#2A2C2F` | 11.45 | 4.5 |
 | light | ground2 | ink2 | `#BDB7AB` | `#2A2C2F` | 7.02 | 4.5 |
 | light | ground2 | link | `#7FD3AA` | `#2A2C2F` | 7.87 | 4.5 |
@@ -62,7 +62,7 @@ in a style sheet that no surface lists.
 | light | ground2 | mortar | `#857C6D` | `#2A2C2F` | 3.40 | 3 |
 | light | ground2 | accent | `#C9A227` | `#2A2C2F` | 5.79 | 3 |
 | light | accent | onAccent | `#FFFFFF` | `#8F6F1F` | 4.71 | 4.5 |
-| light | accent | focus | `#E9E4D8` | `#8F6F1F` | 3.71 | 3 |
+| light | accent | focus | `#DFDCD4` | `#8F6F1F` | 3.44 | 3 |
 | dark | ground | ink | `#EAE5DA` | `#212325` | 12.55 | 4.5 |
 | dark | ground | ink2 | `#B5AFA3` | `#212325` | 7.23 | 4.5 |
 | dark | ground | link | `#74CFA4` | `#212325` | 8.41 | 4.5 |
@@ -181,8 +181,8 @@ Running text (step 0) grows with the width of the screen, and every other size g
 
 ### 3.1 Addresses and words that are this museum's own
 
-- The museum's own structures: `/course/<slug>/`, `/door/<slug>/`, `/script/<slug>/`.
-- A class whose page stands at an own address: `period` at `/course/<slug>/`; `story` at `/door/<slug>/`; `topic:script` at `/script/<slug>/`. The class address redirects to it (engine decision E16).
+- The museum's own structures: `/course/<slug>/`, `/gate/<slug>/`, `/script/<slug>/`.
+- A class whose page stands at an own address: `period` at `/course/<slug>/`; `story` at `/gate/<slug>/`; `topic:script` at `/script/<slug>/`. The class address redirects to it (engine decision E16).
 - Lists by name stand under `/az/`, and the page that ties two records is `/pair/`.
 - The header: The wall, Places, Alphabets, Crafts, People. The field in it says "Name a place". The move words:
   Tell, Show.
