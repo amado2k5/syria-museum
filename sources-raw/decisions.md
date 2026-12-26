@@ -69,3 +69,5 @@ still hold where nothing here replaces them.
     plus 50 years; 23(b) gives databases 15 years; article 104 repeals Law 12/2001.
 20. **Over the 2 GB limit, left for the builder or the founder:** two Ingholt Archive figshare items (CC BY 4.0),
     14959386 (4.19 GB) and 14980284 (2.62 GB).
+21. **Who's On First files and one UNOSAT file withdrawn (26 December 2026).** Their hosts, `data.geocode.earth` and `unosat-maps.web.cern.ch`, close their files to every agent. The lines are marked `withdrawn`, the files are in `_withdrawn/robots-closed-hosts/`.
+22. **Licence lines corrected after the building session read them (26 December 2026).** OpenArabicPE and Wikisource: CC BY-SA (class `cc-by-sa`). Copernicus: class `copernicus` with the full notice, one degree around the country included. PubMed Central: the exact version from each article's XML. A corrected line carries the time of its correction in `timestamp_utc` and the time of the download in `fetched_utc`.
