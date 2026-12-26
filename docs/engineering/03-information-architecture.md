@@ -872,8 +872,6 @@ country no source gives is counted in neither group, and the page says how many 
   changes the page of an age (2.4), and there only blocks 4 and 6.
 - **Which crafts get a page at the start.** Decided from the objects of the first import. It changes Crafts (2.11)
   and the page of a craft.
-- **The Greek and Armenian faces.** Decided from the coverage report. It changes the name line on every record page,
-  the page of an alphabet (2.10) and an object with a text (2.14).
 
 Two questions of the frames also wait, for the founder: the naming in the page on Hama in February 1982, and how the
 head of state since 2025 is referred to. Both change only quiet pages (2.18).
