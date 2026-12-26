@@ -152,7 +152,6 @@ and the picture is never shown.
 
 - Whether the Orontes lands stand as a third column on wide screens: decided from how many records they have.
 - Which crafts get a page at the start: decided from the objects of the first import.
-- The Greek and Armenian faces: the ground work holds none yet; the choice is made from the coverage report.
 
 ## 12. The thin slice
 
