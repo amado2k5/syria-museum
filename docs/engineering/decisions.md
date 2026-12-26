@@ -22,7 +22,7 @@ first.
 ## D2 · One page for each thing
 
 **Decided.** The classes that stand at this museum's own addresses: `period` at `/course/<slug>/`; `story` at
-`/door/<slug>/`; `topic:script` at `/script/<slug>/`. The class address answers with a permanent redirect. Every
+`/gate/<slug>/`; `topic:script` at `/script/<slug>/`. The class address answers with a permanent redirect. Every
 other class keeps `/<class>/<slug>/`.
 
 **Why.** Engine decision E16. Two pages for one age or one land would drift apart, and links from sister museums use
@@ -36,7 +36,8 @@ writes the redirects the other way.
 **Decided.** Lists by name stand under `/az/`, the page that ties two records is `/pair/`, and the field in the
 header says "Name a place". The caption that says where a thing is kept: "Shown at <holder>, <city>", "Stored at
 <holder>, <city>", "At <holder>, <city>". After the comparison the header word "Ages" became "The wall", and the
-field became "Name a place", because Turkey has "Find a place".
+field became "Name a place", because another museum had "Find a place". After the check against Egypt and Morocco
+the pairs are **gates** in the wall, at `/gate/<slug>/`: Morocco's museum has doors.
 
 **Why.** The eight museums were compared pair by pair (`09-eight-designs-compared.md` in the engine). A word that
 two museums share makes them one site.
@@ -58,8 +59,8 @@ built pages.
 
 ## D5 · Colour
 
-**Decided.** Light ground `#E9E4D8`, dark ground `#212325`; links `#1D6746` and `#74CFA4`. After the comparison the
-limestone was made greyer (`#E9E4D8`) and the dark basalt lighter (`#212325`), away from Indonesia, Yemen and
+**Decided.** Light ground `#DFDCD4`, dark ground `#212325`; links `#1D6746` and `#74CFA4`. After the comparison the
+limestone was made greyer (`#DFDCD4`) and the dark basalt lighter (`#212325`), away from Indonesia, Yemen and
 Turkey. Gold on basalt has its own lighter value, and so has a visited link.
 
 **Why.** Each colour is measured on the surface it stands on and meets WCAG 2.2 AA; the table is in
@@ -137,3 +138,16 @@ touch what two museums shared are in `09-eight-designs-compared.md` in the engin
 
 **To reverse.** Each point is reversed like the decision it belongs to. A change that parted two museums needs the
 comparison to pass again.
+
+## D12 · Grounds that are this museum's own
+
+**Decided.** The limestone ground is `#DFDCD4`. It was `#E9E4D8`, which stood near the papyrus ground of Egypt's
+museum and the ground of Morocco's.
+
+**Why.** The check of the designs against each other (`fingerprint`) now measures grounds and second grounds of the
+eight museums and of Egypt and Morocco with one measure (CIEDE2000), and no two of the same role may stand nearer
+than 3.5. The values that stood nearer were moved, each inside its own material. Every colour on them still meets
+AA.
+
+**To reverse.** Change `ground2` in `site/design.json`, run the contrast check, and run the fingerprint check in the
+engine against the other seven.
