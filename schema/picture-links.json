@@ -1,0 +1,16 @@
+{
+ "about": "The pictures of records that were given, refused or not found by hand.",
+ "add": [],
+ "lead": [],
+ "not": [],
+ "none": [
+  {
+   "id": "person/zenobia",
+   "why": "The harvest of the thin slice holds no likeness of Zenobia from her own time that the museum has looked at. A painting of a later century is no picture of her, and the museum shows none."
+  },
+  {
+   "id": "topic/the-finds-of-dura-europos",
+   "why": "The wall paintings of the synagogue of Dura-Europos picture prophets. The museum tells of them in words and shows none; the page shows no picture at all."
+  }
+ ]
+}

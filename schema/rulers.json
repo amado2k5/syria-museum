@@ -1,0 +1,22 @@
+{
+ "about": "The rulers of the thin slice: the kings and the queen of Palmyra.",
+ "offices": [],
+ "office_facts": [],
+ "generic_offices": [],
+ "ruler_of": [
+  "state/palmyra"
+ ],
+ "words": [
+  "king",
+  "queen"
+ ],
+ "consort": [],
+ "houses": [],
+ "doubt": [],
+ "exclude": [],
+ "jurisdictions": [],
+ "about_dates": {
+  "qualifier": "",
+  "values": []
+ }
+}

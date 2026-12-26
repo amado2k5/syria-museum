@@ -1,0 +1,67 @@
+{
+ "about": "The order in which the records are loaded into the graph (engine: docs/engineering/05-graph.md, section 3).",
+ "steps": [
+  {
+   "name": "first rank",
+   "where": {
+    "imp": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "name": "people, states, subjects",
+   "where": {
+    "cls": [
+     "person",
+     "state",
+     "event",
+     "monument",
+     "work",
+     "group",
+     "topic"
+    ]
+   }
+  },
+  {
+   "name": "objects with a find-place",
+   "where": {
+    "cls": [
+     "object"
+    ],
+    "has": [
+     "found_at"
+    ]
+   }
+  },
+  {
+   "name": "places",
+   "where": {
+    "cls": [
+     "place"
+    ]
+   }
+  },
+  {
+   "name": "other objects",
+   "where": {
+    "cls": [
+     "object"
+    ]
+   }
+  },
+  {
+   "name": "holders",
+   "where": {
+    "cls": [
+     "holder"
+    ]
+   }
+  }
+ ],
+ "never": [
+  "media",
+  "source"
+ ]
+}

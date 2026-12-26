@@ -1,0 +1,165 @@
+{
+ "about": "One address of every page family of Two Stones, and the parts of its pages that a script fills (the engine's tools/check/check-pages.ts). The family `topic` is the framed page of the finds of Dura-Europos: it is looked at when its second reader has read it.",
+ "families": {
+  "home": "/",
+  "ages": "/course/",
+  "course": "/course/roman-and-palmyra/",
+  "course-land": "/course/roman-and-palmyra/east/",
+  "places": "/place/",
+  "land": "/area/east/",
+  "place": "/place/palmyra/",
+  "alphabets": "/script/",
+  "alphabet": "/script/palmyrene-script/",
+  "crafts": "/topic/",
+  "topic": "/topic/the-finds-of-dura-europos/",
+  "people": "/person/",
+  "gates": "/gate/",
+  "gate": "/gate/three-years/",
+  "object": "/object/altar-95-28/",
+  "record": "/person/zenobia/",
+  "holder": "/holder/metropolitan-museum-of-art/",
+  "source": "/source/palmyra-public-inscriptions/",
+  "search": "/search/",
+  "map": "/map/",
+  "pair": "/pair/",
+  "az": "/az/place/",
+  "letter": "/az/object/kind/relief/",
+  "about": "/about/",
+  "method": "/about/method/"
+ },
+ "also": [
+  "/place/dura-europos/",
+  "/object/cloth-of-twill-weave-1938-410/",
+  "/state/palmyra/",
+  "/course/roman-and-palmyra/coast/",
+  "/az/",
+  "/about/sources/",
+  "/about/colophon/"
+ ],
+ "scripted": [
+  {
+   "fills": "search",
+   "page": "/search/#q=palmyra",
+   "service": "search",
+   "ready": "[data-answered]",
+   "region": "#results",
+   "empty": "/search/#q=zzzz+qqqq"
+  },
+  {
+   "fills": "search",
+   "page": "/search/#q=earth+wall+paintings",
+   "service": "texts",
+   "ready": "[data-answered]",
+   "region": "#results",
+   "empty": "/search/#q=zzzz+qqqq"
+  },
+  {
+   "fills": "map",
+   "page": "/map/",
+   "service": "search",
+   "ready": "[data-answered]",
+   "region": "#map",
+   "reply": {
+    "empty": {
+     "v": 1,
+     "frame": [
+      35.4,
+      32.2,
+      42.5,
+      37.4
+     ],
+     "width": 1000,
+     "height": 892,
+     "points": []
+    }
+   }
+  },
+  {
+   "fills": "tie",
+   "page": "/pair/?from=person/zenobia&to=place/palmyra",
+   "service": "graph",
+   "ready": "[data-answered]",
+   "region": "#tie",
+   "reply": {
+    "answer": {
+     "endpoint": "path",
+     "query": {
+      "from": "person/zenobia",
+      "to": "place/palmyra"
+     },
+     "from": {
+      "id": "person/zenobia",
+      "cls": "person",
+      "kind": "person",
+      "label": "Zenobia"
+     },
+     "to": {
+      "id": "place/palmyra",
+      "cls": "place",
+      "kind": "ancient-city",
+      "label": "Palmyra"
+     },
+     "found": true,
+     "via": "direct",
+     "length": 1,
+     "paths": [
+      {
+       "length": 1,
+       "nodes": [
+        {
+         "id": "person/zenobia",
+         "cls": "person",
+         "kind": "person",
+         "label": "Zenobia"
+        },
+        {
+         "id": "place/palmyra",
+         "cls": "place",
+         "kind": "ancient-city",
+         "label": "Palmyra"
+        }
+       ],
+       "steps": [
+        {
+         "predicate": "born_in",
+         "a": "person/zenobia",
+         "b": "place/palmyra",
+         "forward": true
+        }
+       ]
+      }
+     ],
+     "limits": {
+      "steps": 6,
+      "paths": 3
+     }
+    },
+    "empty": {
+     "endpoint": "path",
+     "query": {
+      "from": "person/zenobia",
+      "to": "place/palmyra"
+     },
+     "from": {
+      "id": "person/zenobia",
+      "cls": "person",
+      "kind": "person",
+      "label": "Zenobia"
+     },
+     "to": {
+      "id": "place/palmyra",
+      "cls": "place",
+      "kind": "ancient-city",
+      "label": "Palmyra"
+     },
+     "found": false,
+     "paths": [],
+     "limits": {
+      "steps": 6,
+      "paths": 3
+     }
+    }
+   }
+  }
+ ]
+}

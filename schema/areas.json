@@ -1,0 +1,59 @@
+{
+ "about": "The five lands of the museum (docs/engineering/01-concept.md, section 5). A land is a natural and historical region. The steppe of Palmyra lies in the governorate of Homs and belongs to the east: a record says its land itself.",
+ "areas": [
+  {
+   "id": "area/north",
+   "order": 1,
+   "label": "The north",
+   "units": [
+    "aleppo",
+    "idlib"
+   ],
+   "note": "Aleppo, the limestone hills and Idlib"
+  },
+  {
+   "id": "area/south",
+   "order": 2,
+   "label": "The south",
+   "units": [
+    "damascus",
+    "rif-dimashq",
+    "daraa",
+    "as-suwayda",
+    "quneitra"
+   ],
+   "note": "Damascus, the Hauran, the mountain of the Druze and the Golan"
+  },
+  {
+   "id": "area/coast",
+   "order": 3,
+   "label": "The coast",
+   "units": [
+    "latakia",
+    "tartus"
+   ],
+   "note": "The coast and its mountains"
+  },
+  {
+   "id": "area/orontes",
+   "order": 4,
+   "label": "The Orontes",
+   "units": [
+    "homs",
+    "hama"
+   ],
+   "note": "The valley of the Orontes, with Homs and Hama"
+  },
+  {
+   "id": "area/east",
+   "order": 5,
+   "label": "The east",
+   "units": [
+    "raqqa",
+    "deir-ez-zor",
+    "al-hasakah"
+   ],
+   "note": "The steppe with Palmyra, the Euphrates and the Jazira"
+  }
+ ]
+}

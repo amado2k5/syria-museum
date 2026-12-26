@@ -1,0 +1,74 @@
+{
+ "about": "The museum of Syria at syria.islam.museum. Its design is Two Stones (docs/engineering/); the engine is amado2k5/museum-engine, pinned below to a commit, because the engine has no version tag yet.",
+ "country": {
+  "slug": "syria",
+  "name": "Syria",
+  "wikidata": "Q858",
+  "iso": "SY"
+ },
+ "engine": {
+  "ref": "6d8aa989bb41d7e078ba88130f44178679a56392",
+  "sha": "6d8aa989bb41d7e078ba88130f44178679a56392"
+ },
+ "lang": "en",
+ "title": "Two Stones",
+ "short_title": "Two Stones",
+ "tagline": "The history of Syria, told and shown.",
+ "themes": {
+  "dark": "Basalt page",
+  "light": "Limestone page"
+ },
+ "scripts": [
+  {
+   "id": "arab",
+   "lang": "ar"
+  },
+  {
+   "id": "grek",
+   "lang": "grc"
+  },
+  {
+   "id": "palm",
+   "lang": "arc",
+   "font": "Noto Sans Palmyrene"
+  }
+ ],
+ "map": {
+  "frame": [
+   35.4,
+   32.2,
+   42.5,
+   37.4
+  ],
+  "known": {
+   "north_of": [
+    "place/dura-europos",
+    "place/palmyra"
+   ],
+   "east_of": [
+    "place/dura-europos",
+    "place/palmyra"
+   ]
+  }
+ },
+ "floors": {
+  "max_writes": 2000,
+  "min_pages": 30,
+  "connections": 2,
+  "same_point": 1,
+  "chapter_words": 60,
+  "chapter_citations": 1,
+  "chapter_pages": 3,
+  "cornerstone_accounts": 0.1,
+  "major_accounts": 0,
+  "stories": 1,
+  "guides": 1,
+  "start_people": 1,
+  "typed_queries": 1,
+  "min_nodes": 12
+ },
+ "budgets": {
+  "scripts": 60000,
+  "fonts": 900000
+ }
+}

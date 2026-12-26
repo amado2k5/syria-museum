@@ -1,0 +1,963 @@
+{
+ "v": 1,
+ "about": "The first records of the museum: Palmyra in the time of Zenobia, with the stones of the town that are kept abroad, and Dura-Europos for the page on its finds. Every value was read in the file that its line names. Claude Opus 5.6 took the list over on 26 December 2026, corrected some of its sentences and looked at the four pictures.",
+ "by": "Claude, for the thin slice",
+ "model": "Claude Fable 5.2",
+ "records": [
+  {
+   "id": "place/palmyra",
+   "kind": "ancient-city",
+   "label": "Palmyra",
+   "imp": 1,
+   "names": [
+    {
+     "t": "تدمر",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Tadmor",
+     "lang": "en",
+     "type": "alt",
+     "s": 0
+    }
+   ],
+   "desc": "An ancient town in the steppe of Syria, in today's governorate of Homs. Its people wrote on stone in their own Aramaic and in Greek.",
+   "geo": [
+    34.550381,
+    38.269791
+   ],
+   "geop": "approx",
+   "rel": [
+    [
+     "in_area",
+     "area/east",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "capital_of",
+     "state/palmyra",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "public inscriptions in the open table",
+     "v": 1135,
+     "s": 1
+    },
+    {
+     "k": "of them in Palmyrene alone",
+     "v": 677,
+     "s": 1
+    },
+    {
+     "k": "in Greek alone",
+     "v": 223,
+     "s": 1
+    },
+    {
+     "k": "in Greek and Palmyrene",
+     "v": 199,
+     "s": 1
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q5747",
+     "line": "wikidata/entities/part-00000.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q5747",
+     "url": "https://www.wikidata.org/wiki/Q5747"
+    },
+    {
+     "id": "source/palmyra-public-inscriptions",
+     "line": "datasets/zenodo/palmyra-public-inscriptions/Palmyra_Public_Inscriptions.xlsx"
+    },
+    {
+     "id": "source/syria-museum",
+     "loc": "the lands and the courses of the museum",
+     "note": "The five lands are a choice of the museum: the steppe of Palmyra belongs to the east."
+    }
+   ]
+  },
+  {
+   "id": "place/dura-europos",
+   "kind": "ancient-city",
+   "label": "Dura-Europos",
+   "imp": 2,
+   "names": [
+    {
+     "t": "دورا أوربوس",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "An ancient town on the west bank of the Euphrates. Earth that was packed against its western wall kept wall paintings, wood and cloth, which survive in few other places.",
+   "start": {
+    "y": -300,
+    "p": "circa",
+    "s": 0
+   },
+   "geo": [
+    34.747,
+    40.73
+   ],
+   "geop": "approx",
+   "rel": [
+    [
+     "in_area",
+     "area/east",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q464266",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q464266",
+     "url": "https://www.wikidata.org/wiki/Q464266"
+    },
+    {
+     "id": "source/idea-dura-europos",
+     "loc": "A Brief History",
+     "url": "https://duraeuroposarchive.org/history/"
+    },
+    {
+     "id": "source/syria-museum",
+     "loc": "the lands and the courses of the museum",
+     "note": "The five lands are a choice of the museum: the Euphrates belongs to the east."
+    }
+   ]
+  },
+  {
+   "id": "state/palmyra",
+   "kind": "kingdom",
+   "label": "Palmyra under Odaenathus and Zenobia",
+   "imp": 1,
+   "names": [
+    {
+     "t": "Palmyrene Empire",
+     "lang": "en",
+     "type": "alt",
+     "s": 0
+    },
+    {
+     "t": "مملكة تدمر",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "The power that Odaenathus gathered at Palmyra, and that his widow Zenobia and their son Vaballathus held apart from Rome from 270 to 273.",
+   "start": {
+    "y": 270,
+    "p": "year",
+    "s": 0
+   },
+   "end": {
+    "y": 273,
+    "p": "year",
+    "s": 0
+   },
+   "rel": [
+    [
+     "in_period",
+     "period/roman-and-palmyra",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q877875",
+     "line": "wikidata/entities/part-00002.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00002.jsonl.gz",
+     "loc": "Q877875",
+     "url": "https://www.wikidata.org/wiki/Q877875"
+    },
+    {
+     "id": "source/syria-museum",
+     "loc": "the lands and the courses of the museum",
+     "note": "The course in which the museum lays this state is the museum's own choice."
+    }
+   ]
+  },
+  {
+   "id": "person/zenobia",
+   "kind": "person",
+   "label": "Zenobia",
+   "imp": 1,
+   "names": [
+    {
+     "t": "زنوبيا",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Σεπτιμία Ζηνοβία",
+     "lang": "grc",
+     "s": 0
+    },
+    {
+     "t": "Septimia Zenobia",
+     "lang": "la",
+     "s": 0
+    }
+   ],
+   "desc": "Queen of Palmyra. In 271 two of her generals set her name, with the word queen, on a column of the main street of the town.",
+   "start": {
+    "y": 240,
+    "p": "year",
+    "s": 0
+   },
+   "end": {
+    "y": 274,
+    "p": "year",
+    "s": 0
+   },
+   "rel": [
+    [
+     "born_in",
+     "place/palmyra",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "spouse_of",
+     "person/odaenathus",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "ruler_of",
+     "state/palmyra",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "title in the inscription of 271",
+     "v": "Queen",
+     "s": 1
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q189705",
+     "line": "wikidata/entities/part-00000.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q189705",
+     "url": "https://www.wikidata.org/wiki/Q189705"
+    },
+    {
+     "id": "source/palmyra-public-inscriptions",
+     "line": "datasets/zenodo/palmyra-public-inscriptions/Palmyra_Public_Inscriptions.xlsx",
+     "loc": "PAT 293"
+    }
+   ]
+  },
+  {
+   "id": "person/odaenathus",
+   "kind": "person",
+   "label": "Odaenathus",
+   "imp": 2,
+   "names": [
+    {
+     "t": "أذينة",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Lucius Septimius Odaenathus",
+     "lang": "la",
+     "s": 0
+    },
+    {
+     "t": "Septimius ʾOdainath",
+     "lang": "en",
+     "type": "alt",
+     "by": "the open table of the inscriptions of Palmyra",
+     "s": 1
+    }
+   ],
+   "desc": "A man of Palmyra whom an inscription of 258 names consul, and whom an inscription of 271, cut after his death, names King of Kings.",
+   "start": {
+    "y": 220,
+    "p": "decade",
+    "s": 0
+   },
+   "end": {
+    "y": 267,
+    "p": "year",
+    "s": 0
+   },
+   "rel": [
+    [
+     "born_in",
+     "place/palmyra",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "spouse_of",
+     "person/zenobia",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/roman-and-palmyra",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "title in the inscription of 258",
+     "v": "Consul",
+     "s": 1
+    },
+    {
+     "k": "title in the inscription of 271",
+     "v": "King of Kings, restorer of the East",
+     "s": 1
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q348583",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q348583",
+     "url": "https://www.wikidata.org/wiki/Q348583"
+    },
+    {
+     "id": "source/palmyra-public-inscriptions",
+     "line": "datasets/zenodo/palmyra-public-inscriptions/Palmyra_Public_Inscriptions.xlsx",
+     "loc": "PAT 291; PAT 292"
+    },
+    {
+     "id": "source/syria-museum",
+     "loc": "the lands and the courses of the museum",
+     "note": "The course in which the museum lays this life is the museum's own choice."
+    }
+   ]
+  },
+  {
+   "id": "person/vaballathus",
+   "kind": "person",
+   "label": "Vaballathus",
+   "imp": 2,
+   "names": [
+    {
+     "t": "وهب اللات",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Lucius Julius Aurelius Septimius Vaballathus Athenodorus",
+     "lang": "la",
+     "s": 0
+    }
+   ],
+   "desc": "The son of Zenobia and Odaenathus, a child in whose name his mother held power at Palmyra.",
+   "start": {
+    "y": 266,
+    "p": "year",
+    "s": 0
+   },
+   "end": {
+    "y": 273,
+    "p": "year",
+    "s": 0
+   },
+   "rel": [
+    [
+     "born_in",
+     "place/palmyra",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "child_of",
+     "person/zenobia",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "child_of",
+     "person/odaenathus",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "ruler_of",
+     "state/palmyra",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q507623",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q507623",
+     "url": "https://www.wikidata.org/wiki/Q507623"
+    }
+   ]
+  },
+  {
+   "id": "topic/palmyrene-script",
+   "kind": "script",
+   "label": "Palmyrene script",
+   "imp": 2,
+   "desc": "The letters in which the people of Palmyra wrote their Aramaic on altars, tombs and columns. In the open table of the town's public inscriptions, most are in these letters alone.",
+   "rel": [
+    [
+     "in_period",
+     "period/roman-and-palmyra",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "related_to",
+     "place/palmyra",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "facts": [
+    {
+     "k": "public inscriptions in Palmyrene alone",
+     "v": 677,
+     "s": 0
+    },
+    {
+     "k": "in Greek and Palmyrene",
+     "v": 199,
+     "s": 0
+    },
+    {
+     "k": "in Latin, Greek and Palmyrene",
+     "v": 8,
+     "s": 0
+    }
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/palmyra-public-inscriptions",
+     "line": "datasets/zenodo/palmyra-public-inscriptions/Palmyra_Public_Inscriptions.xlsx"
+    },
+    {
+     "id": "source/syria-museum",
+     "loc": "the lands and the courses of the museum",
+     "note": "The course in which the museum lays this script is the museum's own choice."
+    }
+   ]
+  },
+  {
+   "id": "object/funerary-relief-01-25-6",
+   "kind": "relief",
+   "label": "Funerary relief of a bearded man",
+   "desc": "A limestone bust of a bearded man in a draped cloak, cut in relief for a tomb. The holder dates it to the years from about 200 to 273 and names Palmyra as the place it comes from.",
+   "start": {
+    "y": 200,
+    "p": "circa"
+   },
+   "end": {
+    "y": 273,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "found_at",
+     "place/palmyra"
+    ],
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "01.25.6"
+    },
+    {
+     "k": "material",
+     "v": "limestone"
+    },
+    {
+     "k": "size",
+     "v": "54 × 46.7 × 19.4 cm"
+    },
+    {
+     "k": "credit line, in the holder's words",
+     "v": "Purchase, 1901"
+    },
+    {
+     "k": "place, in the holder's words",
+     "v": "From Syria, Palmyra"
+    }
+   ],
+   "img": [
+    "media/met-322372"
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "line": "met-open-access/metadata/322372.json"
+    }
+   ]
+  },
+  {
+   "id": "media/met-322372",
+   "kind": "photograph",
+   "label": "Funerary relief of a bearded man, from the front",
+   "desc": "A pale limestone bust of a man with short curled hair and a short beard. A cloak lies in folds over both shoulders. The lower edge of the stone is broken, and the ground behind it is grey.",
+   "rel": [
+    [
+     "depicts",
+     "object/funerary-relief-01-25-6"
+    ]
+   ],
+   "credit": "The Metropolitan Museum of Art, New York. Purchase, 1901",
+   "page": "https://www.metmuseum.org/art/collection/search/322372",
+   "x": {
+    "original": "met-open-access/images/322372.jpg"
+   },
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "line": "met-open-access/images/322372.jpg"
+    }
+   ]
+  },
+  {
+   "id": "object/funerary-relief-98-19-3",
+   "kind": "relief",
+   "label": "Funerary relief of a man, with an inscription",
+   "desc": "A limestone bust of a bearded man, cut in relief for a tomb. Beside his head stand five short lines in the letters of Palmyra, which the holder's open record does not read.",
+   "start": {
+    "y": 200,
+    "p": "circa"
+   },
+   "end": {
+    "y": 273,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "found_at",
+     "place/palmyra"
+    ],
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "98.19.3"
+    },
+    {
+     "k": "material",
+     "v": "limestone"
+    },
+    {
+     "k": "size",
+     "v": "50.2 × 38.7 × 24.1 cm"
+    },
+    {
+     "k": "credit line, in the holder's words",
+     "v": "Purchase, 1898"
+    },
+    {
+     "k": "place, in the holder's words",
+     "v": "From Syria, Palmyra"
+    }
+   ],
+   "img": [
+    "media/met-322268"
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "line": "met-open-access/metadata/322268.json"
+    }
+   ]
+  },
+  {
+   "id": "media/met-322268",
+   "kind": "photograph",
+   "label": "Funerary relief of a man with an inscription, from the front",
+   "desc": "A pale limestone bust of a man with curled hair and a short beard, in a cloak, with one hand at its folds on his chest. To the left of his head five short lines of letters are cut into the stone. The ground behind is grey.",
+   "rel": [
+    [
+     "depicts",
+     "object/funerary-relief-98-19-3"
+    ]
+   ],
+   "credit": "The Metropolitan Museum of Art, New York. Purchase, 1898",
+   "page": "https://www.metmuseum.org/art/collection/search/322268",
+   "x": {
+    "original": "met-open-access/images/322268.jpg"
+   },
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "line": "met-open-access/images/322268.jpg"
+    }
+   ]
+  },
+  {
+   "id": "object/altar-95-28",
+   "kind": "ritual-object",
+   "label": "Altar with an inscription in Palmyrene",
+   "desc": "A small limestone altar whose shaft carries nine lines in the letters of Palmyra. The holder dates it to about 232 and says that it probably comes from Palmyra; its open record does not read the lines.",
+   "start": {
+    "y": 232,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "found_at",
+     "place/palmyra",
+     {
+      "cert": "probable"
+     }
+    ],
+    [
+     "held_by",
+     "holder/metropolitan-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "95.28"
+    },
+    {
+     "k": "material",
+     "v": "limestone"
+    },
+    {
+     "k": "size",
+     "v": "52 × 21 × 13.3 cm"
+    },
+    {
+     "k": "credit line, in the holder's words",
+     "v": "Purchase, 1895"
+    },
+    {
+     "k": "place, in the holder's words",
+     "v": "Syria, probably from Palmyra"
+    }
+   ],
+   "img": [
+    "media/met-322265"
+   ],
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "line": "met-open-access/metadata/322265.json"
+    }
+   ]
+  },
+  {
+   "id": "media/met-322265",
+   "kind": "photograph",
+   "label": "Altar with an inscription in Palmyrene, from the front",
+   "desc": "A small upright altar of pale limestone with a stepped top and a moulded base. Nine lines of letters, with traces of red in them, fill the front of its shaft. The ground behind is dark grey.",
+   "rel": [
+    [
+     "depicts",
+     "object/altar-95-28"
+    ]
+   ],
+   "credit": "The Metropolitan Museum of Art, New York. Purchase, 1895",
+   "page": "https://www.metmuseum.org/art/collection/search/322265",
+   "x": {
+    "original": "met-open-access/images/322265.jpg"
+   },
+   "src": [
+    {
+     "id": "source/met-open-access",
+     "line": "met-open-access/images/322265.jpg"
+    }
+   ]
+  },
+  {
+   "id": "object/cloth-of-twill-weave-1938-410",
+   "kind": "textile",
+   "label": "Cloth of twill weave",
+   "desc": "A piece of brown wool cloth in twill weave, about as large as a hand. The holder names Dura-Europos as the place it comes from and dates it to the 200s.",
+   "start": {
+    "y": 200,
+    "p": "circa"
+   },
+   "end": {
+    "y": 299,
+    "p": "circa"
+   },
+   "rel": [
+    [
+     "found_at",
+     "place/dura-europos"
+    ],
+    [
+     "held_by",
+     "holder/cleveland-museum-of-art"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "accession number",
+     "v": "1938.410"
+    },
+    {
+     "k": "technique",
+     "v": "wool: 2-2 twill"
+    },
+    {
+     "k": "size",
+     "v": "21.6 × 12.7 cm"
+    },
+    {
+     "k": "credit line, in the holder's words",
+     "v": "Gift of Yale University, Gallery of Fine Arts"
+    },
+    {
+     "k": "provenance, in the holder's words",
+     "v": "Dura-Europos, Syria; Yale University, School of Fine Arts, New Haven, CT, given to the Cleveland Museum of Art (?–1938); The Cleveland Museum of Art, Cleveland, OH (1938–)"
+    }
+   ],
+   "img": [
+    "media/cleveland-117795"
+   ],
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "line": "cleveland-open-access/metadata/117795.json"
+    }
+   ]
+  },
+  {
+   "id": "media/cleveland-117795",
+   "kind": "photograph",
+   "label": "Cloth of twill weave, laid flat",
+   "desc": "A piece of plain brown wool cloth with frayed edges and one hole, laid flat on a white ground.",
+   "rel": [
+    [
+     "depicts",
+     "object/cloth-of-twill-weave-1938-410"
+    ]
+   ],
+   "credit": "The Cleveland Museum of Art, Gift of Yale University, Gallery of Fine Arts",
+   "page": "https://clevelandart.org/art/1938.410",
+   "x": {
+    "original": "cleveland-open-access/images/117795.jpg"
+   },
+   "src": [
+    {
+     "id": "source/cleveland-open-access",
+     "line": "cleveland-open-access/images/117795.jpg"
+    }
+   ]
+  },
+  {
+   "id": "object/column-inscription-for-zenobia-pat-293",
+   "kind": "inscription",
+   "label": "Column inscription for Zenobia",
+   "imp": 2,
+   "desc": "An inscription of 271 in Greek and in Palmyrene on a column of the Great Colonnade of Palmyra. Two generals, Septimius Zabdâ and Septimius Zabbaî, set it up in honour of Septimia Zenobia, whom it names queen.",
+   "start": {
+    "y": 271,
+    "p": "year"
+   },
+   "geo": [
+    34.5505,
+    38.2687
+   ],
+   "geop": "approx",
+   "rel": [
+    [
+     "located_in",
+     "place/palmyra"
+    ],
+    [
+     "dedicated_to",
+     "person/zenobia"
+    ]
+   ],
+   "facts": [
+    {
+     "k": "number in the corpus PAT",
+     "v": "293"
+    },
+    {
+     "k": "number in the corpus IGLS",
+     "v": "57"
+    },
+    {
+     "k": "number in the corpus CIS",
+     "v": "3947"
+    },
+    {
+     "k": "languages",
+     "v": "Greek and Palmyrene"
+    },
+    {
+     "k": "material",
+     "v": "limestone"
+    },
+    {
+     "k": "carrier",
+     "v": "column drum"
+    },
+    {
+     "k": "where it stands",
+     "v": "Great Colonnade, 2nd column southwest of the Tetrapylon; in place"
+    }
+   ],
+   "src": [
+    {
+     "id": "source/palmyra-public-inscriptions",
+     "line": "datasets/zenodo/palmyra-public-inscriptions/Palmyra_Public_Inscriptions.xlsx",
+     "loc": "PAT 293"
+    }
+   ]
+  },
+  {
+   "id": "topic/the-finds-of-dura-europos",
+   "kind": "subject",
+   "label": "The finds of Dura-Europos and where they are kept",
+   "imp": 2,
+   "desc": "What was dug at Dura-Europos between 1922 and 1937, and where it is kept today.",
+   "rel": [
+    [
+     "about",
+     "place/dura-europos",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/roman-and-palmyra",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "frame": "dura-europos-finds",
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/idea-dura-europos",
+     "loc": "A Brief History",
+     "url": "https://duraeuroposarchive.org/history/"
+    },
+    {
+     "id": "source/syria-museum",
+     "loc": "the lands and the courses of the museum",
+     "note": "The course in which the museum lays this subject is the museum's own choice."
+    }
+   ]
+  }
+ ]
+}

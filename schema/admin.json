@@ -1,0 +1,96 @@
+{
+ "about": "The governorates of Syria today, as the five lands of the museum hold them. The districts follow by work order.",
+ "unit_key": "unit",
+ "levels": [
+  {
+   "kind": "country",
+   "rank": 5
+  },
+  {
+   "kind": "governorate",
+   "rank": 4,
+   "words": [
+    "Governorate"
+   ]
+  },
+  {
+   "kind": "district",
+   "rank": 3,
+   "words": [
+    "District"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "unit": "aleppo",
+   "kind": "governorate",
+   "name": "Aleppo"
+  },
+  {
+   "unit": "idlib",
+   "kind": "governorate",
+   "name": "Idlib"
+  },
+  {
+   "unit": "latakia",
+   "kind": "governorate",
+   "name": "Latakia"
+  },
+  {
+   "unit": "tartus",
+   "kind": "governorate",
+   "name": "Tartus"
+  },
+  {
+   "unit": "hama",
+   "kind": "governorate",
+   "name": "Hama"
+  },
+  {
+   "unit": "homs",
+   "kind": "governorate",
+   "name": "Homs"
+  },
+  {
+   "unit": "damascus",
+   "kind": "governorate",
+   "name": "Damascus"
+  },
+  {
+   "unit": "rif-dimashq",
+   "kind": "governorate",
+   "name": "Rif Dimashq"
+  },
+  {
+   "unit": "daraa",
+   "kind": "governorate",
+   "name": "Daraa"
+  },
+  {
+   "unit": "as-suwayda",
+   "kind": "governorate",
+   "name": "As-Suwayda"
+  },
+  {
+   "unit": "quneitra",
+   "kind": "governorate",
+   "name": "Quneitra"
+  },
+  {
+   "unit": "raqqa",
+   "kind": "governorate",
+   "name": "Raqqa"
+  },
+  {
+   "unit": "deir-ez-zor",
+   "kind": "governorate",
+   "name": "Deir ez-Zor"
+  },
+  {
+   "unit": "al-hasakah",
+   "kind": "governorate",
+   "name": "Al-Hasakah"
+  }
+ ]
+}

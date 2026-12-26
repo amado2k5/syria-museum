@@ -1,0 +1,15 @@
+/* Made by tools/tokens.mjs from site/design.json and site/data/drawing.json. Do not edit by hand. */
+:root { color-scheme: light; --ground: #DFDCD4; --ground2: #2A2C2F; --ink: #23201C; --ink2: #57514A; --ink-on-ground2: #EDE8DC; --ink2-on-ground2: #BDB7AB; --rule: #857C6D; --link: #1D6746; --link-on-ground2: #7FD3AA; --visited: #4F5A2E; --accent: #8F6F1F; --on-accent: #FFFFFF; --focus: #1D6746; --focus-on-ground2: #7FD3AA; --visited-on-ground2: #C9D39A; --accent-on-ground2: #C9A227; --focus-on-accent: #DFDCD4; --measure: 64ch; --leading: 1.6; --column: 44rem; --radius: 4px; --fold: 240ms ease-in-out; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { color-scheme: dark; --ground: #212325; --ground2: #303336; --ink: #EAE5DA; --ink2: #B5AFA3; --ink-on-ground2: #F1ECE1; --ink2-on-ground2: #C6C0B4; --rule: #827D73; --link: #74CFA4; --link-on-ground2: #8EDDB6; --visited: #C2CC8F; --accent: #D9B45A; --on-accent: #1B1D1F; --focus: #74CFA4; --focus-on-ground2: #8EDDB6; --visited-on-ground2: #D3DCA6; --accent-on-ground2: #D4AF37; --focus-on-accent: #212325; } }
+:root[data-theme="dark"] { color-scheme: dark; --ground: #212325; --ground2: #303336; --ink: #EAE5DA; --ink2: #B5AFA3; --ink-on-ground2: #F1ECE1; --ink2-on-ground2: #C6C0B4; --rule: #827D73; --link: #74CFA4; --link-on-ground2: #8EDDB6; --visited: #C2CC8F; --accent: #D9B45A; --on-accent: #1B1D1F; --focus: #74CFA4; --focus-on-ground2: #8EDDB6; --visited-on-ground2: #D3DCA6; --accent-on-ground2: #D4AF37; --focus-on-accent: #212325; }
+:root { font-size: 112.5%; --sm: 0.8333rem; --s1: 1.1944rem; --s2: 1.4444rem; --s3: 1.7222rem; --s4: 2.0833rem; --s5: 2.5rem; }
+@media (width: 1280px) and (height: 720px) { :root { font-size: 121.875%; --sm: 0.8462rem; --s1: 1.2051rem; --s2: 1.4359rem; --s3: 1.7179rem; --s4: 2.0769rem; --s5: 2.4872rem; } }
+@media (min-width: 1600px) { :root { font-size: 121.875%; --sm: 0.8462rem; --s1: 1.2051rem; --s2: 1.4359rem; --s3: 1.7179rem; --s4: 2.0769rem; --s5: 2.4872rem; } }
+@media (min-width: 1920px) { :root { font-size: 131.25%; --sm: 0.8333rem; --s1: 1.1905rem; --s2: 1.4286rem; --s3: 1.7381rem; --s4: 2.0714rem; --s5: 2.5rem; } }
+@media (min-width: 2560px) { :root { font-size: 181.25%; --sm: 0.8276rem; --s1: 1.2069rem; --s2: 1.4483rem; --s3: 1.7241rem; --s4: 2.069rem; --s5: 2.4828rem; } }
+@media (min-width: 3840px) { :root { font-size: 256.25%; --sm: 0.8293rem; --s1: 1.1951rem; --s2: 1.439rem; --s3: 1.7317rem; --s4: 2.0732rem; --s5: 2.4878rem; } }
+.at-north { left: 24.2%; top: 27.4%; }
+.at-south { left: 13.4%; top: 81.3%; }
+.at-coast { left: 9.3%; top: 40.6%; }
+.at-orontes { left: 24.0%; top: 47.7%; }
+.at-east { left: 65.9%; top: 25.8%; }

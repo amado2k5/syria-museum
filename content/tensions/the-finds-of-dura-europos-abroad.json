@@ -1,0 +1,24 @@
+{
+ "by": "Claude Opus 5.6",
+ "written": "2026-12-26",
+ "question": "On what ground are finds of Dura-Europos kept outside Syria?",
+ "agreed": "The finds of the excavations of 1928 to 1937 were divided under the law of the French mandate, and most of the objects are today at Yale University and in the National Museum of Damascus. For the Yale University Art Gallery, Lisa R. Brody wrote in 2011 that two agreements, of 1928 and of 1933, divided the finds. The museums of Cleveland and of Princeton record that their objects from the town came from Yale.",
+ "open": "This museum has read no statement of the Syrian state, nor of the National Museum of Damascus, on the finds that are kept at Yale.",
+ "readings": [
+  {
+   "label": "Academic consensus",
+   "says": "The division followed the practice of partage, and the places of the collections go back to the institutions and to the political and legal conditions of the time of the excavations.",
+   "sources": [
+    "source/idea-dura-europos"
+   ]
+  },
+  {
+   "label": "Academic debate",
+   "says": "J. A. Baird counts the excavation and its removals as part of colonial rule. Sarah Griswold writes that the laws served foreign institutions, and that the men who wrote them disagreed about the division.",
+   "sources": [
+    "source/baird-ruination-2020",
+    "source/griswold-antiquities-norms"
+   ]
+  }
+ ]
+}

@@ -75,3 +75,14 @@ sources-raw/read-only/*
 !sources-raw/read-only/*.md
 !sources-raw/read-only/*.json
 !sources-raw/read-only/*.jsonl
+
+# The museum on the engine (thin slice): below this line, the lines of the museum itself.
+# The engine is fetched by tools/engine.mjs. No slash at the end: .engine may also be a symbolic link.
+/.engine
+# A checkout of the engine that went wrong on 26 December 2026: it is never read and never committed.
+/.engine-stale
+!/museum.json
+!/ingest/
+/.venv/
+# The sources of the typefaces are in the repository: the check `fonts` reads them on every machine.
+!/site/fonts/src/

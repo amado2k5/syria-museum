@@ -1,0 +1,92 @@
+{
+ "about": "The typefaces of the museum and the files they are cut from (museum fonts:subset). The .woff2 files of src/ are the files of the Fontsource packages, one for each range of letters, joined again into one file for each weight by tools/join-fonts.py; Noto Sans Palmyrene is the full file of the Noto project. All stand under the SIL Open Font License 1.1.",
+ "faces": [
+  {
+   "family": "Cardo",
+   "file": "cardo-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "latin",
+    "latin-ext",
+    "latin-more",
+    "signs",
+    "grek"
+   ],
+   "fallback": [
+    "Georgia",
+    "/System/Library/Fonts/Supplemental/Georgia.ttf"
+   ],
+   "licence": "OFL-cardo.txt"
+  },
+  {
+   "family": "Cardo",
+   "file": "cardo-700-normal.woff2",
+   "weight": "700",
+   "style": "normal",
+   "subsets": [
+    "latin",
+    "latin-ext",
+    "latin-more",
+    "signs",
+    "grek"
+   ],
+   "licence": "OFL-cardo.txt"
+  },
+  {
+   "family": "Cardo",
+   "file": "cardo-400-italic.woff2",
+   "weight": "400",
+   "style": "italic",
+   "subsets": [
+    "latin",
+    "latin-ext",
+    "latin-more",
+    "signs"
+   ],
+   "licence": "OFL-cardo.txt"
+  },
+  {
+   "family": "Work Sans",
+   "file": "work-sans-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "fallback": [
+    "Arial",
+    "/System/Library/Fonts/Supplemental/Arial.ttf"
+   ],
+   "licence": "OFL-work-sans.txt"
+  },
+  {
+   "family": "Work Sans",
+   "file": "work-sans-700-normal.woff2",
+   "weight": "700",
+   "style": "normal",
+   "licence": "OFL-work-sans.txt"
+  },
+  {
+   "family": "IBM Plex Sans Arabic",
+   "file": "ibm-plex-sans-arabic-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "licence": "OFL-ibm-plex-sans-arabic.txt"
+  },
+  {
+   "family": "Aref Ruqaa",
+   "file": "aref-ruqaa-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "licence": "OFL-aref-ruqaa.txt"
+  },
+  {
+   "family": "Noto Sans Palmyrene",
+   "file": "NotoSansPalmyrene-Regular.ttf",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "palm"
+   ],
+   "licence": "OFL-notosanspalmyrene.txt"
+  }
+ ]
+}
