@@ -99,7 +99,7 @@ islam.museum's list holds the group that led the offensive of 2024.
 | Whose is the Golan | Findings of the Security Council; Official positions of Israel and Syria; account of the Druze of the Golan |
 | Zenobia: rebel, queen, empress | the Roman writers; the Arabic tradition; the inscriptions; Academic consensus |
 | Who invented the alphabet | the tablets of Ugarit; the Phoenician inscriptions; the earlier signs of Sinai; Academic debate |
-| The Umayyads, praised and blamed | Sunni sources; Shi'i account; Academic consensus |
+| The Umayyads, praised and blamed | Sunni sources; Academic consensus; Shi'i account |
 | The division of finds under the Mandate: law or loss | the laws of the time; Official position of Syria; holders' statements |
 
 ## 6. What the check says, and what the writer does
