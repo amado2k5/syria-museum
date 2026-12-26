@@ -36,6 +36,7 @@ BLOCKED = re.compile(screen("must_not_miss:BLOCKED-2"))
 NOT_BLOCKED = re.compile(r"Marj Dabiq|Ibn Hamas|Tafsir al-Manar|Islamic State of Afghanistan", re.I)
 
 
+ABBR = re.compile(screen("must_not_miss:ABBR"))
 TIED = tied_ids()   # members of a listed organisation and pages about them: their own label does not name it
 
 
@@ -200,6 +201,11 @@ def main():
         keep = [r for r in rul[k]["rulers"] if not blocked(r)]; screened += len(rul[k]["rulers"]) - len(keep); rul[k]["rulers"] = by_office_only(keep)
     json.dump(rul, open(os.path.join(OUT, "rulers-by-state.json"), "w"), ensure_ascii=False, indent=1)
     lists = {f: by_office_only(v) for f, v in lists.items()}
+    for v in [*lists.values(), *[x["rulers"] for x in rul.values()], out_states]:   # innocent rows whose description names an organisation by its initials
+        for r in v:
+            if ABBR.search(r.get("desc") or ""): r["desc"] = None
+    json.dump(rul, open(os.path.join(OUT, "rulers-by-state.json"), "w"), ensure_ascii=False, indent=1)
+    json.dump(out_states, open(os.path.join(OUT, "states-and-dynasties.json"), "w"), ensure_ascii=False, indent=1)
     for f, v in lists.items():
         json.dump(v, open(os.path.join(OUT, f), "w"), ensure_ascii=False, indent=1)
     summ = {"states_and_dynasties": len(out_states), "state_keys_with_rulers": len(rul),
