@@ -10,7 +10,7 @@ Words used here:
 - **Light course:** a full-width course that tells. Its visible label is "Told".
 - **Dark course:** a full-width course that shows. Its visible label is "Shown".
 - **Joint line:** the line above the title that names the place and the age of the page.
-- **Last pair:** the two doors "By place" and "By age" that end every page except a quiet page.
+- **Last pair:** the two gates "By place" and "By age" that end every page except a quiet page.
 
 ## 1. The tree of addresses
 
@@ -21,14 +21,14 @@ so a link from a sister museum or from the registry still works.
 | Own address | Stands for | The class address that redirects to it |
 |---|---|---|
 | `/course/<slug>/`, an age | the class `period` | `/period/<slug>/` |
-| `/door/<slug>/`, a story or exhibit | the class `story` | `/story/<slug>/` |
+| `/gate/<slug>/`, a story or exhibit | the class `story` | `/story/<slug>/` |
 | `/script/<slug>/`, an alphabet | topics of the kind `script` | `/topic/<slug>/` |
 
 Every other class keeps its page at `/<class>/<slug>/`. A topic of any other kind, a craft among them, keeps
 `/topic/<slug>/`. The class `media` has no page.
 
 ```
-/                                   the two doors (home)
+/                                   the two gates (home)
 
 /course/                            The wall: the ages, the oldest first
 /course/<slug>/                     one age: the north and the south, then the coast, the Orontes, the east
@@ -38,11 +38,11 @@ Every other class keeps its page at `/<class>/<slug>/`. A topic of any other kin
 /script/<slug>/                     one alphabet
 /topic/                             Crafts, then the other subjects
 /person/                            People: persons and communities
-/door/                              Doors: every story and exhibit
-/door/<slug>/                       one door, always a pair
+/gate/                              Gates: every story and exhibit
+/gate/<slug>/                       one gate, always a pair
 
 /period/<slug>/                     redirects to /course/<slug>/
-/story/<slug>/                      redirects to /door/<slug>/
+/story/<slug>/                      redirects to /gate/<slug>/
 /topic/<slug>/                      a craft or a subject; for a script, redirects to /script/<slug>/
 /area/<slug>/                       a land: north, south, coast, orontes, east
 /place/<slug>/                      a governorate, a district, a city, a town, a village, an ancient place
@@ -80,11 +80,11 @@ Every other class keeps its page at `/<class>/<slug>/`. A topic of any other kin
 /data/index.json                    the open data, with one file for each class beside it
 ```
 
-- **The bare addresses.** `/period/` redirects to `/course/`, and `/story/` to `/door/`. The other bare class
+- **The bare addresses.** `/period/` redirects to `/course/`, and `/story/` to `/gate/`. The other bare class
   addresses that have no page (`/object/`, `/state/`, `/monument/`, `/event/`, `/work/`, `/group/`, `/route/`,
   `/holder/`, `/source/`) redirect to the list of their class. `/area/` redirects to `/place/`, where the five lands
   stand.
-- **`classIndex`** in `site/museum.ts` is: `period` to `/course/`, `story` to `/door/`, `area` to `/place/`, and
+- **`classIndex`** in `site/museum.ts` is: `period` to `/course/`, `story` to `/gate/`, `area` to `/place/`, and
   every other class to `/az/<class>/`.
 - **Inside the museum** every link goes straight to the final address. A redirect is only for links from outside.
 - **A record below the floor** has no page. Its address leads to its row in the A to Z list.
@@ -97,7 +97,7 @@ Every other class keeps its page at `/<class>/<slug>/`. A topic of any other kin
 
 | No. | Page type | Address | Main source of data | Card with picture | Family |
 |---|---|---|---|---|---|
-| 1 | The two doors | `/` | `rowOf`, `figure` | no | `home` |
+| 1 | The two gates | `/` | `rowOf`, `figure` | no | `home` |
 | 2 | The wall | `/course/` | `chapterView` | no | `ages` |
 | 3 | An age | `/course/<slug>/` | `chapterView`, `crossingView` | yes | `course` |
 | 4 | A land in an age | `/course/<slug>/<land>/` | `crossingView`, `listView` | no | `course-land` |
@@ -109,8 +109,8 @@ Every other class keeps its page at `/<class>/<slug>/`. A topic of any other kin
 | 10 | Crafts | `/topic/` | `listView` | no | `crafts` |
 | 11 | A craft or subject | `/topic/<slug>/` | `recordView` | yes | `topic` |
 | 12 | People | `/person/` | `listView`, `azView` | no | `people` |
-| 13 | Doors | `/door/` | `listView` | no | `doors` |
-| 14 | A door | `/door/<slug>/` | `store.stories`, `figure` | yes | `door` |
+| 13 | Gates | `/gate/` | `listView` | no | `gates` |
+| 14 | A gate | `/gate/<slug>/` | `store.stories`, `figure` | yes | `gate` |
 | 15 | An object | `/object/<slug>/` | `recordView` | yes | `object` |
 | 16 | A record in courses | seven classes | `recordView` | yes | `record` |
 | 17 | A holder | `/holder/<slug>/` | `recordView`, `connections` | yes | `holder` |
@@ -148,9 +148,9 @@ picture has a dark course with the sources only.
 **The source list.** It is the last dark course before the last pair. `sourceLine()` writes its rows. The heading is
 "Sources". Under it stands "How to cite this page".
 
-**The last pair.** Two doors side by side.
+**The last pair.** Two gates side by side.
 
-| Door | Leads to, the first that exists |
+| Gate | Leads to, the first that exists |
 |---|---|
 | By place | the place of the page; else its land; else `/place/` |
 | By age | the age of the page, at its land when it has one; else the age; else `/course/` |
@@ -192,18 +192,18 @@ sources, each of the same size. No reading is marked as right. Its place is afte
 **An empty part** is left out with its heading. Where a visitor would look for it, one sentence stands in its place.
 The sentences are given below.
 
-### 2.2 The two doors: the home page
+### 2.2 The two gates: the home page
 
 - **Address:** `/`. **For:** the two ways in.
 - **Blocks:**
   1. The title "Two Stones" and the line "The history of Syria, told and shown."
-  2. Two doors side by side. **By place** leads to `/place/`. **By age** leads to `/course/`. Each has one sentence.
+  2. Two gates side by side. **By place** leads to `/place/`. **By age** leads to `/course/`. Each has one sentence.
   3. The field **Name a place**, a form that sends `q` and `in=place` to `/search/`, with the button "Find".
   4. One sentence on the switch: "A light course tells. The dark course under it shows what the telling stands on."
   5. Three pairs. Each is one object with its figure, and beside it the place it comes from with one sentence.
-  6. Two lines of links: to the doors, `/door/`, and to the map, `/map/`.
+  6. Two lines of links: to the gates, `/gate/`, and to the map, `/map/`.
   7. One dark course, "What this museum holds": the number of records, places and objects, read from the data.
-  8. The last pair. On this page only, its two doors name one age and one place, those of the first of the three
+  8. The last pair. On this page only, its two gates name one age and one place, those of the first of the three
      pairs, so that it does not repeat block 2.
 - **Data:** the list of three pairs, `content/home-pairs.json`, each an object id. The place is read from
   `found_at`. `rowOf` and `figure` give the rest.
@@ -250,7 +250,7 @@ The sentences are given below.
   7. **The east:** the steppe with Palmyra, the Euphrates and the Jazira. The same.
   8. **Beyond the border,** where the account has such a part: the neighbouring lands named and linked. A shared
      subject leads to its home museum if that museum is live.
-  9. **Doors of this age:** the stories that name this period.
+  9. **Gates of this age:** the stories that name this period.
   10. **The courses beside it:** "Lies on: <the earlier age>" and "Carries: <the later age>".
   11. The source list, "How to cite this page", and the last pair.
 - **Data:** `chapterView` for the age, its record, `earlier` and `later`; `crossingView` once for each of the five
@@ -285,7 +285,7 @@ The sentences are given below.
 - **Address:** `/place/`. **For:** finding a place by typing, or by going down from the land.
 - **Blocks:**
   1. The title "Places" and the field **Name a place**.
-  2. Two doors: "By land", which leads to block 3, and "By name, A to Z", which leads to `/az/place/`.
+  2. Two gates: "By land", which leads to block 3, and "By name, A to Z", which leads to `/az/place/`.
   3. The five lands in words. Each is a pair. Light: one sentence on the land. Dark: its governorates as links, and
      the number of its places.
   4. The drawing of the country with the five lands, the note on the Golan, and the link to `/map/`.
@@ -314,7 +314,7 @@ The sentences are given below.
 - **Blocks:**
   1. The joint line: "Place: <district>, <governorate>, <land>. Ages: <n>", each a link.
   2. The title, the name line, the kind, and one or two sentences.
-  3. **Two doors:** "What is told", to block 4, and "What was found", to block 7.
+  3. **Two gates:** "What is told", to block 4, and "What was found", to block 7.
   4. **What is told.** The account in light courses, each with its dark course.
   5. **Its names.** Light: one sentence on the name where a source explains it. Dark: every form of the name, with
      its script, its reading, who used it and its source.
@@ -396,7 +396,7 @@ record's.
 ### 2.12 People
 
 - **Address:** `/person/`. **For:** the way to persons and to communities.
-- **Blocks:** the title; two doors, "Persons" and "Communities"; the persons of the first importance, by age, each
+- **Blocks:** the title; two gates, "Persons" and "Communities"; the persons of the first importance, by age, each
   with one sentence; the link to `/az/person/`; the communities in the order of the alphabet, with the sentence "The
   order is that of the alphabet."; the link to `/az/group/`; the last pair.
 - **Data:** `azView` for the best known; `listView` over the groups of the kinds `people`, `community` and
@@ -406,12 +406,12 @@ record's.
   frame.
 - **Title:** "People". **Description:** from the strings file.
 
-### 2.13 Doors, and a door
+### 2.13 Gates, and a gate
 
-**Doors** stands at `/door/`. Blocks: the title and one sentence; every door as a row that names its two things; the
-last pair. Data: `listView` over the class `story`. Empty: "No door is open yet." Title: "Doors".
+**Gates** stands at `/gate/`. Blocks: the title and one sentence; every gate as a row that names its two things; the
+last pair. Data: `listView` over the class `story`. Empty: "No gate is open yet." Title: "Gates".
 
-**A door** stands at `/door/<slug>/`. It stands for the record `story/<slug>`; `/story/<slug>/` redirects to it. It
+**A gate** stands at `/gate/<slug>/`. It stands for the record `story/<slug>`; `/story/<slug>/` redirects to it. It
 is the museum's form of a story or an exhibit, and it is always a pair.
 
 - **Blocks:**
@@ -427,7 +427,7 @@ is the museum's form of a story or an exhibit, and it is always a pair.
   `sourceRows` give the rest. The text is passed to the search with this address.
 - **Fields needed:** `title`, `line`, `kind`; for each part a title, a text, and a picture, place, period or records
   to see.
-- **The build stops** when a door has fewer than two parts or when one of the first two names no picture, place or
+- **The build stops** when a gate has fewer than two parts or when one of the first two names no picture, place or
   record.
 - **Below 768 px, and on a phone held sideways:** the first thing told, the first thing shown, the second told, the
   second shown.
@@ -580,7 +580,7 @@ accounts, under the sentence of block 4.
 
 ### 2.19 A long connection
 
-- **Address:** `/<class>/<slug>/<connection>/`, as `connections` gives it in `url`. For an age, a door or an
+- **Address:** `/<class>/<slug>/<connection>/`, as `connections` gives it in `url`. For an age, a gate or an
   alphabet it stands under the museum's own address.
 - **Blocks:** the joint line, which leads back to the record; the title "<record>: <connection>"; the number; the
   rows; the page numbers; the last pair of the record.
@@ -601,7 +601,7 @@ accounts, under the sentence of block 4.
   `rowOf`, `thumb`.
 - **Fields needed:** `label`, `sort`, and the fields of a row.
 - **The classes:** place, object, person, group, state, monument, event, work, topic, route, holder and source. The
-  five lands stand on `/place/`. Ages stand on `/course/` and doors on `/door/`. Alphabets stand in the list of
+  five lands stand on `/place/`. Ages stand on `/course/` and gates on `/gate/`. Alphabets stand in the list of
   subjects and lead to `/script/<slug>/`.
 - **Empty:** "This museum has no record of this kind yet."
 - **Title:** "<Class>, A to Z"; "<Class>: <letter>, page <n>".
@@ -611,11 +611,11 @@ accounts, under the sentence of block 4.
 - **Address:** `/pair/`. **For:** the question "how are these two tied?", answered by the graph.
 - **Blocks:** the title "A pair"; one sentence, "Name two things, and this page shows how the records tie them.";
   two fields side by side and the button "Show the tie"; the answer; "Pairs to start with", a list of links to
-  doors; how many records the graph covers; the last pair.
+  gates; how many records the graph covers; the last pair.
 - **Data:** the graph service, question `path`, with `from` and `to` in the address. The fields use the search files
   to turn a name into a record.
 - **Without scripts:** the fields are not shown. The sentence is "This part needs a script. Every record page lists
-  what it is tied to." The list of doors stays.
+  what it is tied to." The list of gates stays.
 
 | State | The exact words |
 |---|---|
@@ -737,7 +737,7 @@ number.
 
 - **"Parts"** is a `<details>` element that opens the five words in a list. It works without a script.
 - The word of the part where the visitor is carries `aria-current`: "page" on the landing page, "true" on a page
-  below it. An object, a door, a holder and a source belong to no header word, and none is marked.
+  below it. An object, a gate, a holder and a source belong to no header word, and none is marked.
 - The header is not fixed. It scrolls away with the page on every screen.
 - On a low, wide phone the name, "Parts", the switch and "Search" share one line.
 
@@ -771,7 +771,7 @@ age of this page". It begins with neither the home page nor the class.
 | Ways to read | `/about/access/` |
 | Nothing is collected | `/about/privacy/` |
 | Colophon | `/about/colophon/` |
-| Doors | `/door/` |
+| Gates | `/gate/` |
 | Map | `/map/` |
 | A pair | `/pair/` |
 | Lists A to Z | `/az/` |
@@ -830,11 +830,11 @@ quiet page are never in columns.
 
 | Screen | Home page | A record page | An age |
 |---|---|---|---|
-| Phone upright, 360 to 430 | Doors stacked, then the field | One column, in turns | Told and shown in turns |
-| Phone on its side | Doors stacked, then the field | One column, low figures | One column, in turns |
-| Tablet | Doors side by side | An object has two halves | North beside south |
+| Phone upright, 360 to 430 | Gates stacked, then the field | One column, in turns | Told and shown in turns |
+| Phone on its side | Gates stacked, then the field | One column, low figures | One column, in turns |
+| Tablet | Gates side by side | An object has two halves | North beside south |
 | Laptop | The same, wider | The same, wider figures | The same |
-| Large TV, 1920 × 1080 | Doors fill the first screen | Larger type, held width | Two columns, larger type |
+| Large TV, 1920 × 1080 | Gates fill the first screen | Larger type, held width | Two columns, larger type |
 | Projector, 1280 × 720 | As a laptop | As a laptop | As a laptop |
 
 - **Phone upright:** an age gives the north told, the north shown, the south told, the south shown.
@@ -854,7 +854,7 @@ No number is typed. Each stands in an element with `data-claim`, where the engin
 |---|---|---|
 | "<n> records" on the home page and `/about/` | all records except `media` | `records` |
 | "<n> places", "<n> objects", "<n> persons" | the records of the class | `records:<class>` |
-| "<n> doors" | the stories | `stories` |
+| "<n> gates" | the stories | `stories` |
 | "<n> collections of data" | sources of the kinds `dataset` and `museum-collection` | `data-sources` |
 | "<n> objects kept outside Syria" | `held_by`, and `located_in` of the holder | new: `objects-abroad` |
 | "<n> objects whose keeper no source names" | `holdings()` | new: `objects-unnamed` |
@@ -888,7 +888,7 @@ head of state since 2025 is referred to. Both change only quiet pages (2.18).
 5. The slugs of the five lands: `north`, `south`, `coast`, `orontes`, `east`.
 6. The A to Z lists stand under `/az/`.
 7. `/map/` and `/pair/` are the addresses of the map and of the graph, which the thin slice asks for.
-8. Every page ends with the last pair, "By place" and "By age", the two doors of the home page.
+8. Every page ends with the last pair, "By place" and "By age", the two gates of the home page.
 9. The joint line, with the place and the age, says where the visitor is.
 10. The source list, the title block and the last pair are never folded, so that a note number always leads
     somewhere.
@@ -898,7 +898,7 @@ head of state since 2025 is referred to. Both change only quiet pages (2.18).
 13. The courses carry the visible labels "Told" and "Shown".
 14. "Lies on" and "Carries" are the words for the earlier and the later age.
 15. The three pairs of the home page come from a file and change when an editor changes it. No page names a day.
-16. A door takes its two halves from the first two parts of the story file.
+16. A gate takes its two halves from the first two parts of the story file.
 17. The words on the phone stand in "Parts". The theme switch stands in the footer.
 18. The footer words beyond the concept's three, the title "No stone here" and the line of the home page.
 19. The perspectives stand in the order of the museum's frames, as the method says.
@@ -908,7 +908,7 @@ head of state since 2025 is referred to. Both change only quiet pages (2.18).
     sideways.
 22. A card with a picture is also refused to a record with the flag `contested`. The engine does not refuse it by
     itself.
-23. A story of this museum has the kind `exhibit` only, because every door is a pair. The other kinds of the engine
+23. A story of this museum has the kind `exhibit` only, because every gate is a pair. The other kinds of the engine
     are not used.
 
 **What this document needs from the engine and did not find in it:** permanent redirects from a class address to a

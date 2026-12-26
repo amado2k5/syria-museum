@@ -10,7 +10,7 @@ Words used here, all from the concept:
 - **A light course tells.** It is the story in plain words. Its label on the page is "Told".
 - **A dark course shows.** It is the object, the inscription, the document or the source. Its label is "Shown".
 - **Tell / Show / Both** is the switch in the header. "Both" is the state when a page opens.
-- **The last pair** is the end of every page, except a quiet page: two doors side by side, "By place" and "By age".
+- **The last pair** is the end of every page, except a quiet page: two gates side by side, "By place" and "By age".
 - **The joint line** stands above the title. It names the place and the age of the page, and each is a link.
 - A name in `<angle brackets>` is a pattern. No fact is meant by it. `<n>` is a number that the build reads from the
   data.
@@ -22,7 +22,7 @@ Words used here, all from the concept:
 The first screen gives, in this order:
 
 1. The name "Two Stones" and one line: "The history of Syria, told and shown."
-2. Two doors side by side: **By place** and **By age**. On a phone they stand one above the other.
+2. Two gates side by side: **By place** and **By age**. On a phone they stand one above the other.
 3. The field **Name a place**, with its button "Find".
 
 Below the first screen stand three pairs, each an object and its place, and then the last pair. The home page
@@ -61,12 +61,12 @@ row of the source list. The source list is never folded.
 
 **Arrives** at `/`, from a parent or a school page.
 
-1. On `/`, the child opens the door **By age**.
+1. On `/`, the child opens the gate **By age**.
 2. On `/course/`, the wall of ages, the child reads the short line on each course and opens "Roman, and Palmyra".
 3. On `/course/<slug>/`, the child sets the switch to **Tell**. The dark courses fold away. The light courses stay,
    in short sentences, with one picture between each two.
-4. Under the text on the east, the child opens the door "Three years".
-5. On `/door/three-years/`, the child reads the two halves, first one and then the other. The switch is still on
+4. Under the text on the east, the child opens the gate "Three years".
+5. On `/gate/three-years/`, the child reads the two halves, first one and then the other. The switch is still on
    **Tell**: short courses, and one picture between each two.
 6. At a picture the child reads the caption, which says in one sentence what to look at.
 7. In the last pair, the child opens **By place** and comes to `/place/palmyra/`.
@@ -102,9 +102,9 @@ the course says so in words.
 
 **Who.** A teacher who has twenty minutes and one screen.
 
-**Arrives** at `/door/three-years/` by a link from a colleague.
+**Arrives** at `/gate/three-years/` by a link from a colleague.
 
-1. On `/door/three-years/`, the teacher sees two halves side by side, each with one figure.
+1. On `/gate/three-years/`, the teacher sees two halves side by side, each with one figure.
 2. The teacher sets the switch to **Show**. The class sees the evidence and says what it thinks.
 3. The teacher sets the switch to **Tell**. The class reads what the museum says about it.
 4. The teacher sets the switch to **Both** and presses a note number to show where a sentence comes from.
@@ -150,7 +150,7 @@ words of doubt stand beside the connection.
 1. On `/`, the traveller types a name in **Name a place** and presses "Find".
 2. On `/search/?in=place&q=<name>`, the traveller chooses the right place. Places of the same name are told apart by
    their district.
-3. On `/place/<slug>/`, the traveller reads the first door, "What is told".
+3. On `/place/<slug>/`, the traveller reads the first gate, "What is told".
 4. The traveller goes to the part "What stands, and what is lost".
 5. The traveller opens "Near here", which gives other places with their distance.
 6. The traveller goes to "Kept elsewhere" and learns what they will not see on the site, and where it is.
@@ -192,7 +192,7 @@ by others: the community stands under the name it uses for itself.
 **Arrives** at `/`, or at `/group/<slug>/` from a search engine.
 
 1. In the header, the visitor opens **People**, `/person/`.
-2. On `/person/`, two doors stand side by side: "Persons" and "Communities". The visitor opens "Communities". The
+2. On `/person/`, two gates stand side by side: "Persons" and "Communities". The visitor opens "Communities". The
    list is in the order of the alphabet, and the page says so.
 3. On `/group/<slug>/`, the visitor reads the first account. Its label is the community's own account. The page has
    the green, the switch and the pairs of every other page.
@@ -217,7 +217,7 @@ the page says why in one sentence.
 1. In the header, the visitor opens **Places**, `/place/`.
 2. On `/place/`, the visitor types the name in **Name a place**. Or the visitor opens a land, then a governorate,
    then a district, down to the list of villages. This second way needs no script.
-3. On `/place/<slug>/`, two doors stand at the top: "What is told" and "What was found". The visitor opens one.
+3. On `/place/<slug>/`, two gates stand at the top: "What is told" and "What was found". The visitor opens one.
 4. The visitor reads which units hold the village: its district, its governorate and its land.
 5. The visitor reads "Its land in each course", which lists every age and leads to `/course/<age>/<land>/`.
 6. The visitor opens the nearest ancient place from "Near here".
@@ -236,7 +236,7 @@ The journey used here is 2.8: from the home page to a village, with the switch, 
 ### With no scripts
 
 **Stays.** Every page and every text. The switch Tell / Show / Both: it is three radio buttons and works with styles
-alone. The two doors. The alphabet rail, which is text. The way Places, land, governorate, district, village. The
+alone. The two gates. The alphabet rail, which is text. The way Places, land, governorate, district, village. The
 lists A to Z. The locator drawing. The notice before a picture of human remains, which opens and closes.
 
 **Absent.** The search answers. The field still sends its word to `/search/`, and that page says: "The search needs
@@ -255,7 +255,7 @@ for only when the visitor starts them.
 
 ### On a low, wide phone screen (740 × 360 and 844 × 390)
 
-**Stays.** Everything stands in one column, as on an upright phone: the two doors of the home page, the north and the
+**Stays.** Everything stands in one column, as on an upright phone: the two gates of the home page, the north and the
 south, and the halves of an object follow each other in turns. The header takes one line and scrolls away with the
 page. A figure is never higher than the screen, so its caption can be reached with one short movement.
 
@@ -274,7 +274,7 @@ that work.
 
 **Stays.** The whole page, set larger, with the text held to a readable width. Every control can be reached with the
 arrows and the OK key, in the order of the page. The control in use has a thick ring that can be seen from three
-metres. The home page starts with two large doors, so the first press leads somewhere.
+metres. The home page starts with two large gates, so the first press leads somewhere.
 
 **Absent.** Anything that needs a pointer to rest on it. Nothing is hidden behind such a movement on any screen.
 Typing with a remote control is slow, so **Places** and the lists A to Z lead to every place without typing.

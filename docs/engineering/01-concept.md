@@ -15,7 +15,7 @@ Damascus, Homs, Hama and Aleppo.
 story in plain words. The dark course under it **shows**: the object, the inscription, the document, the source that
 the telling stands on. A visitor can read only the light courses, only the dark ones, or both.
 
-The pair is also the way in. Every subject has **two doors**: the north and the south in each age; a script and its
+The pair is also the way in. Every subject has **two gates**: the north and the south in each age; a script and its
 reading; an object and the place it comes from. On a contested page the labelled perspectives stand one above the
 other in blocks of equal type. Their order is fixed, and the page says that it means nothing about their weight.
 
@@ -23,7 +23,7 @@ other in blocks of equal type. Their order is fixed, and the page says that it m
 
 | Visitor | First minute |
 |---|---|
-| Someone looking for their own town or village | Types its name. Its page opens with two doors: what is told of it, and what was found there. |
+| Someone looking for their own town or village | Types its name. Its page opens with two gates: what is told of it, and what was found there. |
 | A child | Light courses only: a story in short sentences, with one picture between each two. |
 | A student or a teacher | An age, with the north and the south side by side, and the sources numbered under each course. |
 | A scholar | Dark courses only: the evidence of a page, with holders, identifiers, editions and licences. |
@@ -34,10 +34,10 @@ other in blocks of equal type. Their order is fixed, and the page says that it m
 
 | Part | Address | What it is |
 |---|---|---|
-| The two doors (home) | `/` | Two doors side by side: "By place" and "By age". Under them the field "Name a place", and three pairs chosen for this edition, each an object and its place. |
+| The two gates (home) | `/` | Two gates side by side: "By place" and "By age". Under them the field "Name a place", and three pairs chosen for this edition, each an object and its place. |
 | An age | `/course/<slug>/` | One course of the wall of time: the north and the south side by side, then the coast, the Orontes and the east. |
 | A place | `/place/<slug>/` | Told, and shown: its names, its ages, what stands, what was found, what is kept elsewhere. |
-| A door | `/door/<slug>/` | A story or an exhibit. It is always a pair: two things that explain each other. |
+| A gate | `/gate/<slug>/` | A story or an exhibit. It is always a pair: two things that explain each other. |
 | An object | `/object/<slug>/` | The object beside the place it comes from. |
 | A person, a state, a monument, an event, a work, a group | `/<class>/<slug>/` | Record pages in courses. |
 | An alphabet | `/script/<slug>/` | One writing system, with its letters and texts as text, each beside its reading. |
@@ -123,7 +123,7 @@ travelled.
    and the choice is kept for the visit when scripts run. "Tell" is never left without its sources: each light course
    keeps its note numbers, and the numbers lead to the dark course. In "Tell" one picture stays between each two
    light courses.
-2. **Two doors.** Home, every age and every door page are pairs. From 768 px the halves stand side by side; below that,
+2. **Two gates.** Home, every age and every gate page are pairs. From 768 px the halves stand side by side; below that,
    and on a phone held sideways, they alternate in one column. On a contested page the accounts stand one above the
    other at every width, in the order that the frame fixes and the page states.
 3. **The alphabet rail,** as in section 6. It is text, so it needs no script. The search field has three designed
@@ -157,6 +157,6 @@ and the picture is never shown.
 ## 12. The thin slice
 
 Palmyra in the time of Zenobia: the place, the state, the queen, a dated inscription in Greek and Palmyrene with its
-reading beside it, funerary sculpture with open pictures kept abroad, and one door, "Three years". The
+reading beside it, funerary sculpture with open pictures kept abroad, and one gate, "Three years". The
 loss of 2015 is told in two sentences with "an armed group". Also search, the map, the graph, the publisher in
 plan-only mode and the Worker in the local runtime.
