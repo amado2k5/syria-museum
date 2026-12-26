@@ -1596,21 +1596,6 @@
   ]
  },
  {
-  "id": "Q131377413",
-  "en": "Muhammad al-Bashir",
-  "ar": "محمد البشير",
-  "fr": "Mohammed el-Bachir",
-  "desc": "Syrian engineer and former prime minister of Syria (b.1983)",
-  "sitelinks": 39,
-  "wiki_en": "Mohammed al-Bashir",
-  "born": 1983,
-  "occupation": [
-   "Q81096",
-   "Q82955",
-   "Q108290311"
-  ]
- },
- {
   "id": "Q299291",
   "en": "Avidius Cassius",
   "fr": "Avidius Cassius",
@@ -3489,20 +3474,6 @@
    "Q201788",
    "Q1234713",
    "Q1999841"
-  ]
- },
- {
-  "id": "Q4188894",
-  "en": "Mohammad-Reza Zahedi",
-  "ar": "محمد رضا زاهدي",
-  "fr": "Mohammad Reza Zahedi",
-  "desc": "Iranian brigadier general (1961-2024)",
-  "sitelinks": 26,
-  "wiki_en": "Mohammad Reza Zahedi",
-  "born": 1961,
-  "died": 2024,
-  "occupation": [
-   "Q47064"
   ]
  },
  {
@@ -5466,21 +5437,6 @@
   ]
  },
  {
-  "id": "Q124001410",
-  "en": "Razi Mousavi",
-  "ar": "رضي موسوي",
-  "fr": "Seyed Razi Mousavi",
-  "desc": "Iranian general (1962–2023)",
-  "sitelinks": 20,
-  "wiki_en": "Razi Mousavi",
-  "born": 1963,
-  "died": 2023,
-  "occupation": [
-   "Q189290",
-   "Q131363868"
-  ]
- },
- {
   "id": "Q27514",
   "en": "George Sabra",
   "ar": "جورج صبرا",
@@ -6990,20 +6946,6 @@
   "born": 1932,
   "occupation": [
    "Q2478141"
-  ]
- },
- {
-  "id": "Q131522602",
-  "en": "Asaad al-Shaibani",
-  "ar": "أسعد حسن الشيباني",
-  "fr": "Assaad el-Chaibani",
-  "desc": "Syrian politician, Minister of Foreign Affairs and Expatriates",
-  "sitelinks": 17,
-  "wiki_en": "Asaad al-Shaibani",
-  "born": 1987,
-  "occupation": [
-   "Q82955",
-   "Q193391"
   ]
  },
  {
@@ -11517,16 +11459,6 @@
   ]
  },
  {
-  "id": "Q13582314",
-  "en": "Hamida al-Attas",
-  "ar": "حميدة العطاس",
-  "fr": "Hamida al-Attas",
-  "desc": "Mother of Osama bin Laden",
-  "sitelinks": 12,
-  "wiki_en": "Hamida al-Attas",
-  "born": 1943
- },
- {
   "id": "Q19663013",
   "en": "Khaled Khoja",
   "ar": "خالد خوجة",
@@ -11593,19 +11525,6 @@
    "Q28389",
    "Q3282637",
    "Q1414443"
-  ]
- },
- {
-  "id": "Q28605785",
-  "en": "Hashim al-Sheikh",
-  "ar": "أبو جابر الشيخ",
-  "fr": "Abou Jaber",
-  "desc": "Syrian rebel commander",
-  "sitelinks": 12,
-  "wiki_en": "Abu Jaber Sheikh",
-  "born": 1968,
-  "occupation": [
-   "Q1414937"
   ]
  },
  {
@@ -12823,20 +12742,6 @@
    "Q82955",
    "Q1402561",
    "Q10272925"
-  ]
- },
- {
-  "id": "Q131562821",
-  "en": "Anas Khattab",
-  "ar": "أنس خطاب",
-  "fr": "Anas Khattab",
-  "desc": "Syrian intelligence official",
-  "sitelinks": 11,
-  "wiki_en": "Anas Khattab",
-  "born": 1987,
-  "occupation": [
-   "Q81096",
-   "Q82955"
   ]
  },
  {
@@ -16701,21 +16606,6 @@
    "Q250867",
    "Q611644",
    "Q250867"
-  ]
- },
- {
-  "id": "Q3786278",
-  "en": "Mehdi Bakeri",
-  "ar": "مهدي باكري",
-  "fr": "Mehdi Bakeri",
-  "desc": "Iranian war hero (1954–1985)",
-  "sitelinks": 8,
-  "wiki_en": "Mehdi Bakeri",
-  "born": 1954,
-  "died": 1985,
-  "occupation": [
-   "Q82955",
-   "Q11545923"
   ]
  },
  {

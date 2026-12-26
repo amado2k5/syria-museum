@@ -5279,18 +5279,12 @@
     "note": "by office only (E25)"
    },
    {
-    "id": "Q131377413",
-    "en": "Muhammad al-Bashir",
-    "ar": "محمد البشير",
-    "fr": "Mohammed el-Bachir",
-    "desc": "Syrian engineer and former prime minister of Syria (b.1983)",
-    "sitelinks": 39,
-    "wiki_en": "Mohammed al-Bashir",
     "position": "Prime Minister of Syria",
     "position_id": "Q7243302",
     "start": "+2024-12-09T00:00:00Z",
     "end": "+2025-03-29T00:00:00Z",
-    "born": 1983
+    "en": "Prime Minister of Syria",
+    "note": "by office only (E25)"
    },
    {
     "id": "Q131420108",
@@ -5448,17 +5442,11 @@
     "born": 1973
    },
    {
-    "id": "Q131522602",
-    "en": "Asaad al-Shaibani",
-    "ar": "أسعد حسن الشيباني",
-    "fr": "Assaad el-Chaibani",
-    "desc": "Syrian politician, Minister of Foreign Affairs and Expatriates",
-    "sitelinks": 17,
-    "wiki_en": "Asaad al-Shaibani",
     "position": "Minister of Foreign Affairs and Expatriates",
     "position_id": "Q102025289",
     "start": "+2024-12-21T00:00:00Z",
-    "born": 1987
+    "en": "Minister of Foreign Affairs and Expatriates",
+    "note": "by office only (E25)"
    },
    {
     "id": "Q131525976",
