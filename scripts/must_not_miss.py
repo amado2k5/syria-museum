@@ -31,7 +31,7 @@ WORK = {"Q7725634", "Q571", "Q47461344", "Q87167", "Q1371849", "Q5185279", "Q333
 # The hard block (islam.museum AGENTS.md): a row whose label or description names a blocked organisation or its media is
 # left out of every list, word-bounded so that "Parthamaspates" or "Marj Dabiq" stay. Only the count is kept.
 import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
-from hard_block_lists import screen, tied_ids   # the names are not in this public file
+from hard_block_lists import by_office_only, screen, tied_ids   # the names are not in this public file
 BLOCKED = re.compile(screen("must_not_miss:BLOCKED-2"))
 NOT_BLOCKED = re.compile(r"Marj Dabiq|Ibn Hamas|Tafsir al-Manar|Islamic State of Afghanistan", re.I)
 
@@ -197,8 +197,9 @@ def main():
     for f in list(lists):
         keep = [r for r in lists[f] if not blocked(r)]; screened += len(lists[f]) - len(keep); lists[f] = keep
     for k in list(rul):
-        keep = [r for r in rul[k]["rulers"] if not blocked(r)]; screened += len(rul[k]["rulers"]) - len(keep); rul[k]["rulers"] = keep
+        keep = [r for r in rul[k]["rulers"] if not blocked(r)]; screened += len(rul[k]["rulers"]) - len(keep); rul[k]["rulers"] = by_office_only(keep)
     json.dump(rul, open(os.path.join(OUT, "rulers-by-state.json"), "w"), ensure_ascii=False, indent=1)
+    lists = {f: by_office_only(v) for f, v in lists.items()}
     for f, v in lists.items():
         json.dump(v, open(os.path.join(OUT, f), "w"), ensure_ascii=False, indent=1)
     summ = {"states_and_dynasties": len(out_states), "state_keys_with_rulers": len(rul),
