@@ -1,0 +1,36 @@
+[
+ [
+  "openarabicpe",
+  "OpenArabicPE/journal_al-muqtabas",
+  [
+   "tei",
+   "metadata",
+   "LICENSE.md",
+   "readme.md"
+  ],
+  "texts/openarabicpe/al-muqtabas",
+  "CC BY-SA 4.0 for the data files, transcription marked Public Domain Mark 1.0 (LICENSE.md: the journal 'has been identified by HathiTrust and EAP to be in the public domain in the US and beyond. The transcription itself is therefore marked with the Creative Common's Public Domain Mark'; data files CC BY-SA 4.0); al-Muqtabas, Muhammad Kurd 'Ali, Cairo and Damascus 1906-1917/18",
+  [
+   ".xml",
+   ".md",
+   ".bib"
+  ]
+ ],
+ [
+  "openarabicpe",
+  "OpenArabicPE/journal_al-haqaiq",
+  [
+   "tei",
+   "metadata",
+   "LICENSE.md",
+   "README.md"
+  ],
+  "texts/openarabicpe/al-haqaiq",
+  "CC BY-SA 4.0 for the data files, transcription marked Public Domain Mark 1.0 (LICENSE.md: identified by HathiTrust as public domain in the US; transcription marked with the Public Domain Mark); al-Haqa'iq, 'Abd al-Qadir Iskandarani, Damascus 1910-1912",
+  [
+   ".xml",
+   ".md",
+   ".bib"
+  ]
+ ]
+]

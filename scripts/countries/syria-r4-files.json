@@ -1,0 +1,135 @@
+[
+ [
+  "noaa-ghcn",
+  "ghcnd-stations",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt",
+  "land/climate/ghcnd/ghcnd-stations.txt",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4)"
+ ],
+ [
+  "noaa-ghcn",
+  "ghcnd-inventory",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-inventory.txt",
+  "land/climate/ghcnd/ghcnd-inventory.txt",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4)"
+ ],
+ [
+  "noaa-ghcn",
+  "ghcnd-readme",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+  "land/climate/ghcnd/readme.txt",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4)"
+ ],
+ [
+  "noaa-ghcn",
+  "SY000040001",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/SY000040001.dly",
+  "land/climate/ghcnd/SY000040001.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); Kamishli (Qamishli), WMO 40001"
+ ],
+ [
+  "noaa-ghcn",
+  "SY000040022",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/SY000040022.dly",
+  "land/climate/ghcnd/SY000040022.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); Lattakia, WMO 40022"
+ ],
+ [
+  "noaa-ghcn",
+  "SY000040061",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/SY000040061.dly",
+  "land/climate/ghcnd/SY000040061.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); Palmyra, WMO 40061"
+ ],
+ [
+  "noaa-ghcn",
+  "SYE00147759",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/SYE00147759.dly",
+  "land/climate/ghcnd/SYE00147759.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); Jarablus"
+ ],
+ [
+  "noaa-ghcn",
+  "SYE00147760",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/SYE00147760.dly",
+  "land/climate/ghcnd/SYE00147760.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); Aleppo, WMO 40007"
+ ],
+ [
+  "noaa-ghcn",
+  "SYE00147762",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/SYE00147762.dly",
+  "land/climate/ghcnd/SYE00147762.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); Tartous"
+ ],
+ [
+  "noaa-ghcn",
+  "SYE00147763",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/SYE00147763.dly",
+  "land/climate/ghcnd/SYE00147763.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); Homs"
+ ],
+ [
+  "noaa-ghcn",
+  "SYE00147765",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/SYE00147765.dly",
+  "land/climate/ghcnd/SYE00147765.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); Damascus"
+ ],
+ [
+  "noaa-ghcn",
+  "SYE00147766",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/SYE00147766.dly",
+  "land/climate/ghcnd/SYE00147766.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); Daraa"
+ ],
+ [
+  "noaa-ghcn",
+  "SYM00040030",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/SYM00040030.dly",
+  "land/climate/ghcnd/SYM00040030.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); Hama, WMO 40030"
+ ],
+ [
+  "noaa-ghcn",
+  "SYM00040045",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/SYM00040045.dly",
+  "land/climate/ghcnd/SYM00040045.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); Deir ez-Zor, WMO 40045"
+ ],
+ [
+  "noaa-ghcn",
+  "SYM00040080",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/SYM00040080.dly",
+  "land/climate/ghcnd/SYM00040080.dly",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); Damascus International, WMO 40080"
+ ],
+ [
+  "noaa-ghcn",
+  "ghcnm-v4-tavg-qcf",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/v4/ghcnm.tavg.latest.qcf.tar.gz",
+  "land/climate/ghcnm-v4/ghcnm.tavg.latest.qcf.tar.gz",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4); GHCN-Monthly v4, global file (Syria's stations have ids SY...)"
+ ],
+ [
+  "noaa-ghcn",
+  "ghcnm-v4-readme",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/v4/readme.txt",
+  "land/climate/ghcnm-v4/readme.txt",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4)"
+ ],
+ [
+  "noaa-ghcn",
+  "ghcnm-v4-countries",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/v4/ghcnm-countries.txt",
+  "land/climate/ghcnm-v4/ghcnm-countries.txt",
+  "Public domain (U.S. government work, NOAA National Centers for Environmental Information; GHCN, cite Menne et al. 2012 / GHCNm v4)"
+ ],
+ [
+  "esa-worldcover",
+  "worldcover-grid",
+  "https://esa-worldcover.s3.eu-central-1.amazonaws.com/esa_worldcover_grid.geojson",
+  "land/esa-worldcover-2021/esa_worldcover_grid.geojson",
+  "CC BY 4.0 (ESA WorldCover 10 m 2021 v200, © ESA WorldCover project / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium)"
+ ]
+]

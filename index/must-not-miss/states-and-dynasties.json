@@ -1,0 +1,1132 @@
+[
+ {
+  "id": "Q191369",
+  "en": "Ugarit",
+  "ar": "أوغاريت",
+  "fr": "Ougarit",
+  "desc": "ancient port city in northern Syria",
+  "sitelinks": 66,
+  "wiki_en": "Ugarit",
+  "kind": [
+   "Q133442",
+   "Q3024240",
+   "Q3241965",
+   "Q15661340"
+  ],
+  "from": -6000,
+  "to": -1190,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q244762",
+  "en": "Mari",
+  "ar": "مملكة ماري",
+  "fr": "Mari",
+  "desc": "ancient Sumerian and Amorite city",
+  "sitelinks": 57,
+  "wiki_en": "Mari, Syria",
+  "kind": [
+   "Q839954",
+   "Q755017",
+   "Q28171280",
+   "Q133442"
+  ],
+  "from": -2900,
+  "to": -1759,
+  "rulers_found": 1
+ },
+ {
+  "id": "Q21075369",
+  "en": "Abarsal",
+  "ar": "أبرسال",
+  "fr": "Abarsal",
+  "sitelinks": 10,
+  "wiki_en": "Abarsal",
+  "kind": [
+   "Q15661340",
+   "Q3024240",
+   "Q133442"
+  ],
+  "from": -2420,
+  "to": -2000,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q41137",
+  "en": "Assyrian Empire",
+  "ar": "آشور",
+  "fr": "Assyrie",
+  "desc": "major Mesopotamian East Semitic kingdom",
+  "sitelinks": 118,
+  "wiki_en": "Assyria",
+  "kind": [
+   "Q3024240",
+   "Q48349"
+  ],
+  "from": -2025,
+  "to": -609,
+  "capital": [
+   "Assur",
+   "Ekallatum",
+   "Nineveh",
+   "Tell Leilan"
+  ],
+  "rulers_found": 116
+ },
+ {
+  "id": "Q617218",
+  "en": "Yamhad",
+  "ar": "يمحاض",
+  "fr": "Yamhad",
+  "desc": "ancient Semitic kingdom centered on Ḥalab (Aleppo), Syria",
+  "sitelinks": 30,
+  "wiki_en": "Yamhad",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -2004,
+  "to": -1595,
+  "capital": [
+   "Aleppo"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q425405",
+  "en": "Kingdom of Ḫana",
+  "ar": "خانا",
+  "desc": "Bronze age country in the middle Euphrates",
+  "sitelinks": 13,
+  "wiki_en": "Kingdom of Ḫana",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -1800,
+  "to": -1700,
+  "capital": [
+   "Terqa"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q178665",
+  "en": "Mitanni",
+  "ar": "ميتاني",
+  "fr": "Mitanni",
+  "desc": "state in northern Syria and south-east Anatolia from ca. 1500 BC–1300 BC",
+  "sitelinks": 79,
+  "wiki_en": "Mitanni",
+  "kind": [
+   "Q3024240",
+   "Q417175"
+  ],
+  "from": -1650,
+  "to": -1260,
+  "capital": [
+   "Tell el Fakhariya"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q481766",
+  "en": "Amurru kingdom",
+  "ar": "مملكة أمورو",
+  "fr": "Amurru",
+  "desc": "former country",
+  "sitelinks": 26,
+  "wiki_en": "Amurru kingdom",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -1380,
+  "to": -1200,
+  "capital": [
+   "Tunip"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q283680",
+  "en": "Carchemish",
+  "ar": "كركميش",
+  "fr": "Karkemish",
+  "desc": "ancient city in Turkey / Syria",
+  "sitelinks": 44,
+  "wiki_en": "Carchemish",
+  "kind": [
+   "Q3024240",
+   "Q839954"
+  ],
+  "from": -1321,
+  "to": -900,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q625649",
+  "en": "Aram-Damascus",
+  "ar": "آرام دمشق",
+  "fr": "Aram-Damas",
+  "desc": "Aramaean state around Damascus in Syria, from the late 12th century BCE to 734 BCE",
+  "sitelinks": 32,
+  "wiki_en": "Aram-Damascus",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -1200,
+  "to": -734,
+  "capital": [
+   "Damascus"
+  ],
+  "rulers_found": 2
+ },
+ {
+  "id": "Q878717",
+  "en": "Bit Adini",
+  "ar": "بيت عديني",
+  "fr": "Bit Adini",
+  "desc": "former country",
+  "sitelinks": 14,
+  "wiki_en": "Bit Adini",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -1000,
+  "to": -900,
+  "capital": [
+   "Til Barsip"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11909456",
+  "en": "Bit Agusi",
+  "ar": "بيت أغوسي",
+  "desc": "aramean kingdom in ancient near east (Syria, Arpad town)",
+  "sitelinks": 11,
+  "wiki_en": "Bit Agusi",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -900,
+  "to": -743,
+  "capital": [
+   "Arpad"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q93180",
+  "en": "Seleucid Empire",
+  "ar": "الإمبراطورية السلوقية",
+  "fr": "royaume séleucide",
+  "desc": "Hellenistic-era Greek state in Western Asia (312–63 BC)",
+  "sitelinks": 96,
+  "wiki_en": "Seleucid Empire",
+  "kind": [
+   "Q3932025",
+   "Q48349",
+   "Q1088391",
+   "Q3024240"
+  ],
+  "from": -312,
+  "to": -63,
+  "capital": [
+   "Q1136681",
+   "Babylon",
+   "Antioch",
+   "Q517690"
+  ],
+  "rulers_found": 40
+ },
+ {
+  "id": "Q705904",
+  "en": "Seleucid dynasty",
+  "ar": "السلالة السلوقية",
+  "fr": "Séleucides",
+  "desc": "ruling dynasty in Hellenistic Syria, Mesopotamia, Iran",
+  "sitelinks": 29,
+  "wiki_en": "Seleucid dynasty",
+  "kind": [
+   "Q164950"
+  ],
+  "from": -305,
+  "rulers_found": 44
+ },
+ {
+  "id": "Q877875",
+  "en": "Palmyrene Empire",
+  "ar": "مملكة تدمر",
+  "fr": "Empire palmyrénien",
+  "desc": "breakaway state from the Roman Empire (270–273)",
+  "sitelinks": 46,
+  "wiki_en": "Palmyrene Empire",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 270,
+  "to": 273,
+  "capital": [
+   "Palmyra"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q8575586",
+  "en": "Umayyad Caliphate",
+  "ar": "الدولة الأموية",
+  "fr": "Califat omeyyade",
+  "zgh": "ⵜⴰⵅⴰⵍⴰⴼⵉⵜ ⵏ ⴰⵢⵜ ⵓⵎⴰⵢⵢⴰ",
+  "desc": "second Islamic caliphate (661–750 CE)",
+  "sitelinks": 91,
+  "wiki_en": "Umayyad Caliphate",
+  "kind": [
+   "Q1323642",
+   "caliphate",
+   "Q3024240",
+   "Q3624078"
+  ],
+  "from": 661,
+  "to": 750,
+  "capital": [
+   "Damascus",
+   "Harran"
+  ],
+  "rulers_found": 53
+ },
+ {
+  "id": "Q45646",
+  "en": "Umayyad dynasty",
+  "ar": "بنو أمية",
+  "fr": "Omeyyades",
+  "desc": "Arab Hijaz dynasty",
+  "sitelinks": 70,
+  "wiki_en": "Umayyad dynasty",
+  "kind": [
+   "Q211503",
+   "Q13417114"
+  ],
+  "from": 661,
+  "rulers_found": 34
+ },
+ {
+  "id": "Q12536",
+  "en": "Abbasid Caliphate",
+  "ar": "الدولة العباسية",
+  "fr": "califat abbasside",
+  "desc": "third Islamic caliphate (750–1517)",
+  "sitelinks": 127,
+  "wiki_en": "Abbasid Caliphate",
+  "kind": [
+   "caliphate",
+   "Q7275",
+   "Q3024240",
+   "Q4204060"
+  ],
+  "from": 750,
+  "to": 1258,
+  "capital": [
+   "Q170047",
+   "Q68169717",
+   "Baghdad",
+   "Baghdad"
+  ],
+  "rulers_found": 6
+ },
+ {
+  "id": "Q837187",
+  "en": "Hamdanid dynasty",
+  "ar": "الدولة الحمدانية",
+  "fr": "Hamdanides",
+  "desc": "Shia Islamic state in northern Mesopotamia and Syria from 890 to 1004",
+  "sitelinks": 38,
+  "wiki_en": "Hamdanid dynasty",
+  "kind": [
+   "Q164950",
+   "Q3024240"
+  ],
+  "from": 890,
+  "to": 1004,
+  "capital": [
+   "Aleppo"
+  ],
+  "rulers_found": 14
+ },
+ {
+  "id": "Q828665",
+  "en": "Ikhshidid dynasty",
+  "ar": "الدولة الإخشيدية",
+  "fr": "Ikhchidides",
+  "desc": "Egyptian Islamic autonomous Emirate (935–969 CE)",
+  "sitelinks": 41,
+  "wiki_en": "Ikhshidid dynasty",
+  "kind": [
+   "Q164950",
+   "Q3024240"
+  ],
+  "from": 935,
+  "to": 969,
+  "capital": [
+   "El-Fustat"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q3175929",
+  "en": "Mirdasid dynasty",
+  "ar": "مرداسيون",
+  "fr": "Mirdassides",
+  "desc": "Arab dynasty",
+  "sitelinks": 17,
+  "wiki_en": "Mirdasid dynasty",
+  "kind": [
+   "Q164950",
+   "Q189898",
+   "Q3024240",
+   "Q6256"
+  ],
+  "from": 1024,
+  "to": 1080,
+  "rulers_found": 7
+ },
+ {
+  "id": "Q55502",
+  "en": "Kingdom of Jerusalem",
+  "ar": "مملكة بيت المقدس",
+  "fr": "Royaume de Jérusalem",
+  "desc": "medieval Christian kingdom in the Middle East",
+  "sitelinks": 78,
+  "wiki_en": "Kingdom of Jerusalem",
+  "kind": [
+   "Crusader states",
+   "Q3024240"
+  ],
+  "from": 1099,
+  "to": 1291,
+  "capital": [
+   "Jerusalem"
+  ],
+  "rulers_found": 89
+ },
+ {
+  "id": "Q272033",
+  "en": "County of Tripoli",
+  "ar": "كونتية طرابلس",
+  "fr": "comté de Tripoli",
+  "desc": "last of the Crusader states",
+  "sitelinks": 50,
+  "wiki_en": "County of Tripoli",
+  "kind": [
+   "Q353344",
+   "Q3024240"
+  ],
+  "from": 1102,
+  "to": 1289,
+  "capital": [
+   "Tripoli"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2294218",
+  "en": "Burid dynasty",
+  "ar": "بوريون",
+  "fr": "Bourides",
+  "desc": "Medieval Turkish principality in Syria",
+  "sitelinks": 26,
+  "wiki_en": "Burid dynasty",
+  "kind": [
+   "Q164950",
+   "Q3024240",
+   "Q128193315"
+  ],
+  "from": 1104,
+  "to": 1154,
+  "rulers_found": 5
+ },
+ {
+  "id": "Q9713085",
+  "en": "Lordship of Gibelet",
+  "fr": "seigneurie du Gibelet",
+  "desc": "crusader territory in present-day Lebanon",
+  "sitelinks": 6,
+  "wiki_en": "Lordship of Gibeletto",
+  "kind": [
+   "Q3024240",
+   "Q196068"
+  ],
+  "from": 1109,
+  "to": 1302,
+  "capital": [
+   "Q173532"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q189545",
+  "en": "Zengid dynasty",
+  "ar": "الدولة الزنكية",
+  "fr": "Zengides",
+  "desc": "Oghuz Turk dynasty 1127-1250, founded by Imad ad-Din Zengi",
+  "sitelinks": 47,
+  "wiki_en": "Zengid dynasty",
+  "kind": [
+   "Q164950",
+   "Q3024240"
+  ],
+  "from": 1127,
+  "to": 1250,
+  "capital": [
+   "Mosul",
+   "Damascus",
+   "Aleppo"
+  ],
+  "rulers_found": 5
+ },
+ {
+  "id": "Q180114",
+  "en": "Ayyubid dynasty",
+  "ar": "الدولة الأيوبية",
+  "fr": "Ayyoubides",
+  "desc": "Islamic dynasty from 1171 to 1341",
+  "sitelinks": 74,
+  "wiki_en": "Ayyubid dynasty",
+  "kind": [
+   "Q164950",
+   "Q3024240"
+  ],
+  "from": 1171,
+  "to": 1341,
+  "capital": [
+   "Cairo"
+  ],
+  "rulers_found": 104
+ },
+ {
+  "id": "Q63135869",
+  "en": "Ayyubid Sultanate",
+  "ar": "السلطنة الأيوبية",
+  "fr": "Sultanat ayyoubide",
+  "desc": "state governed by the Ayyubid dynasty in the 12th and 13th centuries",
+  "sitelinks": 13,
+  "wiki_en": "Ayyubid Sultanate",
+  "kind": [
+   "Q3024240",
+   "Q1323642",
+   "Q12759805"
+  ],
+  "from": 1171,
+  "to": 1250,
+  "capital": [
+   "Cairo",
+   "Damascus",
+   "Cairo",
+   "Aleppo"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q123615508",
+  "en": "Nabhan family",
+  "ar": "نبهان",
+  "desc": "family of Syrian and Lebanese descent",
+  "sitelinks": 1,
+  "kind": [
+   "Q13417114",
+   "Q164950"
+  ],
+  "from": 1200,
+  "rulers_found": 2
+ },
+ {
+  "id": "Q282428",
+  "en": "Mamluk Sultanate of Egypt",
+  "ar": "الدولة المملوكية",
+  "fr": "sultanat mamelouk d'Égypte",
+  "desc": "Egyptian state spanning in Hejaz and the Levant (1250–1517)",
+  "sitelinks": 72,
+  "wiki_en": "Mamluk Sultanate",
+  "kind": [
+   "Q12759805",
+   "Q1620908",
+   "Q3024240"
+  ],
+  "from": 1250,
+  "to": 1517,
+  "capital": [
+   "Cairo"
+  ],
+  "rulers_found": 50
+ },
+ {
+  "id": "Q5740166",
+  "en": "Abbasid Caliphate of Cairo",
+  "ar": "الخلافة العباسية في مصر",
+  "sitelinks": 5,
+  "kind": [
+   "Q3024240",
+   "caliphate",
+   "Q48349"
+  ],
+  "from": 1261,
+  "to": 1543,
+  "capital": [
+   "Cairo"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q858",
+  "en": "Syria",
+  "ar": "سوريا",
+  "fr": "Syrie",
+  "zgh": "ⵙⵓⵔⵢⴰ",
+  "desc": "country in West Asia",
+  "sitelinks": 339,
+  "wiki_en": "Syria",
+  "kind": [
+   "Q6256",
+   "Q3624078",
+   "Q51576574"
+  ],
+  "from": 1920,
+  "capital": [
+   "Damascus"
+  ],
+  "rulers_found": 508
+ },
+ {
+  "id": "Q146562",
+  "en": "State of Damascus",
+  "ar": "دولة دمشق",
+  "fr": "État de Damas",
+  "desc": "former country",
+  "sitelinks": 24,
+  "wiki_en": "State of Damascus",
+  "kind": [
+   "Q3024240",
+   "Q107390"
+  ],
+  "from": 1920,
+  "to": 1925,
+  "capital": [
+   "Damascus"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q146600",
+  "en": "Arab Kingdom of Syria",
+  "ar": "المملكة العربية السورية",
+  "fr": "royaume arabe de Syrie",
+  "desc": "former country",
+  "sitelinks": 45,
+  "wiki_en": "Arab Kingdom of Syria",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1920,
+  "to": 1920,
+  "capital": [
+   "Damascus"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q146872",
+  "en": "State of Aleppo",
+  "ar": "دولة حلب",
+  "fr": "État d'Alep",
+  "desc": "former country",
+  "sitelinks": 28,
+  "wiki_en": "State of Aleppo",
+  "kind": [
+   "Q3024240",
+   "Q107390"
+  ],
+  "from": 1920,
+  "to": 1925,
+  "capital": [
+   "Aleppo"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q25432445",
+  "en": "Alawite Territory",
+  "ar": "إقليم العلويين",
+  "fr": "territoire des Alaouites",
+  "sitelinks": 4,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1920,
+  "to": 1922,
+  "capital": [
+   "Latakia"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q123592443",
+  "en": "Independent State of Raqqa",
+  "ar": "دولة الرقة المستقلة",
+  "desc": "short-lived country in the Middle East",
+  "sitelinks": 3,
+  "wiki_en": "Independent State of Raqqa",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1920,
+  "to": 1921,
+  "capital": [
+   "Raqqa"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q146740",
+  "en": "Jabal Druze",
+  "ar": "دولة الباشان",
+  "fr": "État des Druzes",
+  "desc": "historical state in the French Mandate in Palestine",
+  "sitelinks": 27,
+  "wiki_en": "Jabal Druze State",
+  "kind": [
+   "Q3024240",
+   "Q426759"
+  ],
+  "from": 1921,
+  "to": 1936,
+  "capital": [
+   "Suwayda"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q130802",
+  "en": "Alawite State",
+  "ar": "دولة جبل العلويين",
+  "fr": "Territoire des Alaouites",
+  "desc": "former state in the French Mandate of Syria",
+  "sitelinks": 31,
+  "wiki_en": "Alawite State",
+  "kind": [
+   "Q3024240",
+   "Q107390"
+  ],
+  "from": 1922,
+  "to": 1936,
+  "capital": [
+   "Latakia"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12183911",
+  "en": "Syrian Federation",
+  "ar": "الاتحاد السوري",
+  "fr": "Fédération syrienne",
+  "desc": "former country",
+  "sitelinks": 21,
+  "wiki_en": "Syrian Federation",
+  "kind": [
+   "Q3024240",
+   "Q895526",
+   "Q43702"
+  ],
+  "from": 1922,
+  "to": 1925,
+  "capital": [
+   "Aleppo",
+   "Damascus"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q139708",
+  "en": "French Mandate for Syria and the Lebanon",
+  "ar": "الانتداب الفرنسي على سوريا ولبنان",
+  "fr": "mandat français en Syrie et au Liban",
+  "desc": "League of Nations mandate of France in the Middle East (1923–1946)",
+  "sitelinks": 43,
+  "wiki_en": "Mandate for Syria and the Lebanon",
+  "kind": [
+   "Q3024240",
+   "Q426759"
+  ],
+  "from": 1923,
+  "to": 1946,
+  "capital": [
+   "Aleppo",
+   "Damascus",
+   "Beirut"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q146880",
+  "en": "State of Syria",
+  "ar": "الدولة السورية",
+  "fr": "État de Syrie",
+  "desc": "former country (1925–1930)",
+  "sitelinks": 26,
+  "wiki_en": "State of Syria",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1925,
+  "to": 1930,
+  "capital": [
+   "Damascus"
+  ],
+  "rulers_found": 4
+ },
+ {
+  "id": "Q146885",
+  "en": "Second Syrian Republic",
+  "ar": "الجمهورية السورية الثانية",
+  "fr": "République syrienne",
+  "desc": "Republic between 1950 and 1963",
+  "sitelinks": 35,
+  "wiki_en": "Second Syrian Republic",
+  "kind": [
+   "Q7275",
+   "Q3024240"
+  ],
+  "from": 1930,
+  "to": 1958,
+  "capital": [
+   "Damascus"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q108868568",
+  "en": "Syrian Republic under French mandate",
+  "ar": "الجمهورية السورية المنتدبة",
+  "fr": "République syrienne sous mandat français",
+  "sitelinks": 4,
+  "wiki_en": "Mandatory Syrian Republic",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1930,
+  "to": 1946,
+  "capital": [
+   "Damascus"
+  ],
+  "rulers_found": 8
+ },
+ {
+  "id": "Q108868572",
+  "en": "independent First Syrian Republic",
+  "fr": "Première République syrienne indépendante",
+  "sitelinks": 3,
+  "wiki_en": "Independent First Syrian Republic",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1946,
+  "to": 1950,
+  "capital": [
+   "Damascus"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11767",
+  "en": "Mesopotamia",
+  "ar": "بلاد الرافدين",
+  "fr": "Mésopotamie",
+  "desc": "historical region within the Tigris–Euphrates river system",
+  "sitelinks": 179,
+  "wiki_en": "Mesopotamia",
+  "kind": [
+   "Q1129474",
+   "Q28171280",
+   "Q1620908",
+   "Q3502482"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q83210",
+  "en": "Golan Heights",
+  "ar": "هضبة الجولان",
+  "fr": "plateau du Golan",
+  "desc": "Syrian territory occupied by Israel, annexed in 1981",
+  "sitelinks": 103,
+  "wiki_en": "Golan Heights",
+  "kind": [
+   "Q75520",
+   "Q2577883"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q575187",
+  "en": "Israeli-occupied territories",
+  "ar": "الأراضي التي تحتلها إسرائيل",
+  "fr": "Territoires occupés par Israël",
+  "desc": "Territories occupied by Israel since the Six-Day War of 1967",
+  "sitelinks": 34,
+  "wiki_en": "Israeli-occupied territories",
+  "kind": [
+   "Q188686",
+   "Q1456832",
+   "Q15642541",
+   "Q15239622"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q612952",
+  "en": "Bashan",
+  "ar": "باشان",
+  "fr": "Bachân",
+  "desc": "Biblical region in the Levant",
+  "sitelinks": 24,
+  "wiki_en": "Bashan",
+  "kind": [
+   "Q1620908",
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2096441",
+  "en": "Subartu",
+  "ar": "سوبارتو",
+  "fr": "Subartu",
+  "desc": "Bronze age city-state mentioned in the Armana Letters",
+  "sitelinks": 25,
+  "wiki_en": "Subartu",
+  "kind": [
+   "Q3024240"
+  ],
+  "to": -7,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2669839",
+  "en": "Geshur",
+  "fr": "Guechour",
+  "desc": "ancient territory",
+  "sitelinks": 14,
+  "wiki_en": "Geshur",
+  "kind": [
+   "Q417175"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q5686295",
+  "en": "Malekshahi Kurdish tribe",
+  "ar": "الملكشاهية",
+  "fr": "Malekshahi",
+  "desc": "tribe of Iran",
+  "sitelinks": 4,
+  "wiki_en": "Malekshahi (tribe)",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6926109",
+  "en": "Brûkan",
+  "fr": "Brûkan",
+  "desc": "Tribe from Northern Kurdistan",
+  "sitelinks": 2,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6928797",
+  "en": "Bûgon",
+  "fr": "Bûgon",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7022851",
+  "en": "Qasimlû",
+  "fr": "Qasimlû",
+  "desc": "tribe of the Kurmanj people",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7028067",
+  "en": "Qerçor",
+  "fr": "Qerçor",
+  "desc": "Kurdish tribe",
+  "sitelinks": 2,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7029664",
+  "en": "Qiliçan",
+  "fr": "Qiliçan",
+  "desc": "Kurdish tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q7065648",
+  "en": "Tirkan",
+  "fr": "Tirkan",
+  "desc": "Middle Eastern tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11908102",
+  "en": "Shayban",
+  "ar": "بنو شيبان",
+  "desc": "arab tribe",
+  "sitelinks": 11,
+  "wiki_en": "Banu Shayban",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11908188",
+  "en": "Barga",
+  "sitelinks": 3,
+  "kind": [
+   "Q417175"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q12193211",
+  "ar": "المشاهدة",
+  "sitelinks": 1,
+  "kind": [
+   "Q211503",
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q21084392",
+  "desc": "kingdom located probably in what is now Lebanon",
+  "sitelinks": 1,
+  "kind": [
+   "Q417175"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q104900495",
+  "en": "Al Janabiyoon",
+  "ar": "الجنابيون (عشيرة)",
+  "desc": "Arabic tribe who live mainly in Iraq",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q139907464",
+  "ar": "البوجابر(قبيلة)",
+  "desc": "Arabian tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q1774915",
+  "en": "Hashemites",
+  "ar": "الهاشميون في الأردن",
+  "fr": "Hachémites",
+  "desc": "the royal family",
+  "sitelinks": 50,
+  "wiki_en": "Hashemites",
+  "kind": [
+   "Q164950"
+  ],
+  "to": 1962,
+  "rulers_found": 69
+ },
+ {
+  "id": "Q6534555",
+  "en": "Azma",
+  "ar": "آل العظمة",
+  "desc": "family name of Arabic origin",
+  "sitelinks": 2,
+  "wiki_en": "Azma family",
+  "kind": [
+   "Q8436",
+   "Q101352"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q7066974",
+  "en": "Torinî",
+  "fr": "Torinî",
+  "desc": "Kurdish noble family",
+  "sitelinks": 0,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q10586946",
+  "en": "Mnayarji",
+  "fr": "Mnayarji",
+  "desc": "Syrian family",
+  "sitelinks": 0,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q48773602",
+  "en": "famille Saadé",
+  "fr": "famille Saadé",
+  "sitelinks": 1,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 1
+ },
+ {
+  "id": "Q136512359",
+  "en": "Al-Muhammad (Al-Jarba)",
+  "ar": "آل محمد (الجربا)",
+  "desc": "The ruling family of the Shammar tribe",
+  "sitelinks": 0,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 1
+ }
+]

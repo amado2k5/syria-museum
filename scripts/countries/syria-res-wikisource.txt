@@ -1,0 +1,20 @@
+# Wikisource pages from the chatbot source catalogue (catalogue/web-sources.jsonl), resolved by the Syria source resolver
+# (26 Dec 2026): "<lang>\t<page title>\t<subpage depth>". Titles as the catalogue's terms URLs give them (Ankara: the
+# redirect target). Run with scripts/wikisource.py syria-res after the books helper's wikisource.py syria has ended (one
+# run per host). Left out: Abu Firas's poem (already in syria-wikisource.txt) and the Armenian Soviet Encyclopedia's
+# Aleppo article (hy, ՀՍՀ/ՀԱԼԵՊ: no licence for the encyclopedia text is stated on its page or template; read and cite).
+en	Franco-British Convention on Certain Points Connected with the Mandates for Syria and the Lebanon, Palestine and Mesopotamia	0
+en	Constitution of Syria (1930)	0
+en	Syria, the Land of Lebanon/Chapter 10	0
+tr	Ankara Anlaşması (1921)	0
+tr	Lozan Antlaşması	0
+tr	Ermenilerin sevklerini gerektiren siyasi sebeplere ilişkin Bakanlar Kurulu kararı - 31 Mayıs 1915	0
+ar	البداية والنهاية (ط. السعادة)/سنة ثلاث عشرة من الهجرة/ذكر فتح دمشق	0
+ar	تحفة النظار في غرائب الأمصار وعجائب الأسفار/الجزء الأول/فصل:ذكر أبواب دمشق	0
+he	מסעות בנימין מטודלה (אדלר)	0
+la	Historia Rerum Gestarum/XVII	0
+el	Κύρου Ανάβασις/Α	0
+fr	Voyage en Orient (Lamartine)/Damas	0
+de	Palmyra (Thadmor)	0
+de	Damaskus in Syrien	0
+it	Pagina:Gibbon - Storia della decadenza e rovina dell'Impero romano X.djvu/210	0

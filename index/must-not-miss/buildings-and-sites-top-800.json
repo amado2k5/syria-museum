@@ -1,0 +1,10172 @@
+[
+ {
+  "id": "Q5747",
+  "en": "Palmyra",
+  "ar": "تدمر",
+  "fr": "Palmyre",
+  "desc": "ancient city in Homs Governorate, Syria",
+  "sitelinks": 109,
+  "wiki_en": "Palmyra",
+  "kind": [
+   "Q15661340",
+   "Q109607",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.550381,
+   "lon": 38.269791
+  }
+ },
+ {
+  "id": "Q200441",
+  "en": "Antioch",
+  "ar": "أنطاكية العاصي",
+  "fr": "Antioche",
+  "desc": "ancient Greek city in southern Turkey",
+  "sitelinks": 82,
+  "wiki_en": "Antioch",
+  "kind": [
+   "Q839954",
+   "Q15661340",
+   "Q1291195"
+  ],
+  "coord": {
+   "lat": 36.20472222222222,
+   "lon": 36.181666666666665
+  }
+ },
+ {
+  "id": "Q183562",
+  "en": "Umayyad Mosque",
+  "ar": "جامع بني أمية الكبير",
+  "fr": "Grande Mosquée des Omeyyades",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 78,
+  "wiki_en": "Umayyad Mosque",
+  "kind": [
+   "Q32815",
+   "Q2319498",
+   "Q2385804"
+  ],
+  "coord": {
+   "lat": 33.51138888888889,
+   "lon": 36.306666666666665
+  }
+ },
+ {
+  "id": "Q272680",
+  "en": "Bosra",
+  "ar": "بصرى",
+  "fr": "Bosra",
+  "desc": "town in Daraa, Syria",
+  "sitelinks": 63,
+  "wiki_en": "Bosra",
+  "kind": [
+   "Q515",
+   "Q839954",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 32.516666666667,
+   "lon": 36.483333333333
+  }
+ },
+ {
+  "id": "Q244762",
+  "en": "Mari",
+  "ar": "مملكة ماري",
+  "fr": "Mari",
+  "desc": "ancient Sumerian and Amorite city",
+  "sitelinks": 57,
+  "wiki_en": "Mari, Syria",
+  "kind": [
+   "Q839954",
+   "Q755017",
+   "Q28171280"
+  ],
+  "coord": {
+   "lat": 34.549444444444,
+   "lon": 40.89
+  }
+ },
+ {
+  "id": "Q311099",
+  "en": "Suwayda",
+  "ar": "السويداء",
+  "fr": "Soueïda",
+  "desc": "city in Syria",
+  "sitelinks": 54,
+  "wiki_en": "Suwayda",
+  "kind": [
+   "Q515",
+   "Q839954",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 32.7,
+   "lon": 36.566666666667
+  }
+ },
+ {
+  "id": "Q740804",
+  "en": "Maaloula",
+  "ar": "معلولا",
+  "fr": "Maaloula",
+  "desc": "town near Damascus in Syria",
+  "sitelinks": 49,
+  "wiki_en": "Maaloula",
+  "kind": [
+   "Q532",
+   "Q839954",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 33.844166666667,
+   "lon": 36.546666666667
+  }
+ },
+ {
+  "id": "Q1146939",
+  "en": "Manbij",
+  "ar": "منبج",
+  "fr": "Manbij",
+  "desc": "city in Aleppo Governorate, Syria",
+  "sitelinks": 49,
+  "wiki_en": "Manbij",
+  "kind": [
+   "Q515",
+   "Q839954",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 36.533333333333,
+   "lon": 37.95
+  }
+ },
+ {
+  "id": "Q393841",
+  "en": "Dead Cities",
+  "ar": "المدن المنسية",
+  "fr": "Villages antiques du Nord de la Syrie",
+  "desc": "group of abandoned settlements in northwest Syria",
+  "sitelinks": 48,
+  "wiki_en": "Dead Cities",
+  "kind": [
+   "Q839954",
+   "Q350895"
+  ],
+  "coord": {
+   "lat": 36.33416667,
+   "lon": 36.84416667
+  }
+ },
+ {
+  "id": "Q690035",
+  "en": "Kadesh",
+  "ar": "قادش",
+  "fr": "Qadesh",
+  "desc": "archaeological site",
+  "sitelinks": 48,
+  "wiki_en": "Kadesh (Syria)",
+  "kind": [
+   "Q839954",
+   "Q22674925"
+  ],
+  "coord": {
+   "lat": 34.5576,
+   "lon": 36.52
+  }
+ },
+ {
+  "id": "Q1481968",
+  "en": "Great Mosque of Aleppo",
+  "ar": "جامع حلب الكبير",
+  "fr": "Grande Mosquée d'Alep",
+  "desc": "mosque in Syria",
+  "sitelinks": 48,
+  "wiki_en": "Great Mosque of Aleppo",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.199491666667,
+   "lon": 37.156911111111
+  }
+ },
+ {
+  "id": "Q377802",
+  "en": "Arwad",
+  "ar": "أرواد",
+  "fr": "Arouad",
+  "desc": "island in Syria",
+  "sitelinks": 46,
+  "wiki_en": "Arwad",
+  "kind": [
+   "Q23442",
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 34.856111111111,
+   "lon": 35.858333333333
+  }
+ },
+ {
+  "id": "Q277531",
+  "en": "Citadel of Salah Ed-Din",
+  "ar": "قلعة صلاح الدين الأيوبي",
+  "fr": "forteresse de Saladin",
+  "desc": "medieval castle in northwestern Syria",
+  "sitelinks": 45,
+  "wiki_en": "Sahyun Castle",
+  "kind": [
+   "Q88291",
+   "Q23413",
+   "Q92275707"
+  ],
+  "coord": {
+   "lat": 35.595833,
+   "lon": 36.057222
+  }
+ },
+ {
+  "id": "Q283680",
+  "en": "Carchemish",
+  "ar": "كركميش",
+  "fr": "Karkemish",
+  "desc": "ancient city in Turkey / Syria",
+  "sitelinks": 44,
+  "wiki_en": "Carchemish",
+  "kind": [
+   "Q3024240",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.829722222222,
+   "lon": 38.015
+  }
+ },
+ {
+  "id": "Q728226",
+  "en": "Ma'arrat Nu'man",
+  "ar": "معرة النعمان",
+  "fr": "Ma'arrat al-Numan",
+  "desc": "City in Syria",
+  "sitelinks": 44,
+  "wiki_en": "Maarat al-Numan",
+  "kind": [
+   "Q839954",
+   "Q515",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 35.643333333333,
+   "lon": 36.668333333333
+  }
+ },
+ {
+  "id": "Q464266",
+  "en": "Dura-Europos",
+  "ar": "دورا أوربوس",
+  "fr": "Doura Europos",
+  "desc": "ancient Syrian city",
+  "sitelinks": 42,
+  "wiki_en": "Dura-Europos",
+  "kind": [
+   "Q839954",
+   "Q15661340",
+   "Q56061"
+  ],
+  "coord": {
+   "lat": 34.747,
+   "lon": 40.73
+  }
+ },
+ {
+  "id": "Q617550",
+  "en": "Apamea",
+  "ar": "أفامية",
+  "fr": "Apamée",
+  "desc": "ancient city in Al-Suqaylabiyah, Syria",
+  "sitelinks": 41,
+  "wiki_en": "Apamea, Syria",
+  "kind": [
+   "Q839954",
+   "Q15661340",
+   "Q148837"
+  ],
+  "coord": {
+   "lat": 35.416666666666664,
+   "lon": 36.4
+  }
+ },
+ {
+  "id": "Q797481",
+  "en": "Temple of Bel",
+  "ar": "معبد بل",
+  "fr": "temple de Baal",
+  "desc": "ruins of a temple to Bel located in Palmyra, Syria",
+  "sitelinks": 34,
+  "wiki_en": "Temple of Bel",
+  "kind": [
+   "Q44539",
+   "Q839954",
+   "Q109607"
+  ],
+  "coord": {
+   "lat": 34.547,
+   "lon": 38.274
+  }
+ },
+ {
+  "id": "Q926336",
+  "en": "Shahba",
+  "ar": "شهبا",
+  "fr": "Chahba",
+  "desc": "Historical City in Syria",
+  "sitelinks": 33,
+  "wiki_en": "Shahba",
+  "kind": [
+   "Q839954",
+   "Q7930989",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 32.85388889,
+   "lon": 36.62944444
+  }
+ },
+ {
+  "id": "Q206231",
+  "en": "Citadel of Aleppo",
+  "ar": "قلعة حلب",
+  "fr": "citadelle d'Alep",
+  "desc": "castle in Syria",
+  "sitelinks": 31,
+  "wiki_en": "Citadel of Aleppo",
+  "kind": [
+   "Q23413",
+   "Q755017"
+  ],
+  "coord": {
+   "lat": 36.199166666667,
+   "lon": 37.1625
+  }
+ },
+ {
+  "id": "Q630734",
+  "en": "Qatna",
+  "ar": "قطنا",
+  "fr": "Qatna",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 31,
+  "wiki_en": "Qatna",
+  "kind": [
+   "Q839954",
+   "Q755017"
+  ],
+  "coord": {
+   "lat": 34.835,
+   "lon": 36.865833333333
+  }
+ },
+ {
+  "id": "Q906516",
+  "en": "Margat",
+  "ar": "قلعة المرقب",
+  "fr": "forteresse de Margat",
+  "desc": "Castle in Syria",
+  "sitelinks": 31,
+  "wiki_en": "Margat",
+  "kind": [
+   "Q23413",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.151111,
+   "lon": 35.949167
+  }
+ },
+ {
+  "id": "Q20871005",
+  "en": "Temple of Baalshamin",
+  "ar": "معبد بعل شمين",
+  "fr": "temple de Baalshamin",
+  "desc": "Temple in Palmyra, Syria",
+  "sitelinks": 30,
+  "wiki_en": "Temple of Baalshamin",
+  "kind": [
+   "Q109607",
+   "Q839954",
+   "Q44539"
+  ],
+  "coord": {
+   "lat": 34.553297,
+   "lon": 38.270467
+  }
+ },
+ {
+  "id": "Q1026347",
+  "en": "Samosata",
+  "ar": "سميساط",
+  "fr": "Samosate",
+  "desc": "ancient city of Commagene, in modern-day Turkey",
+  "sitelinks": 29,
+  "wiki_en": "Samosata",
+  "kind": [
+   "Q15661340",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 37.57955,
+   "lon": 38.481316666667
+  }
+ },
+ {
+  "id": "Q172251",
+  "en": "Yabrud",
+  "ar": "يبرود",
+  "fr": "Yabroud",
+  "desc": "city in Syria",
+  "sitelinks": 26,
+  "wiki_en": "Yabroud",
+  "kind": [
+   "Q515",
+   "Q839954",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 33.967222222222,
+   "lon": 36.657222222222
+  }
+ },
+ {
+  "id": "Q644872",
+  "en": "Terqa",
+  "ar": "تيرقا",
+  "fr": "Terqa",
+  "desc": "ancient city in Syria",
+  "sitelinks": 26,
+  "wiki_en": "Terqa",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "Q8502"
+  ],
+  "coord": {
+   "lat": 34.9032,
+   "lon": 40.530445
+  }
+ },
+ {
+  "id": "Q588192",
+  "en": "Tell Leilan",
+  "ar": "تل ليلان",
+  "fr": "Tell Leilan",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 25,
+  "wiki_en": "Tell Leilan",
+  "kind": [
+   "Q839954",
+   "Q755017",
+   "Q532"
+  ],
+  "coord": {
+   "lat": 36.9572,
+   "lon": 41.5053
+  }
+ },
+ {
+  "id": "Q1112125",
+  "en": "Church of Saint Simeon Stylites",
+  "ar": "دير سمعان",
+  "fr": "église Saint-Siméon-le-Stylite",
+  "desc": "historical church building located to the northwest of Aleppo, Syria",
+  "sitelinks": 25,
+  "wiki_en": "Church of Saint Simeon Stylites",
+  "kind": [
+   "Q109607",
+   "Q16970",
+   "Q511425"
+  ],
+  "coord": {
+   "lat": 36.334166666667,
+   "lon": 36.844166666667
+  }
+ },
+ {
+  "id": "Q2142541",
+  "en": "Tell Halaf",
+  "ar": "تل حلف",
+  "fr": "Halaf",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 25,
+  "wiki_en": "Tell Halaf",
+  "kind": [
+   "Q755017",
+   "Q839954",
+   "Q3247173"
+  ],
+  "coord": {
+   "lat": 36.8267852,
+   "lon": 40.0396697
+  }
+ },
+ {
+  "id": "Q606295",
+  "en": "Banias",
+  "ar": "بانياس الحولة",
+  "fr": "Baniyas",
+  "desc": "archaeological site in the Golan Heights",
+  "sitelinks": 24,
+  "wiki_en": "Banias",
+  "kind": [
+   "Q839954",
+   "Q532"
+  ],
+  "coord": {
+   "lat": 33.24722222222222,
+   "lon": 35.693888888888885
+  }
+ },
+ {
+  "id": "Q631407",
+  "en": "Resafa",
+  "ar": "الرصافة",
+  "fr": "Resafa",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 24,
+  "wiki_en": "Resafa",
+  "kind": [
+   "Q839954",
+   "Q532"
+  ],
+  "coord": {
+   "lat": 35.627777777778,
+   "lon": 38.756388888889
+  }
+ },
+ {
+  "id": "Q1196243",
+  "en": "Emar",
+  "ar": "إيمار",
+  "fr": "Emar",
+  "desc": "archaeological site in northern Syria",
+  "sitelinks": 24,
+  "wiki_en": "Emar",
+  "kind": [
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 35.98724353,
+   "lon": 38.11024189
+  }
+ },
+ {
+  "id": "Q2277692",
+  "en": "Qasr al-Hayr al-Gharbi",
+  "ar": "قصر الحير الغربي",
+  "fr": "Qasr el-Heir el-Gharbi",
+  "desc": "villa in Syria",
+  "sitelinks": 24,
+  "wiki_en": "Qasr al-Hayr al-Gharbi",
+  "kind": [
+   "Q23413",
+   "Q16560"
+  ],
+  "coord": {
+   "lat": 34.37444,
+   "lon": 37.60583
+  }
+ },
+ {
+  "id": "Q24343",
+  "en": "Salkhad",
+  "ar": "صلخد",
+  "fr": "Salkhad",
+  "desc": "city in Syria",
+  "sitelinks": 23,
+  "wiki_en": "Salkhad",
+  "kind": [
+   "Q532",
+   "populated place in Syria",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.49138889,
+   "lon": 36.71055556
+  }
+ },
+ {
+  "id": "Q1754526",
+  "en": "Tell Abu Hureyra",
+  "ar": "تل أبو هريرة",
+  "fr": "Tell Abu Hureyra",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 22,
+  "wiki_en": "Tell Abu Hureyra",
+  "kind": [
+   "Q839954",
+   "Q755017",
+   "Q486972"
+  ],
+  "coord": {
+   "lat": 35.8667,
+   "lon": 38.4
+  }
+ },
+ {
+  "id": "Q2031428",
+  "en": "Saidnaya",
+  "ar": "صيدنايا",
+  "fr": "Seidnaya",
+  "desc": "village in Syria",
+  "sitelinks": 22,
+  "wiki_en": "Saidnaya",
+  "kind": [
+   "Q44613",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 33.695833333333,
+   "lon": 36.3775
+  }
+ },
+ {
+  "id": "Q7697511",
+  "en": "Tell Rifaat",
+  "ar": "تل رفعت",
+  "fr": "Tall Rifaat",
+  "desc": "town in Syria",
+  "sitelinks": 22,
+  "wiki_en": "Tell Rifaat",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 36.473333333333,
+   "lon": 37.097222222222
+  }
+ },
+ {
+  "id": "Q7818644",
+  "en": "Tomb of Suleyman Shah",
+  "ar": "ضريح سليمان شاه",
+  "fr": "tombeau de Suleiman Chah",
+  "desc": "place in Aleppo Governorate, Syria",
+  "sitelinks": 22,
+  "wiki_en": "Tomb of Suleyman Shah",
+  "kind": [
+   "Q838159",
+   "Q1081138",
+   "Q734818"
+  ],
+  "coord": {
+   "lat": 36.87916666666667,
+   "lon": 38.105555555555554
+  }
+ },
+ {
+  "id": "Q310049",
+  "en": "Bara",
+  "ar": "البارة",
+  "fr": "Al-Bara",
+  "desc": "one of the former \"Dead Cities\" in northwestern Syria",
+  "sitelinks": 21,
+  "wiki_en": "Bara, Syria",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 35.68333333,
+   "lon": 36.53333333
+  }
+ },
+ {
+  "id": "Q763167",
+  "en": "Qanawat",
+  "ar": "قنوات",
+  "fr": "Qanaouat",
+  "desc": "village in Syria",
+  "sitelinks": 21,
+  "wiki_en": "Qanawat",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 32.755556,
+   "lon": 36.616667
+  }
+ },
+ {
+  "id": "Q771907",
+  "en": "Harem",
+  "ar": "حارم",
+  "fr": "Harim",
+  "desc": "town in Idlib, Syria",
+  "sitelinks": 21,
+  "wiki_en": "Harem, Syria",
+  "kind": [
+   "Q515",
+   "Q839954",
+   "Q532"
+  ],
+  "coord": {
+   "lat": 36.207643,
+   "lon": 36.519208
+  }
+ },
+ {
+  "id": "Q1149473",
+  "en": "Qasr al-Hayr al-Sharqi",
+  "ar": "قصر الحير الشرقي",
+  "fr": "Qasr el-Heir ech-Charqi",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 21,
+  "wiki_en": "Qasr al-Hayr al-Sharqi",
+  "kind": [
+   "Q23413",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.07389,
+   "lon": 39.07111
+  }
+ },
+ {
+  "id": "Q5294275",
+  "en": "Sayyidah Zaynab Mosque",
+  "ar": "مقام السيدة زينب في الشام",
+  "fr": "mosquée de Sayyidah Zaynab",
+  "desc": "Islamic Shrine in Damascus, Syria",
+  "sitelinks": 21,
+  "wiki_en": "Sayyida Zaynab Mosque, Syria",
+  "kind": [
+   "Q32815",
+   "Q162875"
+  ],
+  "coord": {
+   "lat": 33.444444444444,
+   "lon": 36.340833333333
+  }
+ },
+ {
+  "id": "Q206246",
+  "en": "Citadel of Damascus",
+  "ar": "قلعة دمشق",
+  "fr": "citadelle de Damas",
+  "desc": "castle in Damascus, Syria",
+  "sitelinks": 20,
+  "wiki_en": "Citadel of Damascus",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 33.511667,
+   "lon": 36.301944
+  }
+ },
+ {
+  "id": "Q536924",
+  "en": "Cyrrhus",
+  "ar": "النبي هوري",
+  "fr": "Cyrrhus",
+  "desc": "archaeological site and ancient city in modern Syria",
+  "sitelinks": 20,
+  "wiki_en": "Cyrrhus",
+  "kind": [
+   "Q839954",
+   "Q162875"
+  ],
+  "coord": {
+   "lat": 36.74416667,
+   "lon": 36.95916667
+  }
+ },
+ {
+  "id": "Q979091",
+  "en": "Qinnasrin",
+  "ar": "قنسرين",
+  "fr": "Qinnasrîn",
+  "desc": "archaeological site",
+  "sitelinks": 20,
+  "wiki_en": "Qinnasrin",
+  "kind": [
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 35.99861111,
+   "lon": 36.99805556
+  }
+ },
+ {
+  "id": "Q1030058",
+  "en": "Shaizar",
+  "ar": "شيزر",
+  "fr": "Shaizar",
+  "desc": "modern town and ancient city in Syria",
+  "sitelinks": 20,
+  "wiki_en": "Shaizar",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 35.267777777778,
+   "lon": 36.566666666667
+  }
+ },
+ {
+  "id": "Q1493165",
+  "en": "Gamla",
+  "ar": "جمالا",
+  "fr": "Gamla",
+  "desc": "archaeological site in the occupied Golan Heights",
+  "sitelinks": 20,
+  "wiki_en": "Gamla",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.90277778,
+   "lon": 35.74055556
+  }
+ },
+ {
+  "id": "Q1857888",
+  "en": "Qal'at Ja'bar",
+  "ar": "قلعة جعبر",
+  "fr": "Qal'at Ja'bar",
+  "desc": "castle in Syria",
+  "sitelinks": 20,
+  "wiki_en": "Qal'at Ja'bar",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.8975,
+   "lon": 38.480833333333
+  }
+ },
+ {
+  "id": "Q2622376",
+  "en": "Nabi Habeel Mosque",
+  "ar": "مسجد النبي هابيل",
+  "fr": "mosquée Nabi Habeel",
+  "desc": "Mosque in Damascus, Syria",
+  "sitelinks": 20,
+  "wiki_en": "Nabi Habeel Mosque",
+  "kind": [
+   "Q32815",
+   "Q162875"
+  ],
+  "coord": {
+   "lat": 33.62138889,
+   "lon": 36.10611111
+  }
+ },
+ {
+  "id": "Q4022343",
+  "en": "Khalid ibn al-Walid Mosque",
+  "ar": "جامع خالد بن الوليد",
+  "fr": "mosquée Khalid ibn al-Walid",
+  "desc": "historic mosque in Homs, Syria",
+  "sitelinks": 20,
+  "wiki_en": "Khalid ibn al-Walid Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 34.736780555556,
+   "lon": 36.715588888889
+  }
+ },
+ {
+  "id": "Q290054",
+  "en": "Amrit",
+  "ar": "عمريت",
+  "fr": "Amrit",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 19,
+  "wiki_en": "Amrit",
+  "kind": [
+   "Q839954",
+   "Q532"
+  ],
+  "coord": {
+   "lat": 34.835278,
+   "lon": 35.9075
+  }
+ },
+ {
+  "id": "Q555201",
+  "en": "Roman Theatre at Palmyra",
+  "ar": "مسرح تدمر",
+  "fr": "théâtre romain de Palmyre",
+  "desc": "Roman theatre in ancient Palmyra in the Syrian Desert",
+  "sitelinks": 19,
+  "wiki_en": "Roman Theatre at Palmyra",
+  "kind": [
+   "Q19757",
+   "Q839954",
+   "Q14752696"
+  ],
+  "coord": {
+   "lat": 34.5505,
+   "lon": 38.2687
+  }
+ },
+ {
+  "id": "Q657272",
+  "en": "Tell Bi'a",
+  "ar": "تل البيعة",
+  "fr": "Tell Bi'a",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 19,
+  "wiki_en": "Tuttul",
+  "kind": [
+   "Q755017",
+   "Q839954",
+   "Q532"
+  ],
+  "coord": {
+   "lat": 35.9575,
+   "lon": 39.0475
+  }
+ },
+ {
+  "id": "Q698634",
+  "en": "Arpad",
+  "fr": "Arpad (Syrie)",
+  "desc": "ancient city in Syria",
+  "sitelinks": 19,
+  "wiki_en": "Arpad, Syria",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.472593,
+   "lon": 37.094795
+  }
+ },
+ {
+  "id": "Q2484244",
+  "en": "Caesarea Philippi",
+  "ar": "قيسارية فيليب (بانياس)",
+  "fr": "Césarée de Philippe",
+  "desc": "ancient Roman city",
+  "sitelinks": 19,
+  "wiki_en": "Caesarea Philippi",
+  "kind": [
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 33.246111,
+   "lon": 35.693333
+  }
+ },
+ {
+  "id": "Q1536445",
+  "en": "Hamoukar",
+  "ar": "تل حموكار",
+  "fr": "Hamoukar",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 18,
+  "wiki_en": "Hamoukar",
+  "kind": [
+   "Q839954",
+   "Q532"
+  ],
+  "coord": {
+   "lat": 36.811944,
+   "lon": 41.955833
+  }
+ },
+ {
+  "id": "Q3056297",
+  "en": "Roman Theatre at Bosra",
+  "ar": "مسرح بصرى",
+  "fr": "théâtre antique de Bosra",
+  "desc": "ancient Roman theatre in Bosra, Syria",
+  "sitelinks": 18,
+  "wiki_en": "Roman Theatre at Bosra",
+  "kind": [
+   "Q19757",
+   "Q839954",
+   "Q14752696"
+  ],
+  "coord": {
+   "lat": 32.51773,
+   "lon": 36.48157
+  }
+ },
+ {
+  "id": "Q3320189",
+  "en": "Our Lady of Saidnaya Monastery",
+  "ar": "دير سيدة صيدنايا",
+  "fr": "monastère Notre-Dame de Seidnaya",
+  "desc": "monastery in Syria",
+  "sitelinks": 18,
+  "wiki_en": "Our Lady of Saidnaya Monastery",
+  "kind": [
+   "Q44613"
+  ],
+  "coord": {
+   "lat": 33.6996,
+   "lon": 36.375
+  }
+ },
+ {
+  "id": "Q176458",
+  "en": "Til Barsip",
+  "ar": "تل برسيب",
+  "fr": "Til Barsip",
+  "desc": "archaeological site in Aleppo, Syria",
+  "sitelinks": 17,
+  "wiki_en": "Til Barsip",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "Q755017"
+  ],
+  "coord": {
+   "lat": 36.674042592704666,
+   "lon": 38.12099799999993
+  }
+ },
+ {
+  "id": "Q247552",
+  "en": "Raphana",
+  "ar": "رافانا (مدينة)",
+  "fr": "Raphana",
+  "desc": "ancient Settlement probably in Syria",
+  "sitelinks": 17,
+  "wiki_en": "Raphana",
+  "kind": [
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 32.683055555556,
+   "lon": 35.87
+  }
+ },
+ {
+  "id": "Q1092772",
+  "en": "Circesium",
+  "ar": "قرقيسيا",
+  "fr": "Circesium",
+  "desc": "archaeological site",
+  "sitelinks": 17,
+  "wiki_en": "Circesium",
+  "kind": [
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 35.155833333333334,
+   "lon": 40.43
+  }
+ },
+ {
+  "id": "Q1149666",
+  "en": "Tell el Fakhariya",
+  "ar": "تل الفخيرية",
+  "fr": "Tell Fekherye",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 17,
+  "wiki_en": "Tell Fekheriye",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.840027777778,
+   "lon": 40.068694444444
+  }
+ },
+ {
+  "id": "Q1309624",
+  "en": "Limes Arabicus",
+  "ar": "الليمس العربي",
+  "fr": "Limes Arabicus",
+  "desc": "desert frontier of the Roman Empire",
+  "sitelinks": 17,
+  "wiki_en": "Limes Arabicus",
+  "kind": [
+   "Q146924",
+   "Q839954",
+   "Q2973801"
+  ]
+ },
+ {
+  "id": "Q1404704",
+  "en": "Nimrod Fortress",
+  "ar": "قلعة الصبيبة",
+  "fr": "forteresse de Nimrod",
+  "desc": "medieval fortress situated in the occupied Golan Heights",
+  "sitelinks": 17,
+  "wiki_en": "Nimrod Castle",
+  "kind": [
+   "Q57831",
+   "Q23413",
+   "Q46169"
+  ],
+  "coord": {
+   "lat": 33.252777777778,
+   "lon": 35.714722222222
+  }
+ },
+ {
+  "id": "Q1473691",
+  "en": "Christian Building, Dura-Europos",
+  "ar": "كنيسة دورا أوروبوس",
+  "fr": "Domus ecclesiae de Doura Europos",
+  "desc": "structure located in block M8 at Dura-Europos (Syria), converted from house to Christian worship space",
+  "sitelinks": 17,
+  "wiki_en": "Dura-Europos church",
+  "kind": [
+   "Q16970",
+   "Q24398318",
+   "Q1094192"
+  ],
+  "coord": {
+   "lat": 34.745829,
+   "lon": 40.727958
+  }
+ },
+ {
+  "id": "Q3399936",
+  "en": "Sayyidah Ruqayya Mosque",
+  "ar": "مقام رقية بنت الحسين",
+  "desc": "shrine of Ruqayya bint Husayn in Damascus, Syria",
+  "sitelinks": 17,
+  "wiki_en": "Sayyida Ruqayya Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.51333333,
+   "lon": 36.30722222
+  }
+ },
+ {
+  "id": "Q345253",
+  "en": "Al-Dumayr",
+  "ar": "الضمير",
+  "fr": "Dumeir",
+  "desc": "village in Syria",
+  "sitelinks": 16,
+  "wiki_en": "Al-Dumayr",
+  "kind": [
+   "Q839954",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 33.643888888889,
+   "lon": 36.693611111111
+  }
+ },
+ {
+  "id": "Q903630",
+  "en": "Halabiye",
+  "ar": "حلبية",
+  "fr": "Zénobia-Halabiyé",
+  "desc": "archaeological site in Deir ez-Zor, Syria",
+  "sitelinks": 16,
+  "wiki_en": "Halabiye",
+  "kind": [
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 35.689444,
+   "lon": 39.8225
+  }
+ },
+ {
+  "id": "Q984315",
+  "en": "Qalb Loze",
+  "ar": "قلب لوزة",
+  "fr": "Qalb Lozeh",
+  "desc": "Druze village in northwestern Syria",
+  "sitelinks": 16,
+  "wiki_en": "Qalb Loze",
+  "kind": [
+   "Q109607",
+   "Q839954",
+   "Q532"
+  ],
+  "coord": {
+   "lat": 36.1690795,
+   "lon": 36.5808694
+  }
+ },
+ {
+  "id": "Q1164599",
+  "en": "National Museum of Aleppo",
+  "ar": "متحف حلب الوطني",
+  "fr": "musée national d'Alep",
+  "desc": "museum in Syria",
+  "sitelinks": 16,
+  "wiki_en": "National Museum of Aleppo",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 36.205,
+   "lon": 37.15
+  }
+ },
+ {
+  "id": "Q1807968",
+  "en": "Ain Dara",
+  "ar": "عين دارة",
+  "fr": "Ayn Dara",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 16,
+  "wiki_en": "Ain Dara (archaeological site)",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.459361,
+   "lon": 36.852083
+  }
+ },
+ {
+  "id": "Q4751791",
+  "en": "Khanasir",
+  "ar": "خناصر",
+  "fr": "Khanasser",
+  "desc": "village",
+  "sitelinks": 16,
+  "wiki_en": "Khanasir",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 35.783333333333,
+   "lon": 37.483333333333
+  }
+ },
+ {
+  "id": "Q21077991",
+  "en": "Arch of Palmyra",
+  "ar": "قوس النصر",
+  "fr": "arc de triomphe de Palmyre",
+  "desc": "triumphal arch in Palmyra, Syrie",
+  "sitelinks": 16,
+  "wiki_en": "Monumental Arch of Palmyra",
+  "kind": [
+   "Q143912",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.549994,
+   "lon": 38.271008
+  }
+ },
+ {
+  "id": "Q458776",
+  "en": "Fakhr-al-Din al-Maani Castle",
+  "ar": "قلعة فخر الدين المعني",
+  "fr": "château Qalat ibn Maan",
+  "desc": "castle",
+  "sitelinks": 15,
+  "wiki_en": "Palmyra Castle",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 34.5625,
+   "lon": 38.25694444
+  }
+ },
+ {
+  "id": "Q1157645",
+  "en": "Monastery of Saint Moses the Abyssinian",
+  "ar": "دير مار موسى الحبشي",
+  "fr": "monastère de Saint-Moïse-l'Abyssin",
+  "desc": "monastery",
+  "sitelinks": 15,
+  "wiki_en": "Monastery of Saint Moses the Abyssinian",
+  "kind": [
+   "Q44613"
+  ],
+  "coord": {
+   "lat": 34.02172778,
+   "lon": 36.84234444
+  }
+ },
+ {
+  "id": "Q2422562",
+  "en": "Strata Diocletiana",
+  "ar": "طريق دقلديانوس",
+  "fr": "Strata Diocletiana",
+  "desc": "Archaeological site in Syria",
+  "sitelinks": 15,
+  "wiki_en": "Strata Diocletiana",
+  "kind": [
+   "Q839954",
+   "Q194029"
+  ]
+ },
+ {
+  "id": "Q2662617",
+  "en": "Qasr ibn Wardan",
+  "ar": "قصر ابن وردان",
+  "fr": "Qasr ibn Wardan",
+  "desc": "archaeological site in Hama, Syria",
+  "sitelinks": 15,
+  "wiki_en": "Qasr Ibn Wardan",
+  "kind": [
+   "Q23413",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.36666667,
+   "lon": 37.23333333
+  }
+ },
+ {
+  "id": "Q3397423",
+  "en": "Great Mosque of al-Nuri",
+  "ar": "جامع النوري",
+  "fr": "Grande mosquée de Homs",
+  "desc": "mosque in Homs, Syria",
+  "sitelinks": 15,
+  "wiki_en": "Great Mosque of al-Nuri, Homs",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 34.7309,
+   "lon": 36.7146
+  }
+ },
+ {
+  "id": "Q3543998",
+  "en": "Church of Saint Elian",
+  "ar": "كنيسة مار إليان",
+  "fr": "église Saint-Élian de Homs",
+  "desc": "church building in Homs, Syria",
+  "sitelinks": 15,
+  "wiki_en": "Church of Saint Elian",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 34.7288,
+   "lon": 36.7243
+  }
+ },
+ {
+  "id": "Q3607443",
+  "en": "Jabiyah",
+  "ar": "الجابية",
+  "fr": "Jabiyah",
+  "desc": "town of political and military significance in the 6th–8th centuries",
+  "sitelinks": 15,
+  "wiki_en": "Jabiyah",
+  "kind": [
+   "Q3957",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.918889,
+   "lon": 35.996667
+  }
+ },
+ {
+  "id": "Q4120161",
+  "en": "Chagar Bazar",
+  "ar": "تل شاغربازار",
+  "fr": "Chagar Bazar",
+  "desc": "Archaeological site in Syria",
+  "sitelinks": 15,
+  "wiki_en": "Chagar Bazar",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.874497,
+   "lon": 40.89817
+  }
+ },
+ {
+  "id": "Q7698734",
+  "en": "Temple of Jupiter, Damascus",
+  "ar": "معبد جوبيتر الدمشقي",
+  "fr": "temple de Jupiter à Damas",
+  "desc": "Roman temple of Damascus",
+  "sitelinks": 15,
+  "wiki_en": "Temple of Jupiter, Damascus",
+  "kind": [
+   "Q44539",
+   "Q839954",
+   "Q867143"
+  ],
+  "coord": {
+   "lat": 33.5116,
+   "lon": 36.3038
+  }
+ },
+ {
+  "id": "Q1658146",
+  "en": "Tell Beydar",
+  "ar": "تل بيدر",
+  "fr": "Tell Beydar",
+  "desc": "Archaeological site in Syria",
+  "sitelinks": 14,
+  "wiki_en": "Tell Beydar",
+  "kind": [
+   "Q839954",
+   "Q755017",
+   "Q532"
+  ],
+  "coord": {
+   "lat": 36.737777777778,
+   "lon": 40.586944444444
+  }
+ },
+ {
+  "id": "Q1764351",
+  "en": "Saint Anania's House",
+  "ar": "كنيسة حنانيا",
+  "fr": "Maison de Saint Ananie",
+  "desc": "church in Ancient City, Damascus, Syria",
+  "sitelinks": 14,
+  "wiki_en": "Saint Ananias House",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.511389,
+   "lon": 36.3175
+  }
+ },
+ {
+  "id": "Q7521764",
+  "en": "Sinan Pasha Mosque",
+  "ar": "جامع السنانية",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 14,
+  "wiki_en": "Sinan Pasha Mosque (Damascus)",
+  "kind": [
+   "Q32815",
+   "Q1081138"
+  ],
+  "coord": {
+   "lat": 33.50784722,
+   "lon": 36.30166667
+  }
+ },
+ {
+  "id": "Q12185310",
+  "en": "Great Mosque of Hama",
+  "ar": "الجامع الأموي",
+  "desc": "mosque in Hama, Syria",
+  "sitelinks": 14,
+  "wiki_en": "Great Mosque of Hama",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.13416667,
+   "lon": 36.74527778
+  }
+ },
+ {
+  "id": "Q287023",
+  "en": "Al-Omari Mosque",
+  "ar": "المسجد العمري",
+  "desc": "mosque",
+  "sitelinks": 13,
+  "wiki_en": "Al-Omari Mosque (Bosra)",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 32.52153,
+   "lon": 36.48275
+  }
+ },
+ {
+  "id": "Q602945",
+  "en": "Masyaf Castle",
+  "ar": "قلعة مصياف",
+  "fr": "château de Masyaf",
+  "desc": "castle in Syria",
+  "sitelinks": 13,
+  "wiki_en": "Masyaf Castle",
+  "kind": [
+   "Q23413",
+   "Q92275707"
+  ],
+  "coord": {
+   "lat": 35.06624,
+   "lon": 36.34329
+  }
+ },
+ {
+  "id": "Q653936",
+  "en": "Chastel Rouge",
+  "ar": "قلعة يحمور",
+  "fr": "Chastel Rouge",
+  "desc": "crusader keep in a small Syrian village",
+  "sitelinks": 13,
+  "wiki_en": "Chastel Rouge",
+  "kind": [
+   "Q17715832",
+   "Q23413",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.812222,
+   "lon": 35.970556
+  }
+ },
+ {
+  "id": "Q808207",
+  "en": "Barisha",
+  "ar": "باريشا",
+  "fr": "Barisha",
+  "desc": "village in Syria",
+  "sitelinks": 13,
+  "wiki_en": "Barisha, Harem District",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 36.16611111,
+   "lon": 36.63611111
+  }
+ },
+ {
+  "id": "Q826532",
+  "en": "Tell Aswad",
+  "ar": "تل أسود",
+  "fr": "Tell Aswad",
+  "desc": "Archaeological site in Syria",
+  "sitelinks": 13,
+  "wiki_en": "Tell Aswad",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.4,
+   "lon": 36.55
+  }
+ },
+ {
+  "id": "Q1132299",
+  "en": "Serjilla",
+  "ar": "سرجيلا",
+  "fr": "Serjilla",
+  "desc": "archaeological site",
+  "sitelinks": 13,
+  "wiki_en": "Serjilla",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.6925,
+   "lon": 36.48527778
+  }
+ },
+ {
+  "id": "Q1183365",
+  "en": "Turmanin",
+  "ar": "ترمانين",
+  "desc": "town in northern Syria",
+  "sitelinks": 13,
+  "wiki_en": "Turmanin",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 36.233333333333,
+   "lon": 36.816666666667
+  }
+ },
+ {
+  "id": "Q2231167",
+  "en": "Shaqqa",
+  "ar": "شقا",
+  "desc": "village in Syria",
+  "sitelinks": 13,
+  "wiki_en": "Shaqqa",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 32.895833333333,
+   "lon": 36.694722222222
+  }
+ },
+ {
+  "id": "Q5598980",
+  "en": "Great Colonnade at Palmyra",
+  "ar": "كولوناد تدمر الكبير",
+  "fr": "Grande colonnade de Palmyre",
+  "desc": "principal colonnaded street and ancient ruin in Palmyra, Syria",
+  "sitelinks": 13,
+  "wiki_en": "Great Colonnade at Palmyra",
+  "kind": [
+   "Q657100",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.5505,
+   "lon": 38.2687
+  }
+ },
+ {
+  "id": "Q12052712",
+  "en": "Abu Qubays",
+  "ar": "أبو قبيس",
+  "desc": "castle ruin",
+  "sitelinks": 13,
+  "wiki_en": "Abu Qubays, Syria",
+  "kind": [
+   "Q23413",
+   "Q532",
+   "Q17715832"
+  ],
+  "coord": {
+   "lat": 35.23512902977319,
+   "lon": 36.33097341659246
+  }
+ },
+ {
+  "id": "Q386756",
+  "en": "Qarqar",
+  "ar": "قرقور",
+  "fr": "Qarqar",
+  "desc": "archaeological site",
+  "sitelinks": 12,
+  "wiki_en": "Qarqar",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.742646,
+   "lon": 36.330543
+  }
+ },
+ {
+  "id": "Q632127",
+  "en": "Nur al-Din Bimaristan",
+  "ar": "البيمارستان النوري",
+  "fr": "Bimaristan Nur al-Din",
+  "desc": "ancient hospital(museum currently) in Damascus, Syria",
+  "sitelinks": 12,
+  "wiki_en": "Nur al-Din Bimaristan",
+  "kind": [
+   "Q64578911",
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 33.510198,
+   "lon": 36.303463
+  }
+ },
+ {
+  "id": "Q896731",
+  "en": "Barad",
+  "ar": "براد",
+  "desc": "village in Syria",
+  "sitelinks": 12,
+  "wiki_en": "Barad, Syria",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 36.38333333,
+   "lon": 36.9
+  }
+ },
+ {
+  "id": "Q997715",
+  "en": "Monastery of St Saviour",
+  "ar": "دير المخلص",
+  "desc": "Catholic Franciscan monastery in Jerusalem",
+  "sitelinks": 12,
+  "wiki_en": "Monastery of Saint Saviour",
+  "kind": [
+   "Q20672229",
+   "Q44613"
+  ],
+  "coord": {
+   "lat": 31.778941,
+   "lon": 35.227445
+  }
+ },
+ {
+  "id": "Q1254502",
+  "en": "Arslan Tash",
+  "ar": "حداتو",
+  "fr": "Arslan Tash",
+  "desc": "archaeological site in northern Syria",
+  "sitelinks": 12,
+  "wiki_en": "Arslan Tash",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.8489956,
+   "lon": 38.4092763
+  }
+ },
+ {
+  "id": "Q1438447",
+  "en": "Ras Ibn Hani",
+  "ar": "رأس ابن هاني",
+  "fr": "Ras Ibn Hani",
+  "desc": "Ugaritic archaeological site",
+  "sitelinks": 12,
+  "wiki_en": "Ras Ibn Hani",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.585,
+   "lon": 35.746
+  }
+ },
+ {
+  "id": "Q1749276",
+  "en": "Cathedral of Our Lady of Tortosa",
+  "ar": "كاتدرائية طرطوس",
+  "fr": "cathédrale Notre-Dame de Tortose",
+  "desc": "former Catholic cathedral in Tartus, Syria",
+  "sitelinks": 12,
+  "wiki_en": "Cathedral of Our Lady of Tortosa",
+  "kind": [
+   "Q2977",
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 34.891719,
+   "lon": 35.878408
+  }
+ },
+ {
+  "id": "Q2053521",
+  "en": "Imtan",
+  "ar": "إمتان",
+  "fr": "Imtan",
+  "desc": "village in Syria",
+  "sitelinks": 12,
+  "wiki_en": "Imtan",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 32.41666667,
+   "lon": 36.81666667
+  }
+ },
+ {
+  "id": "Q2175522",
+  "en": "Qal'at Najm",
+  "ar": "قلعة نجم",
+  "fr": "Qal'at Najm",
+  "desc": "Castle in Syria",
+  "sitelinks": 12,
+  "wiki_en": "Qal'at Najm",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 36.555,
+   "lon": 38.261667
+  }
+ },
+ {
+  "id": "Q3634572",
+  "en": "Barbalissos",
+  "ar": "بالس",
+  "fr": "Barbalissos",
+  "desc": "ancient city in Syria",
+  "sitelinks": 12,
+  "wiki_en": "Balis (Syria)",
+  "kind": [
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 35.986842,
+   "lon": 38.111375
+  }
+ },
+ {
+  "id": "Q4178402",
+  "en": "Tell Qaramel",
+  "ar": "تل القرامل",
+  "fr": "Tell Qaramel",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 12,
+  "wiki_en": "Tell Qaramel",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.378,
+   "lon": 37.275
+  }
+ },
+ {
+  "id": "Q4702150",
+  "en": "Al-Adiliyah Mosque",
+  "ar": "جامع العادلية",
+  "desc": "Mosque in Syria",
+  "sitelinks": 12,
+  "wiki_en": "Al-Adiliyah Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.1969,
+   "lon": 37.1607
+  }
+ },
+ {
+  "id": "Q5226084",
+  "en": "Darwish Pasha Mosque",
+  "ar": "جامع درويش باشا",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 12,
+  "wiki_en": "Darwish Pasha Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.509444,
+   "lon": 36.300278
+  }
+ },
+ {
+  "id": "Q6167965",
+  "en": "Jayrud",
+  "ar": "جيرود",
+  "fr": "Jayrud",
+  "desc": "place in Rif Dimashq Governorate, Syria",
+  "sitelinks": 12,
+  "wiki_en": "Jayrud",
+  "kind": [
+   "Q515",
+   "Q839954",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 33.807222222222,
+   "lon": 36.740277777778
+  }
+ },
+ {
+  "id": "Q7265911",
+  "en": "Qalaat al-Madiq",
+  "ar": "قلعة المضيق",
+  "desc": "Citadel in Hama, Syria",
+  "sitelinks": 12,
+  "wiki_en": "Qalaat al-Madiq",
+  "kind": [
+   "Q23413",
+   "Q677678",
+   "Q57831"
+  ],
+  "coord": {
+   "lat": 35.420007,
+   "lon": 36.392125
+  }
+ },
+ {
+  "id": "Q7269646",
+  "en": "Qubbat al-Khazna",
+  "ar": "قبة الخزنة",
+  "desc": "Structure in Damascus, Syria",
+  "sitelinks": 12,
+  "wiki_en": "Qubbat al-Khazna",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 33.511699,
+   "lon": 36.30608
+  }
+ },
+ {
+  "id": "Q7424272",
+  "en": "Sarmada",
+  "ar": "سرمدا",
+  "desc": "town in Syria",
+  "sitelinks": 12,
+  "wiki_en": "Sarmada",
+  "kind": [
+   "Q839954",
+   "Q3957",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 36.183333333333,
+   "lon": 36.716666666667
+  }
+ },
+ {
+  "id": "Q12204208",
+  "en": "Bahramiyah Mosque",
+  "ar": "جامع البهرمية",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 12,
+  "wiki_en": "Behramiyah Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.1982,
+   "lon": 37.1547
+  }
+ },
+ {
+  "id": "Q15982252",
+  "en": "Uwais al-Qarni Mosque",
+  "ar": "مسجد أويس القرني",
+  "desc": "Islamic Shrine in Raqqa, Syria",
+  "sitelinks": 12,
+  "wiki_en": "Uwais al-Qarni Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.9421725,
+   "lon": 39.0298591
+  }
+ },
+ {
+  "id": "Q20858492",
+  "en": "Monastery of St. Elian",
+  "ar": "دير مار إليان",
+  "fr": "monastère de Mar Elian",
+  "desc": "christian monastery in central Syria",
+  "sitelinks": 12,
+  "wiki_en": "Monastery of St. Elian",
+  "kind": [
+   "Q44613",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.236111111111,
+   "lon": 37.225
+  }
+ },
+ {
+  "id": "Q365170",
+  "en": "Bourzey Castle",
+  "ar": "قلعة ميرزا",
+  "desc": "castle ruin in Shathah District, Syria",
+  "sitelinks": 11,
+  "wiki_en": "Bourzey castle",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.65,
+   "lon": 36.25
+  }
+ },
+ {
+  "id": "Q487614",
+  "en": "Dūr-Katlimmu",
+  "ar": "دور كاتليمو",
+  "fr": "Tell Sheikh Hamad",
+  "desc": "Archaeological site in Syria",
+  "sitelinks": 11,
+  "wiki_en": "Tell Sheikh Hamad",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.64333333,
+   "lon": 40.74027778
+  }
+ },
+ {
+  "id": "Q928706",
+  "en": "Jerf al-Ahmar",
+  "ar": "جرف الأحمر",
+  "fr": "Jerf el Ahmar",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 11,
+  "wiki_en": "Jerf el Ahmar",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.38333333,
+   "lon": 38.18055556
+  }
+ },
+ {
+  "id": "Q1129229",
+  "en": "Chmemis Castle",
+  "ar": "شميميس",
+  "desc": "Castle ruins in Syria",
+  "sitelinks": 11,
+  "wiki_en": "Shmemis",
+  "kind": [
+   "Q17715832",
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.0368,
+   "lon": 37.01350833
+  }
+ },
+ {
+  "id": "Q1147286",
+  "en": "Tell Sabi Abyad",
+  "ar": "تل صبي أبيض",
+  "fr": "Tell Sabi Abyad",
+  "desc": "archaeological site in ar-Raqqah, Syria",
+  "sitelinks": 11,
+  "wiki_en": "Tell Sabi Abyad",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.504,
+   "lon": 39.093
+  }
+ },
+ {
+  "id": "Q1309261",
+  "en": "Qalʿat ar-Rahba",
+  "ar": "قلعة الرحبة ( قلعة مدينة الرحبة )",
+  "fr": "Qasr al-Rahba",
+  "desc": "castle in Syria",
+  "sitelinks": 11,
+  "wiki_en": "Al-Rahba",
+  "kind": [
+   "Q17715832",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.00496,
+   "lon": 40.423225
+  }
+ },
+ {
+  "id": "Q2035580",
+  "en": "Saint George's Monastery",
+  "ar": "دير مار جرجس الحميراء",
+  "fr": "monastère Saint-Georges",
+  "sitelinks": 11,
+  "wiki_en": "Saint George's Monastery, Homs",
+  "kind": [
+   "Q44613"
+  ],
+  "coord": {
+   "lat": 34.767222222222,
+   "lon": 36.268055555556
+  }
+ },
+ {
+  "id": "Q3106439",
+  "en": "Abila Lysaniou",
+  "ar": "سوق وادي بردى",
+  "fr": "Suq Wadi Barada",
+  "desc": "capital of ancient Abilene, northwest of Damascus, Syria",
+  "sitelinks": 11,
+  "wiki_en": "Abila Lysaniou",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.62666667,
+   "lon": 36.10583333
+  }
+ },
+ {
+  "id": "Q4703250",
+  "en": "Al-Shuaibiyah Mosque",
+  "ar": "جامع الشعيبية",
+  "fr": "Madrasa al-Shu'aybiyya (Alep)",
+  "desc": "mosque in Syria",
+  "sitelinks": 11,
+  "wiki_en": "Al-Shu'aybiyya Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.19875,
+   "lon": 37.1522
+  }
+ },
+ {
+  "id": "Q5117916",
+  "en": "Church of the Holy Mother of God",
+  "ar": "كنيسة السيدة العذراء مريم (حلب)",
+  "fr": "église de la Sainte-Mère-de-Dieu d'Alep",
+  "desc": "church building in Aleppo, Syria",
+  "sitelinks": 11,
+  "wiki_en": "Church of the Holy Mother of God (Aleppo)",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.2198,
+   "lon": 37.1587
+  }
+ },
+ {
+  "id": "Q5885146",
+  "en": "Holy Cross Church",
+  "ar": "كنيسة الصليب المقدس",
+  "fr": "église de la Sainte-Croix",
+  "desc": "Armenian Catholic church in Aleppo, Syria",
+  "sitelinks": 11,
+  "wiki_en": "Church of the Holy Cross, Aleppo",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.2124,
+   "lon": 37.1553
+  }
+ },
+ {
+  "id": "Q6937205",
+  "en": "Murad Pasha Mosque",
+  "ar": "جامع مراد باشا",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 11,
+  "wiki_en": "Al-Naqshabandi Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.503598,
+   "lon": 36.301412
+  }
+ },
+ {
+  "id": "Q28408300",
+  "en": "Convent of Saint Thecla",
+  "ar": "كنيسة مار تقلا",
+  "fr": "monastère Sainte-Thècle de Maaloula",
+  "desc": "Orthodox Christian convent in Maaloula, Syria",
+  "sitelinks": 11,
+  "wiki_en": "Convent of Saint Thecla (Maaloula)",
+  "kind": [
+   "Q1128397",
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.8473,
+   "lon": 36.546729
+  }
+ },
+ {
+  "id": "Q810671",
+  "en": "Basufan",
+  "ar": "باصوفان",
+  "fr": "Basufan",
+  "desc": "archaeological site",
+  "sitelinks": 10,
+  "wiki_en": "Basufan",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.33333333,
+   "lon": 36.86666667
+  }
+ },
+ {
+  "id": "Q1693787",
+  "en": "Tell Chuera",
+  "ar": "تل ظهير الشويرة",
+  "fr": "Tell Chuera",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 10,
+  "wiki_en": "Tell Chuera",
+  "kind": [
+   "Kranzhügel",
+   "Q839954",
+   "Q532"
+  ],
+  "coord": {
+   "lat": 36.6458,
+   "lon": 39.4983
+  }
+ },
+ {
+  "id": "Q2469418",
+  "en": "Kursi",
+  "ar": "كرسي",
+  "fr": "Kursi",
+  "desc": "archaeological site on the Golan Heights",
+  "sitelinks": 10,
+  "wiki_en": "Kursi, Sea of Galilee",
+  "kind": [
+   "Q44613",
+   "Q839954",
+   "Q46169"
+  ],
+  "coord": {
+   "lat": 32.826086111111,
+   "lon": 35.650377777778
+  }
+ },
+ {
+  "id": "Q4022195",
+  "en": "Al-Nuqtah Mosque",
+  "ar": "مسجد النقطة",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 10,
+  "wiki_en": "Al-Nuqtah Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.19527778,
+   "lon": 37.13277778
+  }
+ },
+ {
+  "id": "Q4117572",
+  "en": "Aqsab Mosque",
+  "ar": "جامع الأقصاب",
+  "desc": "Mosque in Damascus, Syria",
+  "sitelinks": 10,
+  "wiki_en": "Aqsab Mosque",
+  "kind": [
+   "Q32815",
+   "Ancient City of Damascus"
+  ],
+  "coord": {
+   "lat": 33.5155,
+   "lon": 36.3109
+  }
+ },
+ {
+  "id": "Q4120177",
+  "en": "Tell Arbid",
+  "ar": "تل عربيد",
+  "fr": "Tall ‘Arbīd",
+  "desc": "Archaeological site in Syria",
+  "sitelinks": 10,
+  "wiki_en": "Tell Arbid",
+  "kind": [
+   "Q839954",
+   "Q54050"
+  ],
+  "coord": {
+   "lat": 36.8724,
+   "lon": 41.0216
+  }
+ },
+ {
+  "id": "Q4702972",
+  "en": "Al-Mushannaf",
+  "ar": "المشنف",
+  "fr": "Al-Mushannaf",
+  "desc": "town in Suwayda, Syria",
+  "sitelinks": 10,
+  "wiki_en": "Al-Mushannaf",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.74277778,
+   "lon": 36.77444444
+  }
+ },
+ {
+  "id": "Q4832778",
+  "en": "Azm Palace",
+  "ar": "قصر العظم",
+  "fr": "palais Azem",
+  "desc": "Ottoman-era palace at Hama, Syria",
+  "sitelinks": 10,
+  "wiki_en": "Azm Palace (Hama)",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 35.13388889,
+   "lon": 36.75361111
+  }
+ },
+ {
+  "id": "Q6754370",
+  "en": "Mar Assia al-Hakim Church",
+  "ar": "كنيسة مار آسيا الحكيم",
+  "fr": "église Sainte-Assia",
+  "desc": "church building in Aleppo, Syria",
+  "sitelinks": 10,
+  "wiki_en": "Mar Assia al-Hakim Church",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.206066,
+   "lon": 37.156161
+  }
+ },
+ {
+  "id": "Q18398379",
+  "en": "Beit Ghazaleh",
+  "ar": "بيت غزالة",
+  "fr": "maison Ghazaleh",
+  "desc": "Historic house and museum in Aleppo",
+  "sitelinks": 10,
+  "wiki_en": "Beit Ghazaleh",
+  "kind": [
+   "Q1081138"
+  ],
+  "coord": {
+   "lat": 36.2068,
+   "lon": 37.1564
+  }
+ },
+ {
+  "id": "Q55634900",
+  "en": "Temple of Al-Lat",
+  "ar": "معبد اللات",
+  "desc": "ancient temple located in Palmyra, Syria dedicated to the goddess Al-Lat",
+  "sitelinks": 10,
+  "wiki_en": "Temple of Al-Lat",
+  "kind": [
+   "Q839954",
+   "Q44539"
+  ],
+  "coord": {
+   "lat": 34.55504,
+   "lon": 38.26255
+  }
+ },
+ {
+  "id": "Q130161",
+  "en": "Abu'l-Fida Mosque",
+  "ar": "جامع أبي الفداء",
+  "desc": "mosque in Syria",
+  "sitelinks": 9,
+  "wiki_en": "Abu'l-Fida Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.13952778,
+   "lon": 36.74905278
+  }
+ },
+ {
+  "id": "Q571417",
+  "en": "Rhaphanaea",
+  "ar": "الرفنية",
+  "fr": "Rafanée",
+  "desc": "ancient city in Syria Secunda",
+  "sitelinks": 9,
+  "wiki_en": "Raphanea",
+  "kind": [
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 34.93287,
+   "lon": 36.376655
+  }
+ },
+ {
+  "id": "Q1391947",
+  "en": "Fafirtîn",
+  "ar": "فافرتين",
+  "fr": "Fafertin",
+  "desc": "archaeological site",
+  "sitelinks": 9,
+  "wiki_en": "Fafertin",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 36.31666667,
+   "lon": 36.9
+  }
+ },
+ {
+  "id": "Q1567031",
+  "en": "Habuba Kabira",
+  "ar": "حبوبة",
+  "fr": "Habuba Kabira",
+  "desc": "Archaeological site in Syria",
+  "sitelinks": 9,
+  "wiki_en": "Habuba Kabira",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.15027778,
+   "lon": 38.06083333
+  }
+ },
+ {
+  "id": "Q1584888",
+  "en": "Harbaqa Dam",
+  "ar": "سد خربقة",
+  "desc": "dam in Syrian Desert",
+  "sitelinks": 9,
+  "wiki_en": "Harbaqa Dam",
+  "kind": [
+   "Q95463156",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.24638889,
+   "lon": 37.6275
+  }
+ },
+ {
+  "id": "Q3523239",
+  "en": "M'lefaat",
+  "ar": "ملفعات",
+  "fr": "M'lefaat",
+  "desc": "archaeological site in Iraq",
+  "sitelinks": 9,
+  "wiki_en": "M'lefaat",
+  "kind": [
+   "Q839954",
+   "Q755017"
+  ],
+  "coord": {
+   "lat": 36.3,
+   "lon": 43.55
+  }
+ },
+ {
+  "id": "Q4703042",
+  "en": "Al-Otrush Mosque",
+  "ar": "جامع الأطروش",
+  "fr": "mosquée al-Atrouche",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 9,
+  "wiki_en": "Al-Otrush Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.196055,
+   "lon": 37.163444
+  }
+ },
+ {
+  "id": "Q4703158",
+  "en": "Al-Saffahiyah Mosque",
+  "ar": "جامع السفاحية",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 9,
+  "wiki_en": "Al-Saffahiyah Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.196944,
+   "lon": 37.160694
+  }
+ },
+ {
+  "id": "Q4837231",
+  "en": "Bab al-Maqam",
+  "ar": "باب المقام",
+  "fr": "Bab al-Maqam",
+  "desc": "gate of Aleppo, Syria",
+  "sitelinks": 9,
+  "wiki_en": "Bab al-Maqam",
+  "kind": [
+   "Q53060",
+   "Q82117",
+   "Q1081138"
+  ],
+  "coord": {
+   "lat": 36.19208333,
+   "lon": 37.16027778
+  }
+ },
+ {
+  "id": "Q5027713",
+  "en": "Camp of Diocletian",
+  "desc": "a Roman military complex, or castra, built in the ancient city of Palmyra in the Syrian Desert.",
+  "sitelinks": 9,
+  "wiki_en": "Camp of Diocletian",
+  "kind": [
+   "Q1198413",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.5548,
+   "lon": 38.261
+  }
+ },
+ {
+  "id": "Q5599594",
+  "en": "Great Mosque of Maarrat al-Numan",
+  "ar": "جامع معرة النعمان الكبير",
+  "desc": "Religious site",
+  "sitelinks": 9,
+  "wiki_en": "Great Mosque of Maarat al-Numan",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.6499,
+   "lon": 36.678
+  }
+ },
+ {
+  "id": "Q6401026",
+  "en": "Khawabi",
+  "ar": "قلعة الخوابي",
+  "desc": "village in Syria",
+  "sitelinks": 9,
+  "wiki_en": "Khawabi",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 34.97277778,
+   "lon": 36.00222222
+  }
+ },
+ {
+  "id": "Q6563648",
+  "en": "Tell Aran",
+  "ar": "تل عرن",
+  "desc": "village in Syria",
+  "sitelinks": 9,
+  "wiki_en": "Tell Aran",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 36.12305556,
+   "lon": 37.33694444
+  }
+ },
+ {
+  "id": "Q7646520",
+  "en": "Surp Hagop Church",
+  "ar": "كنيسة القديس يعقوب",
+  "fr": "église Saint-Jacques d'Alep",
+  "desc": "church building in Aleppo, Syria",
+  "sitelinks": 9,
+  "wiki_en": "Surp Hagop Church",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.217222222222,
+   "lon": 37.145
+  }
+ },
+ {
+  "id": "Q14828453",
+  "en": "Holy Trinity Church, Aleppo",
+  "ar": "كنيسة الثالوث الأقدس",
+  "fr": "église de la Sainte-Trinité d'Alep",
+  "desc": "church building in Aleppo, Syria",
+  "sitelinks": 9,
+  "wiki_en": "Church of the Holy Trinity, Aleppo",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.2208,
+   "lon": 37.1633
+  }
+ },
+ {
+  "id": "Q15130851",
+  "en": "Sura",
+  "ar": "سورة (سوريا)",
+  "fr": "Sura",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 9,
+  "wiki_en": "Sura, Syria",
+  "kind": [
+   "Q15661340",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.89880556,
+   "lon": 38.77971944
+  }
+ },
+ {
+  "id": "Q16124734",
+  "en": "Kimar",
+  "ar": "كيمار",
+  "desc": "village in Syria",
+  "sitelinks": 9,
+  "wiki_en": "Kimar, Syria",
+  "kind": [
+   "Q532",
+   "Q839954",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 36.42457,
+   "lon": 36.89343
+  }
+ },
+ {
+  "id": "Q144924",
+  "en": "Zalabiye",
+  "ar": "زلبيّة‎",
+  "desc": "archaeological site in Deir ez-Zor, Syria",
+  "sitelinks": 8,
+  "wiki_en": "Zalabiye",
+  "kind": [
+   "Q1404207",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.6685,
+   "lon": 39.8425
+  }
+ },
+ {
+  "id": "Q2679555",
+  "en": "Ar-Rahman Mosque",
+  "ar": "جامع الرحمن",
+  "desc": "mosque in Syria",
+  "sitelinks": 8,
+  "wiki_en": "Ar-Rahman Mosque, Aleppo",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.21638889,
+   "lon": 37.13833333
+  }
+ },
+ {
+  "id": "Q3314947",
+  "en": "Minet el-Beida",
+  "ar": "المينا البيضا",
+  "fr": "Minet el-Beida",
+  "desc": "archaeological site located in Syria",
+  "sitelinks": 8,
+  "wiki_en": "Minet el-Beida",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.607,
+   "lon": 35.776
+  }
+ },
+ {
+  "id": "Q3398568",
+  "en": "Tell Kazel",
+  "ar": "تل كزل",
+  "desc": "Bronze Age archaeological site and Phoenician city of Zemar",
+  "sitelinks": 8,
+  "wiki_en": "Tell Kazel",
+  "kind": [
+   "Q755017",
+   "Q839954",
+   "Q15661340"
+  ],
+  "coord": {
+   "lat": 34.708056,
+   "lon": 35.986111
+  }
+ },
+ {
+  "id": "Q3482423",
+  "en": "Shinan",
+  "ar": "شنان",
+  "fr": "Shnan",
+  "desc": "village in Syria",
+  "sitelinks": 8,
+  "wiki_en": "Shinan, Syria",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 35.7353,
+   "lon": 36.6117
+  }
+ },
+ {
+  "id": "Q3822951",
+  "en": "Tell Barri",
+  "ar": "تل بري",
+  "fr": "Tell Barri",
+  "desc": "archaeological site in north-eastern Syria",
+  "sitelinks": 8,
+  "wiki_en": "Tell Barri",
+  "kind": [
+   "Q839954",
+   "Q755017"
+  ],
+  "coord": {
+   "lat": 36.7392,
+   "lon": 41.1272
+  }
+ },
+ {
+  "id": "Q4119291",
+  "en": "Ras al-Bassit",
+  "ar": "رأس البسيط",
+  "desc": "ancient town in Syria",
+  "sitelinks": 8,
+  "wiki_en": "Ras al-Bassit",
+  "kind": [
+   "Q839954",
+   "Q148837",
+   "Q464780"
+  ],
+  "coord": {
+   "lat": 35.847777,
+   "lon": 35.824785
+  }
+ },
+ {
+  "id": "Q4702401",
+  "en": "Al-Firdaws Madrasa",
+  "ar": "مدرسة الفردوس",
+  "desc": "madrassah school in Aleppo, Syria",
+  "sitelinks": 8,
+  "wiki_en": "Al-Firdaws Madrasa",
+  "kind": [
+   "Q32815",
+   "Q132834"
+  ],
+  "coord": {
+   "lat": 36.18666667,
+   "lon": 37.15541667
+  }
+ },
+ {
+  "id": "Q6302275",
+  "en": "Judaydat Yabus",
+  "ar": "جديدة يابوس",
+  "desc": "village in Syria",
+  "sitelinks": 8,
+  "wiki_en": "Jdeidat Yabous",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 33.65,
+   "lon": 35.96666667
+  }
+ },
+ {
+  "id": "Q7403017",
+  "en": "Sakka, Rif Dimashq Governorate",
+  "ar": "سكا",
+  "desc": "village in Syria",
+  "sitelinks": 8,
+  "wiki_en": "Sakka, Rif Dimashq Governorate",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 33.433333333333,
+   "lon": 36.45
+  }
+ },
+ {
+  "id": "Q7697534",
+  "en": "Tell Zeidan",
+  "ar": "تل زيدان",
+  "fr": "Tell Zeidan",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 8,
+  "wiki_en": "Tell Zeidan",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.9501,
+   "lon": 39.0942
+  }
+ },
+ {
+  "id": "Q8047315",
+  "en": "Yalbugha Mosque",
+  "ar": "جامع يلبغا",
+  "desc": "Mosque in Damascus, Syria",
+  "sitelinks": 8,
+  "wiki_en": "Yalbugha Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5134,
+   "lon": 36.2981
+  }
+ },
+ {
+  "id": "Q12204213",
+  "en": "Altun Bogha Mosque",
+  "ar": "جامع التونبوغا",
+  "desc": "Mosque located in the city of Aleppo, Syria",
+  "sitelinks": 8,
+  "wiki_en": "Altun Bogha Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.196545,
+   "lon": 37.166666
+  }
+ },
+ {
+  "id": "Q12204281",
+  "en": "Al-Qaiqan Mosque",
+  "ar": "جامع القيقان",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 8,
+  "wiki_en": "Al-Qaiqan Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.20102,
+   "lon": 37.1525
+  }
+ },
+ {
+  "id": "Q12232757",
+  "en": "Salim",
+  "ar": "قرية سليم",
+  "desc": "village in Syria",
+  "sitelinks": 8,
+  "wiki_en": "Slaim, Suwayda",
+  "kind": [
+   "Q532",
+   "Q839954",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 32.79277778,
+   "lon": 36.57833333
+  }
+ },
+ {
+  "id": "Q12233397",
+  "en": "Areimeh Castle",
+  "ar": "قلعة العريمة",
+  "fr": "forteresse d'Arima",
+  "desc": "crusader castle in Syria",
+  "sitelinks": 8,
+  "wiki_en": "Areimeh Castle",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 34.7445,
+   "lon": 36.0425
+  }
+ },
+ {
+  "id": "Q15178801",
+  "en": "Al-Ahmadiyah",
+  "ar": "الأحمدية",
+  "fr": "Al-Ahmadiyah",
+  "desc": "human settlement in Israel",
+  "sitelinks": 8,
+  "wiki_en": "Al-Ahmadiyah",
+  "kind": [
+   "Q486972",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.00055556,
+   "lon": 35.70083333
+  }
+ },
+ {
+  "id": "Q19893882",
+  "en": "Al-Jdayde",
+  "ar": "حي الجديدة",
+  "fr": "Jdeidé",
+  "desc": "historic site in Aleppo, Syria",
+  "sitelinks": 8,
+  "wiki_en": "Al-Jdayde",
+  "kind": [
+   "Q1081138"
+  ],
+  "coord": {
+   "lat": 36.2069,
+   "lon": 37.1568
+  }
+ },
+ {
+  "id": "Q21711238",
+  "en": "Jarada",
+  "ar": "جرادة",
+  "desc": "village in Idlib, Syria",
+  "sitelinks": 8,
+  "wiki_en": "Jarada",
+  "kind": [
+   "Q532",
+   "Q839954",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 35.723889,
+   "lon": 36.713333
+  }
+ },
+ {
+  "id": "Q64390981",
+  "en": "Holy Cross Church, Damascus",
+  "ar": "كنيسة الصليب المقدس",
+  "fr": "église de la Sainte-Croix",
+  "sitelinks": 8,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.517252,
+   "lon": 36.31848
+  }
+ },
+ {
+  "id": "Q609197",
+  "en": "Hosn Suleiman",
+  "ar": "حصن سليمان",
+  "fr": "Hosn Suleiman",
+  "desc": "village in Syria",
+  "sitelinks": 7,
+  "wiki_en": "Hosn Suleiman",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.931278,
+   "lon": 36.245278
+  }
+ },
+ {
+  "id": "Q1407210",
+  "en": "Ba'rin",
+  "ar": "قلعة بعرين",
+  "fr": "forteresse de Montferrand",
+  "desc": "castle ruin",
+  "sitelinks": 7,
+  "wiki_en": "Montferrand (crusader castle)",
+  "kind": [
+   "Q17715832",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.950006,
+   "lon": 36.41589
+  }
+ },
+ {
+  "id": "Q1513347",
+  "en": "Al-Rawda",
+  "ar": "الروضة",
+  "fr": "Tell Al-Rawda",
+  "desc": "archaeological settlement mound in Hama, Syria",
+  "sitelinks": 7,
+  "wiki_en": "Al-Rawda (tell)",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.181,
+   "lon": 37.633
+  }
+ },
+ {
+  "id": "Q1961862",
+  "en": "Raqqa Museum",
+  "ar": "متحف الرقة",
+  "fr": "Musée de Raqqa",
+  "desc": "museum in Syria",
+  "sitelinks": 7,
+  "wiki_en": "Raqqa Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 35.94583333,
+   "lon": 39.01666667
+  }
+ },
+ {
+  "id": "Q3517541",
+  "en": "Temple of Bêl",
+  "ar": "معبد بل",
+  "fr": "temple de Bêl",
+  "desc": "temple building located on the northwest side of Dura-Europos, Syria",
+  "sitelinks": 7,
+  "wiki_en": "Temple of Bel, Dura-Europos",
+  "kind": [
+   "Q44539",
+   "Q814254",
+   "Q109607"
+  ],
+  "coord": {
+   "lat": 34.750921932230405,
+   "lon": 40.725802410485855
+  }
+ },
+ {
+  "id": "Q4950065",
+  "en": "Bouqras",
+  "ar": "بقرص",
+  "fr": "Bouqras",
+  "desc": "neolithic tell in Syria",
+  "sitelinks": 7,
+  "wiki_en": "Bouqras",
+  "kind": [
+   "Q755017",
+   "Q839954",
+   "Q532"
+  ],
+  "coord": {
+   "lat": 35.016667,
+   "lon": 40.383333
+  }
+ },
+ {
+  "id": "Q5646813",
+  "en": "Hanabila Mosque",
+  "ar": "جامع الحنابلة",
+  "desc": "Mosque in Damascus, Syria",
+  "sitelinks": 7,
+  "wiki_en": "Hanabila Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5312,
+   "lon": 36.2893
+  }
+ },
+ {
+  "id": "Q7286672",
+  "en": "Rakhlah",
+  "ar": "رخلة",
+  "desc": "village in Syria",
+  "sitelinks": 7,
+  "wiki_en": "Rakhlah",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 33.5,
+   "lon": 35.96666667
+  }
+ },
+ {
+  "id": "Q7697509",
+  "en": "Tell Ramad",
+  "ar": "تل رماد",
+  "desc": "Neolithic tell",
+  "sitelinks": 7,
+  "wiki_en": "Tell Ramad",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.36,
+   "lon": 35.9489
+  }
+ },
+ {
+  "id": "Q7697514",
+  "en": "Tell Shihab",
+  "ar": "تل شهاب",
+  "desc": "village in Syria",
+  "sitelinks": 7,
+  "wiki_en": "Tell Shihab",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 32.68861111,
+   "lon": 35.98888889
+  }
+ },
+ {
+  "id": "Q7697529",
+  "en": "Tell Tweini",
+  "ar": "تل تويني",
+  "desc": "village in Syria",
+  "sitelinks": 7,
+  "wiki_en": "Tell Tweini",
+  "kind": [
+   "Q839954",
+   "Q532"
+  ],
+  "coord": {
+   "lat": 35.3717,
+   "lon": 35.9364
+  }
+ },
+ {
+  "id": "Q7809592",
+  "en": "Tishreen Palace",
+  "ar": "قصر تشرين",
+  "fr": "palais de Tichrine",
+  "desc": "building in Damascus, Syria",
+  "sitelinks": 7,
+  "wiki_en": "Tishreen Palace",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 33.5189,
+   "lon": 36.2622
+  }
+ },
+ {
+  "id": "Q7881676",
+  "en": "Umm el-Marra",
+  "ar": "أم المرة",
+  "fr": "Tell Umm el-Marra",
+  "desc": "village in Syria",
+  "sitelinks": 7,
+  "wiki_en": "Umm el-Marra",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 36.133791,
+   "lon": 37.693819
+  }
+ },
+ {
+  "id": "Q12212368",
+  "en": "Deir Sunbul",
+  "ar": "دير سنبل",
+  "desc": "village in Idlib, Syria",
+  "sitelinks": 7,
+  "wiki_en": "Deir Sunbul, Idlib",
+  "kind": [
+   "Q532",
+   "Q839954",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 35.69916667,
+   "lon": 36.60583333
+  }
+ },
+ {
+  "id": "Q15232255",
+  "en": "Kafr Hour",
+  "ar": "كفر حور",
+  "desc": "village in Syria",
+  "sitelinks": 7,
+  "wiki_en": "Kafr Hawr",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 33.35,
+   "lon": 35.96666667
+  }
+ },
+ {
+  "id": "Q16128072",
+  "en": "Dederiyeh Cave",
+  "ar": "مغارة الديدرية",
+  "fr": "Grotte de Dederiyeh",
+  "desc": "Prehistoric archaeological site in Syria",
+  "sitelinks": 7,
+  "wiki_en": "Dederiyeh Cave",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.4,
+   "lon": 36.866667
+  }
+ },
+ {
+  "id": "Q48970796",
+  "en": "Church of the Sacred Heart of Jesus",
+  "ar": "كنيسة اللاتين (اللاذقية)",
+  "desc": "church building in Latakia, Syria",
+  "sitelinks": 7,
+  "wiki_en": "Church of the Sacred Heart of Jesus (Latakia)",
+  "kind": [
+   "Q16970",
+   "Q1088552"
+  ],
+  "coord": {
+   "lat": 35.5147421,
+   "lon": 35.7743382
+  }
+ },
+ {
+  "id": "Q124097578",
+  "en": "Mosque of Prophet Huri",
+  "ar": "مسجد النبي هوري",
+  "desc": "former mosque in Syria",
+  "sitelinks": 7,
+  "wiki_en": "Mosque of Prophet Huri",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.7353866,
+   "lon": 36.9535671
+  }
+ },
+ {
+  "id": "Q130160",
+  "en": "Hama Castle",
+  "ar": "قلعة حماة",
+  "desc": "castle",
+  "sitelinks": 6,
+  "wiki_en": "Hama Castle",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.1365,
+   "lon": 36.75
+  }
+ },
+ {
+  "id": "Q373876",
+  "en": "Burj Haidar",
+  "ar": "برج حيدر",
+  "fr": "Burj Haidar",
+  "desc": "archaeological site and village in Syria",
+  "sitelinks": 6,
+  "kind": [
+   "Q839954",
+   "Q532",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 36.34339,
+   "lon": 36.90177
+  }
+ },
+ {
+  "id": "Q1986456",
+  "en": "Sweyhat",
+  "ar": "تل السويحات",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 6,
+  "wiki_en": "Sweyhat",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.274211,
+   "lon": 38.253883
+  }
+ },
+ {
+  "id": "Q2121443",
+  "en": "Qasr al-Banat",
+  "ar": "قصر البنات",
+  "desc": "archaeological site in Raqqa, Syria",
+  "sitelinks": 6,
+  "wiki_en": "Qasr al-Banat",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.948029,
+   "lon": 39.026184
+  }
+ },
+ {
+  "id": "Q2402214",
+  "en": "Tell Sukas",
+  "ar": "تل سوكاس",
+  "desc": "Late Bronze Age archaeological mound on the Eastern Mediterranean coast about 6 kilometres (3.7 mi) south of Jableh, Syria",
+  "sitelinks": 6,
+  "wiki_en": "Tell Sukas",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.30625,
+   "lon": 35.92277778
+  }
+ },
+ {
+  "id": "Q2970826",
+  "en": "Tartus‎ Castle",
+  "ar": "قلعة طرطوس",
+  "fr": "château de Tortose",
+  "desc": "castle in Syria",
+  "sitelinks": 6,
+  "wiki_en": "Citadel of Tartus",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 34.8935,
+   "lon": 35.8765
+  }
+ },
+ {
+  "id": "Q3273822",
+  "en": "Royal Palace of Ugarit",
+  "ar": "قصر أوغاريت الملكي",
+  "fr": "palais royal d'Ougarit",
+  "desc": "ancient palace on the coast of Syria",
+  "sitelinks": 6,
+  "wiki_en": "Royal Palace of Ugarit",
+  "kind": [
+   "Q839954",
+   "Q16560"
+  ],
+  "coord": {
+   "lat": 35.601719,
+   "lon": 35.783008
+  }
+ },
+ {
+  "id": "Q4702657",
+  "en": "Al-Kahf Castle",
+  "ar": "قلعة الكهف",
+  "desc": "castle in Syria",
+  "sitelinks": 6,
+  "wiki_en": "Al-Kahf Castle",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.04114,
+   "lon": 36.08266
+  }
+ },
+ {
+  "id": "Q5000303",
+  "en": "Burqush",
+  "ar": "برقش",
+  "desc": "human settlement in Syria",
+  "sitelinks": 6,
+  "wiki_en": "Burqush",
+  "kind": [
+   "Q839954",
+   "Q486972"
+  ],
+  "coord": {
+   "lat": 33.466667,
+   "lon": 35.983333
+  }
+ },
+ {
+  "id": "Q5550599",
+  "en": "Gergesa",
+  "ar": "جيرجيسا",
+  "desc": "place in Galiiea",
+  "sitelinks": 6,
+  "wiki_en": "Gergesa",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.8,
+   "lon": 35.7
+  }
+ },
+ {
+  "id": "Q6832851",
+  "en": "Mahalibeh Castle",
+  "ar": "قلعة المهالبة",
+  "desc": "Syrian Castle",
+  "sitelinks": 6,
+  "wiki_en": "Mahalibeh Castle",
+  "kind": [
+   "Q23413",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.508114,
+   "lon": 36.086934
+  }
+ },
+ {
+  "id": "Q13581700",
+  "en": "Tawhid Mosque",
+  "ar": "جامع التوحيد",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 6,
+  "wiki_en": "Tawhid Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.2144,
+   "lon": 37.1533
+  }
+ },
+ {
+  "id": "Q15982230",
+  "en": "Al-Atassi Mosque",
+  "ar": "مسجد الأتاسي",
+  "fr": "mosquée Al-Atassi",
+  "desc": "mosque in Homs, Syria",
+  "sitelinks": 6,
+  "wiki_en": "Al-Atassi Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 34.72327,
+   "lon": 36.711977
+  }
+ },
+ {
+  "id": "Q17375245",
+  "en": "Deir Sunbul",
+  "ar": "دير سنبل",
+  "desc": "village in Qalaat al-Madiq Subdistrict, Syria",
+  "sitelinks": 6,
+  "wiki_en": "Deir Sunbul",
+  "kind": [
+   "Q532",
+   "Q839954",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 35.498056,
+   "lon": 36.447778
+  }
+ },
+ {
+  "id": "Q24932081",
+  "en": "Armenian Evangelical Bethel Church",
+  "desc": "church in Aleppo, Syria",
+  "sitelinks": 6,
+  "wiki_en": "Bethel Church, Aleppo",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.2163,
+   "lon": 37.1625
+  }
+ },
+ {
+  "id": "Q31207431",
+  "en": "Jebel Khalid",
+  "ar": "جبل خالد",
+  "fr": "Jebel Khalid",
+  "desc": "archaeological site in modern Syria discovered in 1986 to have Hellenistic remains",
+  "sitelinks": 6,
+  "wiki_en": "Jebel Khalid",
+  "kind": [
+   "Q15661340",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.359167,
+   "lon": 38.174167
+  }
+ },
+ {
+  "id": "Q113882600",
+  "en": "Ibn 'Arabi Mosque",
+  "ar": "جامع الشيخ محيي الدين بن عربي",
+  "desc": "mosque in Damascus",
+  "sitelinks": 6,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.52951482553868,
+   "lon": 36.287992450593215
+  }
+ },
+ {
+  "id": "Q211162",
+  "en": "Great Colonnade at Apamea",
+  "desc": "Ancient Roman structure in Syria",
+  "sitelinks": 5,
+  "kind": [
+   "Q657100",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.4173,
+   "lon": 36.4015
+  }
+ },
+ {
+  "id": "Q1952563",
+  "en": "Mumbaqat",
+  "ar": "تل الممباقة",
+  "fr": "Mumbaqat",
+  "desc": "archaeological type site",
+  "sitelinks": 5,
+  "wiki_en": "Mumbaqat",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.21846677491836,
+   "lon": 38.129522161055434
+  }
+ },
+ {
+  "id": "Q2635813",
+  "en": "Al-Omari Mosque",
+  "ar": "الجامع العمري",
+  "desc": "mosque in Daraa",
+  "sitelinks": 5,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 32.61228564799796,
+   "lon": 36.10100979576571
+  }
+ },
+ {
+  "id": "Q2681818",
+  "en": "Mar Sarkis",
+  "ar": "دير مار سركيس وباخوس",
+  "fr": "monastère Saint-Serge de Maaloula",
+  "desc": "monastery in Lebanon",
+  "sitelinks": 5,
+  "kind": [
+   "Q44613"
+  ],
+  "coord": {
+   "lat": 33.8455,
+   "lon": 36.5436
+  }
+ },
+ {
+  "id": "Q4793180",
+  "en": "Armenian Evangelical Emmanuel Church",
+  "ar": "كنيسة عمانوئيل",
+  "desc": "church building in Aleppo, Syria",
+  "sitelinks": 5,
+  "wiki_en": "Emmanuel Church, Aleppo",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.20791667,
+   "lon": 37.15055556
+  }
+ },
+ {
+  "id": "Q4793181",
+  "en": "Armenian Evangelical Martyrs' Church",
+  "ar": "كنيسة الشهداء (حلب)",
+  "desc": "church building in Aleppo, Syria",
+  "sitelinks": 5,
+  "wiki_en": "Martyrs' Church, Aleppo",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.21916667,
+   "lon": 37.16263889
+  }
+ },
+ {
+  "id": "Q5599598",
+  "en": "Great Mosque of Raqqa",
+  "ar": "الجامع الكبير في الرقة",
+  "fr": "Grande Mosquée de Raqqa",
+  "desc": "mosque in Raqqa, Syria",
+  "sitelinks": 5,
+  "wiki_en": "Great Mosque of Raqqa",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.95194444,
+   "lon": 39.02083333
+  }
+ },
+ {
+  "id": "Q6734242",
+  "en": "Mahmandar Mosque",
+  "ar": "جامع المهمندار",
+  "desc": "mosque",
+  "sitelinks": 5,
+  "wiki_en": "Mahmandar Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.202386,
+   "lon": 37.16053
+  }
+ },
+ {
+  "id": "Q6838482",
+  "en": "Qirqbize",
+  "ar": "كرك بيزة",
+  "fr": "Qirqbize",
+  "desc": "Archaeological site",
+  "sitelinks": 5,
+  "wiki_en": "Qirqbize",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.174999,
+   "lon": 36.585533
+  }
+ },
+ {
+  "id": "Q6841385",
+  "en": "Memorial of St. Paul Church",
+  "ar": "كنيسة القديس بولس الرسول",
+  "desc": "church building in Damascus, Syria",
+  "sitelinks": 5,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.502403,
+   "lon": 36.320185
+  }
+ },
+ {
+  "id": "Q6959819",
+  "en": "Naissa Mosque",
+  "ar": "مسجد النعيسة",
+  "desc": "mosque in Qardaha, Syria",
+  "sitelinks": 5,
+  "wiki_en": "Naissa Mosque",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6972503",
+  "en": "National Evangelical Presbyterian Church of Latakia",
+  "ar": "الكنيسة الإنجيلية المشيخية الوطنية في اللاذقية",
+  "desc": "church building in Latakia, Syria",
+  "sitelinks": 5,
+  "wiki_en": "National Evangelical Presbyterian Church of Latakia",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 35.5186,
+   "lon": 35.7731
+  }
+ },
+ {
+  "id": "Q7697374",
+  "en": "Tell Afis",
+  "ar": "تل آفس",
+  "fr": "Tell Afis",
+  "desc": "Syrian archaeological site",
+  "sitelinks": 5,
+  "wiki_en": "Tell Afis",
+  "kind": [
+   "Q839954",
+   "Q15661340",
+   "Q755017"
+  ],
+  "coord": {
+   "lat": 35.905,
+   "lon": 36.79861111
+  }
+ },
+ {
+  "id": "Q7697381",
+  "en": "Tell Ashtara",
+  "ar": "تل عشترة",
+  "desc": "village in Syria",
+  "sitelinks": 5,
+  "wiki_en": "Tell Ashtara",
+  "kind": [
+   "Q839954",
+   "Q532",
+   "Q515"
+  ],
+  "coord": {
+   "lat": 32.81,
+   "lon": 36.02
+  }
+ },
+ {
+  "id": "Q12204211",
+  "en": "Al-Tawba Mosque",
+  "ar": "جامع التوبة",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 5,
+  "wiki_en": "Al-Tawba Mosque (Damascus)",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5153429217833,
+   "lon": 36.304292930571464
+  }
+ },
+ {
+  "id": "Q12204319",
+  "en": "Tankiz Mosque",
+  "ar": "جامع تنكز",
+  "fr": "mosquée et tombeau de Tankiz",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 5,
+  "wiki_en": "Tankiz Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.511944,
+   "lon": 36.2975
+  }
+ },
+ {
+  "id": "Q14032965",
+  "en": "Tell Qarqur",
+  "ar": "تل قرقور",
+  "desc": "archaeological site located in the Orontes River Valley of western Syria",
+  "sitelinks": 5,
+  "wiki_en": "Tell Qarqur",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.7333,
+   "lon": 36.3333
+  }
+ },
+ {
+  "id": "Q15178915",
+  "en": "Al-Tawashi Mosque",
+  "ar": "جامع الطواشي",
+  "fr": "mosquée Al-Tawashi",
+  "desc": "historical mosque in Aleppo, Syria",
+  "sitelinks": 5,
+  "wiki_en": "Al-Tawashi Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.1946,
+   "lon": 37.1619
+  }
+ },
+ {
+  "id": "Q15196115",
+  "en": "Bahsita Mosque",
+  "ar": "جامع بحسيتا",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 5,
+  "wiki_en": "Bahsita Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.2039,
+   "lon": 37.1538
+  }
+ },
+ {
+  "id": "Q20410092",
+  "en": "Al-Sahibiyah Mosque",
+  "ar": "جامع الصاحبية",
+  "desc": "mosque in Syria",
+  "sitelinks": 5,
+  "wiki_en": "Al-Sahibiyah Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.1997,
+   "lon": 37.1586
+  }
+ },
+ {
+  "id": "Q20420286",
+  "en": "Zarzita",
+  "ar": "زرزيتا",
+  "desc": "village in Syria",
+  "sitelinks": 5,
+  "wiki_en": "Zarzita",
+  "kind": [
+   "Q532",
+   "Q839954",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 36.29307,
+   "lon": 36.79884
+  }
+ },
+ {
+  "id": "Q56376871",
+  "en": "Roman Theatre of Jableh",
+  "ar": "مدرج جبلة",
+  "desc": "ancient Roman theatre in Jableh, Syria",
+  "sitelinks": 5,
+  "wiki_en": "Roman Theatre of Jableh",
+  "kind": [
+   "Q19757",
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.36173605280743,
+   "lon": 35.92434200981123
+  }
+ },
+ {
+  "id": "Q63981575",
+  "en": "Zabad",
+  "ar": "زبد",
+  "fr": "Zabad",
+  "desc": "village in Syria",
+  "sitelinks": 5,
+  "kind": [
+   "Q532",
+   "Q839954",
+   "populated place in Syria"
+  ],
+  "coord": {
+   "lat": 35.824077,
+   "lon": 37.698265
+  }
+ },
+ {
+  "id": "Q109375494",
+  "en": "Temple of Atargatis",
+  "ar": "معبد أترعتا",
+  "fr": "temple d'Atargatis",
+  "desc": "temple located in block H2 at Dura-Europos, situated next to the Temple of Artemis",
+  "sitelinks": 5,
+  "wiki_en": "Temple of Atargatis",
+  "kind": [
+   "Q44539",
+   "Q814254",
+   "Q109607"
+  ],
+  "coord": {
+   "lat": 34.746854,
+   "lon": 40.731011
+  }
+ },
+ {
+  "id": "Q123677384",
+  "en": "Sultan Ibrahim Ibn Adham Mosque",
+  "ar": "مسجد السلطان إبراهيم بن أدهم (سوريا)",
+  "desc": "mosque in Latakia Governorate, Syria",
+  "sitelinks": 5,
+  "wiki_en": "Mosque of Sultan Ibrahim Ibn Adham",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.362899,
+   "lon": 35.9241339
+  }
+ },
+ {
+  "id": "Q6378595",
+  "en": "Katzrin ancient village and synagogue",
+  "desc": "museum and archaeological site in the Golan Heights",
+  "sitelinks": 5,
+  "wiki_en": "Katzrin ancient village and synagogue",
+  "kind": [
+   "Q839954",
+   "Q96377522"
+  ],
+  "coord": {
+   "lat": 32.98906976734762,
+   "lon": 35.704178372071276
+  }
+ },
+ {
+  "id": "Q797416",
+  "en": "Ba'uda",
+  "fr": "Ba'uda",
+  "desc": "archaeological site",
+  "sitelinks": 4,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.67888889,
+   "lon": 36.56416667
+  }
+ },
+ {
+  "id": "Q1294802",
+  "en": "Mushabbak",
+  "ar": "المشبك",
+  "sitelinks": 4,
+  "kind": [
+   "Q16970",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.254594,
+   "lon": 36.883517
+  }
+ },
+ {
+  "id": "Q1721075",
+  "en": "Kafr Nabu",
+  "ar": "كفر نبو",
+  "desc": "Syrian village",
+  "sitelinks": 4,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.36666667,
+   "lon": 36.9
+  }
+ },
+ {
+  "id": "Q2177952",
+  "en": "Ruweiha",
+  "ar": "رويحة",
+  "fr": "Ruweiha",
+  "desc": "ruins of the largest of the villa towns in the Djebel Riha",
+  "sitelinks": 4,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.73944444,
+   "lon": 36.69527778
+  }
+ },
+ {
+  "id": "Q2968947",
+  "en": "Chmemis Castle",
+  "ar": "قلعة شميميس",
+  "fr": "château de Chmémis",
+  "sitelinks": 4,
+  "wiki_en": "Chmemis Castle",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.03701111,
+   "lon": 37.01348056
+  }
+ },
+ {
+  "id": "Q3388317",
+  "en": "Citadel of Homs",
+  "ar": "قلعة حمص",
+  "fr": "château de Homs",
+  "desc": "Homs Citadel The castle is located in the southwest of the ancient city of Homs / Syria, on a hill 32 m high from the city and at an altitude of 533 AD. The construction of the castle dates back to the third thousand BC",
+  "sitelinks": 4,
+  "wiki_en": "Citadel of Homs",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 34.7238,
+   "lon": 36.7144
+  }
+ },
+ {
+  "id": "Q5351494",
+  "en": "El Kowm",
+  "ar": "الكوم",
+  "fr": "El Kowm",
+  "desc": "Archaeological site in Syria",
+  "sitelinks": 4,
+  "wiki_en": "El Kowm (archaeological site)",
+  "kind": [
+   "Q839954",
+   "Q755017"
+  ],
+  "coord": {
+   "lat": 35.19112222222222,
+   "lon": 38.85648333333334
+  }
+ },
+ {
+  "id": "Q6852338",
+  "en": "National Museum of Latakia",
+  "ar": "متحف اللاذقية",
+  "desc": "museum",
+  "sitelinks": 4,
+  "wiki_en": "National Museum of Latakia",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 35.517799,
+   "lon": 35.772163
+  }
+ },
+ {
+  "id": "Q6852354",
+  "en": "Homs Museum",
+  "ar": "متحف حمص",
+  "desc": "museum in Homs, Syria",
+  "sitelinks": 4,
+  "wiki_en": "Homs Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 34.7318777,
+   "lon": 36.7113274
+  }
+ },
+ {
+  "id": "Q7697400",
+  "en": "Tell Halula",
+  "ar": "تل حلولا",
+  "fr": "Tell Halula",
+  "desc": "ancient tell in Syria",
+  "sitelinks": 4,
+  "wiki_en": "Tell Halula",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.416667,
+   "lon": 38.166667
+  }
+ },
+ {
+  "id": "Q12204178",
+  "ar": "جامع أرسلان باشا",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204220",
+  "ar": "جامع الحسنين",
+  "sitelinks": 4,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.13425556,
+   "lon": 36.74870833
+  }
+ },
+ {
+  "id": "Q12233075",
+  "en": "Heraqla",
+  "ar": "قصر هرقلة",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 4,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.95688889,
+   "lon": 38.93305556
+  }
+ },
+ {
+  "id": "Q12233439",
+  "en": "Shayzar Castle",
+  "ar": "قلعة شيزر",
+  "desc": "Historic castle in Syria",
+  "sitelinks": 4,
+  "wiki_en": "Shayzar Castle",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.2671,
+   "lon": 36.5668
+  }
+ },
+ {
+  "id": "Q12238578",
+  "en": "Idlib museum",
+  "ar": "متحف إدلب",
+  "desc": "museum in Idlib, Syria",
+  "sitelinks": 4,
+  "wiki_en": "Idlib Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 35.932874999999996,
+   "lon": 36.641977777777775
+  }
+ },
+ {
+  "id": "Q14498495",
+  "en": "Deir Aziz",
+  "ar": "دير عزيز",
+  "desc": "archaeological site in Israel",
+  "sitelinks": 4,
+  "kind": [
+   "Q486972",
+   "Q532",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.865,
+   "lon": 35.712638888889
+  }
+ },
+ {
+  "id": "Q15982267",
+  "en": "Junblatt Palace",
+  "ar": "بيت جنبلاط",
+  "fr": "palais Joumblatt",
+  "desc": "palace, Museum in Aleppo, Syria",
+  "sitelinks": 4,
+  "wiki_en": "Beit Junblatt",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 36.2036,
+   "lon": 37.1586
+  }
+ },
+ {
+  "id": "Q16148549",
+  "en": "Al Iman Mosque",
+  "ar": "جامع الإيمان",
+  "desc": "Mosque in Damascus, Syria",
+  "sitelinks": 4,
+  "wiki_en": "Al-Iman Mosque (Syria)",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.523323,
+   "lon": 36.299754
+  }
+ },
+ {
+  "id": "Q27124611",
+  "en": "Tall Dāmiyā",
+  "ar": "تل داميا",
+  "desc": "hill in Jordan",
+  "sitelinks": 4,
+  "wiki_en": "Tall Damiyah",
+  "kind": [
+   "Q54050",
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.10375,
+   "lon": 35.54708333333333
+  }
+ },
+ {
+  "id": "Q28003712",
+  "en": "Umm el-Tlel",
+  "fr": "Umm el-Tlel",
+  "desc": "prehistoric site in Syria",
+  "sitelinks": 4,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.26166666666666,
+   "lon": 38.89697777777778
+  }
+ },
+ {
+  "id": "Q28222038",
+  "en": "Beit Achiqbash",
+  "ar": "بيت أجقباش",
+  "fr": "maison Ajiqbach",
+  "desc": "historic site in Aleppo, Syria",
+  "sitelinks": 4,
+  "wiki_en": "Beit Achiqbash",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 36.20605278,
+   "lon": 37.15658056
+  }
+ },
+ {
+  "id": "Q28716800",
+  "en": "al-Sheikh Deeb Castle",
+  "ar": "قلعة الشيخ ديب",
+  "desc": "castle in Tartus Governorate, Syria",
+  "sitelinks": 4,
+  "wiki_en": "Qulay'a",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 34.94777777777777,
+   "lon": 36.25833333333333
+  }
+ },
+ {
+  "id": "Q38199305",
+  "en": "Temple of Zeus Theos",
+  "ar": "معبد زيوس ثيوس",
+  "fr": "temple de Zeus Theos",
+  "desc": "temple located in block B3 at Dura-Europos",
+  "sitelinks": 4,
+  "wiki_en": "Temple of Zeus Theos, Dura-Europos",
+  "kind": [
+   "Q44539",
+   "Q814254",
+   "Q109607"
+  ],
+  "coord": {
+   "lat": 34.74910243419363,
+   "lon": 40.73117462002302
+  }
+ },
+ {
+  "id": "Q56293428",
+  "en": "Temple of Adonis, Dura-Europos",
+  "ar": "معبد أدونيس",
+  "fr": "temple d'Adonis",
+  "desc": "Temple attributed to the cult of Adonis, but also housing the God Apollo and the Goddess Atargatis, on Block L5, Dura-Europos, Syria.",
+  "sitelinks": 4,
+  "wiki_en": "Temple of Adonis, Dura-Europos",
+  "kind": [
+   "Q44539",
+   "Q814254",
+   "Q109607"
+  ],
+  "coord": {
+   "lat": 34.747608,
+   "lon": 40.727472
+  }
+ },
+ {
+  "id": "Q60572657",
+  "en": "Bab Musalla Mosque",
+  "ar": "جامع باب المصلى",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 4,
+  "wiki_en": "Bab Musalla Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.50058,
+   "lon": 36.30104
+  }
+ },
+ {
+  "id": "Q63670323",
+  "en": "Saint Gregory the Illuminator Church, Aleppo",
+  "sitelinks": 4,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.220087,
+   "lon": 37.167538
+  }
+ },
+ {
+  "id": "Q76664531",
+  "en": "Qenneshre",
+  "ar": "قنشر",
+  "fr": "Qenneshre",
+  "desc": "large West Syriac monastery between the 6th and 13th centuries",
+  "sitelinks": 4,
+  "wiki_en": "Qenneshre",
+  "kind": [
+   "Q44613"
+  ],
+  "coord": {
+   "lat": 36.83,
+   "lon": 38.03
+  }
+ },
+ {
+  "id": "Q82074357",
+  "en": "Temple of Artemis",
+  "ar": "معبد أرتميس نانايا",
+  "fr": "temple d'Artémis Nanaïa",
+  "desc": "temple located in block H4 at Dura-Europos",
+  "sitelinks": 4,
+  "wiki_en": "Temple of Artemis-Nanaia",
+  "kind": [
+   "Q44539",
+   "Q814254",
+   "Q109607"
+  ],
+  "coord": {
+   "lat": 34.746528,
+   "lon": 40.730656
+  }
+ },
+ {
+  "id": "Q96336865",
+  "en": "Saint George's Cathedral, Hama",
+  "sitelinks": 4,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 35.135265,
+   "lon": 36.746864
+  }
+ },
+ {
+  "id": "Q100258845",
+  "en": "Surp Kevork Church of Aleppo",
+  "ar": "كنيسة القديس كيفورك",
+  "desc": "church building in Aleppo, Syria",
+  "sitelinks": 4,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.22137,
+   "lon": 37.17073
+  }
+ },
+ {
+  "id": "Q110318373",
+  "en": "St George Basilica, Izra",
+  "ar": "كاتدرائية القديس جاورجيوس",
+  "sitelinks": 4,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 32.87319,
+   "lon": 36.256685
+  }
+ },
+ {
+  "id": "Q7002911",
+  "en": "Hall of the Crusader Knights",
+  "ar": "القلعة الهوسبيتلرية",
+  "sitelinks": 4,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 32.92367778,
+   "lon": 35.06946111
+  }
+ },
+ {
+  "id": "Q797718",
+  "en": "Babisqa",
+  "desc": "archaeological site",
+  "sitelinks": 3,
+  "wiki_en": "Babisqa",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.19930556,
+   "lon": 36.69291667
+  }
+ },
+ {
+  "id": "Q1165586",
+  "en": "Dar Qita",
+  "desc": "archaeological site",
+  "sitelinks": 3,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.215,
+   "lon": 36.66638889
+  }
+ },
+ {
+  "id": "Q1182943",
+  "en": "Dehes",
+  "fr": "Déhès",
+  "desc": "archaeological site",
+  "sitelinks": 3,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.17522222,
+   "lon": 36.62472222
+  }
+ },
+ {
+  "id": "Q1524909",
+  "en": "Gindaros",
+  "ar": "جندريس",
+  "fr": "Gindaros",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 3,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.385553,
+   "lon": 36.688927
+  }
+ },
+ {
+  "id": "Q1656860",
+  "en": "Baqirha",
+  "desc": "ancient settlement in northwestern Syria",
+  "sitelinks": 3,
+  "wiki_en": "Baqirha",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.20583333,
+   "lon": 36.65944444
+  }
+ },
+ {
+  "id": "Q1722579",
+  "en": "Kalota",
+  "ar": "كالوطة",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 3,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.3525,
+   "lon": 36.93611111
+  }
+ },
+ {
+  "id": "Q2390471",
+  "en": "Tall Bazi",
+  "ar": "تل بازي",
+  "fr": "Tall Bazi",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 3,
+  "wiki_en": "Tall Bazi",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.42730556,
+   "lon": 38.2765
+  }
+ },
+ {
+  "id": "Q3517368",
+  "en": "Tell Mashnaqa",
+  "ar": "تل مشنقة",
+  "fr": "Tell Mashnaqa",
+  "desc": "archaeological site in Al-Hasakah, Syria",
+  "sitelinks": 3,
+  "wiki_en": "Tell Mashnaqa",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.2884,
+   "lon": 40.7946
+  }
+ },
+ {
+  "id": "Q4714418",
+  "en": "Aleika Castle",
+  "ar": "قلعة العليقة",
+  "sitelinks": 3,
+  "wiki_en": "Aleika Castle",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.17694444,
+   "lon": 36.12222222
+  }
+ },
+ {
+  "id": "Q6916437",
+  "en": "Great Mosque of Sarmin",
+  "ar": "الجامع الكبير في سرمين",
+  "desc": "mosque in Syria",
+  "sitelinks": 3,
+  "wiki_en": "Great Mosque of Sarmin",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q7267036",
+  "en": "Qasr Chbib",
+  "ar": "قصر جبيب",
+  "desc": "Roman temples",
+  "sitelinks": 3,
+  "wiki_en": "Qasr Chbib",
+  "kind": [
+   "Q109607",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.416667,
+   "lon": 35.85
+  }
+ },
+ {
+  "id": "Q7362208",
+  "en": "Roman Theatre at Apamea",
+  "desc": "Roman theatre in ancient Apamea in Syria",
+  "sitelinks": 3,
+  "kind": [
+   "Q19757",
+   "Q839954",
+   "Q14752696"
+  ],
+  "coord": {
+   "lat": 35.418,
+   "lon": 36.398
+  }
+ },
+ {
+  "id": "Q10310736",
+  "en": "Shir",
+  "ar": "شير",
+  "desc": "archeological site in Syria",
+  "sitelinks": 3,
+  "wiki_en": "Shir (Neolithic site)",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.20136111,
+   "lon": 36.62969444
+  }
+ },
+ {
+  "id": "Q11938355",
+  "en": "Namara",
+  "ar": "النمارة",
+  "desc": "Roman castrum in Syria",
+  "sitelinks": 3,
+  "kind": [
+   "Q88205",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.8647458,
+   "lon": 37.2817657
+  }
+ },
+ {
+  "id": "Q12180802",
+  "en": "Androna",
+  "ar": "أندرين",
+  "desc": "archaeological site in Aleppo Governorate, Syria",
+  "sitelinks": 3,
+  "wiki_en": "Androna",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.533306,
+   "lon": 37.366341
+  }
+ },
+ {
+  "id": "Q12201394",
+  "en": "Al-Muallaq Mosque",
+  "ar": "الجامع المعلق في دمشق",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 3,
+  "wiki_en": "Al-Muallaq Mosque (Damascus)",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.51361111111111,
+   "lon": 36.30472222222222
+  }
+ },
+ {
+  "id": "Q12204198",
+  "ar": "جامع الإمام الصادق",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204206",
+  "ar": "جامع البختي",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204291",
+  "en": "Sheikh Muhammad al-Maghribi Mosque",
+  "ar": "جامع المغربي",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.5178219561557,
+   "lon": 35.78370510090269
+  }
+ },
+ {
+  "id": "Q15178831",
+  "en": "Al-Hatab Square",
+  "ar": "ساحة الحطب",
+  "desc": "historic site in Aleppo, Syria",
+  "sitelinks": 3,
+  "wiki_en": "Al-Hatab Square",
+  "kind": [
+   "Q174782",
+   "Q1081138"
+  ],
+  "coord": {
+   "lat": 36.20722222,
+   "lon": 37.15694444
+  }
+ },
+ {
+  "id": "Q15982244",
+  "en": "Al-Salam Mosque, Syria",
+  "ar": "مسجد دار السلام",
+  "desc": "mosque in Homs, Syria",
+  "sitelinks": 3,
+  "wiki_en": "Al-Salam Mosque, Syria",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16629469",
+  "en": "Jebel Aruda",
+  "fr": "Djebel Aruda",
+  "desc": "settlement of the late Uruk period (c. 3300–3100 bce) in modern-day Syria",
+  "sitelinks": 3,
+  "wiki_en": "Jebel Aruda",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.235,
+   "lon": 38.098333333333336
+  }
+ },
+ {
+  "id": "Q16679232",
+  "en": "Tell Banat",
+  "ar": "تل بنات (سوريا)",
+  "fr": "Tell Banat",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 3,
+  "wiki_en": "Tell Banat",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.45,
+   "lon": 38.28333333333333
+  }
+ },
+ {
+  "id": "Q20512527",
+  "en": "Holy Trinity church",
+  "desc": "Armenian evangelical church in Kesab",
+  "sitelinks": 3,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 35.9302655,
+   "lon": 35.9777409
+  }
+ },
+ {
+  "id": "Q21081226",
+  "en": "Tell Amarna",
+  "fr": "Tell Amarna",
+  "desc": "archaeological Site in northern Syria",
+  "sitelinks": 3,
+  "wiki_en": "Tell Amarna (Syria)",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.74553969934952,
+   "lon": 38.013852362656706
+  }
+ },
+ {
+  "id": "Q21129741",
+  "en": "Temple of Nabu",
+  "fr": "temple de Nabû",
+  "desc": "temple at Palmyra dated to the second century CE and dedicated to Nabû or Nebo, the Babylonian god of knowledge, arts and writing",
+  "sitelinks": 3,
+  "kind": [
+   "Q44539",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.55417,
+   "lon": 38.26667
+  }
+ },
+ {
+  "id": "Q28929911",
+  "en": "Al-Osmaane Mosque",
+  "ar": "جامع الكويتي",
+  "sitelinks": 3,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.52637,
+   "lon": 36.2941
+  }
+ },
+ {
+  "id": "Q38250621",
+  "en": "Tell Aqab",
+  "ar": "تل عقاب",
+  "desc": "ancient settlement in Syria",
+  "sitelinks": 3,
+  "wiki_en": "Tell Aqab",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 37.058056,
+   "lon": 40.895556
+  }
+ },
+ {
+  "id": "Q48727440",
+  "en": "Temple of Zeus Hypsistos",
+  "fr": "temple de Zeus Hypsistos",
+  "desc": "archaeological site",
+  "sitelinks": 3,
+  "wiki_en": "Temple of Zeus Hypsistos",
+  "kind": [
+   "Q839954",
+   "Q44539"
+  ],
+  "coord": {
+   "lat": 33.639847,
+   "lon": 36.688843
+  }
+ },
+ {
+  "id": "Q63456908",
+  "en": "necropolis of Emesa",
+  "ar": "مقبرة إميسا",
+  "fr": "nécropole d'Émèse",
+  "desc": "ancient necropolis in Syria",
+  "sitelinks": 3,
+  "wiki_en": "Necropolis of Emesa",
+  "kind": [
+   "Q839954",
+   "Q200141"
+  ],
+  "coord": {
+   "lat": 34.72988888888889,
+   "lon": 36.69788888888889
+  }
+ },
+ {
+  "id": "Q93429649",
+  "sitelinks": 3,
+  "kind": [
+   "Q44613"
+  ],
+  "coord": {
+   "lat": 33.5119277,
+   "lon": 36.3153502
+  }
+ },
+ {
+  "id": "Q93441285",
+  "en": "Latin Cathedral of Aleppo",
+  "ar": "كاتدرائية طفل يسوع",
+  "sitelinks": 3,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.2143125,
+   "lon": 37.1151875
+  }
+ },
+ {
+  "id": "Q95679104",
+  "en": "National Evangelic church of Damascus",
+  "ar": "الكنيسة الإنجيلية الوطنية",
+  "sitelinks": 3,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.512163,
+   "lon": 36.313866
+  }
+ },
+ {
+  "id": "Q95691981",
+  "en": "National Evangelical Church of Aleppo",
+  "sitelinks": 3,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.215857,
+   "lon": 37.153769
+  }
+ },
+ {
+  "id": "Q95691985",
+  "en": "National Presbyterian Church of Aleppo",
+  "sitelinks": 3,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.204685,
+   "lon": 37.153266
+  }
+ },
+ {
+  "id": "Q96142962",
+  "ar": "كاتدرائية سيدة الانتقال",
+  "sitelinks": 3,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.012172,
+   "lon": 36.27861
+  }
+ },
+ {
+  "id": "Q96153038",
+  "en": "St. George's Cathedral",
+  "desc": "Greek Orthodox cathedral in As-Suwayda, Syria",
+  "sitelinks": 3,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 32.712191,
+   "lon": 36.573222
+  }
+ },
+ {
+  "id": "Q96185245",
+  "en": "Cathedral of Our Lady of Latakia",
+  "ar": "كنيسة سيدة البشارة للروم الملكيين الكاثوليك",
+  "sitelinks": 3,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 35.5212134,
+   "lon": 35.7730534
+  }
+ },
+ {
+  "id": "Q96196365",
+  "ar": "كنيسة السيدة",
+  "sitelinks": 3,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 35.5155408,
+   "lon": 35.7764243
+  }
+ },
+ {
+  "id": "Q96354850",
+  "ar": "دير وارطان",
+  "sitelinks": 3,
+  "kind": [
+   "Q44613"
+  ],
+  "coord": {
+   "lat": 36.223008,
+   "lon": 37.168171
+  }
+ },
+ {
+  "id": "Q96373280",
+  "en": "Batuta, Syria",
+  "ar": "بطوطة (سوريا)",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 3,
+  "wiki_en": "Batuta, Syria",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.30583333333333,
+   "lon": 36.88722222222222
+  }
+ },
+ {
+  "id": "Q96402393",
+  "en": "Saint Joseph church",
+  "ar": "كاتدرائية القديس يوسف",
+  "desc": "Armenian catholic church in al-Qamishli",
+  "sitelinks": 3,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 37.0510257,
+   "lon": 41.2216291
+  }
+ },
+ {
+  "id": "Q96472924",
+  "ar": "كنيسة القديس جاورجيوس (حلب)",
+  "sitelinks": 3,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.2132986,
+   "lon": 37.154489
+  }
+ },
+ {
+  "id": "Q96474585",
+  "ar": "كاتدرائية سيدة الانتقال",
+  "sitelinks": 3,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.5023796,
+   "lon": 40.746655
+  }
+ },
+ {
+  "id": "Q96475387",
+  "ar": "كنيسة مار جرجس (حلب)",
+  "sitelinks": 3,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.2152757,
+   "lon": 37.1437407
+  }
+ },
+ {
+  "id": "Q96627368",
+  "en": "Cathedral of Our Lady",
+  "ar": "كاتدرائية السيدة العذراء",
+  "desc": "Assyrian Church of the East Cathedral in Al-Hasakah, Syria",
+  "sitelinks": 3,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.511153,
+   "lon": 40.737801
+  }
+ },
+ {
+  "id": "Q97168478",
+  "en": "Mithraeum in Hawarte",
+  "ar": "معبد ميثرايوم",
+  "fr": "mithraeum de Haouarte",
+  "desc": "Mithraeum in Syria",
+  "sitelinks": 3,
+  "wiki_en": "Mithraeum in Hawarte",
+  "kind": [
+   "Q1151014",
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q100258076",
+  "en": "Monastery of Saint James the Mutilated",
+  "ar": "دير مار يعقوب",
+  "desc": "monastery in Qara, Syria",
+  "sitelinks": 3,
+  "wiki_en": "Monastery of St. James the Mutilated",
+  "kind": [
+   "Q44613"
+  ],
+  "coord": {
+   "lat": 34.1659815,
+   "lon": 36.7221693
+  }
+ },
+ {
+  "id": "Q107405579",
+  "en": "Temple of Zeus Megistos",
+  "ar": "معبد زيوس ميجيستوس",
+  "fr": "temple de Zeus Megistos",
+  "desc": "temple located in block C4 at Dura-Europos",
+  "sitelinks": 3,
+  "wiki_en": "Temple of Zeus Megistos",
+  "kind": [
+   "Q814254",
+   "Q44539",
+   "Q109607"
+  ],
+  "coord": {
+   "lat": 34.747187,
+   "lon": 40.732669
+  }
+ },
+ {
+  "id": "Q112336981",
+  "en": "Sulaymaniyya Takiyya Mosque",
+  "ar": "مسجد التكية السليمانية",
+  "desc": "part of the Sulaymaniyya Takiyya in Damascus, Syria",
+  "sitelinks": 3,
+  "wiki_en": "Sulaymaniyya Takiyya Mosque",
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q132690289",
+  "en": "Jarrah Mosque",
+  "ar": "جامع الجراح",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 3,
+  "wiki_en": "Jarrah Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.50527777777778,
+   "lon": 36.30555555555555
+  }
+ },
+ {
+  "id": "Q140979330",
+  "en": "Al-Jisr Al-Abyad Mosque",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 3,
+  "wiki_en": "Al-Jisr Al-Abyad Mosque",
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.525,
+   "lon": 36.28805555555556
+  }
+ },
+ {
+  "id": "Q797418",
+  "en": "Ba'uda (Dschebel Barisha)",
+  "fr": "Ba'uda (Dschebel Barisha)",
+  "desc": "world heritage archaeological site",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.215,
+   "lon": 36.6975
+  }
+ },
+ {
+  "id": "Q850135",
+  "en": "Bettir",
+  "desc": "archaeological site",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.20222222,
+   "lon": 36.56027778
+  }
+ },
+ {
+  "id": "Q1183360",
+  "en": "Deir Seman",
+  "ar": "دير سمعان",
+  "fr": "Deir Seman",
+  "desc": "archaeological site",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.33333333,
+   "lon": 36.83333333
+  }
+ },
+ {
+  "id": "Q1183362",
+  "en": "Deir Seta",
+  "ar": "دير سيتا",
+  "fr": "Deir Seta",
+  "desc": "archaeological site",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.09905556,
+   "lon": 36.6445
+  }
+ },
+ {
+  "id": "Q1231957",
+  "en": "Dja'de el Mughara",
+  "ar": "تل جعدة المغارة",
+  "fr": "Dja'de el Mughara",
+  "desc": "archaeological site",
+  "sitelinks": 2,
+  "wiki_en": "Dja'de el-Mughara",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.38330556,
+   "lon": 38.18327778
+  }
+ },
+ {
+  "id": "Q1740567",
+  "en": "Kharab Shams",
+  "ar": "خراب الشمس",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.33944444,
+   "lon": 36.94277778
+  }
+ },
+ {
+  "id": "Q2136628",
+  "en": "Refade",
+  "ar": "رفادﺓ",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.29277778,
+   "lon": 36.98944444
+  }
+ },
+ {
+  "id": "Q3320173",
+  "ar": "دير مار أفرام السرياني",
+  "fr": "monastère Mor Ephrem de Maaret Saidnaya",
+  "sitelinks": 2,
+  "kind": [
+   "Q44613"
+  ],
+  "coord": {
+   "lat": 33.660488,
+   "lon": 36.373831
+  }
+ },
+ {
+  "id": "Q3388188",
+  "en": "Château de Salkhad",
+  "ar": "قلعة صلخد",
+  "fr": "château de Salkhad",
+  "sitelinks": 2,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 32.4939,
+   "lon": 36.7105
+  }
+ },
+ {
+  "id": "Q3517371",
+  "en": "Tell al-Ashari",
+  "ar": "تل الأشعري",
+  "fr": "Tell al-Achari",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.7433,
+   "lon": 36.0141
+  }
+ },
+ {
+  "id": "Q4855708",
+  "en": "Bani Qahtan Castle",
+  "ar": "قلعة بني قحطان",
+  "desc": "historical castle in Syria",
+  "sitelinks": 2,
+  "wiki_en": "Bani Qahtan Castle",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.58333333,
+   "lon": 36.06666667
+  }
+ },
+ {
+  "id": "Q5984774",
+  "en": "Ibrahim al-Khalil Convent",
+  "ar": "دير إبراهيم الخليل",
+  "desc": "church in Kashkul, Syria",
+  "sitelinks": 2,
+  "wiki_en": "Ibrahim al-Khalil Convent",
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.4878,
+   "lon": 36.3444
+  }
+ },
+ {
+  "id": "Q6761811",
+  "en": "Mariamme",
+  "fr": "Mariamme",
+  "desc": "ancient city in Syria",
+  "sitelinks": 2,
+  "wiki_en": "Mariamme",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.756944,
+   "lon": 36.294444
+  }
+ },
+ {
+  "id": "Q7267348",
+  "en": "Qdeir",
+  "ar": "تل قدير",
+  "desc": "natural geographic feature in modern-day Syria",
+  "sitelinks": 2,
+  "wiki_en": "Qdeir",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.15,
+   "lon": 38.81667
+  }
+ },
+ {
+  "id": "Q11929834",
+  "desc": "building in Syria, Syria",
+  "sitelinks": 2,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q12185316",
+  "ar": "الجامع العمري",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204238",
+  "ar": "جامع الرحمن في اللاذقية",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.444593,
+   "lon": 36.34081
+  }
+ },
+ {
+  "id": "Q12204347",
+  "ar": "جامع صوفان",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204349",
+  "ar": "جامع عثمان بن عفان",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204363",
+  "ar": "جامع مبرك الناقة",
+  "fr": "mosquée al-Mabrak",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12212310",
+  "ar": "دير الشيروبيم",
+  "fr": "monastère des Chérubins",
+  "sitelinks": 2,
+  "kind": [
+   "Q44613"
+  ],
+  "coord": {
+   "lat": 33.72861,
+   "lon": 36.372588
+  }
+ },
+ {
+  "id": "Q12233401",
+  "ar": "قلعة القدموس",
+  "sitelinks": 2,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.09506281431118,
+   "lon": 36.157855126754235
+  }
+ },
+ {
+  "id": "Q12238606",
+  "en": "As-Suwayda National Museum",
+  "ar": "متحف السويداء الوطني",
+  "desc": "museum in As-Suwayda, Syria",
+  "sitelinks": 2,
+  "wiki_en": "Suwayda National Museum",
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 32.7211598,
+   "lon": 36.5805144
+  }
+ },
+ {
+  "id": "Q12242707",
+  "ar": "مسجد البظنا",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12242737",
+  "ar": "مسجد الرحمن",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.1058,
+   "lon": 35.5701
+  }
+ },
+ {
+  "id": "Q12242844",
+  "en": "Lala Pasha Mosque",
+  "ar": "مسجد لالا مصطفى باشا",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.51993,
+   "lon": 36.29908
+  }
+ },
+ {
+  "id": "Q15823835",
+  "en": "Qseir es-Seileh",
+  "fr": "Tetrapyrgium",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.80144167,
+   "lon": 38.81273889
+  }
+ },
+ {
+  "id": "Q16120826",
+  "en": "Al-Mashati Mosque",
+  "ar": "جامع الإمشاطي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.51533252237735,
+   "lon": 35.78006792507717
+  }
+ },
+ {
+  "id": "Q16120854",
+  "ar": "جامع الخشاش",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16120862",
+  "ar": "جامع الخير",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16120873",
+  "ar": "جامع الدباغة",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.2019523529012,
+   "lon": 37.1565811290018
+  }
+ },
+ {
+  "id": "Q16120882",
+  "ar": "جامع الدرج",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16120898",
+  "ar": "جامع الرومي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16120906",
+  "ar": "جامع الزكي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16120913",
+  "en": "Al-Sakakini Mosque",
+  "ar": "جامع السكاكيني",
+  "desc": "Mosque in Aleppo",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16120924",
+  "ar": "جامع الشيخ سعد",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16120942",
+  "ar": "جامع الصروي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16120980",
+  "ar": "جامع الكريمية",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16120996",
+  "en": "al-Maydani Mosque",
+  "ar": "جامع الميداني",
+  "desc": "Mosque in Aleppo",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16121003",
+  "en": "Mina Mosque",
+  "ar": "جامع المينا",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.51471210003472,
+   "lon": 35.771159999156986
+  }
+ },
+ {
+  "id": "Q16121032",
+  "ar": "جامع باب الأحمر",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16121040",
+  "ar": "جامع بادنجك",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16121049",
+  "en": "Banqusa Mosque",
+  "ar": "جامع بانقوسا",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.2034,
+   "lon": 37.1682
+  }
+ },
+ {
+  "id": "Q16121079",
+  "ar": "جامع سليمان",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16121090",
+  "ar": "جامع شرف",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16121101",
+  "ar": "جامع قسطل الحرامي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16125462",
+  "ar": "مسجد القبة",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.5168,
+   "lon": 35.7824
+  }
+ },
+ {
+  "id": "Q16127553",
+  "en": "People's Assembly Building",
+  "ar": "مبنى مجلس الشعب",
+  "desc": "meeting place of the Syrian Parliament",
+  "sitelinks": 2,
+  "wiki_en": "People's Assembly Building (Syria)",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 33.51813,
+   "lon": 36.29314
+  }
+ },
+ {
+  "id": "Q16885382",
+  "en": "Hilaliyya Zawiya",
+  "desc": "zawiya",
+  "sitelinks": 2,
+  "wiki_en": "Hilaliyya Zawiya",
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q20401218",
+  "en": "Qal'at Sukkara",
+  "ar": "قلعة سكرة",
+  "desc": "Castle in Syria",
+  "sitelinks": 2,
+  "wiki_en": "Qal'at Sukkara",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 36.512773,
+   "lon": 40.463109
+  }
+ },
+ {
+  "id": "Q20409718",
+  "ar": "جامع الابن",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20409735",
+  "ar": "جامع البطرني",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20409769",
+  "en": "Vizier Sulayman Pasha al-Azm Mosque",
+  "ar": "جامع الجديد",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.51741681579111,
+   "lon": 35.78025964733475
+  }
+ },
+ {
+  "id": "Q20410040",
+  "ar": "جامع الشيخ ضاهر",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410133",
+  "en": "Solaiba Mosque",
+  "ar": "جامع الصليبة",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.5140605858691,
+   "lon": 35.77959851452538
+  }
+ },
+ {
+  "id": "Q20410187",
+  "en": "al-Ajjan Mosque",
+  "ar": "جامع العجان",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.52124498672922,
+   "lon": 35.77697585123865
+  }
+ },
+ {
+  "id": "Q20410259",
+  "en": "Al-Uwayna Mosque",
+  "ar": "جامع العوينة",
+  "desc": "Mosque in Latakia",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.52019368113783,
+   "lon": 35.779884601957775
+  }
+ },
+ {
+  "id": "Q20410467",
+  "ar": "جامع المقامات",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q21704451",
+  "en": "Holy Mother of God",
+  "desc": "Armenian church in Kessab",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 35.9296784,
+   "lon": 35.9839524
+  }
+ },
+ {
+  "id": "Q24912413",
+  "en": "Al-Arous Caravansarai",
+  "ar": "خان العروس",
+  "desc": "limestone in Al-Qutayfah, Rif Dimashq Governorate",
+  "sitelinks": 2,
+  "wiki_en": "Khan al-Arous",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 33.789433,
+   "lon": 36.571377
+  }
+ },
+ {
+  "id": "Q25450213",
+  "en": "Maniqa",
+  "ar": "قلعة المنيقة",
+  "desc": "Castle in Syria",
+  "sitelinks": 2,
+  "wiki_en": "Maniqa",
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.234722222222224,
+   "lon": 36.096111111111114
+  }
+ },
+ {
+  "id": "Q27926170",
+  "en": "Nadaouiyeh Aïn Askar",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.27166666666667,
+   "lon": 38.861111111111114
+  }
+ },
+ {
+  "id": "Q28003714",
+  "en": "Hummal",
+  "fr": "Hummal",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.20638888888889,
+   "lon": 38.86333333333333
+  }
+ },
+ {
+  "id": "Q28929895",
+  "en": "Yunus Agha Mosque",
+  "ar": "جامع يونس آغا",
+  "desc": "Mosque in Damascus",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.53939581459027,
+   "lon": 36.30001703932766
+  }
+ },
+ {
+  "id": "Q28929897",
+  "ar": "جامع كردان",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929898",
+  "ar": "جامع حمو ليلى",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929900",
+  "ar": "جامع ملا قاسم",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929902",
+  "ar": "جامع طارق بن زياد",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929904",
+  "ar": "جامع الفتح",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929907",
+  "ar": "جامع سعيد باشا",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929909",
+  "ar": "جامع الأنوار المحمدية",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929910",
+  "ar": "جامع السلم والرضوان",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929912",
+  "ar": "جامع الخجا",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929914",
+  "ar": "جامع الحلبوني",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929920",
+  "ar": "جامع النصر",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929926",
+  "ar": "جامع صلاح الدين الأيوبي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929967",
+  "ar": "جامع الشيخ إبراهيم النابلسي",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929968",
+  "ar": "جامع صلاح الدين الفوقاني",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28929969",
+  "ar": "جامع الياسين",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q31837034",
+  "en": "Ain al Fil",
+  "ar": "عين الفيل",
+  "fr": "Ain al Fil",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.21949444444444,
+   "lon": 38.85331388888889
+  }
+ },
+ {
+  "id": "Q65057515",
+  "en": "Fortress of al-Al",
+  "ar": "قلعة العال",
+  "desc": "destroyed castle in the Golan Heights",
+  "sitelinks": 2,
+  "wiki_en": "Castle of al-Al",
+  "kind": [
+   "Q23413"
+  ]
+ },
+ {
+  "id": "Q68171470",
+  "ar": "مسجد قلعة حلب",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q85805469",
+  "en": "Tell Feyda",
+  "ar": "تل فيضة",
+  "fr": "Tell Feyda",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 2,
+  "wiki_en": "Tell Feyda",
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q93482359",
+  "en": "St. Lazarius monastery",
+  "ar": "دير الآباء العازاريين",
+  "desc": "Roman catholic monastery in Damascus",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.5111482,
+   "lon": 36.3152928
+  }
+ },
+ {
+  "id": "Q95500228",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.6386666,
+   "lon": 40.3688173
+  }
+ },
+ {
+  "id": "Q95578199",
+  "en": "St. Theresa church",
+  "desc": "Chaldean catholic church in Damascus",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.5116264,
+   "lon": 36.3146447
+  }
+ },
+ {
+  "id": "Q96098010",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.9737571,
+   "lon": 36.6625668
+  }
+ },
+ {
+  "id": "Q96100973",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 34.506926,
+   "lon": 36.578619
+  }
+ },
+ {
+  "id": "Q96196361",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 35.5185786,
+   "lon": 35.7784708
+  }
+ },
+ {
+  "id": "Q96207564",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 35.51787,
+   "lon": 35.78183
+  }
+ },
+ {
+  "id": "Q96207565",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 35.5182854,
+   "lon": 35.7813192
+  }
+ },
+ {
+  "id": "Q96509651",
+  "en": "Holy Martyrs' church",
+  "ar": "كنيسة الشهداء",
+  "desc": "al-Raqqa",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 35.9492507,
+   "lon": 39.0104085
+  }
+ },
+ {
+  "id": "Q96575987",
+  "en": "Saint George's Cathedral",
+  "desc": "Syriac Orthodox cathedral in Al-Hasakah, Syria",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.5023318,
+   "lon": 40.7489294
+  }
+ },
+ {
+  "id": "Q96755181",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 34.7269127,
+   "lon": 36.7193933
+  }
+ },
+ {
+  "id": "Q97358003",
+  "en": "Behyo",
+  "desc": "village in northwestern Syria",
+  "sitelinks": 2,
+  "wiki_en": "Behyo",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.152499999999996,
+   "lon": 36.57916666666667
+  }
+ },
+ {
+  "id": "Q98112356",
+  "en": "Damascus Tower",
+  "ar": "برج دمشق",
+  "sitelinks": 2,
+  "kind": [
+   "Q11303"
+  ],
+  "coord": {
+   "lat": 33.51361,
+   "lon": 36.2964
+  }
+ },
+ {
+  "id": "Q106525324",
+  "ar": "الجامع الأحمر",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q107407019",
+  "en": "Sitt er-Rum (Syria)",
+  "ar": "ست الروم (سوريا)",
+  "desc": "site containing a Byzantine church and Roman tomb located in the dead cities",
+  "sitelinks": 2,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.310722222222225,
+   "lon": 36.83013888888889
+  }
+ },
+ {
+  "id": "Q113540761",
+  "en": "Royal Hypogeum of Qatna",
+  "ar": "المقبرة الملكية في قطنا",
+  "desc": "secret underground tomb found beneath an ancient palace",
+  "sitelinks": 2,
+  "wiki_en": "Royal Hypogeum of Qatna",
+  "kind": [
+   "Q665247",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.8357,
+   "lon": 36.8632
+  }
+ },
+ {
+  "id": "Q116754005",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970",
+   "Q24398318"
+  ]
+ },
+ {
+  "id": "Q130541792",
+  "en": "St. Mesrop church",
+  "desc": "Armenian Apostolic church in Homs",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 34.7299769,
+   "lon": 36.7145558
+  }
+ },
+ {
+  "id": "Q130619809",
+  "en": "Church of Holy Cross",
+  "desc": "Armenian Apostolic church in Tal Abyad",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.70076369444445,
+   "lon": 38.95288288888889
+  }
+ },
+ {
+  "id": "Q131129096",
+  "en": "Holy Savour church",
+  "desc": "Armenian catholic church in Aleppo",
+  "sitelinks": 2,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.2162095,
+   "lon": 37.158244305555556
+  }
+ },
+ {
+  "id": "Q140915651",
+  "en": "Manjak Mosque",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 2,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.49368,
+   "lon": 36.2979
+  }
+ },
+ {
+  "id": "Q206239",
+  "en": "Citadel of Bosra",
+  "desc": "archaeological site",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.51785,
+   "lon": 36.48166667
+  }
+ },
+ {
+  "id": "Q827122",
+  "en": "Berriš North",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.18027778,
+   "lon": 36.57555556
+  }
+ },
+ {
+  "id": "Q997285",
+  "en": "Btirsa",
+  "desc": "archaeological site",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.67138889,
+   "lon": 36.54166667
+  }
+ },
+ {
+  "id": "Q1159200",
+  "en": "Dana (north)",
+  "desc": "archaeological site",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.21666667,
+   "lon": 36.76666667
+  }
+ },
+ {
+  "id": "Q1159202",
+  "en": "Dana South",
+  "ar": "الدانا الجنوبية",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.70935556,
+   "lon": 36.68511111
+  }
+ },
+ {
+  "id": "Q1881304",
+  "en": "Church at Qirqbize",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.17388889,
+   "lon": 36.58527778
+  }
+ },
+ {
+  "id": "Q2402253",
+  "en": "Tell eṣ-Ṣaliḥiyeh",
+  "fr": "Tell es-Salihiye",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.50861111,
+   "lon": 36.46972222
+  }
+ },
+ {
+  "id": "Q3025394",
+  "en": "Deve Hüyük",
+  "fr": "Deve Hüyük",
+  "desc": "archaeological site in northern Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q3320175",
+  "fr": "monastère Morth Maryam de Tell Wardiyat",
+  "sitelinks": 1,
+  "kind": [
+   "Q44613"
+  ],
+  "coord": {
+   "lat": 36.575736,
+   "lon": 40.517689
+  }
+ },
+ {
+  "id": "Q6756155",
+  "ar": "جامع الحسامي",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6756190",
+  "ar": "جامع العجان",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q6841302",
+  "ar": "كنيسة السيدة العذراء",
+  "desc": "church building in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q6841349",
+  "en": "St. Mary Orthodox church",
+  "ar": "كنيسة العذراء، إدلب",
+  "desc": "church building in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 35.9303,
+   "lon": 36.633
+  }
+ },
+ {
+  "id": "Q6841360",
+  "en": "Mar Elias Church",
+  "ar": "كنيسة القديس إلياس الحي",
+  "desc": "Greek Orthodox church building in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.503194444444446,
+   "lon": 36.31988888888889
+  }
+ },
+ {
+  "id": "Q6852271",
+  "ar": "متحف أرواد",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q6852303",
+  "ar": "متحف التقاليد الشعبية",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q6852334",
+  "ar": "متحف القنيطرة",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q6852359",
+  "en": "Daraa Museum",
+  "ar": "متحف درعا",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 32.6245,
+   "lon": 36.1155
+  }
+ },
+ {
+  "id": "Q6852365",
+  "ar": "متحف شهبا",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q7697396",
+  "en": "Tell Ezou",
+  "sitelinks": 1,
+  "wiki_en": "Tell Ezou",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q7697399",
+  "en": "Tell Ghoraifé",
+  "ar": "تل غريفة",
+  "desc": "tell in east of Damascus, Syria",
+  "sitelinks": 1,
+  "wiki_en": "Tell Ghoraifé",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.532,
+   "lon": 36.531
+  }
+ },
+ {
+  "id": "Q7697427",
+  "en": "Tell Khazzami",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "wiki_en": "Tell Khazzami",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.411522,
+   "lon": 36.515558
+  }
+ },
+ {
+  "id": "Q7697430",
+  "en": "Tell Marj",
+  "sitelinks": 1,
+  "wiki_en": "Tell Marj",
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q11929694",
+  "en": "Khirbat al Bayda",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.92083333,
+   "lon": 37.84166667
+  }
+ },
+ {
+  "id": "Q11951133",
+  "en": "Tell Yunus",
+  "fr": "Tell Yunus",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q11953950",
+  "en": "Umuq",
+  "fr": "Umuq",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q12200361",
+  "ar": "قصر الأمير عبد القادر",
+  "desc": "building in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176",
+   "Ancient City of Damascus"
+  ],
+  "coord": {
+   "lat": 33.53486,
+   "lon": 36.240501
+  }
+ },
+ {
+  "id": "Q12203041",
+  "en": "Tell al-'Abr",
+  "ar": "تل العبر",
+  "desc": "Archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.681666666666665,
+   "lon": 38.08777777777778
+  }
+ },
+ {
+  "id": "Q12204249",
+  "ar": "جامع السنجقدار",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.512157200000004,
+   "lon": 36.30006865767108
+  }
+ },
+ {
+  "id": "Q12204267",
+  "en": "Al-Othmaniyeh Mosque",
+  "ar": "جامع العثمانية",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.2031,
+   "lon": 37.1616
+  }
+ },
+ {
+  "id": "Q12204356",
+  "ar": "جامع فاطمة",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12204374",
+  "ar": "جامع ومدرسة الدباغة",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12208335",
+  "ar": "قلعة الحوايس",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.458,
+   "lon": 37.1255
+  }
+ },
+ {
+  "id": "Q12209248",
+  "en": "Jalloum",
+  "ar": "حي الجلوم",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 1,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q12210176",
+  "en": "The Venetians",
+  "ar": "خان البنادقة",
+  "desc": "Wikimedia list article",
+  "sitelinks": 1,
+  "kind": [
+   "Q181888",
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q12212321",
+  "ar": "دير القديسة تقلا البطريركي",
+  "sitelinks": 1,
+  "kind": [
+   "Q44613"
+  ]
+ },
+ {
+  "id": "Q12233379",
+  "en": "Arwad Castle",
+  "ar": "قلعة أرواد",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 34.856456442926,
+   "lon": 35.8576837861573
+  }
+ },
+ {
+  "id": "Q12233380",
+  "en": "Abu Qubais Castle",
+  "ar": "قلعة أبو قبيس",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.23931,
+   "lon": 36.330414
+  }
+ },
+ {
+  "id": "Q12233385",
+  "en": "Riba Castle",
+  "ar": "قلعة الربا",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.1311123276742,
+   "lon": 36.97946774521509
+  }
+ },
+ {
+  "id": "Q12233387",
+  "en": "Rahiya Castle",
+  "ar": "قلعة الرحية",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ]
+ },
+ {
+  "id": "Q12233388",
+  "en": "Rusafa Castle",
+  "ar": "قلعة الرصافة",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.037563907831284,
+   "lon": 36.300439526590964
+  }
+ },
+ {
+  "id": "Q12233407",
+  "ar": "قلعة القوز",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.1725,
+   "lon": 35.92722222
+  }
+ },
+ {
+  "id": "Q12233416",
+  "ar": "قلعة بانياس",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ]
+ },
+ {
+  "id": "Q12233425",
+  "ar": "قلعة تخلة",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ]
+ },
+ {
+  "id": "Q12233429",
+  "ar": "قلعة حارم",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 36.20754242074129,
+   "lon": 36.5190749650271
+  }
+ },
+ {
+  "id": "Q12233440",
+  "ar": "قلعة صافيتا",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ]
+ },
+ {
+  "id": "Q12233449",
+  "ar": "قلعة عريمة",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ]
+ },
+ {
+  "id": "Q12236336",
+  "ar": "كنيسة القديس جورجوس",
+  "desc": "church building in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q12236337",
+  "ar": "كنيسة القديس نيقولاوس",
+  "desc": "church building in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q12236338",
+  "ar": "كنيسة القديس يوحنا المعمدان",
+  "desc": "church building in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q12236364",
+  "ar": "كنيسة يسوع الملك",
+  "desc": "church building in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q12238220",
+  "ar": "ماري",
+  "desc": "Wikimedia list article",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q12238579",
+  "ar": "متحف أفاميا",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238592",
+  "ar": "متحف التقاليد الشعبية",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238593",
+  "ar": "متحف التقاليد الشعبية - حلب",
+  "desc": "Wikimedia list article",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238612",
+  "ar": "متحف الطب والعلوم عند العرب",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238621",
+  "en": "Bosra Museum",
+  "ar": "متحف بصرى",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238634",
+  "ar": "متحف تدمر",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238645",
+  "en": "Matʹḥaf Ḥamāh",
+  "ar": "متحف حماة",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238647",
+  "ar": "متحف دمشق التاريخي",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238648",
+  "ar": "متحف دير عطية",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238657",
+  "ar": "متحف طرطوس",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238660",
+  "ar": "متحف طيبة الإمام",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238663",
+  "ar": "متحف عمريت",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238665",
+  "ar": "متحف قلعة جعبر",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q12238670",
+  "en": "Maarat al-Numan museum",
+  "ar": "متحف معرة النعمان",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 35.6492,
+   "lon": 36.6797
+  }
+ },
+ {
+  "id": "Q12239080",
+  "en": "Mujammaʻ al-Shaykh Aḥmad Kaftārū",
+  "ar": "مجمع الشيخ أحمد كفتارو",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5325513,
+   "lon": 36.2931696
+  }
+ },
+ {
+  "id": "Q12242811",
+  "ar": "مسجد سعد الدين الجباوي",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12242849",
+  "ar": "مسجد معربة القديم",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q12242861",
+  "ar": "مسجد ياقوت",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q15958588",
+  "fr": "mosquée Al-Imane de Damas",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16120950",
+  "ar": "جامع الصفاقية",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16121022",
+  "ar": "جامع النقطة",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q16123888",
+  "ar": "كنيسة السيدة العذراء",
+  "desc": "church building in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q16124037",
+  "ar": "كنيسة مار نيقولاوس",
+  "desc": "church building in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q16124045",
+  "ar": "كنيسة مارجرجس",
+  "desc": "church building in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q16127544",
+  "en": "Al-Abid Building",
+  "ar": "مبنى العابد",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 33.51211,
+   "lon": 36.29833
+  }
+ },
+ {
+  "id": "Q17005001",
+  "en": "Hujr ibn 'Adi Mosque",
+  "ar": "مسجد الحجر بن عدي",
+  "sitelinks": 1,
+  "wiki_en": "Hujr ibn 'Adi Mosque",
+  "kind": [
+   "Q32815",
+   "Q162875"
+  ]
+ },
+ {
+  "id": "Q20400792",
+  "en": "Dr. Fawaz Azki Geological Museum",
+  "ar": "متحف الدكتور فواز الأزكي للجيولوجيا",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q20400800",
+  "ar": "قلعة بصرى",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 32.518973340608426,
+   "lon": 36.48131183198035
+  }
+ },
+ {
+  "id": "Q20401346",
+  "ar": "متحف الفن الحديث",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q20409983",
+  "ar": "جامع السرجاوي",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410154",
+  "ar": "جامع الطاووسية",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q20410701",
+  "ar": "جامع زكي باشا",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.20475,
+   "lon": 37.140344
+  }
+ },
+ {
+  "id": "Q20413685",
+  "ar": "كاتدرائية السيدة",
+  "fr": "église Notre-Dame des grecs-orthodoxes",
+  "desc": "church building in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q21075547",
+  "en": "Tell Baghouz",
+  "fr": "Tell Baghouz",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q21234252",
+  "en": "Baths of Diocletian",
+  "desc": "Roman baths in Palmyra, Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.550784,
+   "lon": 38.270232
+  }
+ },
+ {
+  "id": "Q21234360",
+  "en": "Funerary Temple, Palmyra",
+  "desc": "temple",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954",
+   "Q44539"
+  ],
+  "coord": {
+   "lat": 34.555397,
+   "lon": 38.263146
+  }
+ },
+ {
+  "id": "Q21594856",
+  "ar": "معبد حوريات الماء",
+  "desc": "archaeological site in Daraa Governorate, Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.520277777778,
+   "lon": 36.4825
+  }
+ },
+ {
+  "id": "Q21595920",
+  "en": "Jabal Says archaeological site",
+  "fr": "site archéologique du Jabal Says",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.3032,
+   "lon": 37.35959
+  }
+ },
+ {
+  "id": "Q21730630",
+  "en": "Artak",
+  "desc": "crusader castle near Antioch",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 36.382923,
+   "lon": 36.200896
+  }
+ },
+ {
+  "id": "Q22684994",
+  "ar": "الجامع الحميدي",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686551",
+  "ar": "تكية الراوي",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22686626",
+  "ar": "جامع أبو عابد",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q22689509",
+  "en": "Museum of Folk Traditions",
+  "ar": "متحف التقاليد الشعبية",
+  "desc": "museum in Deir ez Zor, Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 35.341,
+   "lon": 40.133
+  }
+ },
+ {
+  "id": "Q25247353",
+  "en": "Tell Malhat ed-Deru",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "wiki_en": "Haddu",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.93,
+   "lon": 40.347
+  }
+ },
+ {
+  "id": "Q25452614",
+  "ar": "كنيسة القديس جورجيوس",
+  "desc": "church building in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q25452615",
+  "ar": "كنيسة رئيسي الملائكة جبرائيل وميخائيل",
+  "desc": "church building in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 35.5181419,
+   "lon": 35.7734853
+  }
+ },
+ {
+  "id": "Q27883303",
+  "en": "Rastan",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.916666666667,
+   "lon": 36.733333333333
+  }
+ },
+ {
+  "id": "Q27926200",
+  "en": "Gharmachi 1",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.75,
+   "lon": 36.716666666667
+  }
+ },
+ {
+  "id": "Q28003662",
+  "en": "Hamadine",
+  "fr": "Hamadine",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.65,
+   "lon": 39.916667
+  }
+ },
+ {
+  "id": "Q28003669",
+  "en": "Halouanndji IV",
+  "fr": "Halouanndji IV",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.65,
+   "lon": 38.070833
+  }
+ },
+ {
+  "id": "Q28003753",
+  "en": "Latamne",
+  "fr": "Latamne",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.75,
+   "lon": 36.716667
+  }
+ },
+ {
+  "id": "Q28929903",
+  "ar": "جامع الهداية",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q28936276",
+  "ar": "بيت نظام",
+  "desc": "building in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q30081913",
+  "ar": "كنيسة مار الياس الحي كفربو",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 35.0619577506099,
+   "lon": 36.699547514749824
+  }
+ },
+ {
+  "id": "Q47117719",
+  "ar": "كنيسة المشبك",
+  "desc": "church building in Aleppo Governorate, Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970",
+   "Q2906114"
+  ]
+ },
+ {
+  "id": "Q54965414",
+  "ar": "قلعة بكاس",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ]
+ },
+ {
+  "id": "Q54965425",
+  "ar": "قلعة برزية",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ]
+ },
+ {
+  "id": "Q55637124",
+  "en": "Villa Rose",
+  "ar": "فيلا روز",
+  "desc": "mansion in Aleppo",
+  "sitelinks": 1,
+  "wiki_en": "Villa Rose",
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 36.21055556,
+   "lon": 37.14972222
+  }
+ },
+ {
+  "id": "Q56293222",
+  "en": "Berzine",
+  "fr": "Berzine",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.75,
+   "lon": 36.25
+  }
+ },
+ {
+  "id": "Q56293763",
+  "en": "Tell el-Hajj",
+  "fr": "Tell el-Hajj",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.196944,
+   "lon": 38.075833
+  }
+ },
+ {
+  "id": "Q56294127",
+  "en": "Ain Abu Jemaa",
+  "fr": "Aïn Abu Jemaa",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q56322422",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ]
+ },
+ {
+  "id": "Q66204303",
+  "en": "Simkhar",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.2975,
+   "lon": 36.9081
+  }
+ },
+ {
+  "id": "Q79403546",
+  "ar": "كنيسة مار جرجس",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q79403555",
+  "ar": "مسجد رابعة الشامية",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q85805471",
+  "en": "Tell Kashkashok",
+  "ar": "أخبر كاشكاشوك",
+  "fr": "Tell Kashkashok",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "wiki_en": "Tell Kashkashok",
+  "kind": [
+   "Q839954",
+   "Q21157127"
+  ],
+  "coord": {
+   "lat": 36.638796130555555,
+   "lon": 40.6390309
+  }
+ },
+ {
+  "id": "Q93294040",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q95983133",
+  "ar": "كنيسة سيدة دمشق",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.524371,
+   "lon": 36.317105
+  }
+ },
+ {
+  "id": "Q97274443",
+  "en": "Arab Evangelical Church in Aleppo",
+  "ar": "الكنيسة الإنجيلية العربية في حلب",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q97275060",
+  "ar": "كنيسة مريم العذراء",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q100258831",
+  "ar": "كنيسة القديسة تيريزا",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q100258835",
+  "ar": "كنيسة الملاك ميخائيل",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q100258843",
+  "ar": "كنيسة سيدة مونليجون",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q106762532",
+  "en": "Bamuqqa",
+  "fr": "Bamuqqa",
+  "desc": "ancient city in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.201485,
+   "lon": 36.638378
+  }
+ },
+ {
+  "id": "Q107436407",
+  "en": "principia, Dura-Europos",
+  "ar": "مقر الحاكم في دورا أوروبوس",
+  "desc": "administrative military building located in the northwest of Dura-Europos",
+  "sitelinks": 1,
+  "kind": [
+   "Q814254",
+   "Q839954",
+   "Q210272"
+  ],
+  "coord": {
+   "lat": 34.750545,
+   "lon": 40.727308
+  }
+ },
+ {
+  "id": "Q107927838",
+  "ar": "الجامع العمري (دير الزور)",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q108355868",
+  "en": "Palmyra Agora",
+  "desc": "marketplace of Palmyra",
+  "sitelinks": 1,
+  "kind": [
+   "Q187909",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.550502,
+   "lon": 38.267151
+  }
+ },
+ {
+  "id": "Q108713625",
+  "en": "Bafetin",
+  "ar": "بافتين",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.182,
+   "lon": 36.616
+  }
+ },
+ {
+  "id": "Q108713626",
+  "en": "Banaqfur",
+  "ar": "بناقفور",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.184723,
+   "lon": 36.607498
+  }
+ },
+ {
+  "id": "Q109256161",
+  "en": "Qal'at  Deir ez-Zor",
+  "ar": "قلعة دير الزور",
+  "desc": "castle in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ]
+ },
+ {
+  "id": "Q109298013",
+  "ar": "متحف التقاليد الشعبية والصناعات اليدوية",
+  "sitelinks": 1,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q109299661",
+  "ar": "جامع الملا علي",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q109606151",
+  "en": "Banastur",
+  "ar": "بنستور",
+  "desc": "village in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.29867,
+   "lon": 36.9631
+  }
+ },
+ {
+  "id": "Q109606158",
+  "en": "Banqusa",
+  "ar": "بانقوسا‎",
+  "desc": "archaeological site in Idlib Governorate, Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.099264,
+   "lon": 36.626787
+  }
+ },
+ {
+  "id": "Q109716675",
+  "en": "Bashmishli",
+  "ar": "باشمشلي",
+  "desc": "village in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.19648,
+   "lon": 36.64407
+  }
+ },
+ {
+  "id": "Q109716677",
+  "en": "Deir Breij",
+  "ar": "البريج",
+  "desc": "late 6th century monastery in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.186062,
+   "lon": 36.688614
+  }
+ },
+ {
+  "id": "Q109716678",
+  "en": "Burjke",
+  "desc": "archaeological site in Aleppo Governorate, Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.323078,
+   "lon": 36.893291
+  }
+ },
+ {
+  "id": "Q109716684",
+  "en": "Deir Mishmish",
+  "ar": "دير مشمش",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.462838,
+   "lon": 36.917198
+  }
+ },
+ {
+  "id": "Q109716687",
+  "en": "Gubelle",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.475704,
+   "lon": 36.933303
+  }
+ },
+ {
+  "id": "Q109716689",
+  "en": "Kfeir Kila",
+  "ar": "كفركلا",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.142254,
+   "lon": 36.571499
+  }
+ },
+ {
+  "id": "Q109716693",
+  "en": "Kokanaya",
+  "ar": "قوقانايا",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.116112,
+   "lon": 36.607498
+  }
+ },
+ {
+  "id": "Q109716696",
+  "en": "Sergible",
+  "ar": "سرجبلا‎",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.241357,
+   "lon": 36.718297
+  }
+ },
+ {
+  "id": "Q109716697",
+  "en": "Arsin",
+  "ar": "زعطية كرشي",
+  "desc": "village in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.069256,
+   "lon": 36.613052
+  }
+ },
+ {
+  "id": "Q109716699",
+  "en": "Atil",
+  "ar": "عتيل",
+  "desc": "village in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.760735,
+   "lon": 36.584084
+  }
+ },
+ {
+  "id": "Q109716729",
+  "en": "Qasr al-Antar",
+  "ar": "قصرالعنتر",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.90319,
+   "lon": 36.6082
+  }
+ },
+ {
+  "id": "Q109716734",
+  "en": "Me'ez",
+  "ar": "ماعز",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.819161,
+   "lon": 37.675557
+  }
+ },
+ {
+  "id": "Q109717512",
+  "en": "Dalloza",
+  "ar": "دللوزة",
+  "desc": "village in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.700001,
+   "lon": 36.578831
+  }
+ },
+ {
+  "id": "Q109892063",
+  "en": "Khirbat Has",
+  "ar": "خربة حاس",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.637924,
+   "lon": 36.570892
+  }
+ },
+ {
+  "id": "Q109892967",
+  "en": "Khirbet al-Khatib",
+  "ar": "خربة الكاتب",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.213673,
+   "lon": 36.638126
+  }
+ },
+ {
+  "id": "Q109893536",
+  "en": "Khirbet Sarqiye",
+  "ar": "خربة",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.95,
+   "lon": 36.6333
+  }
+ },
+ {
+  "id": "Q109894020",
+  "en": "Ma'aramaya",
+  "ar": "معرمايا",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.204285,
+   "lon": 36.597363
+  }
+ },
+ {
+  "id": "Q109896173",
+  "en": "Sheikh Suleiman",
+  "ar": "شيخ سليمان",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.275337,
+   "lon": 36.909538
+  }
+ },
+ {
+  "id": "Q109896703",
+  "en": "Takleh",
+  "ar": "تقلا",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.319168,
+   "lon": 36.847488
+  }
+ },
+ {
+  "id": "Q110239771",
+  "en": "Temple of Aphlad",
+  "ar": "معبد أفلاد",
+  "fr": "temple d'Aphlad",
+  "desc": "temple building located in the southwest corner of Dura-Europos",
+  "sitelinks": 1,
+  "wiki_en": "Temple of Aphlad",
+  "kind": [
+   "Q839954",
+   "Q44539",
+   "Q814254"
+  ],
+  "coord": {
+   "lat": 34.743999,
+   "lon": 40.728506
+  }
+ },
+ {
+  "id": "Q110756548",
+  "ar": "مسجد المنصور",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q110915468",
+  "en": "Dair al Farus",
+  "ar": "دير الفاروس",
+  "desc": "ancient Roman monastery was located in Latakia, Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q44613"
+  ]
+ },
+ {
+  "id": "Q111787321",
+  "en": "Qulay'ah Castle",
+  "ar": "قلعة القليعة",
+  "desc": "castle in Latakia Governorate, Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.32611111111111,
+   "lon": 36.12277777777778
+  }
+ },
+ {
+  "id": "Q111787642",
+  "en": "Khariba Castle",
+  "ar": "قلعة الخريبة",
+  "desc": "castle in Tartus Governorate, Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.10444444444445,
+   "lon": 35.97472222222222
+  }
+ },
+ {
+  "id": "Q111944022",
+  "en": "Al-Jarud",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 1,
+  "wiki_en": "Al-Jarud",
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.583333333333336,
+   "lon": 39.583333333333336
+  }
+ },
+ {
+  "id": "Q111944296",
+  "en": "Tall Mahra",
+  "sitelinks": 1,
+  "wiki_en": "Tall Mahra",
+  "kind": [
+   "Q22674925",
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q112162623",
+  "ar": "مسجد أبي العلاء المعري",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q114087460",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.24472222222222,
+   "lon": 38.124722222222225
+  }
+ },
+ {
+  "id": "Q115857912",
+  "en": "House H2-D",
+  "ar": "بيت الكهنة",
+  "fr": "Maison H2-D",
+  "desc": "ancient building located in the southeast corner of block H2 in Dura-Europos (Syria)",
+  "sitelinks": 1,
+  "wiki_en": "House of Priests",
+  "kind": [
+   "Q839954",
+   "Q814254",
+   "Q210272"
+  ],
+  "coord": {
+   "lat": 34.746526,
+   "lon": 40.731168
+  }
+ },
+ {
+  "id": "Q115864998",
+  "ar": "السرايا الحميدية (اللاذقية)",
+  "sitelinks": 1,
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 35.51599738023908,
+   "lon": 35.77428642760405
+  }
+ },
+ {
+  "id": "Q117614775",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954",
+   "Q515"
+  ],
+  "coord": {
+   "lat": 32.85388889,
+   "lon": 36.6275
+  }
+ },
+ {
+  "id": "Q121295480",
+  "en": "Necropolis, Dura-Europos",
+  "ar": "مقبرة، دورا أوروبوس",
+  "desc": "ancient cemetery located outside the city walls of Dura-Europos",
+  "sitelinks": 1,
+  "kind": [
+   "Q200141",
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q121301899",
+  "en": "Arch of Trajan, Dura-Europos",
+  "ar": "قوس تراجان في دورا أوروبوس",
+  "fr": "arc de Trajan à Doura-Europos",
+  "desc": "triple bay arch located outside walls of Dura-Europos c.1.7 km NW of Palmyrene Gate; inscription dedicated to Trajan by Legio III Cyrenaica, duplicated on each side of arch",
+  "sitelinks": 1,
+  "kind": [
+   "Q2065736",
+   "Q143912",
+   "Q4989906"
+  ],
+  "coord": {
+   "lat": 34.754248309896205,
+   "lon": 40.71135975207601
+  }
+ },
+ {
+  "id": "Q125497478",
+  "en": "Sts. Peter and Paul Church, Damascus",
+  "ar": "كنيسة القديسان بطرس وبولس",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q130632275",
+  "en": "Holy Mother of God church",
+  "desc": "Armenian Apostolic church in Raqqa",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q131534645",
+  "en": "Al Maysari",
+  "ar": "الميسري",
+  "desc": "ancient site in Syria",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.6,
+   "lon": 36.13333333333333
+  }
+ },
+ {
+  "id": "Q131589323",
+  "ar": "جامع الدالاتي",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q132690281",
+  "ar": "جامع البشورة",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q132690283",
+  "ar": "جامع الحاج سليمان الأيوبي",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q132690284",
+  "ar": "جامع الجوزة",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q132690285",
+  "ar": "جامع الدقاق",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.48677946905148,
+   "lon": 36.29498441914421
+  }
+ },
+ {
+  "id": "Q132690286",
+  "ar": "مسجد تحت القناطر",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q132690287",
+  "ar": "مسجد باب السلام",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q132690288",
+  "ar": "جامع حسان",
+  "sitelinks": 1,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q134591125",
+  "en": "Church of Saint Elias, Izra",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q135831075",
+  "en": "Alsadr Host",
+  "ar": "مضيف آل الصدر",
+  "desc": "Service locations affiliated with the Shiite National Movement in Iraq, Syria, and Iran, Lebanon",
+  "sitelinks": 1,
+  "kind": [
+   "Q205398",
+   "Q32815",
+   "Q141140"
+  ],
+  "coord": {
+   "lat": 32.0066587,
+   "lon": 44.3339733
+  }
+ },
+ {
+  "id": "Q136705820",
+  "en": "St. George’s Church (Qunaytra)",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.1274797,
+   "lon": 35.8263195
+  }
+ },
+ {
+  "id": "Q138119676",
+  "ar": "تل خنيدج",
+  "sitelinks": 1,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q139936820",
+  "en": "Jesus the King church",
+  "desc": "Chaldean catholic church",
+  "sitelinks": 1,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.5079655,
+   "lon": 40.731736
+  }
+ },
+ {
+  "id": "Q1183359",
+  "en": "Deir Khabiye",
+  "fr": "Deir Khabiye",
+  "desc": "archaeological site",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 33.36666667,
+   "lon": 36.15
+  }
+ },
+ {
+  "id": "Q30289729",
+  "en": "Arab Center for the Studies of Arid Zones and Dry Lands",
+  "desc": "facility in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q13226383"
+  ],
+  "coord": {
+   "lat": 33.520905,
+   "lon": 36.256656
+  }
+ },
+ {
+  "id": "Q31027144",
+  "en": "Ras Shamra acropolis",
+  "fr": "Acropole de Ras Shamra",
+  "desc": "archeological site of Ugarit",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q66204350",
+  "en": "Deirouné",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.2106,
+   "lon": 36.6597
+  }
+ },
+ {
+  "id": "Q66204356",
+  "en": "Kafr Aqareb",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.0342,
+   "lon": 36.4406
+  }
+ },
+ {
+  "id": "Q68042005",
+  "en": "Museum of Bosra",
+  "desc": "museum in Bosra",
+  "sitelinks": 0,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 32.517813,
+   "lon": 36.481435
+  }
+ },
+ {
+  "id": "Q70736129",
+  "en": "Farouk mosque, Qamishli",
+  "desc": "Mosque in Qasmishli",
+  "sitelinks": 0,
+  "kind": [
+   "Q24398318",
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 37.042869,
+   "lon": 41.223747
+  }
+ },
+ {
+  "id": "Q71551696",
+  "en": "Citadel of Dura Europos",
+  "ar": "قلعة دورا أوروبوس",
+  "desc": "fortified hill inside of Dura-Europos, located on the eastern side of the city",
+  "sitelinks": 0,
+  "kind": [
+   "Q57821",
+   "Q88291",
+   "Q814254"
+  ],
+  "coord": {
+   "lat": 34.750394284712705,
+   "lon": 40.73201983197092
+  }
+ },
+ {
+  "id": "Q71551699",
+  "en": "Citadel`s Ward, Cyrrhus",
+  "desc": "fortifications",
+  "sitelinks": 0,
+  "kind": [
+   "Q57821"
+  ],
+  "coord": {
+   "lat": 36.752319,
+   "lon": 36.960278
+  }
+ },
+ {
+  "id": "Q71551703",
+  "en": "Citadel of Cyrrhus",
+  "desc": "fortifications",
+  "sitelinks": 0,
+  "kind": [
+   "Q57821"
+  ],
+  "coord": {
+   "lat": 36.743343,
+   "lon": 36.955002
+  }
+ },
+ {
+  "id": "Q71551790",
+  "en": "Fort at Resafa",
+  "desc": "fortifications",
+  "sitelinks": 0,
+  "kind": [
+   "Q57821"
+  ],
+  "coord": {
+   "lat": 35.628994,
+   "lon": 38.758106
+  }
+ },
+ {
+  "id": "Q71551794",
+  "en": "Ghassanid praetorium of Resafa",
+  "desc": "fortifications",
+  "sitelinks": 0,
+  "kind": [
+   "Q57821"
+  ],
+  "coord": {
+   "lat": 35.632568,
+   "lon": 38.75861
+  }
+ },
+ {
+  "id": "Q71551833",
+  "en": "Citadel of Zenobia",
+  "desc": "fortifications",
+  "sitelinks": 0,
+  "kind": [
+   "Q57821"
+  ],
+  "coord": {
+   "lat": 35.689594,
+   "lon": 39.818642
+  }
+ },
+ {
+  "id": "Q73900616",
+  "en": "Tell Shermola",
+  "desc": "Archaeological hill site in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q755017",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 37.097275,
+   "lon": 40.929354
+  }
+ },
+ {
+  "id": "Q74201133",
+  "en": "Great Mosque of Amuda",
+  "desc": "mosque in Amuda",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 37.105381,
+   "lon": 40.930017
+  }
+ },
+ {
+  "id": "Q82074068",
+  "en": "Temple of Jupiter at Hamah",
+  "fr": "temple de Jupiter",
+  "desc": "temple",
+  "sitelinks": 0,
+  "kind": [
+   "Q44539",
+   "Q839954",
+   "Q867143"
+  ],
+  "coord": {
+   "lat": 35.134167,
+   "lon": 36.745277
+  }
+ },
+ {
+  "id": "Q82074229",
+  "en": "Caesareum of Palmyra",
+  "fr": "césaréum de Palmyre",
+  "desc": "temple",
+  "sitelinks": 0,
+  "kind": [
+   "Q44539",
+   "Q867143",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.551052,
+   "lon": 38.268139
+  }
+ },
+ {
+  "id": "Q100272845",
+  "en": "Ugarit",
+  "fr": "Ougarit",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.601944,
+   "lon": 35.785556
+  }
+ },
+ {
+  "id": "Q105958229",
+  "en": "Building 18011-266",
+  "desc": "building 18011/266 in Acre",
+  "sitelinks": 0,
+  "kind": [
+   "Q81266580",
+   "Listed Building in Acre",
+   "Q213441"
+  ],
+  "coord": {
+   "lat": 32.92039166666667,
+   "lon": 35.06773611111111
+  }
+ },
+ {
+  "id": "Q105958594",
+  "en": "Building 18011-267",
+  "desc": "building 18011/267 in Acre",
+  "sitelinks": 0,
+  "kind": [
+   "Q81266580",
+   "Listed Building in Acre",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.920294444444444,
+   "lon": 35.067480555555555
+  }
+ },
+ {
+  "id": "Q105968156",
+  "en": "18011-268",
+  "desc": "building 18011-268",
+  "sitelinks": 0,
+  "kind": [
+   "Q81266580",
+   "Listed Building in Acre",
+   "Q699405"
+  ],
+  "coord": {
+   "lat": 32.920366666666666,
+   "lon": 35.06762222222222
+  }
+ },
+ {
+  "id": "Q105968389",
+  "en": "Building 18011-269",
+  "desc": "building 18011/269 in Acre",
+  "sitelinks": 0,
+  "kind": [
+   "Q81266580",
+   "Listed Building in Acre",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.92030277777778,
+   "lon": 35.067658333333334
+  }
+ },
+ {
+  "id": "Q105968586",
+  "en": "Building 18011-246",
+  "desc": "building 18011/246in Acre",
+  "sitelinks": 0,
+  "kind": [
+   "Q81266580",
+   "Listed Building in Acre",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.92039722222222,
+   "lon": 35.06760277777778
+  }
+ },
+ {
+  "id": "Q107370651",
+  "en": "City wall of Dura-Europos",
+  "ar": "سور مدينة دورا أوروبوس",
+  "fr": "mur d'enceinte de Doura-Europos",
+  "desc": "fortified wall encircling the city of Dura-Europos built primarily of locally-quarried ashlar limestone blocks",
+  "sitelinks": 0,
+  "kind": [
+   "Q937228",
+   "Q109607",
+   "Q2065736"
+  ]
+ },
+ {
+  "id": "Q107776956",
+  "en": "Qadi Askar",
+  "ar": "قاضي عسكر",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q107778902",
+  "en": "Tatarlar",
+  "ar": "تاتارلر",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q107925056",
+  "en": "Beit Wakil",
+  "ar": "بيت وكيل",
+  "desc": "building in Aleppo, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 36.2078052987209,
+   "lon": 37.1566044609473
+  }
+ },
+ {
+  "id": "Q108371767",
+  "en": "Aqabeh",
+  "ar": "العقبة",
+  "desc": "district with the neighborhoods of Bahsita, Khan al-Harir , al-Masaben and Jebb Asad Allah",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108371768",
+  "en": "Bayadah",
+  "ar": "البياضة",
+  "desc": "district with the neighborhoods of Jbeileh, Keltawiyeh and Mustadamiyeh .",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108394982",
+  "en": "Sajlekhan",
+  "ar": "قارلق",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108398155",
+  "en": "Qal'at al-Sharif",
+  "ar": "Qal'at al-Sharif",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108398294",
+  "en": "Al-Qasileh",
+  "ar": "القصيلة",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108398830",
+  "en": "Sahet Bizzeh",
+  "ar": "ساحة بزة",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108398852",
+  "en": "Aghyol",
+  "ar": "أغيول",
+  "fr": "Aghyol",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108398873",
+  "en": "Almaji",
+  "ar": "ألمه جي",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108398890",
+  "en": "Ballat",
+  "ar": "حي البلاط",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108398908",
+  "en": "Ad-Dudu",
+  "ar": "الضوضو",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108398975",
+  "en": "Abraj",
+  "ar": "حي الأبراج",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108402547",
+  "en": "Hazzazeh",
+  "ar": "الهزازة",
+  "fr": "Hazzazeh",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108402567",
+  "en": "Ibn Ya'qoub",
+  "ar": "ابن يعقوب",
+  "fr": "Ibn Ya'qoub",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108402592",
+  "ar": "الصالحين",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108402606",
+  "ar": "صاجليخان",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108402620",
+  "ar": "قسطل المشط",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108402628",
+  "ar": "الكلاسة",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108402638",
+  "ar": "محمد بيك",
+  "desc": "neighborhood in Ancient City of Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108404636",
+  "ar": "بيت محب",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108418545",
+  "en": "Ad-Dallalin",
+  "ar": "الدلالين",
+  "fr": "Ad-Dallalin",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108441935",
+  "en": "Farafira",
+  "ar": "الفرافرة",
+  "desc": "district with the neighborhoods of Bandara , Qastal Hajjarin , ad-Dabbagha al-Atiqa",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108441936",
+  "en": "Altunbogha",
+  "ar": "ألتونبوغا",
+  "desc": "district with the neighborhoods of Oghlubek and Sahet al-Milh.",
+  "sitelinks": 0,
+  "kind": [
+   "Q123705",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q108441984",
+  "en": "The old church of the Holy Mother of God",
+  "ar": "كنيسة والدة الإله المقدسة",
+  "desc": "church of the Armenian Apostolic Church at Jdeydeh quarter, built before 1429",
+  "sitelinks": 0,
+  "kind": [
+   "Q16970",
+   "Q1081138"
+  ]
+ },
+ {
+  "id": "Q109716690",
+  "en": "Kfer Daryan",
+  "ar": "كفر درين",
+  "desc": "archaeological site in Idlib Governorate, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.185833,
+   "lon": 36.689716
+  }
+ },
+ {
+  "id": "Q109716694",
+  "en": "Nuriyeh",
+  "ar": "نورية",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 36.200359,
+   "lon": 36.60445
+  }
+ },
+ {
+  "id": "Q109716707",
+  "en": "Nimrah",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.82442,
+   "lon": 36.70808
+  }
+ },
+ {
+  "id": "Q109716725",
+  "en": "Mushennef",
+  "ar": "لمشنف",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.74379,
+   "lon": 36.77593
+  }
+ },
+ {
+  "id": "Q109717353",
+  "en": "Tell Ade",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q109717354",
+  "en": "Tartus",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q110619451",
+  "en": "Church of the Virgin in Sheikh Suleiman",
+  "desc": "former church building in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q111045720",
+  "en": "Agora, Dura-Europos",
+  "ar": "ساحة دورا أوروبوس العامة",
+  "desc": "group of ashlar buildings at the city center, identified by excavators as civic buildings/public square",
+  "sitelinks": 0,
+  "kind": [
+   "Q187909",
+   "Q174782",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.748121,
+   "lon": 40.729728
+  }
+ },
+ {
+  "id": "Q111547887",
+  "en": "Shughr-Bakas",
+  "desc": "medieval double castle complex",
+  "sitelinks": 0,
+  "kind": [
+   "Q23413"
+  ],
+  "coord": {
+   "lat": 35.85308333333333,
+   "lon": 36.28438888888889
+  }
+ },
+ {
+  "id": "Q112575726",
+  "en": "Tell Qarassa",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.83555555555556,
+   "lon": 36.41372222222222
+  }
+ },
+ {
+  "id": "Q113161342",
+  "en": "Moudjeleia",
+  "desc": "Archaeological site in central Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q113161359",
+  "en": "Behioh",
+  "desc": "Archaeological site in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q113161365",
+  "en": "Rouciha",
+  "desc": "Archaeological site in central Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q114722873",
+  "en": "Orsoua",
+  "desc": "ancient settlement in today's Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q486972",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.64215,
+   "lon": 36.574028
+  }
+ },
+ {
+  "id": "Q115628137",
+  "en": "salle aux gradins, Temple of Artemis Nanaia",
+  "ar": "مسرح دورا أوروبوس",
+  "fr": "théâtre romain de Doura Europos",
+  "desc": "room with tiered seating in a u shape, built in the temple associated with the goddess Artemis Nanaia",
+  "sitelinks": 0,
+  "kind": [
+   "Q19757",
+   "Q839954",
+   "Q1143046"
+  ],
+  "coord": {
+   "lat": 34.746281,
+   "lon": 40.731846
+  }
+ },
+ {
+  "id": "Q116621953",
+  "en": "Block D5, Dura-Europos",
+  "ar": "القطاع D5، دورا أوروبوس",
+  "desc": "city block of Dura-Europos labeled according to modern excavators' scheme",
+  "sitelinks": 0,
+  "kind": [
+   "Q28228887",
+   "Q814254",
+   "Q109607"
+  ],
+  "coord": {
+   "lat": 34.74639,
+   "lon": 40.732285
+  }
+ },
+ {
+  "id": "Q118390421",
+  "en": "Military compound in the Temple of Artemis Azzanathkona",
+  "ar": "المجمع العسكري في معبد أرتميس أزاناثكونا",
+  "desc": "complex of rooms requisitioned for military record keeping and administration, formerly belonging to the Temple of Artemis Azzanathkona",
+  "sitelinks": 0,
+  "kind": [
+   "Q814254",
+   "Q109607",
+   "Q2065736"
+  ],
+  "coord": {
+   "lat": 34.75093936267298,
+   "lon": 40.72690435997545
+  }
+ },
+ {
+  "id": "Q119583432",
+  "en": "House of the excavation, Dura-Europos",
+  "ar": "بيت بعثة التنقيب، دورا-أوروبوس",
+  "desc": "building constructed on the eastern side of Dura-Europos in 1929 to house the Yale-French excavation team",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176"
+  ],
+  "coord": {
+   "lat": 34.74859437224723,
+   "lon": 40.73400177330564
+  }
+ },
+ {
+  "id": "Q123909218",
+  "en": "Middle Mithraeum",
+  "ar": "الميثرايوم الاوسط",
+  "desc": "building phasing for the Mithraeum at Dura-Europos (Syria) defined by H. Pearson in M. I. Rostovtzeff 1939; phasing supplanted by Dirven and McCarty 2020",
+  "sitelinks": 0,
+  "kind": [
+   "Q15401633",
+   "Q4785465",
+   "Q1151014"
+  ]
+ },
+ {
+  "id": "Q124053345",
+  "en": "Eragiza",
+  "desc": "archaeological site located on the eastern bank of the river Euphrates",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ]
+ },
+ {
+  "id": "Q124737010",
+  "en": "Embankment, Dura-Europos",
+  "ar": "الحاجز، دورا أوروبوس",
+  "desc": "feature constructed in the final years of Dura-Europos to shore up western wall of the city against Sassanian attack",
+  "sitelinks": 0,
+  "kind": [
+   "Q814254",
+   "Q109607",
+   "Q210272"
+  ]
+ },
+ {
+  "id": "Q124867091",
+  "en": "Bath E3 Phase 1, Dura-Europos",
+  "ar": "الحمامE3، المرحلة الأولى، دورا أوروبوس",
+  "desc": "building phasing stated in James 2019 for Bath E3 at Dura-Europos",
+  "sitelinks": 0,
+  "kind": [
+   "Q4785465",
+   "Q15401633",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 34.7507776383,
+   "lon": 40.7282376008
+  }
+ },
+ {
+  "id": "Q127905595",
+  "ar": "جامع الدالاتي",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 34.73135305555556,
+   "lon": 36.71796611111111
+  }
+ },
+ {
+  "id": "Q128324547",
+  "en": "Room 43, Temple of Adonis, Dura-Europos",
+  "ar": "الغرفة 43، معبد أدونيس، دورا-أوروبوس",
+  "desc": "Chamber Room containing various material culture from the Temple of Adonis, Dura Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q391414",
+   "Q109607",
+   "Q2065736"
+  ]
+ },
+ {
+  "id": "Q128326333",
+  "en": "Room 38, Temple of Adonis, Dura-Europos",
+  "ar": "الغرفة 38، معبد أدونيس، دورا-أوروبوس",
+  "desc": "small chamber, located in the North Western area of the Temple of Adonis, Dura-Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q391414",
+   "Q109607",
+   "Q2065736"
+  ]
+ },
+ {
+  "id": "Q128704576",
+  "en": "Northern Portico and Side Entrance, Temple of Adonis, Dura-Europos, Syria",
+  "ar": "الرواق الغربي و المدخل الجانبي، معبد أدونيس، دورا-أوروبوس",
+  "desc": "Entrance similar to a Portico, leading into the Northern Naos and Pronaos of the Temple of Adonis, Dura-Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q391414",
+   "Q109607",
+   "Q185600"
+  ]
+ },
+ {
+  "id": "Q130218929",
+  "en": "Ras Shamra Museum",
+  "fr": "Musée de Ras Shamra",
+  "desc": "museum in Ras Shamra (Ugarit), Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q131438505",
+  "en": "Courtyard,  Temple of Adonis, Dura-Europos",
+  "desc": "Courtyard compromising the centre of the Temple of Adonis, Dura-Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q309250",
+   "Q391414",
+   "Q2065736"
+  ]
+ },
+ {
+  "id": "Q131783820",
+  "en": "Room 34, Temple of Adonis, Dura-Europos",
+  "desc": "Chamber Room containing various material culture from the Temple of Adonis, Dura Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q814254",
+   "Q109607",
+   "Q2065736"
+  ]
+ },
+ {
+  "id": "Q131783942",
+  "en": "Room 9, Temple of Adonis, Dura-Europos",
+  "desc": "Chamber Room containing various material culture from the Temple of Adonis, Dura Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q391414",
+   "Q109607",
+   "Q2065736"
+  ]
+ },
+ {
+  "id": "Q131784001",
+  "en": "Room 46, Temple of Adonis, Dura-Europos",
+  "desc": "Chamber Room containing various material culture from the Temple of Adonis, Dura Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q391414",
+   "Q109607",
+   "Q2065736"
+  ]
+ },
+ {
+  "id": "Q131830877",
+  "en": "Room 13, Temple of Adonis, Dura-Europos, Syria",
+  "desc": "Chamber Room containing various material culture from the Temple of Adonis, Dura Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q391414",
+   "Q839954",
+   "Q180516"
+  ]
+ },
+ {
+  "id": "Q131831176",
+  "en": "Room 15, Temple of Adonis, Dura-Europos, Syria",
+  "desc": "Chamber Room containing various material culture from the Temple of Adonis, Dura Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q391414",
+   "Q109607",
+   "Q180516"
+  ]
+ },
+ {
+  "id": "Q131840867",
+  "en": "Room 24, Temple of Adonis, Dura-Europos",
+  "desc": "chamber room containing various material culture from the Temple of Adonis, Dura-Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q391414",
+   "Q109607",
+   "Q2065736"
+  ]
+ },
+ {
+  "id": "Q131840868",
+  "en": "Room 18, Temple of Adonis, Dura-Europos",
+  "desc": "Chamber Room containing various material culture from the Temple of Adonis, Dura Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q391414",
+   "Q109607",
+   "Q2065736"
+  ]
+ },
+ {
+  "id": "Q131840870",
+  "en": "Room 26, Temple of Adonis, Dura-Europos",
+  "desc": "Chamber Room containing various material culture from the Temple of Adonis, Dura Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q391414",
+   "Q109607",
+   "Q2065736"
+  ]
+ },
+ {
+  "id": "Q131840871",
+  "en": "Room 29, Temple of Adonis, Dura-Europos",
+  "desc": "Chamber Room containing various material culture from the Temple of Adonis, Dura Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q391414",
+   "Q109607",
+   "Q2065736"
+  ]
+ },
+ {
+  "id": "Q131840872",
+  "en": "Room 32, Temple of Adonis, Dura-Europos",
+  "desc": "Chamber Room containing various material culture from the Temple of Adonis, Dura Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q391414",
+   "Q109607",
+   "Q2065736"
+  ]
+ },
+ {
+  "id": "Q133933914",
+  "en": "Tell Fudayn",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.363055555555555,
+   "lon": 40.562777777777775
+  }
+ },
+ {
+  "id": "Q134845315",
+  "en": "Room 31, House L7-A, Dura-Europos",
+  "desc": "Chamber room within the House of the Roman Scribes, Dura-Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q391414",
+   "Q109607",
+   "Q2065736"
+  ]
+ },
+ {
+  "id": "Q134879012",
+  "en": "Room 33, House L7-A, Dura-Europos",
+  "desc": "Chamber room within the House of the Roman Scribes, Dura-Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q391414",
+   "Q109607",
+   "Q2065736"
+  ]
+ },
+ {
+  "id": "Q134887613",
+  "en": "Room 38, House L7-A, Dura-Europos",
+  "desc": "Entry passage within the House of the Roman Scribes, Dura-Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q391414",
+   "Q109607",
+   "Q2065736"
+  ]
+ },
+ {
+  "id": "Q134888550",
+  "en": "Room 38a, House L7-A, Dura-Europos",
+  "desc": "Chamber room within the House of the Roman Scribes, Dura-Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q391414",
+   "Q109607",
+   "Q2065736"
+  ]
+ },
+ {
+  "id": "Q134970151",
+  "en": "Room 36, House L7-A, Dura-Europos",
+  "desc": "Major suite within the House of the Roman Scribes, Dura-Europos, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q391414",
+   "Q109607",
+   "Q2065736"
+  ]
+ },
+ {
+  "id": "Q134979561",
+  "en": "Courtyard, House L7-A, Dura-Europos",
+  "desc": "The courtyard within the House of the Roman Scribes, Dura-Europos, Syria.",
+  "sitelinks": 0,
+  "kind": [
+   "Q391414",
+   "Q109607",
+   "Q2065736"
+  ]
+ },
+ {
+  "id": "Q135012247",
+  "en": "Mar Elias Church, Damascus",
+  "fr": "église Mar Elias",
+  "desc": "church in Damascus",
+  "sitelinks": 0,
+  "kind": [
+   "Q16970"
+  ]
+ },
+ {
+  "id": "Q135448347",
+  "en": "AlJawhara tower (syria)",
+  "ar": "برج الجوهرة (سوريا)",
+  "sitelinks": 0,
+  "kind": [
+   "Q12518"
+  ]
+ },
+ {
+  "id": "Q136522717",
+  "en": "El Meirah",
+  "desc": "archaeological site in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.18807777777778,
+   "lon": 38.90765277777778
+  }
+ },
+ {
+  "id": "Q138388797",
+  "en": "Abis Mosque",
+  "desc": "Mosque in Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q138646792",
+  "desc": "mosque in Daraa, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 32.5216179,
+   "lon": 36.4806175
+  }
+ },
+ {
+  "id": "Q138646793",
+  "desc": "mosque in Daraa, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 32.5203781,
+   "lon": 36.4811935
+  }
+ },
+ {
+  "id": "Q138646819",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.1999424581325,
+   "lon": 37.1622971595775
+  }
+ },
+ {
+  "id": "Q138646820",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.1954685450186,
+   "lon": 37.1531395595744
+  }
+ },
+ {
+  "id": "Q138646821",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.2017259906775,
+   "lon": 37.1648134430595
+  }
+ },
+ {
+  "id": "Q138646822",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.2013694013024,
+   "lon": 37.16604299412
+  }
+ },
+ {
+  "id": "Q138646823",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.2031920039845,
+   "lon": 37.1672750160175
+  }
+ },
+ {
+  "id": "Q138646824",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.2075714389665,
+   "lon": 37.1573016876904
+  }
+ },
+ {
+  "id": "Q138646825",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.2042927556338,
+   "lon": 37.1676572954524
+  }
+ },
+ {
+  "id": "Q138646826",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.2036190958351,
+   "lon": 37.1559853921743
+  }
+ },
+ {
+  "id": "Q138646827",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.2144019332046,
+   "lon": 37.1679760733302
+  }
+ },
+ {
+  "id": "Q138646828",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.1962663128281,
+   "lon": 37.1545969970014
+  }
+ },
+ {
+  "id": "Q138646830",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.1953675973434,
+   "lon": 37.1571980048243
+  }
+ },
+ {
+  "id": "Q138646831",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.1863692531964,
+   "lon": 37.1554155527484
+  }
+ },
+ {
+  "id": "Q138646832",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.1997004731886,
+   "lon": 37.1656004659004
+  }
+ },
+ {
+  "id": "Q138646833",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.2002203267363,
+   "lon": 37.1584771953255
+  }
+ },
+ {
+  "id": "Q138646834",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.1994080558439,
+   "lon": 37.1622585136534
+  }
+ },
+ {
+  "id": "Q138646835",
+  "desc": "mosque in Aleppo, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 36.370594,
+   "lon": 37.5169868
+  }
+ },
+ {
+  "id": "Q138646959",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5098689499329,
+   "lon": 36.3054691906263
+  }
+ },
+ {
+  "id": "Q138646960",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.4937570071018,
+   "lon": 36.2979646524343
+  }
+ },
+ {
+  "id": "Q138646961",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5103541556843,
+   "lon": 36.2978989056011
+  }
+ },
+ {
+  "id": "Q138646963",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5124564001782,
+   "lon": 36.3018411233258
+  }
+ },
+ {
+  "id": "Q138646964",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5274813623277,
+   "lon": 36.2852643644489
+  }
+ },
+ {
+  "id": "Q138646965",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5345689468729,
+   "lon": 36.2942195914798
+  }
+ },
+ {
+  "id": "Q138646966",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.4912986784162,
+   "lon": 36.2974210328444
+  }
+ },
+ {
+  "id": "Q138646967",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5136935128109,
+   "lon": 36.3045599695022
+  }
+ },
+ {
+  "id": "Q138646968",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5135719888808,
+   "lon": 36.3178336986416
+  }
+ },
+ {
+  "id": "Q138646969",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5152398303442,
+   "lon": 36.3000527116895
+  }
+ },
+ {
+  "id": "Q138646970",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5058173354536,
+   "lon": 36.30258750575
+  }
+ },
+ {
+  "id": "Q138646971",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5066194216995,
+   "lon": 36.3024261020903
+  }
+ },
+ {
+  "id": "Q138646972",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5086093215195,
+   "lon": 36.3010157791015
+  }
+ },
+ {
+  "id": "Q138646973",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5084142887483,
+   "lon": 36.3035637017992
+  }
+ },
+ {
+  "id": "Q138646974",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5085091075969,
+   "lon": 36.3044112962806
+  }
+ },
+ {
+  "id": "Q138646975",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5116235233868,
+   "lon": 36.3108966764104
+  }
+ },
+ {
+  "id": "Q138646976",
+  "desc": "mosque in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 33.5144982901657,
+   "lon": 36.2892859604697
+  }
+ },
+ {
+  "id": "Q138647552",
+  "desc": "church in Homs, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 34.2682734547282,
+   "lon": 37.0774280660334
+  }
+ },
+ {
+  "id": "Q138647553",
+  "desc": "church in Idlib, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 36.1690598,
+   "lon": 36.5807114
+  }
+ },
+ {
+  "id": "Q138647565",
+  "desc": "church in Damascus, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q16970"
+  ],
+  "coord": {
+   "lat": 33.5106223261208,
+   "lon": 36.3128099676965
+  }
+ },
+ {
+  "id": "Q138647608",
+  "desc": "tower in Aleppo, Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q12518"
+  ],
+  "coord": {
+   "lat": 36.1983043034442,
+   "lon": 37.1632394639618
+  }
+ },
+ {
+  "id": "Q138807757",
+  "en": "Small Temple of Bel",
+  "ar": "معبد بيل الصغير",
+  "fr": "Sanctuaire de Bel",
+  "desc": "Temple attributed to Bel, found in Block M5, Dura-Europos",
+  "sitelinks": 0,
+  "kind": [
+   "Q44539",
+   "Q109607",
+   "Q814254"
+  ]
+ },
+ {
+  "id": "Q139592932",
+  "en": "Roman theater of Adraha",
+  "sitelinks": 0,
+  "kind": [
+   "Q19757",
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.6126816604,
+   "lon": 36.099404607
+  }
+ },
+ {
+  "id": "Q139741292",
+  "en": "Dura-Europos Site Museum",
+  "desc": "Archaeological site museum at Dura-Europos, established in 2005",
+  "sitelinks": 0,
+  "kind": [
+   "Q33506"
+  ],
+  "coord": {
+   "lat": 34.748714,
+   "lon": 40.733837
+  }
+ },
+ {
+  "id": "Q140757942",
+  "en": "Tell Sehmani",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 35.512344,
+   "lon": 35.838272
+  }
+ },
+ {
+  "id": "Q141321640",
+  "en": "Praetorium of Rusafah",
+  "desc": "building in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176",
+   "Q1309666"
+  ]
+ },
+ {
+  "id": "Q141322888",
+  "en": "Mosques of al-Walid",
+  "desc": "mosques built by Abd-al Malik's successor",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141324964",
+  "en": "Zaytuna of Hisham",
+  "desc": "building in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q141328214",
+  "en": "Umayyad buildings of Syria",
+  "desc": "buildings built by the Umayyads",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q141395414",
+  "en": "Great Mosque of Latakia",
+  "ar": "الجامع الكبير في اللاذقية",
+  "desc": "Mosque in Latakia",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ],
+  "coord": {
+   "lat": 35.51635298276532,
+   "lon": 35.78070962892714
+  }
+ },
+ {
+  "id": "Q141493721",
+  "ar": "دار القرآن الكريم الصابونية",
+  "sitelinks": 0,
+  "kind": [
+   "Q3914",
+   "Q132834",
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141524505",
+  "en": "Mosque of al-Bab",
+  "desc": "mosque in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141524624",
+  "en": "Jami' al-Hanabila",
+  "desc": "building in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q41176"
+  ]
+ },
+ {
+  "id": "Q141524647",
+  "en": "Mosque of Jazira",
+  "desc": "mosque in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141527513",
+  "en": "Jami' al-Tawba",
+  "desc": "building in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141527530",
+  "en": "Artuqid domed mosque",
+  "desc": "building in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q32815"
+  ]
+ },
+ {
+  "id": "Q141624638",
+  "en": "Roman House",
+  "desc": "replica Roman house created using experimental archaeology techniques in the early 20th century",
+  "sitelinks": 0,
+  "kind": [
+   "Q814254",
+   "Q210272",
+   "Q33506"
+  ]
+ },
+ {
+  "id": "Q141807569",
+  "en": "el-Araj",
+  "desc": "archaeological site at the mouth of the Jordan on the Sea of Galilee, proposed by its excavators as Bethsaida-Julias",
+  "sitelinks": 0,
+  "kind": [
+   "Q839954"
+  ],
+  "coord": {
+   "lat": 32.89333,
+   "lon": 35.61917
+  }
+ }
+]

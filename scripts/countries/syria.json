@@ -1,0 +1,527 @@
+{
+ "country": "syria",
+ "note": "Settings for the Syria harvest (26 December 2026). Scope (founder, 26 Dec 2026): today's Syria in every era, from the Palaeolithic of the Orontes and the Euphrates, Ebla, Mari and Ugarit to today; neighbouring lands appear only where the story passes through them. Contested history as labelled perspectives (Sunni, Alawite, Druze, Christian, Kurdish, Ismaili, academic); Hama 1982 and the war since 2011 told from UN and academic sources without naming any blocked group (hard block). English prose first.",
+ "wikidata": {
+  "country": "Q858",
+  "civilisations": [
+   "Q13415123",
+   "Q3183526",
+   "Q8575586",
+   "Q207118",
+   "Q3076765",
+   "Q625649"
+  ],
+  "extra_areas": [
+   "Q619829"
+  ],
+  "religions": [],
+  "states_query": "states (subclass of Q3024240 historical country) whose capital lies in Q858",
+  "states_exclude": [],
+  "positions": [
+   "Q648464",
+   "Q7243302",
+   "Q67497236",
+   "Q15073353"
+  ],
+  "subjects": [
+   "Q209496",
+   "Q163943",
+   "Q230386",
+   "Q1792998",
+   "Q210540",
+   "Q683045",
+   "Q4513182",
+   "Q1290529",
+   "Q185461"
+  ],
+  "place_name": "Syria"
+ },
+ "pleiades_bbox": [
+  35.5,
+  32.2,
+  42.5,
+  37.4
+ ],
+ "gazetteer": {
+  "wikidata_country": "Q858",
+  "note": "Wikidata only: GeoNames' dump host and Geofabrik's extracts are disallowed by robots.txt (Turkey's check); geoBoundaries SYR ADM1/ADM2 go to places/admin-divisions/; OCHA and HOT place lists on HDX for the coordinates join (Iraq's lesson)"
+ },
+ "position_states": {
+  "Q648464": "Q858",
+  "Q7243302": "Q858",
+  "Q67497236": "Q8575586",
+  "Q15073353": "Q3934822"
+ },
+ "land": {
+  "note": "Filters index/must-not-miss to what lies in, comes from or ruled today's Syria (scripts/must_not_miss.py). states: their citizens, works and participants count as the land's; also_states: kept in the state list only (empires whose centre lay elsewhere, or states shared with Lebanon or Egypt); not_land_countries: modern neighbours inside the box.",
+  "states": [
+   "Q858",
+   "Q131404661",
+   "Q146885",
+   "Q146880",
+   "Q146872",
+   "Q146562",
+   "Q130802",
+   "Q146740",
+   "Q146600",
+   "Q108868568",
+   "Q133714844",
+   "Q619829",
+   "Q1372503",
+   "Q1493892",
+   "Q3934822",
+   "Q3043596",
+   "Q3076765",
+   "Q3175929",
+   "Q2294218",
+   "Q25400571",
+   "Q189545",
+   "Q877875",
+   "Q3139438",
+   "Q733668",
+   "Q617218",
+   "Q625649",
+   "Q878717",
+   "Q11909456",
+   "Q4495225",
+   "Q481766",
+   "Q2004491",
+   "Q244762",
+   "Q5743",
+   "Q191369",
+   "Q630734",
+   "Q8575586",
+   "Q207118",
+   "Q27150039",
+   "Q3183526",
+   "Q13415123"
+  ],
+  "also_states": [
+   "Q12544",
+   "Q2277",
+   "Q93180",
+   "Q389688",
+   "Q10914393",
+   "Q4496560",
+   "Q178665",
+   "Q12490507",
+   "Q12536",
+   "Q160307",
+   "Q828665",
+   "Q726798",
+   "Q837187",
+   "Q3708094",
+   "Q180114",
+   "Q282428",
+   "Q178084",
+   "Q484195",
+   "Q12560",
+   "Q235030",
+   "Q272033",
+   "Q6563843",
+   "Q139708",
+   "Q170468",
+   "Q1986139",
+   "Q83891",
+   "Q11029653",
+   "Q624887",
+   "Q4461035",
+   "Q733897"
+  ],
+  "not_land_countries": [
+   "Q43",
+   "Q796",
+   "Q810",
+   "Q822",
+   "Q801",
+   "Q219060",
+   "Q229"
+  ],
+  "bbox": [
+   35.5,
+   32.2,
+   42.5,
+   37.4
+  ]
+ },
+ "museum_filters": {
+  "met_search": [
+   {
+    "q": "Syria",
+    "hasImages": "true"
+   },
+   {
+    "q": "Syrian",
+    "hasImages": "true"
+   },
+   {
+    "q": "Damascus",
+    "hasImages": "true"
+   },
+   {
+    "q": "Aleppo",
+    "hasImages": "true"
+   },
+   {
+    "q": "Palmyra",
+    "hasImages": "true"
+   },
+   {
+    "q": "Palmyrene",
+    "hasImages": "true"
+   },
+   {
+    "q": "Dura-Europos",
+    "hasImages": "true"
+   },
+   {
+    "q": "Apamea",
+    "hasImages": "true"
+   },
+   {
+    "q": "Bosra",
+    "hasImages": "true"
+   },
+   {
+    "q": "Raqqa",
+    "hasImages": "true"
+   },
+   {
+    "q": "Hama",
+    "hasImages": "true"
+   },
+   {
+    "q": "Homs",
+    "hasImages": "true"
+   },
+   {
+    "q": "Emesa",
+    "hasImages": "true"
+   },
+   {
+    "q": "Ugarit",
+    "hasImages": "true"
+   },
+   {
+    "q": "Ras Shamra",
+    "hasImages": "true"
+   },
+   {
+    "q": "Ebla",
+    "hasImages": "true"
+   },
+   {
+    "q": "Mari",
+    "hasImages": "true"
+   },
+   {
+    "q": "Tell Halaf",
+    "hasImages": "true"
+   },
+   {
+    "q": "Arslan Tash",
+    "hasImages": "true"
+   },
+   {
+    "q": "Tell Brak",
+    "hasImages": "true"
+   },
+   {
+    "q": "Tell Leilan",
+    "hasImages": "true"
+   },
+   {
+    "q": "Qatna",
+    "hasImages": "true"
+   },
+   {
+    "q": "Resafa",
+    "hasImages": "true"
+   },
+   {
+    "q": "Qasr al-Hayr",
+    "hasImages": "true"
+   },
+   {
+    "q": "Latakia",
+    "hasImages": "true"
+   },
+   {
+    "q": "Tartus",
+    "hasImages": "true"
+   },
+   {
+    "q": "Deir ez-Zor",
+    "hasImages": "true"
+   },
+   {
+    "q": "Hauran",
+    "hasImages": "true"
+   },
+   {
+    "q": "Druze",
+    "hasImages": "true"
+   },
+   {
+    "q": "Umayyad",
+    "hasImages": "true"
+   },
+   {
+    "q": "Ayyubid",
+    "hasImages": "true"
+   },
+   {
+    "q": "Mamluk",
+    "hasImages": "true"
+   },
+   {
+    "q": "Damascene",
+    "hasImages": "true"
+   },
+   {
+    "q": "Syro-Hittite",
+    "hasImages": "true"
+   },
+   {
+    "q": "North Syrian",
+    "hasImages": "true"
+   },
+   {
+    "q": "Seleucid",
+    "hasImages": "true"
+   },
+   {
+    "q": "Ghassanid",
+    "hasImages": "true"
+   },
+   {
+    "q": "Zenobia",
+    "hasImages": "true"
+   },
+   {
+    "q": "Saladin",
+    "hasImages": "true"
+   },
+   {
+    "q": "Nur al-Din",
+    "hasImages": "true"
+   },
+   {
+    "q": "Krak des Chevaliers",
+    "hasImages": "true"
+   },
+   {
+    "q": "Maaloula",
+    "hasImages": "true"
+   },
+   {
+    "q": "Syriac",
+    "hasImages": "true"
+   },
+   {
+    "q": "Orontes",
+    "hasImages": "true"
+   },
+   {
+    "q": "Habuba Kabira",
+    "hasImages": "true"
+   },
+   {
+    "q": "Tell Ahmar",
+    "hasImages": "true"
+   },
+   {
+    "q": "Halabiye",
+    "hasImages": "true"
+   },
+   {
+    "q": "Jabal Says",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Syria",
+    "q": "*",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Damascus",
+    "q": "*",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Aleppo",
+    "q": "*",
+    "hasImages": "true"
+   },
+   {
+    "geoLocation": "Raqqa",
+    "q": "*",
+    "hasImages": "true"
+   }
+  ],
+  "cleveland_search": [
+   "Syria",
+   "Syrian",
+   "Damascus",
+   "Aleppo",
+   "Palmyra",
+   "Palmyrene",
+   "Raqqa",
+   "Mamluk",
+   "Ayyubid",
+   "Umayyad",
+   "Hama",
+   "Homs",
+   "Dura-Europos",
+   "Apamea",
+   "Seleucid",
+   "Ugarit",
+   "Ebla",
+   "Mari",
+   "Tell Halaf",
+   "Bosra",
+   "Damascene",
+   "Druze",
+   "Hauran",
+   "Zenobia",
+   "Saladin",
+   "Syriac",
+   "Orontes",
+   "Emesa"
+  ],
+  "culture_words": [
+   "syria",
+   "syrian",
+   "syrie",
+   "damasc",
+   "aleppo",
+   "palmyr",
+   "dura-europos",
+   "dura europos",
+   "apamea",
+   "bosra",
+   "bostra",
+   "raqqa",
+   "rakka",
+   "hama",
+   "homs",
+   "emesa",
+   "ugarit",
+   "ras shamra",
+   "ebla",
+   "mari",
+   "tell halaf",
+   "arslan tash",
+   "tell brak",
+   "qatna",
+   "umayyad",
+   "ayyubid",
+   "mamluk",
+   "seleucid",
+   "nabataean",
+   "aramaean",
+   "aramaic",
+   "syriac",
+   "hauran",
+   "druze",
+   "ghassanid",
+   "mitanni",
+   "hurrian",
+   "halaf",
+   "amorite",
+   "crusader",
+   "latakia",
+   "tartus",
+   "resafa",
+   "orontes",
+   "jazira",
+   "khabur"
+  ],
+  "text_words": [
+   "syria\\w*",
+   "syrie\\w*",
+   "syrien\\w*",
+   "damascus",
+   "damasco",
+   "damaskus",
+   "dimashq",
+   "aleppo",
+   "haleb",
+   "halab",
+   "palmyr\\w*",
+   "tadmor",
+   "dura-europos",
+   "doura",
+   "apamea",
+   "bosra",
+   "bostra",
+   "raqq?a",
+   "rakka",
+   "hama",
+   "hamah",
+   "homs",
+   "emesa",
+   "hims",
+   "ugarit\\w*",
+   "ras shamra",
+   "ebla",
+   "\\bmari\\b",
+   "tell halaf",
+   "arslan tash",
+   "tell brak",
+   "leilan",
+   "qatna",
+   "resafa",
+   "rusafa",
+   "qasr al-hayr",
+   "latakia",
+   "lattakia",
+   "tartus",
+   "deir ez-?zor",
+   "hasak\\w*",
+   "qamishl\\w*",
+   "suwayda",
+   "sweida",
+   "hauran",
+   "druze\\w*",
+   "alawit\\w*",
+   "umayyad",
+   "omayyad",
+   "ayyubid",
+   "mamluk\\w*",
+   "mameluk\\w*",
+   "ghassanid",
+   "golan",
+   "quneitra",
+   "idlib",
+   "maaloula",
+   "krak des chevaliers",
+   "orontes",
+   "zenobia",
+   "saladin",
+   "jazira",
+   "khabur",
+   "seleucid\\w*",
+   "nabatae\\w*",
+   "syriac",
+   "aramae\\w*"
+  ],
+  "wellcome_queries": [
+   "syria",
+   "syrian",
+   "damascus",
+   "aleppo",
+   "palmyra",
+   "hama",
+   "homs",
+   "latakia",
+   "raqqa",
+   "druze",
+   "hauran",
+   "orontes",
+   "deir ez-zor",
+   "maaloula"
+  ],
+  "note_open_museums": "26 Dec 2026, Syria open-museums helper: written from iraq.json. met_search (52 queries, among them four geoLocation queries) and the Met's Ancient West Asian Art department (3, through syria-museums.json met_departments_union), cleveland_search (28), wellcome_queries (14), culture_words (the Walters and Penn word sieves) and text_words (the Smithsonian word sieve); every record then passes the Syria test of syria-match.json."
+ }
+}

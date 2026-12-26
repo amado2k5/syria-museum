@@ -1,0 +1,18 @@
+# Zenodo records for Syria ("<record id> <folder>"); found through DataCite (prefix 10.5281), 26 Dec 2026. Concept ids resolve to the latest version.
+# Every title was screened with scripts/syria_screen.py. Left out on review: single-object 3D models mirrored from Sketchfab
+# (Palmyra busts, Dura-Europos shields, Apamea, Damascus muqarnas: museum objects, for the objects helper; one Khabur model
+# carries a speculative "Tower of Babel" note), a notebook-only drought record, commercial stone-trade sets, the
+# Abu Hureyra "cosmic airburst" set (a contested claim; cite the papers, do not reuse as data), self-published essays and
+# reconstruction-finance papers, displacement models built on conflict-event feeds (war data, not heritage).
+25385650 homs-1862-1863-manuscript-atlas
+183872 mapping-ottoman-damascus-news-reports
+18428916 orontes-landuse-soil-river-gauge
+18429152 orontes-net-water-requirements
+18385764 orontes-pmp-results
+18429282 orontes-pmp-input-data
+18384962 orontes-historical-flowout-1992-2013
+24706213 euphrates-tigris-surface-water-desiccation
+8405014 earthquake-2023-3d-displacements
+16930203 earthquake-2023-template-matching-catalog
+15831409 homs-destruction-of-cultural-heritage-dissertation
+10210216 euphrates-tigris-climate-risk-assessment

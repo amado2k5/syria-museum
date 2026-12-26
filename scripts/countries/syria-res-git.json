@@ -1,0 +1,3 @@
+[
+ ["open-syria", "Open-Syria/data-geography", ["data", "LICENSE.md", "README.md"], "datasets/open-syria/data-geography", "CC BY 4.0 for the released data (LICENSE.md: 'Released data artifacts and documentation are intended to be published under ... CC BY 4.0'; attribution to OpenSyria and to the sources listed in data/sources.json: geoBoundaries and OCHA CC BY 3.0 IGO, GeoNames CC BY 4.0, Wikidata CC0, US Census Bureau tables CC BY; OpenStreetMap is marked restricted and not in the release)", [".json", ".md"]]
+]

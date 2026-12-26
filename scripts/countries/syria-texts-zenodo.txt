@@ -1,0 +1,7 @@
+# Zenodo text corpora for Syria (books helper, 26 Dec 2026), run with scripts/zenodo.py syria-texts after the data helper's
+# zenodo.py syria has finished (one download per host). zenodo.py keeps only CC0 / CC BY / CC BY-SA records.
+# Ugarit Texts Database (F. Válek; CSV of the texts of Ugarit and nearby sites, from RSTI, TEO, SAU, KTU), CC BY 4.0.
+12820382 ugarit-texts-database
+# Public Inscriptions from the City of Palmyra, Syria (1-273 CE), Palmyrene Aramaic, Greek and Latin, 1134 inscriptions;
+# Journal of Open Archaeology Data 10.5334/joad.189 states CC BY 4.0. Concept or version id, resolved by zenodo.py.
+18934260 palmyra-public-inscriptions

@@ -1,0 +1,401 @@
+[
+[
+"periodo",
+"d.json",
+"https://data.perio.do/d.json",
+"periods/periodo/periodo-dataset.json",
+"CC0 1.0 (PeriodO)"
+],
+[
+"pleiades",
+"places-csv",
+"https://atlantides.org/downloads/pleiades/dumps/pleiades-places-latest.csv.gz",
+"places/pleiades/pleiades-places-latest.csv.gz",
+"CC BY 3.0 (Pleiades)"
+],
+[
+"pleiades",
+"places-json",
+"https://atlantides.org/downloads/pleiades/json/pleiades-places-latest.json.gz",
+"places/pleiades/pleiades-places-latest.json.gz",
+"CC BY 3.0 (Pleiades)"
+],
+[
+"pleiades",
+"names-csv",
+"https://atlantides.org/downloads/pleiades/dumps/pleiades-names-latest.csv.gz",
+"places/pleiades/pleiades-names-latest.csv.gz",
+"CC BY 3.0 (Pleiades)"
+],
+[
+"pleiades",
+"locations-csv",
+"https://atlantides.org/downloads/pleiades/dumps/pleiades-locations-latest.csv.gz",
+"places/pleiades/pleiades-locations-latest.csv.gz",
+"CC BY 3.0 (Pleiades)"
+],
+[
+"natural-earth",
+"admin0",
+"https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_countries.zip",
+"places/natural-earth/ne_10m_admin_0_countries.zip",
+"Public domain (Natural Earth)"
+],
+[
+"natural-earth",
+"admin0-disputed",
+"https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_0_disputed_areas.zip",
+"places/natural-earth/ne_10m_admin_0_disputed_areas.zip",
+"Public domain (Natural Earth)"
+],
+[
+"natural-earth",
+"admin1",
+"https://naciscdn.org/naturalearth/10m/cultural/ne_10m_admin_1_states_provinces.zip",
+"places/natural-earth/ne_10m_admin_1_states_provinces.zip",
+"Public domain (Natural Earth)"
+],
+[
+"natural-earth",
+"rivers",
+"https://naciscdn.org/naturalearth/10m/physical/ne_10m_rivers_lake_centerlines.zip",
+"places/natural-earth/ne_10m_rivers_lake_centerlines.zip",
+"Public domain (Natural Earth)"
+],
+[
+"natural-earth",
+"populated",
+"https://naciscdn.org/naturalearth/10m/cultural/ne_10m_populated_places.zip",
+"places/natural-earth/ne_10m_populated_places.zip",
+"Public domain (Natural Earth)"
+],
+[
+"natural-earth",
+"coast",
+"https://naciscdn.org/naturalearth/10m/physical/ne_10m_coastline.zip",
+"places/natural-earth/ne_10m_coastline.zip",
+"Public domain (Natural Earth)"
+],
+[
+"al-thurayya",
+"master",
+"https://codeload.github.com/althurayya/althurayya.github.io/tar.gz/refs/heads/master",
+"places/al-thurayya/althurayya-master.tar.gz",
+"CC BY 4.0 (al-Thurayya, Masoumeh Seydi and Maxim Romanov)"
+],
+[
+"awmc",
+"geodata",
+"https://codeload.github.com/AWMC/geodata/tar.gz/refs/heads/master",
+"places/awmc/awmc-geodata-master.tar.gz",
+"ODbL 1.0 (Ancient World Mapping Center)"
+],
+[
+"openfootball",
+"world",
+"https://codeload.github.com/openfootball/world/tar.gz/refs/heads/master",
+"modern/sport/openfootball-world-master.tar.gz",
+"CC0 1.0 (openfootball)"
+],
+[
+"historyatstate",
+"visits",
+"https://codeload.github.com/HistoryAtState/visits/tar.gz/refs/heads/master",
+"modern/historyatstate/visits-master.tar.gz",
+"CC0 1.0 (Office of the Historian)"
+],
+[
+"historyatstate",
+"travels",
+"https://codeload.github.com/HistoryAtState/travels/tar.gz/refs/heads/master",
+"modern/historyatstate/travels-master.tar.gz",
+"CC0 1.0 (Office of the Historian)"
+],
+[
+"geoboundaries",
+"SYR-ADM0",
+"https://github.com/wmgeolab/geoBoundaries/raw/main/releaseData/gbOpen/SYR/ADM0/geoBoundaries-SYR-ADM0-all.zip",
+"places/admin-divisions/geoBoundaries-SYR-ADM0-all.zip",
+"Open Data Commons Open Database License 1.0 (geoBoundaries API metadata, boundaryLicense; OpenStreetMap, Wambacher)"
+],
+[
+"geoboundaries",
+"SYR-ADM1",
+"https://github.com/wmgeolab/geoBoundaries/raw/main/releaseData/gbOpen/SYR/ADM1/geoBoundaries-SYR-ADM1-all.zip",
+"places/admin-divisions/geoBoundaries-SYR-ADM1-all.zip",
+"CC BY 3.0 IGO, Creative Commons Attribution 3.0 Intergovernmental Organisations (geoBoundaries API metadata, boundaryLicense; UNCS and OCHA)"
+],
+[
+"geoboundaries",
+"SYR-ADM2",
+"https://github.com/wmgeolab/geoBoundaries/raw/main/releaseData/gbOpen/SYR/ADM2/geoBoundaries-SYR-ADM2-all.zip",
+"places/admin-divisions/geoBoundaries-SYR-ADM2-all.zip",
+"CC BY 3.0 IGO, Creative Commons Attribution 3.0 Intergovernmental Organisations (geoBoundaries API metadata, boundaryLicense; UNCS and OCHA)"
+],
+[
+"geoboundaries",
+"SYR-ADM3",
+"https://github.com/wmgeolab/geoBoundaries/raw/main/releaseData/gbOpen/SYR/ADM3/geoBoundaries-SYR-ADM3-all.zip",
+"places/admin-divisions/geoBoundaries-SYR-ADM3-all.zip",
+"CC BY 3.0 IGO, Creative Commons Attribution 3.0 Intergovernmental Organisations (geoBoundaries API metadata, boundaryLicense; UNCS and OCHA)"
+],
+[
+"world-bank",
+"wdi-syr",
+"https://api.worldbank.org/v2/en/country/SYR?downloadformat=csv",
+"modern/world-bank/wdi-syria-all-indicators.zip",
+"CC BY 4.0 (World Bank)"
+],
+[
+"constituteproject",
+"constitution-2012-en",
+"https://www.constituteproject.org/constitution/Syria_2012.pdf",
+"modern/law/constitutions/constitution-2012-en-constituteproject.pdf",
+"CC BY-NC 3.0 translation (Constitute): read only; the constitution itself is an official text"
+],
+[
+"unicode",
+"U0700",
+"https://www.unicode.org/charts/PDF/U0700.pdf",
+"scripts-and-languages/unicode/U0700-syriac.pdf",
+"Unicode License v3"
+],
+[
+"unicode",
+"U0860",
+"https://www.unicode.org/charts/PDF/U0860.pdf",
+"scripts-and-languages/unicode/U0860-syriac-supplement.pdf",
+"Unicode License v3"
+],
+[
+"unicode",
+"U0600",
+"https://www.unicode.org/charts/PDF/U0600.pdf",
+"scripts-and-languages/unicode/U0600-arabic.pdf",
+"Unicode License v3"
+],
+[
+"unicode",
+"U0750",
+"https://www.unicode.org/charts/PDF/U0750.pdf",
+"scripts-and-languages/unicode/U0750-arabic-supplement.pdf",
+"Unicode License v3"
+],
+[
+"unicode",
+"U08A0",
+"https://www.unicode.org/charts/PDF/U08A0.pdf",
+"scripts-and-languages/unicode/U08A0-arabic-extended-a.pdf",
+"Unicode License v3"
+],
+[
+"unicode",
+"U10840",
+"https://www.unicode.org/charts/PDF/U10840.pdf",
+"scripts-and-languages/unicode/U10840-imperial-aramaic.pdf",
+"Unicode License v3"
+],
+[
+"unicode",
+"U10860",
+"https://www.unicode.org/charts/PDF/U10860.pdf",
+"scripts-and-languages/unicode/U10860-palmyrene.pdf",
+"Unicode License v3"
+],
+[
+"unicode",
+"U10880",
+"https://www.unicode.org/charts/PDF/U10880.pdf",
+"scripts-and-languages/unicode/U10880-nabataean.pdf",
+"Unicode License v3"
+],
+[
+"unicode",
+"U10380",
+"https://www.unicode.org/charts/PDF/U10380.pdf",
+"scripts-and-languages/unicode/U10380-ugaritic.pdf",
+"Unicode License v3"
+],
+[
+"unicode",
+"U10900",
+"https://www.unicode.org/charts/PDF/U10900.pdf",
+"scripts-and-languages/unicode/U10900-phoenician.pdf",
+"Unicode License v3"
+],
+[
+"unicode",
+"U12000",
+"https://www.unicode.org/charts/PDF/U12000.pdf",
+"scripts-and-languages/unicode/U12000-cuneiform.pdf",
+"Unicode License v3"
+],
+[
+"unicode",
+"U12400",
+"https://www.unicode.org/charts/PDF/U12400.pdf",
+"scripts-and-languages/unicode/U12400-cuneiform-numbers.pdf",
+"Unicode License v3"
+],
+[
+"unicode",
+"U0530",
+"https://www.unicode.org/charts/PDF/U0530.pdf",
+"scripts-and-languages/unicode/U0530-armenian.pdf",
+"Unicode License v3"
+],
+[
+"unicode",
+"U14400",
+"https://www.unicode.org/charts/PDF/U14400.pdf",
+"scripts-and-languages/unicode/U14400-anatolian-hieroglyphs.pdf",
+"Unicode License v3"
+],
+[
+"unicode",
+"U0370",
+"https://www.unicode.org/charts/PDF/U0370.pdf",
+"scripts-and-languages/unicode/U0370-greek.pdf",
+"Unicode License v3"
+],
+[
+"unicode",
+"UnicodeData.txt",
+"https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt",
+"scripts-and-languages/unicode/UnicodeData.txt",
+"Unicode License v3"
+],
+[
+"unicode",
+"ScriptExtensions.txt",
+"https://www.unicode.org/Public/UCD/latest/ucd/ScriptExtensions.txt",
+"scripts-and-languages/unicode/ScriptExtensions.txt",
+"Unicode License v3"
+],
+[
+"google-fonts",
+"NotoSansSyriac[wght].ttf",
+"https://github.com/google/fonts/raw/main/ofl/notosanssyriac/NotoSansSyriac%5Bwght%5D.ttf",
+"scripts-and-languages/fonts/NotoSansSyriac-wght.ttf",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"OFL-notosanssyriac",
+"https://github.com/google/fonts/raw/main/ofl/notosanssyriac/OFL.txt",
+"scripts-and-languages/fonts/OFL-notosanssyriac.txt",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"NotoSansPalmyrene-Regular.ttf",
+"https://github.com/google/fonts/raw/main/ofl/notosanspalmyrene/NotoSansPalmyrene-Regular.ttf",
+"scripts-and-languages/fonts/NotoSansPalmyrene-Regular.ttf",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"OFL-notosanspalmyrene",
+"https://github.com/google/fonts/raw/main/ofl/notosanspalmyrene/OFL.txt",
+"scripts-and-languages/fonts/OFL-notosanspalmyrene.txt",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"NotoSansNabataean-Regular.ttf",
+"https://github.com/google/fonts/raw/main/ofl/notosansnabataean/NotoSansNabataean-Regular.ttf",
+"scripts-and-languages/fonts/NotoSansNabataean-Regular.ttf",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"OFL-notosansnabataean",
+"https://github.com/google/fonts/raw/main/ofl/notosansnabataean/OFL.txt",
+"scripts-and-languages/fonts/OFL-notosansnabataean.txt",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"NotoSansUgaritic-Regular.ttf",
+"https://github.com/google/fonts/raw/main/ofl/notosansugaritic/NotoSansUgaritic-Regular.ttf",
+"scripts-and-languages/fonts/NotoSansUgaritic-Regular.ttf",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"OFL-notosansugaritic",
+"https://github.com/google/fonts/raw/main/ofl/notosansugaritic/OFL.txt",
+"scripts-and-languages/fonts/OFL-notosansugaritic.txt",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"NotoSansPhoenician-Regular.ttf",
+"https://github.com/google/fonts/raw/main/ofl/notosansphoenician/NotoSansPhoenician-Regular.ttf",
+"scripts-and-languages/fonts/NotoSansPhoenician-Regular.ttf",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"OFL-notosansphoenician",
+"https://github.com/google/fonts/raw/main/ofl/notosansphoenician/OFL.txt",
+"scripts-and-languages/fonts/OFL-notosansphoenician.txt",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"NotoSansImperialAramaic-Regular.ttf",
+"https://github.com/google/fonts/raw/main/ofl/notosansimperialaramaic/NotoSansImperialAramaic-Regular.ttf",
+"scripts-and-languages/fonts/NotoSansImperialAramaic-Regular.ttf",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"OFL-notosansimperialaramaic",
+"https://github.com/google/fonts/raw/main/ofl/notosansimperialaramaic/OFL.txt",
+"scripts-and-languages/fonts/OFL-notosansimperialaramaic.txt",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"NotoSansCuneiform-Regular.ttf",
+"https://github.com/google/fonts/raw/main/ofl/notosanscuneiform/NotoSansCuneiform-Regular.ttf",
+"scripts-and-languages/fonts/NotoSansCuneiform-Regular.ttf",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"OFL-notosanscuneiform",
+"https://github.com/google/fonts/raw/main/ofl/notosanscuneiform/OFL.txt",
+"scripts-and-languages/fonts/OFL-notosanscuneiform.txt",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"NotoNaskhArabic[wght].ttf",
+"https://github.com/google/fonts/raw/main/ofl/notonaskharabic/NotoNaskhArabic%5Bwght%5D.ttf",
+"scripts-and-languages/fonts/NotoNaskhArabic-wght.ttf",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"OFL-notonaskharabic",
+"https://github.com/google/fonts/raw/main/ofl/notonaskharabic/OFL.txt",
+"scripts-and-languages/fonts/OFL-notonaskharabic.txt",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"NotoSansAnatolianHieroglyphs-Regular.ttf",
+"https://github.com/google/fonts/raw/main/ofl/notosansanatolianhieroglyphs/NotoSansAnatolianHieroglyphs-Regular.ttf",
+"scripts-and-languages/fonts/NotoSansAnatolianHieroglyphs-Regular.ttf",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"OFL-notosansanatolianhieroglyphs",
+"https://github.com/google/fonts/raw/main/ofl/notosansanatolianhieroglyphs/OFL.txt",
+"scripts-and-languages/fonts/OFL-notosansanatolianhieroglyphs.txt",
+"OFL 1.1"
+]
+]

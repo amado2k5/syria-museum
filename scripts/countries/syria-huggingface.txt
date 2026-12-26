@@ -1,0 +1,7 @@
+# Hugging Face datasets for Syria ("<owner/name> <folder>"); Hub search API, 26 Dec 2026. Nothing is listed for download.
+# Seen and left out: NuBerea/aleppo-codex (gated, account needed; Hebrew Bible text, for the texts helper), NuBerea/noldeke-syriac-grammar
+# (gated, already noted by Iraq); Syria tweet-sentiment and Levantine "toxic/hate speech" sets (social media: privacy rule);
+# speech corpora of private speakers with no consent statement (Overtech/SYRIA-GENSPEECH, deng-kurdi/kurmanji-open-audio,
+# Damascus University audio uploads); pburub/Modern-Western-Aramaic-ASR (no licence on the card); sets with licence "other"
+# or none (syrian-arabic-speech-dataset, Syrian_Rewayat, syria laws IPFS mirrors); HDX re-uploads (electricsheepasia/*:
+# the originals on HDX are used instead).

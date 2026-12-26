@@ -1,0 +1,21 @@
+{
+ "places": 5554,
+ "with_wikidata_coordinates": 4053,
+ "without": 1501,
+ "gained_a_coordinate": 728,
+ "stats": {
+  "ambiguous in unit (hotosm-populated-places)": 5,
+  "ambiguous in unit (ocha-humanitarian-locations-2020)": 6,
+  "joined at admin level 1": 6,
+  "joined at admin level 2": 63,
+  "joined at admin level 3": 659,
+  "joined: hotosm-populated-places": 118,
+  "joined: ocha-humanitarian-locations-2020": 610,
+  "no admin unit resolved": 470,
+  "no match in unit": 302,
+  "no usable name": 1
+ },
+ "admin_items_resolved": 255,
+ "built": "2026-12-26T10:47:31Z",
+ "rule": "(never by name alone across the country):\n  1. Wikidata's P131 chain of each place (labels and parents fetched once, cached in\n     wikidata/queries/<country>-gazetteer-join.json) is resolved top-down to OCHA's P-coded admin units: governorates by\n     name, districts by name inside their resolved governorate, subdistricts by name inside their resolved district.\n  2. The place's Arabic, English and Kurdish labels (and aliases) are matched, after normalisation, against the settlement\n     names of one source inside the deepest resolved unit only (subdistrict, else district, else governorate); a\n     subdistrict with no match is retried in its own district, never wider. The point must fall inside that unit's\n     COD-AB polygon (3 km tolerance).\n     A match is accepted only when it is unique in that unit (or all hits lie within 2 km of each other).\n  3. Sources are tried in order: OCHA Iraq populated places 2021 (P-coded, CC BY-IGO), OCHA settlements 2014 (IOM\n     placename database, CC BY-IGO), HOT OpenStreetMap populated places (ODbL 1.0, share-alike).\n     Syria: OCHA Syria humanitarian locations 2020 (P-coded communities, CC BY-IGO), then HOT OpenStreetMap populated\n     places (ODbL 1.0); admin units from the same OCHA workbook (SY P-codes), polygons from COD-AB 2026."
+}

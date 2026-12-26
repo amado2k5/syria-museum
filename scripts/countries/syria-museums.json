@@ -1,0 +1,33 @@
+{
+ "note": "Per-source settings of the Syria open-museum harvest (26 December 2026, from iraq-museums.json). The record-level country test is in syria-match.json. Images: none from the Rijksmuseum (iiif.micr.io's robots.txt names ClaudeBot) or the Smithsonian (ids.si.edu's robots.txt disallows every agent but a few search engines). The American Numismatic Society is not harvested at all: numismatics.org's robots.txt disallows ClaudeBot for the whole host (User-agent: ClaudeBot, Disallow: /), so it is cited by link only (ans_queries are kept for the founder, ans_disabled is true). ikmk: Berlin's coins of the mints in today's Syria, found through Nomisma by mint; Antioch-on-the-Orontes, Seleucia Pieria, Alexandretta, Edessa, Carrhae, Zeugma, Doliche and Nisibis (Turkey), Baalbek/Heliopolis, Berytus, Byblus, Tripolis, Botrys, Orthosia and Chalcis sub Libano (Lebanon), Gerasa, Gadara, Abila, Capitolias and Pella (Jordan), Scythopolis, Tiberias and Hippos (Israel), Sinjar and Singara (Iraq) are left out. Caesareia Panias (Banias) and Gamla lie in the Golan, which is Syrian territory under international law (UN Security Council resolution 497, 1981): kept, flagged by mint.",
+ "met_departments_union": [3],
+ "aic_places": ["Syria", "Damascus", "Aleppo", "Palmyra", "Raqqa", "Hama", "Homs", "Dura-Europos", "Dura Europos", "Apamea", "Bosra", "Ugarit", "Ras Shamra", "Tell Halaf", "Mari", "Ebla", "Latakia", "Syria or Egypt", "Egypt or Syria", "Syria or Iraq", "Iraq or Syria", "Syria (Levant)", "Northern Syria", "North Syria", "Arslan Tash", "Qatna"],
+ "smithsonian_units": ["fsg", "nmaa", "nmnhanthro", "chndm", "nmah", "sil", "naa", "sia", "saam", "eepa", "fsa"],
+ "smithsonian_images": false,
+ "rijksmuseum_images": false,
+ "rijksmuseum_terms": ["Syrië", "Syrisch", "Syrische", "Syria", "Syrian", "Syrie", "Damascus", "Damaskus", "Damas", "Aleppo", "Alep", "Haleb", "Palmyra", "Tadmor", "Homs", "Hama", "Latakia", "Lattakia", "Laodicea", "Tartus", "Tortosa", "Raqqa", "Orontes", "Druzen", "Saladin", "Saladijn", "Zenobia", "Bosra", "Krak des Chevaliers", "Apamea", "Hauran", "Ugarit", "Dura-Europos", "Baniyas", "Emesa", "Seleucidisch", "Mamelukken Syrië"],
+ "mia_queries": ["country:Syria", "syria", "syrian", "damascus", "aleppo", "palmyra", "palmyrene", "mamluk", "ayyubid", "umayyad", "raqqa", "hama", "homs", "seleucid", "dura-europos", "druze", "zenobia", "saladin", "syriac", "apamea"],
+ "princeton_queries": ["syria", "syrian", "damascus", "aleppo", "palmyra", "palmyrene", "dura-europos", "apamea", "hama", "homs", "raqqa", "mamluk", "ayyubid", "umayyad", "seleucid", "ugarit", "ebla", "mari", "bosra", "hauran", "druze", "zenobia", "saladin", "latakia", "emesa", "tell halaf", "syriac", "orontes"],
+ "nga_regex": "\\bsyria|\\bsyrie\\b|\\bsyrien|syrian|damascus|\\bdamas\\b|aleppo|palmyr|zenobia|saladin|\\bhoms\\b|\\bhama\\b|latakia|lattakia|raqqa|druze|dura-europos|apamea|bosra|orontes|krak des chevaliers|tadmor|hauran",
+ "ikmk_mints": [
+  "http://nomisma.org/id/damascus", "http://nomisma.org/id/demetrias_syria", "http://nomisma.org/id/dimashq",
+  "http://nomisma.org/id/beroea_syria", "http://nomisma.org/id/halab", "http://nomisma.org/id/emisa", "http://nomisma.org/id/hims",
+  "http://nomisma.org/id/epiphaneia_syria", "http://nomisma.org/id/hamah", "http://nomisma.org/id/apameia_syria",
+  "http://nomisma.org/id/larissa_syria", "http://nomisma.org/id/raphanea", "http://nomisma.org/id/laodiceia_ad_mare",
+  "http://nomisma.org/id/laodiceia_ad_libanum", "http://nomisma.org/id/gabala", "http://nomisma.org/id/paltus",
+  "http://nomisma.org/id/balanaea", "http://nomisma.org/id/aradus", "http://nomisma.org/id/marathus", "http://nomisma.org/id/carne",
+  "http://nomisma.org/id/simyra", "http://nomisma.org/id/posidium", "http://nomisma.org/id/chalcis_ad_belum",
+  "http://nomisma.org/id/qinnasrin", "http://nomisma.org/id/cyrrhus", "http://nomisma.org/id/hierapolis_bambyce",
+  "http://nomisma.org/id/nicephorium", "http://nomisma.org/id/al-rafiqah", "http://nomisma.org/id/qarqisiyah",
+  "http://nomisma.org/id/dura-europus", "http://nomisma.org/id/palmyra", "http://nomisma.org/id/rhesaena",
+  "http://nomisma.org/id/ra's_al-ayn", "http://nomisma.org/id/bostra", "http://nomisma.org/id/adraa", "http://nomisma.org/id/canatha",
+  "http://nomisma.org/id/caesareia_panias", "http://nomisma.org/id/gamla_galilaea"
+ ],
+ "ikmk_per_title": 300,
+ "ans_disabled": true,
+ "ans_images": false,
+ "ans_queries": [
+  ["region_facet:\"Syria\"", 1200], ["Dimashq", 400], ["Halab", 300], ["Hims", 100], ["Hamah", 60], ["al-Raqqa", 100], ["al-Rafiqa", 60],
+  ["Damascus", 200], ["Tadmur", 10], ["Bostra", 40], ["Emesa", 60], ["Apamea", 30], ["Laodicea ad Mare", 60], ["Aradus", 100]
+ ]
+}

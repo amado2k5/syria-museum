@@ -1,0 +1,15 @@
+# Zenodo records from the chatbot source catalogue, resolved by the Syria source resolver (26 Dec 2026): each checked on
+# DataCite (title, creators, licence). Left out: Temple of Bel North Cella (CC BY-NC 1.0) and Ananias Chapel (CC BY-NC-SA
+# 2.0), link only; OpenITI (CC BY-NC-SA 4.0), link only; the Abu Hureyra "cosmic airburst" supplement (a contested claim:
+# the data helper's decision, cite the papers, do not reuse as data); CIGS v1.7 and Prochazka's chapter, copied from
+# Turkey's and Iraq's folders instead (syria-res-copy.json); the Palmyra public inscriptions, held by the books helper.
+14844953 globalkites-desert-kites
+12575097 ebla-red-temple-d2
+13750772 ebla-ishtar-temple-d
+12574810 aleppo-storm-god-temple
+10303446 jebel-aruda-beveled-rim-bowl
+4156221 syro-palestinian-chamber-tombs
+10203832 syria-heritage-damage-remote-sensing-mobaied
+3744541 opengin-kurdish-language-contact
+3744543 herin-northern-domari
+7397383 tell-chuera-workers-strike-1963

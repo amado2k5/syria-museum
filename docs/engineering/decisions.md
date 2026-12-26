@@ -1,0 +1,139 @@
+# Two Stones: decisions
+
+The decisions of the museum of Syria, each with what was decided, why, and how to reverse it. The shared engine's
+decisions (E1 and following) are in `docs/decisions.md` of `amado2k5/museum-engine`. Phase B adds its own decisions
+below these, with the next number.
+
+All decisions below are of 26 December 2026.
+
+## D1 · The idea: Two Stones
+
+**Decided.** A wall in ablaq: courses of pale limestone and dark basalt. The light course tells; the dark course
+shows the evidence. The header says The wall, Places, Alphabets, Crafts, People. The move words are Tell, Show.
+
+**Why.** The walls of Damascus, Homs and Hama are built in courses of pale limestone and dark basalt. The museum
+uses the two stones for two kinds of speech: the light course tells, the dark course shows the evidence. Egypt's
+museum is entered through a timeline and a room, and Morocco's through its own; a third museum of the same build
+would be one site in another colour.
+
+**To reverse.** The idea cannot be changed without a new concept, journeys and architecture. Change `01-concept.md`
+first.
+
+## D2 · One page for each thing
+
+**Decided.** The classes that stand at this museum's own addresses: `period` at `/course/<slug>/`; `story` at
+`/door/<slug>/`; `topic:script` at `/script/<slug>/`. The class address answers with a permanent redirect. Every
+other class keeps `/<class>/<slug>/`.
+
+**Why.** Engine decision E16. Two pages for one age or one land would drift apart, and links from sister museums use
+the class address.
+
+**To reverse.** Remove the class from `standsFor` in `site/museum.ts` and from `site/design.json`; the engine then
+writes the redirects the other way.
+
+## D3 · Words and addresses that are this museum's own
+
+**Decided.** Lists by name stand under `/az/`, the page that ties two records is `/pair/`, and the field in the
+header says "Name a place". The caption that says where a thing is kept: "Shown at <holder>, <city>", "Stored at
+<holder>, <city>", "At <holder>, <city>". After the comparison the header word "Ages" became "The wall", and the
+field became "Name a place", because Turkey has "Find a place".
+
+**Why.** The eight museums were compared pair by pair (`09-eight-designs-compared.md` in the engine). A word that
+two museums share makes them one site.
+
+**To reverse.** Change the word in `03-information-architecture.md` and in `site/design.json`, and add a row to the
+redirect table for an address that was published.
+
+## D4 · Typefaces
+
+**Decided.** Reading: Cardo. Interface: Work Sans. Arabic script: IBM Plex Sans Arabic, Aref Ruqaa. The reading face
+sets every name.
+
+**Why.** Cardo was drawn for classicists and epigraphers. Work Sans sets the evidence, so that a visitor sees at
+once which course speaks. Two Arabic faces follow the two stones. The choice rests on measured coverage
+(`docs/engineering/notes/font-lab.md` in the engine), and no sister uses these faces in these roles.
+
+**To reverse.** Change the face in `site/design.json`, run the lab's script for it, and let `check fonts` read the
+built pages.
+
+## D5 · Colour
+
+**Decided.** Light ground `#E9E4D8`, dark ground `#212325`; links `#1D6746` and `#74CFA4`. After the comparison the
+limestone was made greyer (`#E9E4D8`) and the dark basalt lighter (`#212325`), away from Indonesia, Yemen and
+Turkey. Gold on basalt has its own lighter value, and so has a visited link.
+
+**Why.** Each colour is measured on the surface it stands on and meets WCAG 2.2 AA; the table is in
+`04-design-system.md`. The colours are those of materials of this land, named in the concept.
+
+**To reverse.** Change the value in `site/design.json`; the contrast check and the comparison with the sisters must
+pass again.
+
+## D6 · Motion
+
+**Decided.** The museum has one movement: the courses of the other kind fold away (240 ms). Nothing else moves, and
+with reduced motion nothing moves.
+
+**Why.** A movement here says how the museum is travelled. More movement would be decoration, and would cost
+visitors on slow devices.
+
+**To reverse.** Remove the movement from `site/design.json`; every page already works without it.
+
+## D7 · The quiet page
+
+**Decided.** Only a page of painful history is quiet (the kinds A, B and C of the frames). The page of a people or a
+faith is not: it has the green, the pair of Tell and Show, and the way on to the next pair. The courses lose the
+green and the gold. Links are text of the page's colour with a line under it. The switch does not act: every course
+stands. The accounts stand one above the other at every width, in light courses of equal type, each followed by its
+dark course of sources. The way back leads to the town or the age that the visitor came from. What the sources agree
+on comes first, then the accounts in the order of the frames.
+
+**Why.** Painful history is not a place for the museum's ornament. The order with the agreed facts first is the
+editorial method's (section 4).
+
+**To reverse.** Not to be reversed without the founder.
+
+## D8 · Names of armed parties
+
+**Decided.** The group that led the offensive of 2024 and its leader are never named; the head of state since 2025
+is named by office only until the founder answers. "The government of Bashar al-Assad", "armed opposition groups"
+and "Kurdish-led forces in the north-east" are the museum's words. Whether the movement that led the uprising at
+Hama in 1982 may be named is a question to the founder.
+
+**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). A name that the frames
+put to the founder stays out until he answers.
+
+**To reverse.** The founder's answer; then one line in `05-editorial-frames.md`.
+
+## D9 · Plain words in titles
+
+**Decided.** The age from 634 to 750 is "The coming of Muslim rule and the Umayyad caliphate at Damascus". For Hama
+the frames say "after armed men took parts of the city". Nothing on a page depends on the day of the build: the home
+page shows three pairs "chosen for this edition".
+
+**Why.** The editorial method (section 5) leaves words that carry a judgment to those who use them, also in the
+title of an age or of a page.
+
+**To reverse.** Not to be reversed; a title may change to another plain wording.
+
+## D10 · Pictures of human remains
+
+**Decided.** A picture of human remains stands behind a notice with a blurred preview, as the engine provides, and
+is never a preview card.
+
+**Why.** The founder's rule for all museums.
+
+**To reverse.** Not to be reversed without the founder.
+
+## D11 · What the review of 26 December 2026 changed
+
+**Decided.** The page of a people or a faith is not a quiet page. The wall of time begins with its oldest course,
+and all courses have the same height, because a stack of unequal bands is Turkey's section. Two columns begin at 768
+px of width on a screen at least 480 px high. The accounts on a quiet page stand one above the other. The fine
+double line went, because it is Pakistan's; the joint of the masonry is one line of 2 px. Cuneiform and Hebrew have
+faces.
+
+**Why.** Two readers with no stake read the eight designs, and the lead ruled on each finding. The changes that
+touch what two museums shared are in `09-eight-designs-compared.md` in the engine.
+
+**To reverse.** Each point is reversed like the decision it belongs to. A change that parted two museums needs the
+comparison to pass again.

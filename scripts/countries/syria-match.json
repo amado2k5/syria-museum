@@ -1,0 +1,242 @@
+{
+ "note": "The Syria test for the open-museum harvest (scripts/openmuseum.py country_match), written 26 December 2026 from iraq-match.json. Tiers: place (a Syrian place, ancient site, monument, governorate or state of Syria in the record's place or culture fields; Mari, Hama, Homs, Damas, Alep, Emar, Dura and Amrit only as whole place fields with their capital letter; Dura, Ebla, Qatna, Raqqa, Bosra and Idlib also as whole fields), soft place (the Orontes, unless another country is named), region (the Jazira, Kurdistan, the Hauran, the Golan, the Khabur and Balikh, Bilad al-Sham and Greater Syria, the Syrian Desert, the Middle Euphrates, Mount Hermon and the Anti-Lebanon: shared with neighbours, so region tier only and never firm), culture (Syrian, Damascene, Aleppine, Palmyrene, Ugaritic, Eblaite, Ghassanid, Mirdasid, Burid: kept with made_outside_syria when made elsewhere, e.g. North Syrian ivories found at Nimrud; Syro-Hittite, Syro-Levantine and other Syro- compounds: withdrawn when made elsewhere, kept with no place; Umayyad, Mamluk, Ayyubid, Zengid, Hamdanid, Seleucid, Nabataean, Aramaean, Syriac, Mitannian, Hurrian, Amorite, Halaf, Crusader, Alawite, Druze and Kurdish need a Syrian place: withdrawn when made elsewhere or with no place at all), depicts (a Syrian place or ruler in the title: Zenobia, Saladin, Nur al-Din, Zimri-Lim, Mu'awiya...), title-culture (Syrian, Damascene, Palmyrene in the title only; withdrawn as a style when the record's own culture or maker is elsewhere), text (description only: kept only for the Rijksmuseum). False friends scrubbed first: Damascus in Maryland, Virginia, Oregon, Arkansas, Pennsylvania, Ohio and Texas; Damascus steel, barrels, twist and 'Damascus ware' (Iznik); the road to Damascus and the conversion of Paul; the Damascus Gate of Jerusalem; damascening (the inlay technique), damask and damast cloth and French 'damas'; the Aleppo pine, gall and boil, Aleppo Township in Pennsylvania; Palmyra in New York, Pennsylvania, New Jersey, Virginia, Wisconsin, Missouri and elsewhere, the Palmyra Atoll and palm, Palmira in Colombia; the Syro-Malabar and Malankara Syrian Christians of Kerala; Syrian as a species or architecture name (hamster, woodpecker, Syrian arch); Latakia tobacco; the Alvis Saladin and Iraq's Saladin Governorate; Zenobia the plant and the ship; Mari the people of the Volga and the Mari Lwyd; Apamea in Phrygia, Bithynia, Media and on the Euphrates (Zeugma); Resafa in Baghdad; Bosra as Basra or Bozrah; Dura near Hebron. 'Syria' and 'Syrian' are scrubbed when the record also names a place in Lebanon, Palestine, Jordan or Turkey's Hatay, Urfa and Mardin (the old broad sense; Antioch-on-the-Orontes is Turkey today and Lebanon's sites are not Syria's), so such a record needs a Syrian place of its own. Antioch, Seleucia Pieria, Carchemish, Zincirli, Alalakh, Edessa and Harran are not Syrian places in this test. 'Ottoman' alone never makes a record Syrian. The scrub_if contexts are read in the place, culture, title and subject fields only, never in a long description (scrub_if_context: fields).",
+ "strong": [
+  [
+   "\\bsyri(?:a|e|en|ë)\\b|\\bsiria\\b|\\bsuriye\\b|\\bs[uū]r[iī]y+a\\b|\\bsyrian arab republic\\b|سوريا|سورية",
+   "i"
+  ],
+  [
+   "\\bdamas(?:cus|co|kus|zek)\\b|\\bdimashq\\b|\\bdimeshq\\b|\\bdamascus,|دمشق|\\bsh[aā]m(?:-i)?[- ]sharif\\b",
+   "i"
+  ],
+  [
+   "\\bDamas\\b(?!\\s+(?:de|en|à|broché|lisere|liseré|façonné|lampas|cotton|silk|soie|laine|caffart)\\b)",
+   ""
+  ],
+  [
+   "\\baleppo\\b|\\balep\\b|\\balepo\\b|\\bhaleb\\b|\\bhalab\\b|\\bhaleppo\\b|\\bberoea \\((?:aleppo|syria)\\)|حلب",
+   "i"
+  ],
+  [
+   "\\bpalmyr(?:a|e|ene|enes|ian|ien|ia)\\b|\\bpalmira\\b|\\btadm[ou]r\\b|\\btudmur\\b|تدمر",
+   "i"
+  ],
+  [
+   "\\bdura[- ]?europ\\w*|\\bdoura[- ]?europ\\w*|\\bdoura\\b|\\bqal['ʿ’]?at (?:es|as)-?salihiy+[ae]h?\\b",
+   "i"
+  ],
+  [
+   "\\bapam(?:ea|eia|ée|eia in syria)\\b|\\bafam[iy]a\\b|\\bqal['ʿ’]?at (?:al-|el-)?mud[iī]q\\b",
+   "i"
+  ],
+  [
+   "\\bbo[sṣ]ra\\b|\\bbostra\\b|\\bbu[sṣ]r[aā] (?:al-|ash-|esh-|eski )?sh[aā]m\\b|\\bbusra al-?sham\\b|\\bbosra al-?sham\\b|بصرى",
+   "i"
+  ],
+  [
+   "\\b(?:ar|al|er)-?raqq?ah?\\b|\\braqq?ah?\\b|\\brakkah?\\b|\\b(?:al-)?r[aā]fiqa\\b|\\bnik[eē]phorion\\b|\\bnicephorium\\b|\\bcallinicum\\b|\\bkallinikos\\b|الرقة",
+   "i"
+  ],
+  [
+   "\\bhama,? (?:syria|syrie)\\b|\\bhamah\\b|\\bhamath\\b|\\bḥam[aā]h?\\b|حماة|\\bhama (?:province|governorate|norias?|water-?wheels?|citadel)\\b|\\bnorias? of hama\\b|\\bepiphan(?:e)?ia \\((?:hama|syria)\\)",
+   "i"
+  ],
+  [
+   "\\bhoms,? (?:syria|syrie)\\b|\\bhims\\b|\\bḥim[sṣ]\\b|\\bemesa\\b|\\bemisa\\b|حمص|\\bhoms (?:gap|lake|governorate|province|citadel)\\b|\\blake (?:of )?homs\\b",
+   "i"
+  ],
+  [
+   "\\bugarit\\w*|\\bras sh[aā]mra\\b|\\bras-shamra\\b|\\bminet el-?beida\\b|\\bras ibn h[aā]ni\\b|\\bebla\\b|\\beblaite\\b|\\btell? mardikh\\b|\\bmari \\(tell hariri\\)|\\btell? hariri\\b|\\bmari,? (?:syria|syrie)\\b|\\bqatna\\b|\\btell? mishrif(?:e|eh)\\b|\\bmishrifeh\\b|\\btell? halaf\\b|\\bguzana\\b|\\bgozan\\b|\\barslan tash\\b|\\bhadatu\\b|\\btell? brak\\b|\\btell? leilan\\b|\\bshubat-?enlil\\b|\\btell? mozan\\b|\\burkesh\\b|\\btell? beydar\\b|\\bnabada\\b|\\bchagar baz[aā]r\\b|\\btell? chuera\\b|\\btell? bi['ʿ’]?a\\b|\\btuttul\\b|\\bemar \\(|\\btell? meskene\\b|\\bmeskene\\b|\\bmaskana\\b|\\btell? mumbaqa\\b|\\bekalte\\b|\\bhabuba kabira\\b|\\bjebel aruda\\b|\\btell? hamoukar\\b|\\btell? sheikh hamad\\b|\\bdur-katlimmu\\b|\\btell? ajaja\\b|\\bshadikanni\\b|\\btell? fekheriye\\b|\\btell? fakhariy+ah?\\b|\\bwashukanni\\b|\\babu hureyra\\b|\\bmureybet\\b|\\bmuraybit\\b|\\bjerf el-?ahmar\\b|\\btell? aswad\\b|\\btell? ramad\\b|\\bumm el-?tlel\\b|\\bel-?kowm\\b|\\bdederiyeh\\b|\\btell? qaramel\\b|\\btell? sabi abyad\\b|\\btell? kazel\\b|\\btell? sukas\\b|\\btell? afis\\b|\\btell? nebi mend\\b|\\b(?:qadesh|kadesh) on the orontes\\b|\\btell? ahmar\\b|\\btil barsip\\b|\\bmasuwari\\b|\\btell? tuqan\\b|\\bterqa\\b|\\btell? ashara\\b|\\btell? bderi\\b|\\btell? barri\\b|\\btell? arbid\\b|\\btell? es-?sweyhat\\b|\\bselenkahiye\\b|\\btell? halula\\b|\\bain dara\\b|\\b['ʿ’]?ayn d[aā]ra\\b|\\bcyrrhus\\b|\\bnebi houri\\b|\\bhierapolis bambyce\\b|\\bbambyce\\b|\\bmabbug\\b|\\bmanbi[jdg]\\b|\\bmembidj\\b|\\bqinnasr[iī]n\\b|\\bqinnesrin\\b|\\bchalcis ad belum\\b|\\braphanea\\b|\\bposid(?:e)?ium\\b(?=.{0,20}(?:syria|bassit))|\\bras al-?bassit\\b|\\bparadeisos\\b|\\bcarne \\(syria\\)|\\bpaltos\\b|\\bpaltus\\b|\\bcircesium\\b|\\bqarq[iī]s[iī]y+ah?\\b|\\bbusayra\\b|\\bhalabiy+e\\b|\\bzalabiy+e\\b|\\bzenobia \\(halabiye\\)",
+   "i"
+  ],
+  [
+   "\\bresafa\\b|\\bru[sṣ][aā]fa(?:t)? hish[aā]m\\b|\\bsergiopolis\\b|\\bqasr al-?[hḥ]ayr\\b|\\bqasr el-?heir\\b|\\bjabal says\\b|\\bjebel seis\\b|\\bjabal sais\\b|\\bqasr ibn wardan\\b|\\bandarin\\b|\\banderin\\b|\\bandrona\\b|\\bdead cities\\b|\\bvilles mortes\\b|\\bserjilla\\b|\\bqalb loz[eé]h?\\b|\\bqal['ʿ’]?at sim['ʿ’]?[aā]n\\b|\\b(?:church|basilica|monastery) of (?:st\\.? |saint )?simeon(?: stylites)?\\b|\\bdeir sem['ʿ’]?[aā]n\\b|\\btelanissos\\b|\\bruweiha\\b|\\bdeir turmanin\\b|\\bkharab shams\\b|\\bjabal (?:sim['ʿ’]?[aā]n|barisha|zawiy+a|al-?a['ʿ’]?la|riha|halaqa)\\b|\\bjebel (?:siman|seman|barisha|zawiye|zawiya|riha|halaqa)\\b|\\bkrak des chevaliers\\b|\\bcrac des chevaliers\\b|\\bqal['ʿ’]?at al-?[hḥ]i[sṣ]n\\b|\\b[hḥ]i[sṣ]n al-?akr[aā]d\\b|\\bmarqab\\b|\\bmargat\\b|\\bsafita\\b|\\bchastel blanc\\b|\\bqal['ʿ’]?at sa[lh]a[hḥ] (?:ad-|al-|ed-)?d[iī]n\\b|\\bsahyun\\b|\\bsaone castle\\b|\\bshaizar\\b|\\bshayzar\\b|\\bmasy[aā]f\\b|\\bmasyad\\b|\\bqal['ʿ’]?at ja['ʿ’]?bar\\b|\\bja['ʿ’]?bar castle\\b|\\brahbat m[aā]lik\\b|\\bqal['ʿ’]?at al-?ra[hḥ]ba\\b|\\bqal['ʿ’]?at (?:al-)?najm\\b|\\bmaq[aā]m ibr[aā]h[iī]m \\(aleppo\\)",
+   "i"
+  ],
+  [
+   "\\blatakia\\b|\\blattakia\\b|\\blattaquié\\b|\\blattaquie\\b|\\blatakiyah\\b|\\bal-?l[aā]dhiq[iī]y+ah?\\b|\\blaodic(?:e|ei)a (?:ad mare|on the sea|by the sea|in syria|maritima)\\b|\\blaodikeia (?:ad mare|on the sea)\\b|\\btart[uo]u?s\\b|\\btartouss?\\b|\\bantaradus\\b|\\btortosa \\((?:syria|tartus)\\)|\\barwad\\b|\\barvad\\b|\\baradus\\b|\\barados\\b(?=.{0,30}(?:island|syria|mint|phoenic))|\\bruad island\\b|\\bamrit\\b(?=.{0,40}(?:syria|tartus|temple|ma['ʿ’]?abed|marathus))|\\bmarathus\\b|\\bjableh?\\b|\\bjabla\\b|\\bgabala \\((?:syria|jableh)\\)|\\bbaniy[aā]s\\b|\\bbalanea\\b|\\bbalanaea\\b|\\bdeir (?:ez|el|al|ed)-?zou?r\\b|\\bdeir ezzor\\b|\\bdayr az-?zawr\\b|\\bmay[aā]d[iī]n\\b(?=.{0,30}(?:syria|deir|euphrates))|\\bal-?may[aā]d[iī]n\\b|\\babu ?kam[aā]l\\b|\\balbu ?kamal\\b|\\bal-?bukamal\\b|\\bhasak(?:a|ah|eh)\\b|\\bal-?[hḥ]asakah\\b|\\bqamishl[iy]\\b|\\bkamishl[iy]\\b|\\bqami[sş]lo\\b|\\bamuda,? (?:syria|hasaka)\\b|\\bal-?m[aā]lik[iī]y+ah?\\b(?=.{0,30}(?:syria|hasak))|\\bras al-?['ʿ’]?ayn,? (?:syria|hasaka)\\b|\\brhesaena\\b|\\bresh['ʿ’]?aina\\b|\\bserê kaniyê\\b|\\btell? abyad\\b|\\bk[oô]b[aâ]n[iîê]\\b|\\bayn al-?['ʿ’]?arab\\b|\\bjar[aā]bul[uū]s\\b|\\bjerablus\\b|\\bafr[iī]n\\b|\\ba['ʿ’]?z[aā]z\\b|\\bidl[iī]b\\b|\\bma['ʿ’]?arrat? (?:al-|an-)?nu['ʿ’]?m[aā]n\\b|\\bma['ʿ’]?arra\\b|\\bmaarat\\b|\\bsaraqib\\b|\\bjisr (?:al-|ash-|esh-)?sh[uo]gh[uo]r\\b|\\bariha,? (?:idlib|syria)\\b|\\bsuwayd[aā]['ʿ’]?\\b|\\bsweida\\b|\\bsoueida\\b|\\bsuweida\\b|\\bas-?suwayda\\b|\\bjabal (?:al-|el-)?(?:druze|duruz|['ʿ’]?arab)\\b|\\bjebel (?:ed-|el-)?druzes?\\b|\\bdjebel druze\\b|\\bsalkhad\\b|\\bshahba\\b|\\bphilippopolis \\((?:syria|shahba|arabia)\\)|\\bqanaw[aā]t\\b|\\bcanatha\\b|\\bseeia\\b|\\bdera['ʿ’]?a\\b|\\bderaa\\b|\\bdaraa\\b|\\bdar['ʿ’]?a,? (?:syria|governorate)\\b|\\badraa\\b|\\badhri['ʿ’]?[aā]t\\b|\\bizra['ʿ’]?\\b|\\bezra['ʿ’]?\\b(?=.{0,20}(?:church|syria|hauran))|\\bzorava\\b|\\bquneitra\\b|\\bkuneitra\\b|\\bal-?qunay[tṭ]irah\\b|\\ban-?nabk\\b|\\bnabk\\b|\\byabr[uo]u?d\\b|\\bma['ʿ’]?l[uū]l[aā]\\b|\\bmaaloula\\b|\\bsa[iy]dn[aā]y[aā]\\b|\\bsednaya\\b|\\bseidnaya\\b|\\bzabad[aā]n[iī]\\b|\\bbl[uū]d[aā]n\\b|\\bd[uo]u?ma,? (?:syria|damascus)\\b|\\bdarayy?a\\b|\\bjaramana\\b|\\bghouta\\b|\\bgh[uū][tṭ]a\\b|\\bqalam[uo]u?n\\b|\\b(?:al-)?qaryatayn\\b|\\bsukhnah?,? (?:syria|palmyra|homs)\\b|\\btal ?kalakh\\b|\\bal-?qusayr,? (?:homs|syria)\\b|\\bsalamiy+[ae]h?\\b(?=.{0,30}(?:hama|syria|isma))|\\bsalamieh\\b|\\bsalamiyeh\\b|\\bwadi al-?nasara\\b|\\bkessab\\b|\\bslinfah\\b|\\bqardaha\\b|\\bal-?qardahah\\b|\\bsuqaylabiy+ah?\\b|\\bmh[aā]rdeh\\b|\\bmorek\\b(?=.{0,20}(?:hama|syria))",
+   "i"
+  ],
+  [
+   "\\bumayyad mosque\\b|\\bgreat mosque of damascus\\b|\\bmosque of the umayyads\\b|\\bj[aā]mi['ʿ’]? (?:al-|bani )?umayy\\w*|\\bazm palace\\b|\\bqasr al-?['ʿ’]?a[zẓ]m\\b|\\bkh[aā]n as['ʿ’]?ad p[aā]sh[aā]\\b|\\bs[uū]q al-?[hḥ]am[iī]di?y+[ae]h?\\b|\\bstraight street\\b|\\bstreet called straight\\b|\\bbab tuma\\b|\\bbab (?:al-|esh-|ash-)?sharq[iī]\\b|\\bjabal qasy[uo]u?n\\b|\\bmount qasyun\\b|\\bmarjeh square\\b|\\bnur al-?din b[iī]m[aā]rist[aā]n\\b|\\bb[iī]m[aā]rist[aā]n (?:of )?nur al-?din\\b|\\btak[iī]y+a (?:al-)?sulaym[aā]n[iī]y+a\\b|\\bsayyida zaynab\\b|\\bsitt zaynab\\b|\\bsayyida ruqay+a\\b|\\bbarada\\b|\\bal-mezzeh?\\b|\\bel-mezzeh?\\b|\\bmezzeh\\b|\\bjobar\\b|\\bkafr s[uū]sa\\b|\\bal-?qaymariy+a\\b|\\bcitadel of aleppo\\b|\\baleppo citadel\\b|\\bgreat mosque of aleppo\\b|\\bkh[aā]n al-?waz[iī]r\\b|\\bkh[aā]n al-?gumruk\\b|\\bbaron hotel\\b|\\bbab al-?fara[dj]\\b|\\bbab antakya\\b|\\bal-?jdeydeh?\\b|\\bjdayde\\b|\\bmadrasa al-?firdaws\\b|\\bal-?firdaws madrasa\\b",
+   "i"
+  ],
+  [
+   "\\bal-?jaz[iī]ra al-?s[uū]r[iī]y+a\\b|\\bsyrian (?:jazira|jezireh|coast|steppe|badia)\\b|\\bjabal (?:al-)?an[sṣ][aā]ri?y+a\\b|\\bjebel ansariy+e\\b|\\bnusayri mountains\\b|\\balawite mountains\\b|\\bsyrian coastal mountain\\w*|\\bghab plain\\b|\\bal-?gh[aā]b plain\\b|\\bbadiyat al-?sh[aā]m\\b",
+   "i"
+  ],
+  [
+   "\\bmandate (?:for|of) syria\\b|\\bfrench mandate (?:for |of )?syria\\b|\\bmandat français (?:en|de) syrie\\b|\\bstate of (?:aleppo|damascus|syria)\\b|\\balawite state\\b|\\bstate of the alawites\\b|\\bjabal druze state\\b|\\barab kingdom of syria\\b|\\bkingdom of syria\\b|\\bvilayet of (?:aleppo|damascus|syria)\\b|\\b(?:aleppo|damascus|syria) vilayet\\b|\\beyalet of (?:aleppo|damascus|raqqa)\\b|\\b(?:aleppo|damascus|raqqa) eyalet\\b|\\bsanjak of (?:zor|hama|homs|latakia|hauran|aleppo|damascus)\\b|\\bzor sanjak\\b|\\bemirate of (?:aleppo|damascus|homs|hama)\\b|\\bhamdanids? of aleppo\\b|\\bayyubids? of (?:damascus|aleppo|hama|homs)\\b|\\baram[- ]damascus\\b|\\baram-?zobah\\b|\\bbit[- ]adini\\b|\\bbit[- ]agusi\\b|\\bbit[- ]bahiani\\b|\\byamhad\\b|\\bkingdom of (?:ebla|mari|ugarit|qatna|yamhad|hamath|aram)\\b|\\bmamluk syria\\b|\\bayyubid syria\\b|\\bumayyad syria\\b|\\bottoman syria\\b|\\broman syria\\b|\\bbyzantine syria\\b|\\bseleucid syria\\b",
+   "i"
+  ],
+  [
+   "\\bZenobia\\b|\\bZénobie\\b|\\bZenobie\\b|\\bOdaenathus\\b|\\bOdenathus\\b|\\bOdainat\\b|\\bVaballathus\\b|\\bSaladin\\b|\\bSaladino\\b|\\bSaladdin\\b|\\bSaladijn\\b|\\bSala[hḥ] (?:al-|ad-|ed-)D[iī]n\\b|\\bNur (?:al-|ad-|ed-)D[iī]n\\b|\\bNureddin\\b|\\bNoureddin\\b|\\bNour ed-Din\\b|\\bZimri-?Lim\\b|\\bYarim-?Lim\\b|\\bIshtup-?Ilum\\b|\\bEbih-?Il\\b|\\bIddi-?Ilum\\b|\\bLamgi-?Mari\\b|\\bNiqmaddu\\b|\\bNiqmepa\\b|\\bAmmurapi\\b|\\bHazael\\b|\\bBen-?Hadad\\b|\\bKapara\\b|\\bMu['ʿ’]?[aā]wiy[ae]h?\\b|\\bMuawiya\\b|\\bMoawiyah?\\b|\\bcaliphs? of Damascus\\b|\\bAbu'?l-?Fid[aā]\\b|\\bSayf al-Dawla\\b|\\bSaif al-Dawla\\b|\\bSeif ed-Dawla\\b|\\bal-Ma['ʿ’]?arri\\b",
+   ""
+  ]
+ ],
+ "place_only": [
+  [
+   "(?!x)x",
+   "i"
+  ]
+ ],
+ "place_exact": [
+  "Dura",
+  "Doura",
+  "Ebla",
+  "Qatna",
+  "Tadmor",
+  "Tadmur",
+  "Hims",
+  "Halab",
+  "Raqqa",
+  "Rakka",
+  "Arados",
+  "Ruad",
+  "Rahba",
+  "Balis",
+  "Brak",
+  "Idlib",
+  "Bosra",
+  "Busra",
+  "Amrit",
+  "Deraa",
+  "Daraa",
+  "Douma",
+  "Duma",
+  "Amuda",
+  "Qamishli",
+  "Afrin",
+  "Emar"
+ ],
+ "place_exact_case": [
+  "Mari",
+  "Hama",
+  "Homs",
+  "Damas",
+  "Alep",
+  "Emar",
+  "Dura",
+  "Amrit"
+ ],
+ "soft_place": [
+  [
+   "\\borontes\\b|\\boronte\\b|\\bnahr al-?['ʿ’]?[aā][sṣ][iī]\\b|\\b['ʿ’]?[aā][sṣ][iī] river\\b",
+   "i"
+  ]
+ ],
+ "culture": [
+  [
+   "\\bsyrian\\w*|\\bsyrisch\\w*|\\bsyriens?\\b|\\bsyrienne?s?\\b|\\bsirian[oa]s?\\b|\\bsiriac[oa]?\\b(?!o)|\\bsyri[eë]r\\w*|\\bsuriyeli\\b|\\bsyro-?(?:hittite|levantine|palestinian|phoenician|mesopotamian|anatolian|cilician|arab)\\w*|\\bdamascene\\b|\\baleppine\\b|\\bpalmyrene\\w*|\\bugaritic\\b|\\beblaite\\b|\\bghassanid\\w*|\\bmirdasid\\w*|\\bburid\\w*|\\bumayyad\\w*|\\bomayyad\\w*|\\bomeyyad\\w*|\\bumaiyad\\w*|\\bomayyade?\\w*|\\bomeyyade?\\w*|\\bumayyadisch\\w*|\\bomaijad\\w*|\\bmamluk\\w*|\\bmameluk\\w*|\\bmamelouk\\w*|\\bmamluck\\w*|\\bmamelukk\\w*|\\bayyubid\\w*|\\bayyoubide?\\w*|\\bayyubidisch\\w*|\\bzangid\\w*|\\bzengid\\w*|\\bhamdanid\\w*|\\bseleucid\\w*|\\bseleukid\\w*|\\bnabat(?:a)?ean\\w*|\\bnabatäisch\\w*|\\baramae?an\\w*|\\baramäisch\\w*|\\baramaic\\b|\\bsyriac\\b|\\bsyriaque\\b|\\bmitann\\w*|\\bhurrian\\w*|\\bamorite\\w*|\\bamurru\\b|\\bhalaf(?:ian)?\\b|\\bcrusader\\w*|\\bkreuzfahrer\\w*|\\balawites?\\b|\\b['ʿ’]?alaw[iī]\\b|\\bnusayri\\w*|\\bdruzes?\\b|\\bdrusen?\\b|\\bkurd\\w*",
+   "i"
+  ]
+ ],
+ "needs_place": "umayyad|omayyad|omeyyad|umaiyad|omayyade|omeyyade|umayyadisch|omaijad|mamluk|mameluk|mamelouk|mamluck|mamelukk|ayyubid|ayyoubid|zangid|zengid|hamdanid|seleucid|seleukid|nabat|aramae?an|aramäisch|aramaic|syriac|syriaque|siriac|mitann|hurrian|amorite|amurru|halaf|crusader|kreuzfahrer|alawi|alawite|nusayri|druze|drusen|kurd|syro-",
+ "period_only": "(?!x)x",
+ "period_keep": "(?!x)x",
+ "period_firm": "(?!x)x",
+ "period_reason": "period-elsewhere",
+ "style_reason": "culture-word-as-style-or-revival",
+ "withhold_depictions": true,
+ "title_culture": [
+  [
+   "\\bsyrian\\w*|\\bsyrisch\\w*|\\bsyrien(?:ne)?s?\\b|\\bdamascene\\b|\\bpalmyrene\\w*|\\bugaritic\\b|\\beblaite\\b|\\bghassanid\\w*|\\bsyro-hittite\\b",
+   "i"
+  ]
+ ],
+ "scrub": [
+  [
+   "\\bdamascus,?\\s+(?:maryland|virginia|oregon|arkansas|georgia|pennsylvania|ohio|texas|montgomery county|washington county)\\b|\\bdamascus township\\b",
+   "i"
+  ],
+  [
+   "\\bdama(?:scus|s|sco|skus) (?:steel|blades?|barrels?|twist|pattern|gate|document|covenant|road|roses?|plums?|ware|hamam)\\b|\\bdamascus-(?:steel|barrel)\\w*|\\b(?:road|way|weg|chemin|camino|strada|reise) (?:to|naar|nach|de|a|di|von) dama(?:scus|s|sco|skus)\\b|\\bon the (?:road|way) to damascus\\b|\\bdamascus gate\\b|\\bbab al-?['ʿ’]?am[uū]d\\b",
+   "i"
+  ],
+  [
+   "\\bdamascen(?:ed|ing|ework|ings?)\\b|\\bdamascene (?:work|inlay|inlaid|technique|decoration|ornament|style|pattern|steel|blades?|gold|silver)\\b|\\bdamasquin\\w*|\\bdamaszener (?:stahl|klinge|muster|arbeit)\\b|\\bdamasceer\\w*|\\bgedamasceerd\\w*|\\bdamascering\\w*|\\bdamaskeen\\w*|\\bdamask(?!us)\\w*|\\bdamass[ée]\\w*|\\bdamast\\w*",
+   "i"
+  ],
+  [
+   "\\baleppo (?:pine|pines|oak|galls?|pepper|boil|button|evil|sore|ulcer)\\b|\\bpinus halepensis\\b|\\baleppo,?\\s+(?:pennsylvania|township|greene county)\\b|\\baleppo township\\b",
+   "i"
+  ],
+  [
+   "\\bpalmyra,?\\s+(?:new york|n\\.\\s?y\\.|pennsylvania|pa\\.|new jersey|n\\.\\s?j\\.|virginia|va\\.|wisconsin|wis\\.|missouri|mo\\.|illinois|ill\\.|indiana|ind\\.|maine|nebraska|tennessee|ohio|michigan|utah|queensland|western australia)\\b|\\bpalmyra (?:atoll|island|palms?|township|cove|road|street|village|hill|manor)\\b|\\bborassus\\b|\\bpalmira,?\\s+(?:valle|colombia|cauca)\\b",
+   "i"
+  ],
+  [
+   "\\bsyro-?malabar\\w*|\\bsyro-?malankara\\w*|\\bmalankara\\b|\\bsyrian christians? of (?:kerala|malabar|india)\\b|\\b(?:kerala|malabar|indian|knanaya|saint thomas) syrian\\w*|\\bsyrian (?:catholic|orthodox|christian)s? (?:of|in) (?:india|kerala|malabar)\\b|\\bsyrian (?:hamster|woodpecker|serin|bear|brown bear|juniper|rue|bean|oregano|cedar|ash|ostrich|wild ass|onager|spadefoot|garlic|grosbeak|sparrow|jay|nuthatch|warbler|squill|lily|hawthorn|maple|pear|plum|thistle|oak|arch|arches)\\b",
+   "i"
+  ],
+  [
+   "\\blatakia (?:tobacco|blend|mixture|leaf)\\b|\\balvis saladin\\b|\\bsaladin (?:armou?red car|governorate|province|tithe)\\b|\\bsala[hḥ] (?:ad|al|ed)-?d[iī]n (?:governorate|province)\\b|\\bzenobia (?:pulverulenta|speciosa)\\b|\\bms zenobia\\b|\\bzenobia wreck\\b|\\bkasr el-?nil\\b",
+   "i"
+  ],
+  [
+   "\\bHenri Saladin\\b|\\bH\\. Saladin\\b|\\bSaladin,\\s+H(?:enri\\b|\\.)|\\bSaladin d'Anglure\\b|\\bSyrie Maugham\\b|\\bZenobia\\s+(?:[A-Z]\\.\\s+)?(?!Septimia\\b|Queen\\b|Regina\\b|Augusta\\b)[A-Z][a-z]+",
+   ""
+  ],
+  [
+   "\\bnut-?galls?,?\\s+aleppo\\b|\\bgalls?,\\s+aleppo\\b|\\baleppo (?:tragacanth|senna|scammony|nutgalls?)\\b|\\bpalmyra (?:stalks?|fib(?:er|re)s?|leaf|leaves|sugar|toddy|wood|jaggery|brush(?:es)?|mats?)\\b",
+   "i"
+  ]
+ ],
+ "scrub_if": [
+  [
+   "(?<!mandate for )(?<!mandate of )\\bsyri(?:a|e|en|ë|an|ans|enne|ennes|sch\\w*)\\b(?! and (?:the )?lebanon)",
+   "\\b(?:lebanon|liban|libanon|l[ií]bano|beirut|beyrouth|beyrut|baalbe[ck]k?|ba['ʿ’]?albak|sidon|sa[iy]da|saïda|tyre(?!s)|t[iy]rus|byblos|jbeil|jbail|gebal|tripoli|tarabulus|batroun|zahl[ée]h?|beqaa|bekaa|biqa['ʿ’]?|anjar|mount lebanon|mont[- ]liban|kesrouan|deir el-?qamar|beit ?eddine?|qadisha|bsharri|bcharr[eé]|jounieh|nahr (?:al-|el-)?kalb|dog river|nabatieh|marjayoun|hermel|jerusalem|j[eé]rusalem|al-?quds|bethlehem|bethl[eé]em|nazareth|jaffa|yafa|gaza|hebron|al-?khalil|nablus|naplouse|sh[ae]chem|akko|akka|saint-jean[- ]d'acre|haifa|tiberias|jericho|samaria|galilee|galil[eé]e|jud(?:a)?ea|caesarea maritima|jordan valley|dead sea|mount (?:of olives|tabor|carmel)|petra|jerash|gerasa|amman|madaba|kerak|karak|ajloun|['ʿ’]?ajl[uū]n|mshatta|mushatta|qusayr ['ʿ’]?amra|qasr amra|umm qais|gadara|umm el-?jimal|antioch\\w*|antakya|antiochia|antiocheia|antiochië|hatay|alexandretta|iskenderun|seleucia pieria|harbiye|edessa|urfa|[sş]anl[iı]urfa|harran|carchemish|karkam[ıi][sş]|zincirli|sam['ʿ’]?al|gaziantep|aintab|kilis|zeugma|nisibis|nusaybin|mardin|diyarbak[ıi]r|amida|cilicia|tur ['ʿ’]?abdin|midyat)\\b"
+  ],
+  [
+   "\\bdama(?:scus|s|sco|skus)\\b",
+   "\\b(?:conversion of (?:saint |st\\.? |the apostle )?paul|conversion of saul|bekering van (?:paulus|saulus)|bekehrung (?:des|pauli|sauli)|conversion de saint paul|conversione di (?:san )?paolo|saul of tarsus)\\b"
+  ],
+  [
+   "\\bdama(?:scus|s|sco|skus)\\b",
+   "\\b(?:united states|u\\.s\\.a\\.|usa|new york|n\\.\\s?y\\.|pennsylvania|maryland|virginia|oregon|arkansas|georgia, usa|ohio|new jersey|wisconsin|missouri|illinois|indiana|maine|nebraska|tennessee|michigan|utah|texas|wayne county|joseph smith|mormon|latter-day|cumorah|queensland|australia)\\b"
+  ],
+  [
+   "\\bpalmyr\\w*|\\bpalmira\\b",
+   "\\b(?:united states|u\\.s\\.a\\.|usa|new york|n\\.\\s?y\\.|pennsylvania|maryland|virginia|oregon|arkansas|georgia, usa|ohio|new jersey|wisconsin|missouri|illinois|indiana|maine|nebraska|tennessee|michigan|utah|texas|wayne county|joseph smith|mormon|latter-day|cumorah|queensland|australia)\\b|\\b(?:colombia|valle del cauca)\\b"
+  ],
+  [
+   "\\baleppo\\b",
+   "\\b(?:pennsylvania|greene county|united states)\\b"
+  ],
+  [
+   "\\bmari\\b",
+   "\\b(?:russia|volga|mari el|cheremis\\w*|finno-?ugric|udmurt\\w*|chuvash|tatarstan|mordvin\\w*|basque|mari lwyd|wales|welsh|maori)\\b"
+  ],
+  [
+   "\\bapam(?:ea|eia|ée)\\b",
+   "\\b(?:phrygia|bithynia|myrlea|kibotos|celaenae|kelainai|dinar|zeugma|mudanya|rhagiana|media|parthia|mesene)\\b"
+  ],
+  [
+   "\\bresafa\\b",
+   "\\b(?:baghdad|iraq)\\b"
+  ],
+  [
+   "\\bbo[sṣ]ra\\b|\\bbusra\\b",
+   "\\b(?:iraq|basra|basrah|shatt|persian gulf|edom|bozrah)\\b"
+  ],
+  [
+   "\\bdura\\b|\\bdoura\\b",
+   "\\b(?:hebron|palestine|west bank|al-?khalil)\\b"
+  ],
+  [
+   "\\bhalab\\b",
+   "\\b(?:milk|milking)\\b"
+  ]
+ ],
+ "vague": "^\\s*(?:the |eastern |east |western |west |north(?:ern)? |south(?:ern)? |central |greater |upper |lower |ancient |coastal |inland )*(?:mediterranean|near east|middle east|levant|levantine coast|asia|west asia|western asia|islamic(?: world| lands)?|unknown|uncertain|probably|possibly|attributed to|made in|found|excavated|said to be from|reportedly|islamic world|islamic lands|silk road|eurasia|world|international|ancient near east|ancient west asia|fertile crescent|umayyad caliphate|abbasid caliphate|ottoman empire|roman empire|byzantine empire|eastern roman empire|seleucid empire|mamluk sultanate|ayyubid sultanate|arab|arabia|arabian peninsula|syria-palestine|syro-palestine|syro-palestinian|mesopotamia|egypt or syria|syria or egypt|iraq or syria|syria or iraq|syria or turkey|turkey or syria|anatolia or syria|syria or anatolia|syria or iran|iran or syria|syria or palestine|palestine or syria|syria or lebanon|lebanon or syria|sasanian empire|persia)\\s*$",
+ "region_only": [
+  [
+   "\\bkurdistan\\b|\\bkoerdistan\\b|\\bjazira\\b|\\bjazirah\\b|\\bal-?jaz[iī]ra\\b|\\bjezireh?\\b|\\bdjezireh\\b|\\bupper mesopotamia\\b|\\bnorthern mesopotamia\\b|\\bhauran\\b|\\bhawr[aā]n\\b|\\bhaouran\\b|\\bauranitis\\b|\\bgolan\\b|\\bgaulanitis\\b|\\bkh[aā]b[uū]r\\b|\\bhabur\\b|\\bbal[iī]kh\\b|\\bbil[aā]d al-?sh[aā]m\\b|\\bgreater syria\\b|\\bmount hermon\\b|\\bjabal al-?shaykh\\b|\\banti-?lebanon\\b|\\bsyrian desert\\b|\\bmiddle euphrates\\b|\\bsyro-?mesopotamia\\w*|\\btrachonitis\\b|\\blajat\\b|\\bbatanaea\\b",
+   "i"
+  ]
+ ],
+ "needs_own_place": "umayyad|omayyad|omeyyad|umaiyad|omayyade|omeyyade|umayyadisch|omaijad|mamluk|mameluk|mamelouk|mamluck|mamelukk|ayyubid|ayyoubid|zangid|zengid|hamdanid|seleucid|seleukid|nabat|aramae?an|aramäisch|aramaic|syriac|syriaque|siriac|mitann|hurrian|amorite|amurru|halaf|crusader|kreuzfahrer|alawi|alawite|nusayri|druze|drusen|kurd",
+ "scrub_if_all_fields": true,
+ "scrub_if_context": "fields",
+ "elsewhere_strip": "^\\s*(?:(?:probably|possibly|perhaps|likely)\\s+)?(?:from|at|in|near|of|said to come from|said to have come from|allegedly from|purportedly from)\\s+|^\\s*(?:probably|possibly|perhaps|likely)\\s+|\\bmodern\\b|\\bancient\\b|\\bpresent-day\\b|\\btoday\\b"
+}

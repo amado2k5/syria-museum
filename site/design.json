@@ -1,0 +1,216 @@
+{
+  "museum": "syria",
+  "name": "Two Stones",
+  "title": "<page> · Two Stones",
+  "header": [
+    "The wall",
+    "Places",
+    "Alphabets",
+    "Crafts",
+    "People"
+  ],
+  "moves": [
+    "Tell",
+    "Show"
+  ],
+  "own": [
+    "/course/<slug>/",
+    "/door/<slug>/",
+    "/script/<slug>/"
+  ],
+  "standsFor": {
+    "period": "/course/<slug>/",
+    "story": "/door/<slug>/",
+    "topic:script": "/script/<slug>/"
+  },
+  "lists": "/az/",
+  "graph": "/pair/",
+  "field": "Name a place",
+  "words": {
+    "kept": {
+      "shown": "Shown at <holder>, <city>",
+      "stored": "Stored at <holder>, <city>",
+      "otherwise": "At <holder>, <city>"
+    },
+    "footer": [
+      "How this museum knows",
+      "Sources and licences",
+      "Open data"
+    ]
+  },
+  "faces": {
+    "reading": "Cardo",
+    "interface": "Work Sans",
+    "arabic": [
+      "IBM Plex Sans Arabic",
+      "Aref Ruqaa"
+    ]
+  },
+  "type": {
+    "base": 18,
+    "scale": 1.2,
+    "measure": 64,
+    "leading": 1.6,
+    "interfaceSize": 15,
+    "headingWeight": 700,
+    "steps": {
+      "1600": 19.5,
+      "1920": 21,
+      "2560": 29,
+      "3840": 41
+    }
+  },
+  "radius": {
+    "control": 4,
+    "panel": 0,
+    "figure": 0
+  },
+  "layout": {
+    "kind": "courses",
+    "column": 44,
+    "margin": "none; a pair stands in two columns on a screen at least 768 px wide and 480 px high, and in one column on every other screen, a phone held sideways included"
+  },
+  "texture": [
+    "the joint of the masonry between two courses: one line 2 px high in the colour of mortar (`rule`)"
+  ],
+  "motion": {
+    "fold": {
+      "ms": 240,
+      "easing": "ease-in-out",
+      "what": "the courses of the other kind fold away"
+    }
+  },
+  "reducedMotion": "every movement is replaced by an immediate change",
+  "themes": {
+    "light": {
+      "ground": "#E9E4D8",
+      "link": "#1D6746",
+      "surfaces": [
+        {
+          "name": "ground",
+          "ground": "#E9E4D8",
+          "text": [
+            "#23201C",
+            "#57514A",
+            "#1D6746",
+            "#4F5A2E"
+          ],
+          "ui": [
+            "#857C6D",
+            "#1D6746",
+            "#8F6F1F"
+          ]
+        },
+        {
+          "name": "ground2",
+          "ground": "#2A2C2F",
+          "text": [
+            "#EDE8DC",
+            "#BDB7AB",
+            "#7FD3AA",
+            "#C9D39A"
+          ],
+          "ui": [
+            "#7FD3AA",
+            "#857C6D",
+            "#C9A227"
+          ]
+        },
+        {
+          "name": "accent",
+          "ground": "#8F6F1F",
+          "text": [
+            "#FFFFFF"
+          ],
+          "ui": [
+            "#E9E4D8"
+          ]
+        }
+      ],
+      "tokens": {
+        "ground": "#E9E4D8",
+        "ground2": "#2A2C2F",
+        "ink": "#23201C",
+        "ink2": "#57514A",
+        "ink_on_ground2": "#EDE8DC",
+        "ink2_on_ground2": "#BDB7AB",
+        "rule": "#857C6D",
+        "link": "#1D6746",
+        "link_on_ground2": "#7FD3AA",
+        "visited": "#4F5A2E",
+        "accent": "#8F6F1F",
+        "onAccent": "#FFFFFF",
+        "focus": "#1D6746",
+        "focus_on_ground2": "#7FD3AA",
+        "visited_on_ground2": "#C9D39A",
+        "accent_on_ground2": "#C9A227",
+        "focus_on_accent": "#E9E4D8"
+      }
+    },
+    "dark": {
+      "ground": "#212325",
+      "link": "#74CFA4",
+      "surfaces": [
+        {
+          "name": "ground",
+          "ground": "#212325",
+          "text": [
+            "#EAE5DA",
+            "#B5AFA3",
+            "#74CFA4",
+            "#C2CC8F"
+          ],
+          "ui": [
+            "#827D73",
+            "#74CFA4",
+            "#D9B45A"
+          ]
+        },
+        {
+          "name": "ground2",
+          "ground": "#303336",
+          "text": [
+            "#F1ECE1",
+            "#C6C0B4",
+            "#8EDDB6",
+            "#D3DCA6"
+          ],
+          "ui": [
+            "#8EDDB6",
+            "#827D73",
+            "#D4AF37"
+          ]
+        },
+        {
+          "name": "accent",
+          "ground": "#D9B45A",
+          "text": [
+            "#1B1D1F"
+          ],
+          "ui": [
+            "#212325"
+          ]
+        }
+      ],
+      "tokens": {
+        "ground": "#212325",
+        "ground2": "#303336",
+        "ink": "#EAE5DA",
+        "ink2": "#B5AFA3",
+        "ink_on_ground2": "#F1ECE1",
+        "ink2_on_ground2": "#C6C0B4",
+        "rule": "#827D73",
+        "link": "#74CFA4",
+        "link_on_ground2": "#8EDDB6",
+        "visited": "#C2CC8F",
+        "accent": "#D9B45A",
+        "onAccent": "#1B1D1F",
+        "focus": "#74CFA4",
+        "focus_on_ground2": "#8EDDB6",
+        "visited_on_ground2": "#D3DCA6",
+        "accent_on_ground2": "#D4AF37",
+        "focus_on_accent": "#212325"
+      }
+    }
+  }
+}

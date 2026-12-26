@@ -1,0 +1,6 @@
+# Mendeley Data datasets for Syria ("<id> <version> <folder>"); found through DataCite (prefix 10.17632), 26 Dec 2026.
+# Left out: the Cultural Heritage Images of Palmyra set (CHIoP, snv3t78t9g): its photographs were scraped from Flickr and
+# the photographers' own licences are not carried, so the CC BY 4.0 of the dataset cannot be relied on; education and
+# business surveys, medical sets (off topic for a museum).
+7937gn7g8c 1 tigris-euphrates-dust-source-hotspots
+2zbyxvp7nz 1 tigris-euphrates-water-resources-multidecadal

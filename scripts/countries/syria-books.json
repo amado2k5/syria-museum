@@ -1,0 +1,1565 @@
+{
+ "note": "Internet Archive books on Syria, chosen by hand by the Syria books helper on 26 Dec 2026 (shape of iraq-books.json). Each identifier was checked against archive.org's metadata API on 26 Dec 2026: present, not lending-only, has a PDF, under 2 GB, and screened with the hard-block pattern of scripts/aco.py (BLOCKED_SY). Status: pd = published before 1931 (US public domain) or author dead more than 70 years; crown-expired = UK government publication of 1945 or earlier; pd-author = author dead more than 70 years but edition 1931 or later (read and cite); read-only = date unclear or possibly in copyright. Items also on Iraq's or Turkey's list say so in the label; run with BOOKS_COPY_FROM so they are copied, not fetched again. Curation notes: sources-raw/syria-books-curation-notes.md.",
+ "items": [
+  [
+   "b22017355",
+   "J. L. Burckhardt, Travels in Syria and the Holy Land (1822)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.22956",
+   "J. L. Burckhardt, Travels in Syria and the Holy Land (1822), Digital Library of India copy",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsamongarab00buck",
+   "J. S. Buckingham, Travels among the Arab tribes east of Syria and Palestine (1825)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsinmesopot01buck",
+   "J. S. Buckingham, Travels in Mesopotamia, vol. 1 (1827)",
+   "pd",
+   "en"
+  ],
+  [
+   "fiveyearsindamas01port",
+   "J. L. Porter, Five years in Damascus, vol. 1 (1855)",
+   "pd",
+   "en"
+  ],
+  [
+   "fiveyearsindamas02port",
+   "J. L. Porter, Five years in Damascus, vol. 2 (1855)",
+   "pd",
+   "en"
+  ],
+  [
+   "giantcitiesofbas00portuoft",
+   "J. L. Porter, The giant cities of Bashan and Syria's holy places (1882)",
+   "pd",
+   "en"
+  ],
+  [
+   "ahandbookfortra00portgoog",
+   "J. L. Porter, A handbook for travellers in Syria and Palestine (Murray, 1858)",
+   "pd",
+   "en"
+  ],
+  [
+   "innerlifeofsyria01burtuoft",
+   "I. Burton, The inner life of Syria, Palestine and the Holy Land, vol. 1 (1875)",
+   "pd",
+   "en"
+  ],
+  [
+   "innerlifeofsyria02burt",
+   "I. Burton, The inner life of Syria, Palestine and the Holy Land, vol. 2 (1875)",
+   "pd",
+   "en"
+  ],
+  [
+   "unexploredsyriav01burt",
+   "R. F. Burton and C. F. Tyrwhitt Drake, Unexplored Syria, vol. 1 (1872)",
+   "pd",
+   "en"
+  ],
+  [
+   "unexploredsyriav02burt",
+   "R. F. Burton and C. F. Tyrwhitt Drake, Unexplored Syria, vol. 2 (1872)",
+   "pd",
+   "en"
+  ],
+  [
+   "syriadesertsownw00belluoft",
+   "G. L. Bell, Syria: the desert and the sown (1919 edition of 1907)",
+   "pd",
+   "en"
+  ],
+  [
+   "amurathtoamurath00bell",
+   "G. L. Bell, Amurath to Amurath (1911)",
+   "pd",
+   "en"
+  ],
+  [
+   "lasyrieprcishi01lamm",
+   "H. Lammens, La Syrie: précis historique, vol. 1 (1921)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lasyrieprcishi02lamm",
+   "H. Lammens, La Syrie: précis historique, vol. 2 (1921)",
+   "pd",
+   "fr"
+  ],
+  [
+   "LammensYazid",
+   "H. Lammens, Le califat de Yazid Ier (1921, catalogued 1930)",
+   "pd",
+   "fr"
+  ],
+  [
+   "histoireetrelig00dussgoog",
+   "R. Dussaud, Histoire et religion des Nosairîs (1900)",
+   "pd",
+   "fr"
+  ],
+  [
+   "missiondanslesre00duss",
+   "R. Dussaud and F. Macler, Mission dans les régions désertiques de la Syrie moyenne (1903)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lesarabesensyrie00duss",
+   "R. Dussaud, Les Arabes en Syrie avant l'Islam (1907)",
+   "pd",
+   "fr"
+  ],
+  [
+   "voyagearchologi00maclgoog",
+   "R. Dussaud and F. Macler, Voyage archéologique au Safâ et dans le Djebel ed-Drûz (1901)",
+   "pd",
+   "fr"
+  ],
+  [
+   "publicationsdivi01prinuoft",
+   "Princeton University Archaeological Expeditions to Syria in 1904-5 and 1909, Publications, Divisions I-IV, introductory part (1907)",
+   "read-only",
+   "en"
+  ],
+  [
+   "syriapublication0004pt3prin",
+   "Princeton University Archaeological Expeditions to Syria, Division IV, part 3 (1907 series)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.gov.ignca.17013",
+   "H. C. Butler, Ancient architecture in Syria, Div. II, Sec. A, Southern Syria, part 1 (1907)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.gov.ignca.17018",
+   "H. C. Butler, Ancient architecture in Syria, Div. II, Sec. A, Southern Syria, part 6 (1916)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.gov.ignca.17020",
+   "H. C. Butler, Ancient architecture in Syria, Div. II, Sec. B, Northern Syria, part 1 (1907)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.gov.ignca.17026",
+   "H. C. Butler, Ancient architecture in Syria, Div. II, Sec. B, Northern Syria, part 6 (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.gov.ignca.11945",
+   "H. C. Butler, Architecture and other arts (American Archaeological Expedition to Syria 1899-1900, part 2, 1903)",
+   "pd",
+   "en"
+  ],
+  [
+   "greeklatininscri0000pren",
+   "W. K. Prentice, Greek and Latin inscriptions (American Archaeological Expedition to Syria 1899-1900, part 3, 1908)",
+   "pd",
+   "grc"
+  ],
+  [
+   "semiticinscripti00littuoft",
+   "E. Littmann, Semitic inscriptions (American Archaeological Expedition to Syria 1899-1900, part 4, 1904)",
+   "pd",
+   "sem"
+  ],
+  [
+   "jstor-496967",
+   "E. Littmann, Preliminary report of the Princeton University expedition to Syria (1905)",
+   "pd",
+   "en"
+  ],
+  [
+   "fragmentsofearly00pren",
+   "W. K. Prentice, Fragments of an early Christian liturgy in Syrian inscriptions (1902)",
+   "pd",
+   "en"
+  ],
+  [
+   "syriecentralearc01vogu",
+   "M. de Vogüé, Syrie centrale: architecture civile et religieuse du Ier au VIIe siècle, vol. 1 (1865)",
+   "pd",
+   "fr"
+  ],
+  [
+   "syriecentralearc02vogu",
+   "M. de Vogüé, Syrie centrale: architecture civile et religieuse, vol. 2 (1865)",
+   "pd",
+   "fr"
+  ],
+  [
+   "bub_gb_GFOIL25CYh8C",
+   "M. de Vogüé, Syrie centrale: inscriptions sémitiques (1868)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lesvnementsdesy00voggoog",
+   "M. de Vogüé, Les événements de Syrie (1860)",
+   "pd",
+   "fr"
+  ],
+  [
+   "syriepalestinem00voggoog",
+   "E.-M. de Vogüé, Syrie, Palestine, Mont Athos: voyage aux pays du passé (1887)",
+   "pd",
+   "fr"
+  ],
+  [
+   "ruinsPalmyraoth00Wood",
+   "R. Wood, The ruins of Palmyra, otherwise Tedmor, in the desart (1753)",
+   "pd",
+   "en"
+  ],
+  [
+   "palmyreneinscri00woodgoog",
+   "R. Wood and J. Swinton, Palmyrene inscriptions from Wood's Ruins of Palmyra and Balbec (1830)",
+   "pd",
+   "en"
+  ],
+  [
+   "accountofpalmyra00wriguoft",
+   "W. Wright, An account of Palmyra and Zenobia, with travels in Bashan and the desert (1895)",
+   "pd",
+   "en"
+  ],
+  [
+   "egyptiansepulch02stragoog",
+   "Viscountess Strangford, Egyptian sepulchres and Syrian shrines, including a visit to Palmyra (1874)",
+   "pd",
+   "en"
+  ],
+  [
+   "sculpturesetins00glypgoog",
+   "D. Simonsen, Sculptures et inscriptions de Palmyre à la Glyptothèque de Ny Carlsberg (1889)",
+   "pd",
+   "fr"
+  ],
+  [
+   "dedamaspalmyref00breugoog",
+   "J. de Breuvery, De Damas à Palmyre: fragment inédit d'un voyage en Orient [1830] (1848)",
+   "pd",
+   "fr"
+  ],
+  [
+   "voyagedanslasie00poujgoog",
+   "B. Poujoulat, Voyage dans l'Asie Mineure, en Mésopotamie, à Palmyre, en Syrie (1840)",
+   "pd",
+   "fr"
+  ],
+  [
+   "damascuspalmyraj01addi",
+   "C. G. Addison, Damascus and Palmyra: a journey to the East, vol. 1 (1838)",
+   "pd",
+   "en"
+  ],
+  [
+   "damascuspalmyraj02addi",
+   "C. G. Addison, Damascus and Palmyra, vol. 2 (1838)",
+   "pd",
+   "en"
+  ],
+  [
+   "excavationsatdur01yale",
+   "M. I. Rostovtzeff (ed.), The excavations at Dura-Europos: preliminary report of the first season, 1928 (1929)",
+   "pd",
+   "en"
+  ],
+  [
+   "orientalforerunn00brea_0",
+   "J. H. Breasted, Oriental forerunners of Byzantine painting: first-century wall paintings from Dura (1924)",
+   "pd",
+   "en"
+  ],
+  [
+   "b30542790",
+   "J. Green, A journey from Aleppo to Damascus (1736)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofsaracen01ockl",
+   "S. Ockley, The history of the Saracens, vol. 1 (1757)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyofsaracen02ockl",
+   "S. Ockley, The history of the Saracens, vol. 2 (1757)",
+   "pd",
+   "en"
+  ],
+  [
+   "naturalhistoryof01russ",
+   "A. and P. Russell, The natural history of Aleppo, vol. 1 (1794)",
+   "pd",
+   "en"
+  ],
+  [
+   "naturalhistoryof02russ",
+   "A. and P. Russell, The natural history of Aleppo, vol. 2 (1794)",
+   "pd",
+   "en"
+  ],
+  [
+   "gri_journeyfroma00maun",
+   "H. Maundrell, A journey from Aleppo to Jerusalem at Easter, A.D. 1697 (1703)",
+   "pd",
+   "en"
+  ],
+  [
+   "asummerramblein01monrgoog",
+   "V. Monro, A summer ramble in Syria, with a Tartar trip from Aleppo to Stamboul (1835)",
+   "pd",
+   "en"
+  ],
+  [
+   "journaletcorresp00gduoft",
+   "L. Gédoyn, Journal et correspondance de Gédoyn \"le Turc\", consul de France à Alep 1623-1625 (1909)",
+   "pd",
+   "fr"
+  ],
+  [
+   "voyagedebagdadal00rous",
+   "J.-B. L. J. Rousseau, Voyage de Bagdad à Alep (1808) (1899)",
+   "pd",
+   "fr"
+  ],
+  [
+   "dli.ministry.01647",
+   "D. Carruthers (ed.), The desert route to India: journals of four travellers by the great desert caravan route between Aleppo and Basra, 1745-1751 (1929)",
+   "pd",
+   "en"
+  ],
+  [
+   "niletoaleppowith00dinnuoft",
+   "H. W. Dinning, Nile to Aleppo, with the Light Horse in the Middle East (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "EinRomischerCameo",
+   "J. Karabacek, Ein römischer Cameo aus dem Schatze der Aijûbiden-Sultâne von Hamâh (1893)",
+   "pd",
+   "de"
+  ],
+  [
+   "jstor-658259",
+   "I. M. Casanowicz, Tell et-Tin on Lake Homs, in the valley of the Orontes (1897)",
+   "pd",
+   "en"
+  ],
+  [
+   "acrossjordanbein00schu",
+   "G. Schumacher, Across the Jordan: an exploration and survey of part of Hauran and Jaulan (1889)",
+   "pd",
+   "en"
+  ],
+  [
+   "reiseberichtber01wetzgoog",
+   "J. G. Wetzstein, Reisebericht über Hauran und die Trachonen (1860)",
+   "pd",
+   "de"
+  ],
+  [
+   "bub_gb_tjI-AAAAYAAJ",
+   "J. G. Wetzstein, Sprachliches aus den Zeltlagern der syrischen Wüste (1868)",
+   "pd",
+   "de"
+  ],
+  [
+   "bub_gb_uRI_AAAAcAAJ",
+   "J. G. Wetzstein, Ausgewählte griechische und lateinische Inschriften gesammelt auf Reisen in den Trachonen und um das Haurângebirge (1864)",
+   "pd",
+   "de"
+  ],
+  [
+   "bub_gb_zNYOAAAAQAAJ",
+   "J. G. Wetzstein, Catalog arabischer Manuscripte in Damaskus gesammelt (1863)",
+   "pd",
+   "de"
+  ],
+  [
+   "ahistoryofthehol00nealuoft",
+   "J. M. Neale, A history of the Holy Eastern Church: the Patriarchate of Antioch (1873)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsmacarius01pauluoft",
+   "Paul of Aleppo, The travels of Macarius, Patriarch of Antioch, vol. 1 (1836)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsmacarius02pauluoft",
+   "Paul of Aleppo, The travels of Macarius, vol. 2 (1836)",
+   "pd",
+   "en"
+  ],
+  [
+   "landbook03thom",
+   "W. M. Thomson, The Land and the Book, vol. 3: Lebanon, Damascus and beyond Jordan (1886)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsthroughsy01voln",
+   "C.-F. Volney, Travels through Syria and Egypt in 1783-85, vol. 1 (1787)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsthroughsy02voln",
+   "C.-F. Volney, Travels through Syria and Egypt, vol. 2 (1787)",
+   "pd",
+   "en"
+  ],
+  [
+   "gri_33125009339611",
+   "R. Pococke, A description of the East and some other countries, vol. 2 (1743)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.22799",
+   "F. R. Chesney, The expedition for the survey of the rivers Euphrates and Tigris, vol. 1 (1850)",
+   "pd",
+   "en"
+  ],
+  [
+   "reiseinsyrienund00sach",
+   "E. Sachau, Reise in Syrien und Mesopotamien (1883)",
+   "pd",
+   "de"
+  ],
+  [
+   "vommittelmeerzu00oppegoog",
+   "M. von Oppenheim, Vom Mittelmeer zum Persischen Golf durch den Haurân, die syrische Wüste und Mesopotamien, vol. 1 (1899)",
+   "pd",
+   "de"
+  ],
+  [
+   "vommittelmeerzu01oppegoog",
+   "M. von Oppenheim, Vom Mittelmeer zum Persischen Golf, vol. 2 (1899)",
+   "pd",
+   "de"
+  ],
+  [
+   "dertellhalafundd0010oppe",
+   "M. von Oppenheim, Der Tell Halaf und die verschleierte Göttin (1908)",
+   "pd",
+   "de"
+  ],
+  [
+   "palmyrenatopogra00musi",
+   "A. Musil, Palmyrena: a topographical itinerary (1928)",
+   "pd",
+   "en"
+  ],
+  [
+   "middleeuphratest00musi_0",
+   "A. Musil, The middle Euphrates: a topographical itinerary (1927)",
+   "pd",
+   "en"
+  ],
+  [
+   "onaraftandthrou00elligoog",
+   "T. J. Ellis, On a raft, and through the desert, vol. 1 (1881)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsofludovic00vartrich",
+   "L. di Varthema, The travels of Ludovico di Varthema in Egypt, Syria, Arabia (Hakluyt, 1863)",
+   "pd",
+   "en"
+  ],
+  [
+   "travelsinegypta01barkgoog",
+   "C. L. Irby and J. Mangles, Travels in Egypt and Nubia, Syria and Asia Minor during 1817-1818 (1823)",
+   "pd",
+   "en"
+  ],
+  [
+   "sefernamehrelati01nasiuoft",
+   "Nasir-i Khusraw, Sefer nameh: relation du voyage en Syrie, Palestine, Égypte, ed. C. Schefer (1881)",
+   "pd",
+   "fr"
+  ],
+  [
+   "voyagedungyptie00antigoog",
+   "F. Chabas, Voyage d'un Égyptien en Syrie, en Phénicie, en Palestine au XIVme siècle avant notre ère (1866)",
+   "pd",
+   "fr"
+  ],
+  [
+   "MIFAO37",
+   "M. van Berchem and E. Fatio, Voyage en Syrie, vol. 1 (MIFAO 37, 1914)",
+   "pd",
+   "fr"
+  ],
+  [
+   "MIFAO25",
+   "M. van Berchem, Matériaux pour un Corpus inscriptionum arabicarum, part 2: Syrie du Nord (MIFAO 25, 1909)",
+   "pd",
+   "fr"
+  ],
+  [
+   "MIFAO43",
+   "M. van Berchem, Matériaux pour un Corpus inscriptionum arabicarum, part 2: Syrie du Sud, Jérusalem (MIFAO 43, 1922)",
+   "pd",
+   "fr"
+  ],
+  [
+   "02950227.5448.emory.edu",
+   "K. Baedeker and A. Socin, Palestine and Syria: handbook for travellers (1876)",
+   "pd",
+   "en"
+  ],
+  [
+   "palestineandsyr01petegoog",
+   "K. Baedeker, Palestine and Syria, with routes through Mesopotamia and Babylonia and Cyprus (1912)",
+   "pd",
+   "en"
+  ],
+  [
+   "palestineundermo00lestuoft",
+   "G. Le Strange, Palestine under the Moslems: a description of Syria and the Holy Land from A.D. 650 to 1500 (1890)",
+   "pd",
+   "en"
+  ],
+  [
+   "11450778bsb",
+   "A. von Kremer, Mittelsyrien und Damascus (1853)",
+   "pd",
+   "de"
+  ],
+  [
+   "eothenortracesof1844king",
+   "A. W. Kinglake, Eothen, or traces of travel brought home from the East (1844)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.323690",
+   "Ibn al-Qalanisi, Dhayl tarikh Dimashq (History of Damascus), ed. H. F. Amedroz (Beirut, 1908)",
+   "pd",
+   "ar"
+  ],
+  [
+   "UsamaKitabalItibarArabic",
+   "Usama ibn Munqidh, Kitab al-I'tibar, ed. P. K. Hitti (Princeton, 1930)",
+   "pd",
+   "ar"
+  ],
+  [
+   "memorieneinessyr00usmauoft",
+   "Usama ibn Munqidh, Memoiren eines syrischen Emirs aus der Zeit der Kreuzzüge, tr. G. Schumann (1905)",
+   "pd",
+   "de"
+  ],
+  [
+   "arabsyriangentle00usma",
+   "Usama ibn Munqidh, An Arab-Syrian gentleman and warrior in the period of the Crusades, tr. P. K. Hitti (1929)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.73823",
+   "Usama ibn Munqidh, The autobiography of Ousama, tr. G. R. Potter (1929)",
+   "pd",
+   "en"
+  ],
+  [
+   "voyagestextearab01ibnb",
+   "Ibn Battuta, Voyages, ed. and tr. C. Defrémery and B. R. Sanguinetti, vol. 1 (1853)",
+   "pd",
+   "ar"
+  ],
+  [
+   "bub_gb_22IbAQAAMAAJ",
+   "Ibn Battuta, The travels of Ibn Batuta, tr. S. Lee (1829)",
+   "pd",
+   "en"
+  ],
+  [
+   "recueildeshistor01acad",
+   "Recueil des historiens des croisades: historiens orientaux, vol. 1 (1872)",
+   "pd",
+   "ar"
+  ],
+  [
+   "recueildeshistor02acad",
+   "Recueil des historiens des croisades: historiens orientaux, vol. 2 (1887)",
+   "pd",
+   "ar"
+  ],
+  [
+   "recueildeshistoriensdescroisorienv2p2",
+   "Recueil des historiens des croisades: historiens orientaux, vol. 2, part 2 (1876)",
+   "pd",
+   "ar"
+  ],
+  [
+   "recueildeshistor03acad",
+   "Recueil des historiens des croisades: historiens orientaux, vol. 3 (1884)",
+   "pd",
+   "ar"
+  ],
+  [
+   "recueildeshistor04acad_0",
+   "Recueil des historiens des croisades: historiens orientaux, vol. 4 (1898)",
+   "pd",
+   "ar"
+  ],
+  [
+   "recueildeshistor05acad_0",
+   "Recueil des historiens des croisades: historiens orientaux, vol. 5 (1906)",
+   "pd",
+   "ar"
+  ],
+  [
+   "abulfedaetabulas00abal",
+   "Abu al-Fida, Tabula Syriae, ed. J. B. Koehler (1766)",
+   "pd",
+   "ar"
+  ],
+  [
+   "bub_gb_HVH4E6bAA30C",
+   "Abu al-Fida, Géographie d'Aboulféda: texte arabe, ed. Reinaud and de Slane (1840)",
+   "pd",
+   "ar"
+  ],
+  [
+   "bub_gb_GLIaAAAAYAAJ",
+   "Abu al-Fida, Géographie d'Aboulféda, traduite par M. Reinaud (1848)",
+   "pd",
+   "fr"
+  ],
+  [
+   "annalesmuslemici",
+   "Abu al-Fida, Annales Moslemici, tr. J. J. Reiske (1754)",
+   "pd",
+   "la"
+  ],
+  [
+   "1286-1871",
+   "Abu al-Fida, Tarikh al-Malik al-Mu'ayyad Isma'il Abi al-Fida sahib Hamah (Istanbul, 1286 H)",
+   "pd",
+   "ar"
+  ],
+  [
+   "lifesaladin00condgoog",
+   "Baha al-Din Ibn Shaddad, The life of Saladin, tr. C. R. Conder (Palestine Pilgrims' Text Society, 1897)",
+   "pd",
+   "en"
+  ],
+  [
+   "saladinandfallk00lanegoog",
+   "S. Lane-Poole, Saladin and the fall of the Kingdom of Jerusalem (1898)",
+   "pd",
+   "en"
+  ],
+  [
+   "conqutedelasyr00imda",
+   "'Imad al-Din al-Isfahani, Conquête de la Syrie et de la Palestine par Salah ed-dîn (al-Fath al-qussi), ed. C. de Landberg (1888)",
+   "pd",
+   "ar"
+  ],
+  [
+   "bub_gb_nLu7IoYIdYcC",
+   "Kamal al-Din Ibn al-Adim, Selecta ex historia Halebi, ed. G. W. Freytag (1819)",
+   "pd",
+   "ar"
+  ],
+  [
+   "in.ernet.dli.2015.361422",
+   "al-Mutanabbi, Diwan, with al-Wahidi's commentary, ed. F. Dieterici (1861, catalogued 1884)",
+   "pd",
+   "ar"
+  ],
+  [
+   "mutanabbiundsei00thagoog",
+   "F. Dieterici, Mutanabbi und Seifuddaula aus der Edelperle des Tsaâlibi (1847)",
+   "pd",
+   "de"
+  ],
+  [
+   "motenebbidergrs00purgoog",
+   "al-Mutanabbi, Motenebbi der grösste arabische Dichter, tr. J. von Hammer-Purgstall (1824)",
+   "pd",
+   "de"
+  ],
+  [
+   "abfirseinara00abfi",
+   "R. Dvořák, Abû Firâs, ein arabischer Dichter und Held (1895)",
+   "pd",
+   "de"
+  ],
+  [
+   "lettersabulalam00agoog",
+   "al-Ma'arri, The letters of Abu'l-'Ala of Ma'arrat al-Nu'man, ed. and tr. D. S. Margoliouth (1898)",
+   "pd",
+   "ar"
+  ],
+  [
+   "in.ernet.dli.2015.323610",
+   "al-Ma'arri, The letters of Abu'l-'Ala, ed. D. S. Margoliouth (1898), second copy",
+   "pd",
+   "ar"
+  ],
+  [
+   "luzumiyatabulal00rihagoog",
+   "al-Ma'arri, The Luzumiyat of Abu'l-Ala, tr. A. Rihani (1918)",
+   "pd",
+   "en"
+  ],
+  [
+   "quatrainsofabula00ahmauoft",
+   "al-Ma'arri, The quatrains of Abu'l-Ala, tr. A. F. Rihani (1904)",
+   "pd",
+   "en"
+  ],
+  [
+   "diwanofabulala00abua",
+   "al-Ma'arri, The diwan of Abu'l-Ala, tr. H. Baerlein (1915)",
+   "pd",
+   "en"
+  ],
+  [
+   "abulalasyrian00baer",
+   "H. Baerlein, Abu'l Ala, the Syrian (1914)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.22159",
+   "W. B. Stevenson, The Crusaders in the East (1907)",
+   "pd",
+   "en"
+  ],
+  [
+   "lasyrielpoquedes0000gaud",
+   "M. Gaudefroy-Demombynes, La Syrie à l'époque des Mamelouks d'après les auteurs arabes (1923)",
+   "pd",
+   "fr"
+  ],
+  [
+   "dasarabischerei00wellgoog",
+   "J. Wellhausen, Das arabische Reich und sein Sturz (1902)",
+   "pd",
+   "de"
+  ],
+  [
+   "caliphateitsrise00muir",
+   "W. Muir, The Caliphate: its rise, decline and fall (1915)",
+   "pd",
+   "en"
+  ],
+  [
+   "conquestofsyria00muhauoft",
+   "al-Waqidi (attributed), The conquest of Syria (Futuh al-Sham), ed. W. N. Lees (Calcutta, 1854)",
+   "pd",
+   "ar"
+  ],
+  [
+   "conquestsyriape00ocklgoog",
+   "S. Ockley, The conquest of Syria, Persia and Aegypt by the Saracens (1708)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.81817",
+   "P. K. Hitti, The origins of the Druze people and religion (1928)",
+   "pd",
+   "en"
+  ],
+  [
+   "druzesmaronitesu00churuoft",
+   "C. H. Churchill, The Druzes and the Maronites under the Turkish rule from 1840 to 1860 (1862)",
+   "pd",
+   "en"
+  ],
+  [
+   "bub_gb_ecajXWGA00sC",
+   "A. I. Silvestre de Sacy, Exposé de la religion des Druzes (1838), one volume",
+   "pd",
+   "fr"
+  ],
+  [
+   "in.ernet.dli.2015.358221",
+   "A. I. Silvestre de Sacy, Exposé de la religion des Druzes, vol. 2 (1838)",
+   "pd",
+   "fr"
+  ],
+  [
+   "arabdruzeathomer00ewinrich",
+   "W. Ewing, Arab and Druze at home (1907)",
+   "pd",
+   "en"
+  ],
+  [
+   "MN40197ucmf_4",
+   "P. Wolff, Die Drusen und ihre Vorläufer (1845)",
+   "pd",
+   "de"
+  ],
+  [
+   "asianmysteryillu00lyderich",
+   "S. Lyde, The Asian mystery: the Ansaireeh or Nusairis of Syria (1860)",
+   "pd",
+   "en"
+  ],
+  [
+   "ansayriiassassin01walp",
+   "F. Walpole, The Ansayrii and the Assassins, vol. 1 (1851)",
+   "pd",
+   "en"
+  ],
+  [
+   "ansayriiorassas01walpgoog",
+   "F. Walpole, The Ansayrii (or Assassins), one volume (1851)",
+   "pd",
+   "en"
+  ],
+  [
+   "ansayriiorassas02walpgoog",
+   "F. Walpole, The Ansayrii (or Assassins), one volume (1851)",
+   "pd",
+   "en"
+  ],
+  [
+   "mmoiresurlestroi00rous",
+   "J.-B. L. J. Rousseau, Mémoire sur les trois plus fameuses sectes du musulmanisme: les Wahabis, les Nosaïris et les Ismaélis (1818)",
+   "pd",
+   "fr"
+  ],
+  [
+   "historyassassin00woodgoog",
+   "J. von Hammer-Purgstall, The history of the Assassins, tr. O. C. Wood (1835)",
+   "pd",
+   "en"
+  ],
+  [
+   "secretsectsofsyr00spriuoft",
+   "B. H. Springett, Secret sects of Syria and the Lebanon (1922)",
+   "pd",
+   "en"
+  ],
+  [
+   "bub_gb_KpsLtah-ZaMC",
+   "H. Guys, Théogonie des Druses (1863)",
+   "pd",
+   "fr"
+  ],
+  [
+   "drusesoflebanont00chasuoft",
+   "G. W. Chasseaud, The Druses of the Lebanon (1855)",
+   "pd",
+   "en"
+  ],
+  [
+   "narrativeofvisit00soutrich",
+   "H. Southgate, Narrative of a visit to the Syrian (Jacobite) Church of Mesopotamia (1856)",
+   "pd",
+   "en"
+  ],
+  [
+   "traditionofsyria00bennuoft",
+   "C. B. Benni, The tradition of the Syriac Church of Antioch (1871)",
+   "pd",
+   "en"
+  ],
+  [
+   "ketabademadatbez00barhuoft",
+   "Bar Hebraeus, Chronicon syriacum, ed. P. Bedjan (1890)",
+   "pd",
+   "syc"
+  ],
+  [
+   "tarikhedduwalhis00barh",
+   "Bar Hebraeus, Tarikh mukhtasar al-duwal, ed. A. Salhani (Beirut, 1890)",
+   "pd",
+   "ar"
+  ],
+  [
+   "chroniquedemiche01mich",
+   "Michael the Syrian, Chronique, ed. and tr. J.-B. Chabot, vol. 1 (1899)",
+   "pd",
+   "fr"
+  ],
+  [
+   "MichelLeSyrien2",
+   "Michael the Syrian, Chronique, tr. J.-B. Chabot, vol. 2 (1901)",
+   "pd",
+   "fr"
+  ],
+  [
+   "MichelLeSyrien3",
+   "Michael the Syrian, Chronique, tr. J.-B. Chabot, vol. 3 (1905)",
+   "pd",
+   "fr"
+  ],
+  [
+   "chroniquedemiche04mich",
+   "Michael the Syrian, Chronique, ed. J.-B. Chabot, vol. 4: Syriac text (1910)",
+   "pd",
+   "syc"
+  ],
+  [
+   "jstor-592644",
+   "F. Lent, The life of St. Simeon Stylites: a translation of the Syriac text (1915)",
+   "pd",
+   "en"
+  ],
+  [
+   "jstor-592334",
+   "The letters of Simeon the Stylite (1899)",
+   "pd",
+   "en"
+  ],
+  [
+   "lalittraturesy00duva",
+   "R. Duval, La littérature syriaque (1900)",
+   "pd",
+   "fr"
+  ],
+  [
+   "geschichtedersyr00baumuoft",
+   "A. Baumstark, Geschichte der syrischen Literatur (1922)",
+   "pd",
+   "de"
+  ],
+  [
+   "documentsinditsp0000larc",
+   "T. Mazloum (ed.), Documents inédits pour servir à l'histoire du Patriarcat melkite d'Antioche, vol. 1: Maxime III Mazloum (1926)",
+   "pd",
+   "ar"
+  ],
+  [
+   "documentsinditsp0000lepr",
+   "M. Breik (ed.), Documents inédits pour servir à l'histoire du Patriarcat melkite d'Antioche, vol. 2 (1930)",
+   "pd",
+   "ar"
+  ],
+  [
+   "persecutionjews00jewsgoog",
+   "G. W. Pieritz, Persecution of the Jews at Damascus (1840)",
+   "pd",
+   "en"
+  ],
+  [
+   "an-account-of-the-recent-persecution-of-the-jews-at-damascus",
+   "D. Salomons, An account of the recent persecution of the Jews at Damascus (1840)",
+   "pd",
+   "en"
+  ],
+  [
+   "10570712bsb",
+   "Der grosse Prozess gegen die Juden in Damaskus (1841)",
+   "pd",
+   "de"
+  ],
+  [
+   "jstor-1450122",
+   "I. Goldziher, Ibn Hûd, the Mohammedan mystic, and the Jews of Damascus (1893)",
+   "pd",
+   "en"
+  ],
+  [
+   "hittitesstoryoff00saycuoft",
+   "A. H. Sayce, The Hittites: the story of a forgotten empire (1890)",
+   "pd",
+   "en"
+  ],
+  [
+   "landofhittitesac00gars",
+   "J. Garstang, The land of the Hittites (1910)",
+   "pd",
+   "en"
+  ],
+  [
+   "carchemishreport02brit",
+   "C. L. Woolley and T. E. Lawrence, Carchemish: report on the excavations at Djerabis, part 1 or 2 (1914-21)",
+   "pd",
+   "en"
+  ],
+  [
+   "hittiteproblemse00hogarich",
+   "D. G. Hogarth, Hittite problems and the excavation of Carchemish (1911)",
+   "pd",
+   "en"
+  ],
+  [
+   "aramisraeloraram00kraeuoft",
+   "E. G. H. Kraeling, Aram and Israel, or the Aramaeans in Syria and Mesopotamia (1918)",
+   "pd",
+   "en"
+  ],
+  [
+   "diearamerhisto00schi",
+   "S. Schiffer, Die Aramäer: historisch-geographische Untersuchungen (1911)",
+   "pd",
+   "de"
+  ],
+  [
+   "battleofkadeshst00breauoft",
+   "J. H. Breasted, The battle of Kadesh (1903)",
+   "pd",
+   "en"
+  ],
+  [
+   "dieelamarnatafel01knud",
+   "J. A. Knudtzon, Die El-Amarna-Tafeln, vol. 1 (1915)",
+   "pd",
+   "akk"
+  ],
+  [
+   "dieelamarnatafel02knud",
+   "J. A. Knudtzon, Die El-Amarna-Tafeln, vol. 2 (1915)",
+   "pd",
+   "akk"
+  ],
+  [
+   "histoiredessle01bouc",
+   "A. Bouché-Leclercq, Histoire des Séleucides, vol. 1 (1913)",
+   "pd",
+   "fr"
+  ],
+  [
+   "histoiredessle02bouc",
+   "A. Bouché-Leclercq, Histoire des Séleucides, vol. 2 (1914)",
+   "pd",
+   "fr"
+  ],
+  [
+   "studiesinhistory00harr",
+   "G. A. Harrer, Studies in the history of the Roman province of Syria (1915)",
+   "pd",
+   "en"
+  ],
+  [
+   "textbookofnorths00cookuoft",
+   "G. A. Cooke, A text-book of North-Semitic inscriptions (1903)",
+   "pd",
+   "en"
+  ],
+  [
+   "syriangoddessbei00luciuoft",
+   "Lucian, The Syrian goddess (De dea Syria), tr. H. A. Strong and J. Garstang (1913)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyartinsar02chipgoog",
+   "G. Perrot and C. Chipiez, History of art in Sardinia, Judaea, Syria and Asia Minor, vol. 1 (1890)",
+   "pd",
+   "en"
+  ],
+  [
+   "historyartinsar04chipgoog",
+   "G. Perrot and C. Chipiez, History of art in Sardinia, Judaea, Syria and Asia Minor, vol. 2 (1890)",
+   "pd",
+   "en"
+  ],
+  [
+   "CorpusInscriptionumSemiticarumII1",
+   "Corpus inscriptionum semiticarum, part 2 (Aramaic), vol. 1 (1889)",
+   "pd",
+   "la"
+  ],
+  [
+   "CorpusInscriptionumSemiticarumII2",
+   "Corpus inscriptionum semiticarum, part 2 (Aramaic), vol. 2 (1907)",
+   "pd",
+   "la"
+  ],
+  [
+   "handbuchdernords00lidzuoft",
+   "M. Lidzbarski, Handbuch der nordsemitischen Epigraphik (1898)",
+   "pd",
+   "de"
+  ],
+  [
+   "salnameivilyetih00hale",
+   "Salname-i vilayet-i Haleb (Aleppo province yearbook) (1867 in the catalogue)",
+   "pd",
+   "ota"
+  ],
+  [
+   "h-w-salname",
+   "Salname of the vilayet of Aleppo (undated copy)",
+   "pd",
+   "ota"
+  ],
+  [
+   "in.ernet.dli.2015.103291",
+   "T. E. Lawrence, Revolt in the desert (1927)",
+   "pd",
+   "en"
+  ],
+  [
+   "sevenpillarsofwi00tela",
+   "T. E. Lawrence, Seven pillars of wisdom (catalogued 1926; edition not checked)",
+   "pd-author",
+   "en"
+  ],
+  [
+   "recommendations-of-the-king-crane-commission-on-syria-and-palestine-august-28-1919",
+   "King-Crane Commission, Recommendations on Syria and Palestine, 28 August 1919",
+   "pd",
+   "en"
+  ],
+  [
+   "rapportsurlasitu01fran",
+   "France, Ministère des affaires étrangères, Rapport sur la situation de la Syrie et du Liban, vol. 1 (1923)",
+   "pd",
+   "fr"
+  ],
+  [
+   "rapportsurlasitu02fran",
+   "France, Ministère des affaires étrangères, Rapport sur la situation de la Syrie et du Liban, vol. 2 (1923)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lemandatfranai00catr",
+   "G. Catroux, Le mandat français en Syrie (1922)",
+   "pd",
+   "fr"
+  ],
+  [
+   "levolutionpoliti00rabb",
+   "E. Rabbath, L'évolution politique de la Syrie sous mandat (1928)",
+   "pd",
+   "fr"
+  ],
+  [
+   "IA41547128_0047",
+   "J. Luquet, Le mandat A et l'organisation du mandat français en Syrie (1923)",
+   "pd",
+   "fr"
+  ],
+  [
+   "jstor-2213236",
+   "Franco-British Convention on certain points connected with the mandates for Syria and the Lebanon, Palestine and Mesopotamia (1922)",
+   "pd",
+   "en"
+  ],
+  [
+   "jstor-29738431",
+   "S. P. Duggan, The Syrian question (1921)",
+   "pd",
+   "en"
+  ],
+  [
+   "jstor-207894",
+   "Syria and the Syrian question (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "desertmountedcor00pres",
+   "R. M. P. Preston, The Desert Mounted Corps: cavalry operations in Palestine and Syria 1917-1918 (1921)",
+   "pd",
+   "en"
+  ],
+  [
+   "briefrecordofadv00grearich",
+   "Egyptian Expeditionary Force, A brief record of the advance of the EEF under Allenby, July 1917 to October 1918 (1919)",
+   "pd",
+   "en"
+  ],
+  [
+   "warinsyria01napiuoft",
+   "C. Napier, The war in Syria, vol. 1 (1842)",
+   "pd",
+   "en"
+  ],
+  [
+   "warinsyria02napiuoft",
+   "C. Napier, The war in Syria, vol. 2 (1842)",
+   "pd",
+   "en"
+  ],
+  [
+   "histoiredesmass00lenogoog",
+   "F. Lenormant, Histoire des massacres de Syrie en 1860 (1861)",
+   "pd",
+   "fr"
+  ],
+  [
+   "histoiredelague01cadagoog",
+   "E. de Cadalvène and E. Barrault, Histoire de la guerre de Méhémed-Ali contre la Porte ottomane en Syrie (1837)",
+   "pd",
+   "fr"
+  ],
+  [
+   "lmentsdunbib00massuoft",
+   "P. Masson, Éléments d'une bibliographie française de la Syrie (1919)",
+   "pd",
+   "fr"
+  ],
+  [
+   "in.ernet.dli.2015.432086",
+   "M. Kurd Ali, A'mal al-Majma' al-'Ilmi al-'Arabi fi Dimashq (1924)",
+   "pd",
+   "ar"
+  ],
+  [
+   "AAlexandrina-162017",
+   "M. Kurd Ali, Kitab Khitat al-Sham (Damascus, 1925), one volume",
+   "pd",
+   "ar"
+  ],
+  [
+   "AAlexandrina-224015",
+   "Ibn al-Qalanisi, Dhayl tarikh Dimashq (1908), Bibliotheca Alexandrina copy",
+   "pd",
+   "ar"
+  ],
+  [
+   "AAlexandrina-057527",
+   "K. al-Ghazzi, Kitab Nahr al-dhahab fi tarikh Halab (Aleppo, 1926), one volume",
+   "pd",
+   "ar"
+  ],
+  [
+   "1-2-1968",
+   "al-Muradi, Silk al-durar fi a'yan al-qarn al-thani 'ashar (Bulaq, 1874 in the catalogue)",
+   "pd",
+   "ar"
+  ],
+  [
+   "handbksyria",
+   "Admiralty, Geographical Section of the Naval Intelligence Division, A handbook of Syria (including Palestine), I.D. 1215 (1920)",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.529819",
+   "Syria: revue d'art oriental et d'archéologie, vol. 2 (1921)",
+   "pd",
+   "fr"
+  ],
+  [
+   "in.ernet.dli.2015.529821",
+   "Syria: revue d'art oriental et d'archéologie, vol. 4 (1923)",
+   "pd",
+   "fr"
+  ],
+  [
+   "in.ernet.dli.2015.529822",
+   "Syria: revue d'art oriental et d'archéologie, vol. 5 (1924)",
+   "pd",
+   "fr"
+  ],
+  [
+   "in.ernet.dli.2015.529823",
+   "Syria: revue d'art oriental et d'archéologie, vol. 8 (1927)",
+   "pd",
+   "fr"
+  ],
+  [
+   "in.ernet.dli.2015.529824",
+   "Syria: revue d'art oriental et d'archéologie, vol. 10 (1929)",
+   "pd",
+   "fr"
+  ],
+  [
+   "in.ernet.dli.2015.529825",
+   "Syria: revue d'art oriental et d'archéologie, vol. 11 (1930)",
+   "pd",
+   "fr"
+  ],
+  [
+   "mlangesdeluniv01univuoft",
+   "Mélanges de la Faculté orientale, Université Saint-Joseph, vols. 1-2 (1906-07)",
+   "pd",
+   "fr"
+  ],
+  [
+   "mlangesdeluniv03univuoft",
+   "Mélanges de la Faculté orientale, Université Saint-Joseph, vol. 3 (1908-09)",
+   "pd",
+   "fr"
+  ],
+  [
+   "syrialandofleban00learuoft",
+   "L. G. Leary, Syria, the land of Lebanon (1913)",
+   "pd",
+   "en"
+  ],
+  [
+   "syriasyriansortu01wortuoft",
+   "G. M. Wortabet, Syria and the Syrians, vol. 1 (1856)",
+   "pd",
+   "en"
+  ],
+  [
+   "syriasyrians02wort",
+   "G. M. Wortabet, Syria and the Syrians, vol. 2 (1856)",
+   "pd",
+   "en"
+  ],
+  [
+   "in.ernet.dli.2015.69523",
+   "H. Sauvaire, Description de Damas (1894-96)",
+   "pd",
+   "fr"
+  ],
+  [
+   "floraofsyriapale00post",
+   "G. E. Post, Flora of Syria, Palestine and Sinai (1896)",
+   "pd",
+   "en"
+  ],
+  [
+   "syrielibanetpal00vitagoog",
+   "V. Cuinet, Syrie, Liban et Palestine: géographie administrative, statistique (1896)",
+   "pd",
+   "fr"
+  ],
+  [
+   "darulislamrecord00sykeuoft",
+   "M. Sykes, Dar-ul-Islam: a journey through ten of the Asiatic provinces of Turkey (1904)",
+   "pd",
+   "en"
+  ],
+  [
+   "fiftythreeyearsi011832mbp",
+   "H. H. Jessup, Fifty-three years in Syria, vol. 1 (1910)",
+   "pd",
+   "en"
+  ],
+  [
+   "fiftythreeyearsi011830mbp",
+   "H. H. Jessup, Fifty-three years in Syria, vol. 2 (1910)",
+   "pd",
+   "en"
+  ],
+  [
+   "syrianhomelife00jessgoog",
+   "H. H. Jessup, Syrian home life (1874)",
+   "pd",
+   "en"
+  ],
+  [
+   "lasyriesouslego00perrgoog",
+   "F. Perrier, La Syrie sous le gouvernement de Méhémet-Ali jusqu'en 1840 (1842)",
+   "pd",
+   "fr"
+  ],
+  [
+   "cairopetradamasc00kinn",
+   "J. G. Kinnear, Cairo, Petra and Damascus in 1839 (1841)",
+   "pd",
+   "en"
+  ],
+  [
+   "bub_gb_cnePtrRRkxcC",
+   "H. Guys, Esquisse de l'état politique et commercial de la Syrie (1862)",
+   "pd",
+   "fr"
+  ],
+  [
+   "undervichalgrie00guysgoog",
+   "H. Guys, Un derviche algérien en Syrie (1854)",
+   "pd",
+   "fr"
+  ],
+  [
+   "cu31924028522179",
+   "Iskandar ibn Ya'qub Abkarius, The Lebanon in turmoil: Syria and the powers in 1860, tr. J. F. Scheltema (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "lelibanetlexpd00roch",
+   "C. de Rochemonteix, Le Liban et l'expédition française en Syrie 1860-1861 (1921)",
+   "pd",
+   "fr"
+  ],
+  [
+   "damasetlelibane00parigoog",
+   "Comte de Paris, Damas et le Liban: journal d'un voyage en Syrie au printemps de 1860 (1861)",
+   "pd",
+   "fr"
+  ],
+  [
+   "altrkhalkabr01ibnauoft",
+   "Ibn 'Asakir, al-Tarikh al-kabir (Tahdhib Tarikh Dimashq, ed. 'A. Badran), vol. 1 (Damascus, 1911)",
+   "pd",
+   "ar"
+  ],
+  [
+   "altrkhalkabr06ibnauoft",
+   "Ibn 'Asakir, al-Tarikh al-kabir, vol. 6 (Damascus)",
+   "pd",
+   "ar"
+  ],
+  [
+   "altrkhalkabr07ibnauoft",
+   "Ibn 'Asakir, al-Tarikh al-kabir, vol. 7 (Damascus)",
+   "pd",
+   "ar"
+  ],
+  [
+   "kitbalamalmalahf00nbul",
+   "'Abd al-Ghani al-Nabulusi, 'Alam al-malaha fi 'ilm al-filaha (Damascus, 1882)",
+   "pd",
+   "ar"
+  ],
+  [
+   "alfaridalbahyahf00mamd",
+   "Mahmud Hamza, al-Fara'id al-bahiyya fi al-qawa'id al-fiqhiyya (Damascus, 1880)",
+   "pd",
+   "ar"
+  ],
+  [
+   "tanbhdhawalafhma00ibnb",
+   "Ibn 'Abidin, Tanbih dhawi al-afham (Damascus, 1884)",
+   "pd",
+   "ar"
+  ],
+  [
+   "mashahirshuaraal01ubayuoft",
+   "A. 'Ubayd, Mashahir shu'ara' al-'asr, vol. 1 (Damascus, 1922)",
+   "pd",
+   "ar"
+  ],
+  [
+   "dwnamadalkwn00kwnauoft",
+   "Ahmad al-Kuwani, Diwan (Damascus, 1884)",
+   "pd",
+   "ar"
+  ],
+  [
+   "alkhaylfalshiral00tnisuoft",
+   "Muhammad al-Khidr Husayn, al-Khayl fi al-shi'r al-'arabi (Damascus, 1922)",
+   "pd",
+   "ar"
+  ],
+  [
+   "in.ernet.dli.2015.323519",
+   "al-Akhtal, Diwan, ed. A. Salhani (Beirut, 1891)",
+   "pd",
+   "ar"
+  ],
+  [
+   "naqiddearretdeah00jarr",
+   "Jarir and al-Akhtal, Naqa'id, ed. A. Salhani (Beirut, 1922)",
+   "pd",
+   "ar"
+  ],
+  [
+   "alBuhtrialHamassa",
+   "al-Buhturi, Kitab al-Hamasa, ed. L. Cheikho (Beirut, 1910)",
+   "pd",
+   "ar"
+  ],
+  [
+   "ueberdaslebenund00wust",
+   "F. Wüstenfeld, Über das Leben und die Schriften des Scheich Abu Zakarija Jahja el-Nawawi (1849)",
+   "pd",
+   "de"
+  ],
+  [
+   "AlMuqtabas1919SyriaArabic",
+   "al-Muqtabas (Damascus newspaper), 1919",
+   "pd",
+   "ar"
+  ],
+  [
+   "AlMuqtabas1920SyriaArabic",
+   "al-Muqtabas (Damascus newspaper), 1920",
+   "pd",
+   "ar"
+  ],
+  [
+   "AlMuqtabas1921SyriaArabic",
+   "al-Muqtabas (Damascus newspaper), 1921",
+   "pd",
+   "ar"
+  ],
+  [
+   "AAlexandrina-224413",
+   "al-Muqtabas (monthly), year 3 (1908)",
+   "pd",
+   "ar"
+  ],
+  [
+   "AAlexandrina-224414",
+   "al-Muqtabas (monthly), year 4 (1909)",
+   "pd",
+   "ar"
+  ],
+  [
+   "AAlexandrina-224415",
+   "al-Muqtabas (monthly), year 5 (1910)",
+   "pd",
+   "ar"
+  ],
+  [
+   "majallatalmajmaa01majmuoft",
+   "Majallat al-Majma' al-'Ilmi al-'Arabi bi-Dimashq, vol. 1 (1921)",
+   "pd",
+   "ar"
+  ],
+  [
+   "majallatalmajm0203majmuoft",
+   "Majallat al-Majma' al-'Ilmi al-'Arabi bi-Dimashq, vols. 2-3 (1922-23)",
+   "pd",
+   "ar"
+  ],
+  [
+   "ldpd_11077597_000",
+   "Woman's Foreign Missionary Societies, Historical sketch of the missions in Syria (1920)",
+   "pd",
+   "en"
+  ],
+  [
+   "archaologischere01sarr",
+   "F. Sarre and E. Herzfeld, Archäologische Reise im Euphrat- und Tigris-Gebiet, vol. 1 (1911)",
+   "pd",
+   "de"
+  ],
+  [
+   "archaologischere02sarr",
+   "F. Sarre and E. Herzfeld, Archäologische Reise im Euphrat- und Tigris-Gebiet, vol. 2 (1920)",
+   "pd",
+   "de"
+  ],
+  [
+   "peace-handbooks-v10-turkey-in-asia1",
+   "Peace Handbooks vol. 10 (Foreign Office Historical Section, HMSO 1920): Mohammedan history; Turkey in Asia; Anatolia; No. 60 Syria and Palestine",
+   "crown-expired",
+   "en"
+  ],
+  [
+   "peace-handbooks-v11-turkey-in-asia2",
+   "Peace Handbooks vol. 11 (HMSO 1920): Arabia; Armenia and Kurdistan; Mesopotamia; No. 66 The French in the Levant (also on Iraq's list)",
+   "crown-expired",
+   "en"
+  ]
+ ]
+}

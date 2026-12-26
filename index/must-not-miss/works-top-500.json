@@ -1,0 +1,661 @@
+[
+ {
+  "id": "Q187715",
+  "en": "Order of Assassins",
+  "ar": "الحشاشون",
+  "fr": "Nizârites",
+  "desc": "Nizari Isma'ili sect",
+  "sitelinks": 63,
+  "wiki_en": "Order of Assassins",
+  "kind": [
+   "Q276548",
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q1106441",
+  "en": "Rossano Gospels",
+  "ar": "إنجيل روسانو",
+  "fr": "Codex Purpureus Rossanensis",
+  "desc": "6th century illuminated manuscript of the Gospels of Matthew and Mark",
+  "sitelinks": 22,
+  "wiki_en": "Rossano Gospels",
+  "kind": [
+   "Q87167"
+  ]
+ },
+ {
+  "id": "Q6058980",
+  "en": "Introduction to the Science of Hadith",
+  "ar": "مقدمة ابن الصلاح",
+  "desc": "book by Ibn al-Salah",
+  "sitelinks": 12,
+  "wiki_en": "Introduction to the Science of Hadith",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q4702662",
+  "en": "Al-Kamal fi Asma' al-Rijal",
+  "ar": "الكمال في أسماء الرجال",
+  "fr": "Al-Kamal fi Asma' al-Rijal",
+  "desc": "book by ʿAbd-al-Ġanī Ibn-ʿAbd-al-Wāḥid al-Ǧammāʿīlī",
+  "sitelinks": 8,
+  "wiki_en": "Al-Kamal fi Asma' al-Rijal",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q12194102",
+  "en": "Arab Encyclopedia",
+  "ar": "الموسوعة العربية",
+  "desc": "Arabic encyclopedia of Syrian origin",
+  "sitelinks": 3,
+  "wiki_en": "The Arabic Encyclopedia",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q68168735",
+  "en": "Insanity’s Heaven",
+  "ar": "فردوس الجنون",
+  "desc": "1996 novel by Ahmad Yusuf Daoud",
+  "sitelinks": 3,
+  "wiki_en": "Insanity's Heaven",
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q56367427",
+  "en": "Mufarrij al-kurub fi akhbar Bani Ayyub",
+  "ar": "مفرج الكروب في أخبار بني أيوب",
+  "sitelinks": 3,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q105963003",
+  "en": "Apocalypse of Pseudo-Athanasius",
+  "ar": "سفر رؤيا أثناسيوس الزائف",
+  "desc": "apocalyptic sermon authored between 715 and 744 during the Umayyad Caliphate",
+  "sitelinks": 2,
+  "wiki_en": "Apocalypse of Pseudo-Athanasius",
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q12191551",
+  "en": "The Shell: Memories of a Hidden Observer",
+  "ar": "القوقعة: يوميات متلصص",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q12219684",
+  "ar": "صانع المطر",
+  "desc": "play written by Duraid Lahham",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q20422634",
+  "ar": "مسرحية هدنة",
+  "desc": "play",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q85404958",
+  "en": "ḥdṯ fī bītāẖū",
+  "ar": "حدث في بيتاخو (رواية)",
+  "desc": "novel by Hanna Mina",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q101542343",
+  "ar": "يا أيها الكرز المنسي",
+  "desc": "1973 short story by Zakaria Tamer",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q123945862",
+  "en": "Kalīla wa Dimna, translated by Ibn al-MuqaffaʿʿAbd Allâh (-756)",
+  "fr": "Kalīla wa Dimna , traduit par Ibn al-MuqaffaʿʿAbd Allâh (-756)",
+  "desc": "manuscript of Kalila wa Dimna in the Bibliotheque Nationale de France collection",
+  "sitelinks": 1,
+  "kind": [
+   "Q48498",
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q124659513",
+  "ar": "كومة قش (رواية)",
+  "desc": "2020 novel by Wafa Alloush",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q124989786",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q131844191",
+  "en": "States of Passion",
+  "fr": "Halat shaghaf",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q131852306",
+  "ar": "على رصيف العمر",
+  "desc": "2020 novel by Hasan Sami Youssef",
+  "sitelinks": 1,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q97378125",
+  "en": "Mosaics, Great Mosque of Damascus (Umayyad Mosque)",
+  "desc": "visual artwork",
+  "sitelinks": 0,
+  "kind": [
+   "Q838948",
+   "Q17489659",
+   "Q133067"
+  ]
+ },
+ {
+  "id": "Q107010012",
+  "en": "tārīẖ al-ʿṣr al-ʾamwy al-sīāsī wālḥḍārī",
+  "ar": "تاريخ العصر الأموي السياسي والحضاري",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q107563535",
+  "en": "Tārīkh al-khilāfah al-Umawīyah wa-al-ʻAbbāsīyah wa-al-duwal al-Islāmīyah wa-al-ʻuṣūr al-wuṣṭá fī Ūrūbbā",
+  "ar": "تاريخ الخلافة الأموية والعباسية والدول الإسلامية والعصور الوسطى في أوربا",
+  "desc": "book by Rafīq Mahāyinī",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q107564545",
+  "en": "Tārīkh al-ʻArab al-qadīm",
+  "ar": "تاريخ العرب القديم (دار الفكر، 1996)",
+  "desc": "book by Tawfīq Barrū",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q107565244",
+  "en": "dīānāt al-ʿṣr al-ḥǧrī al-ḥdīṯ fī blād al-šām",
+  "ar": "ديانات العصر الحجري الحديث في بلاد الشام",
+  "desc": "book by Jacques Cauvin",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q107567476",
+  "en": "Rome and the Arabs",
+  "ar": "روما والعرب: مقدمة في دراسة العلاقات بين بيزنطة والعرب",
+  "desc": "Arabic print of a book by Irfan Shahid",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q107745413",
+  "en": "Qaḍīyat Filasṭīn (1897-1948): muḥāḍarāt fī al-tārīkh al-siyāsī",
+  "ar": "قضية فلسطين (1897-1948): محاضرات في التاريخ السياسي",
+  "desc": "book by Aḥmad Ṭurbayn",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q116060803",
+  "en": "Al-Uns wa-Al-ʻUrs (Dar Al-Nimeer edition 1999)",
+  "ar": "الأنس والعرس (طبعة دار النمير 1999)",
+  "desc": "the 1999 edition of Al-Uns wa-Al-ʻUrs. Published by Dar Al-Nimeer in Damascus in 1999",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q117215115",
+  "en": "Mirʼāt Al-Zamān Fī Tāwārīkh Al-Aʻyān (Dār Al-Risālah Al-ʻĀlamīyah, 1st ed)",
+  "ar": "مرآة الزمان في تواريخ الأعيان (دار الرسالة العالمية، الطبعة الأولى)",
+  "desc": "First Edition of Mirʼāt Al-Zamān Fī Tāwārīkh Al-Aʻyān, published by Dār Al-Risālah Al-ʻĀlamīyah in Damascus in 1434 H = 2013",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q117215319",
+  "en": "Mirʼāt Al-Zamān Fī Tāwārīkh Al-Aʻyān (Dār Al-Risālah Al-ʻĀlamīyah, 1st ed, Vol. 18)",
+  "ar": "مرآة الزمان في تواريخ الأعيان (دار الرسالة العالمية، الطبعة الأولى، الجزء الثامن عشر)",
+  "desc": "The 18th volume of the First Edition of Mirʼāt Al-Zamān Fī Tāwārīkh Al-Aʻyān, published by Dār Al-Risālah Al-ʻĀlamīyah in Damascus in 1434 H = 2013",
+  "sitelinks": 0,
+  "kind": [
+   "Q13196193",
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q117228708",
+  "en": "Mirʼāt Al-Zamān Fī Tāwārīkh Al-Aʻyān (Dār Al-Risālah Al-ʻĀlamīyah, 1st ed, Vol. 19)",
+  "ar": "مرآة الزمان في تواريخ الأعيان (دار الرسالة العالمية، الطبعة الأولى، الجزء التاسع عشر)",
+  "desc": "The 19th volume of the First Edition of Mirʼāt Al-Zamān Fī Tāwārīkh Al-Aʻyān, published by Dār Al-Risālah Al-ʻĀlamīyah in Damascus in 1434 H = 2013",
+  "sitelinks": 0,
+  "kind": [
+   "Q13196193",
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q118278719",
+  "en": "Rijāl Al-Fikr Wa-Al-Daʻwah Fī Al-Islām (3rd edition, Dar Ibn Kathīr)",
+  "ar": "رجال الفكر والدعوة في الإسلام (الطبعة الثالثة، دار ابن كثير)",
+  "desc": "Dar Ibn Kathīr's 3rd edition of Saviours of Islamic Spirit, published in 1428 H. = 2007 CE.",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q118278810",
+  "en": "Rijāl Al-Fikr Wa-Al-Daʻwah Fī Al-Islām (3rd edition, Vols. 1 - 2, Dar Ibn Kathīr)",
+  "ar": "رجال الفكر والدعوة في الإسلام (الطبعة الثالثة، الجزاءان الأول والثاني، دار ابن كثير)",
+  "desc": "1st and 2nd volumes of Dar Ibn Kathīr's 3rd edition of Saviours of Islamic Spirit, published in 1428 H. = 2007 CE.",
+  "sitelinks": 0,
+  "kind": [
+   "Q13196193",
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q118278819",
+  "en": "Rijāl Al-Fikr Wa-Al-Daʻwah Fī Al-Islām (3rd edition, Vols. 3 - 4, Dar Ibn Kathīr)",
+  "ar": "رجال الفكر والدعوة في الإسلام (الطبعة الثالثة، الجزاءان الثالث والرابع، دار ابن كثير)",
+  "desc": "3rd and 4th volumes of Dar Ibn Kathīr's 3rd edition of Saviours of Islamic Spirit, published in 1428 H. = 2007 CE.",
+  "sitelinks": 0,
+  "kind": [
+   "Q13196193",
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q119078151",
+  "en": "Tārīkh Ṣalātīn Al ʻUthmān (1st edition, Dār Al-Baṣāʼir)",
+  "ar": "تاريخ سلاطين آل عثمان (الطبعة الأولى، دار البصائر)",
+  "desc": "the 1st edition of Tārīkh Ṣalātīn Al ʻUthmān, published in 1405 H = 1985 CE by Dār Al-Baṣāʼir in Damascus",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q119824027",
+  "en": "Al-ʻArab Wa Al-ʻUthmānīyūn (2nd edition)",
+  "ar": "العرب والعثمانيون (الطبعة الثانية)",
+  "desc": "the 2nd edition of Al-ʻArab Wa Al-ʻUthmānīyūn by Abdulkarim Rafiq. Published in Damascus in 1993",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q121999999",
+  "desc": "book edition published in 2017",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q122015547",
+  "desc": "book edition published in 2017–2021",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q123046907",
+  "ar": "اعتدال رافع وإبداع الوجع",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q123644367",
+  "en": "Waqʻat Al-Iskandarīyah: Min Kitāb Al-Ilamām Lil-Nuwayrī Al-Iskandarānī",
+  "ar": "وقعة الإسكندرية: من كتاب الإلمام للنويري الإسكندراني",
+  "desc": "Part of Kitāb Al-Ilamām by Al-Nuwayrī Al-Iskandarānī, annotated by Suhayl Zakkār",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q124806094",
+  "ar": "محمد بن عبد الوهاب (دار الفكر، 1961م)",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q125211662",
+  "en": "Al-Thaqāfah Al-Islāmīyah Fī Al-Hind: Ma‘ārif Al-ʻawārif Fī Anwāʻ Al-ʻulūm Wa-Al-Ma‘ārif (2nd ed)",
+  "ar": "الثقافة الإسلامية في الهند: معارف العوارف في أنواع العلوم والمعارف (الطبعة الثانية)",
+  "desc": "The 2nd edition of \"Al-Thaqāfah Al-Islāmīyah Fī Al-Hind\". Published by the Arab Academy of Damascus in 1403 AH. = 1983 CE",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q125678663",
+  "en": "Al-Sulṭān Muḥammad Al-Fātiḥ: Fātiḥ Al-Qusṭanṭīnīyah Wa-Qāhir Al-Rūm (5th ed)",
+  "ar": "السلطان محمد الفاتح: فاتح القسطنطينية وقاهر الروم (الطبعة الخامسة)",
+  "desc": "The fifth edition of a book by Abdulsalam Abdulaziz Fahmi",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q125850560",
+  "en": "Al-Minaḥ Al-Raḥmānīyah Fī Al-Dawlah Al-ʻUthmānīyah (Dār Al-Bashāʼir, 1995)",
+  "ar": "المنح الرحمانية في الدولة العثمانية (دار البشائر، 1995)",
+  "desc": "Dār Al-Bashāʼir's print of Al-Minaḥ Al-Raḥmānīyah. Published in 1415 AH = 1995 CE",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q125945566",
+  "en": "Now, my life has started",
+  "ar": "الآن بدأت حياتي",
+  "desc": "2024 novel by Sūmar Shiḥādah",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q125945689",
+  "ar": "منازل الأمس",
+  "desc": "2023 novel by Sūmar Shiḥādah",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q126287259",
+  "en": "Aʻlām Al-Nubʼalāʼ Bi-Tārīkh Ḥalab Al-shahbāʼ (1988)",
+  "ar": "إعلام النبلاء بتاريخ حلب الشهباء (1988)",
+  "desc": "The 1988 print of Aʻlām Al-Nubʼalāʼ Bi-Tārīkh Ḥalab Al-shahbāʼ. Published by Dar Al-Qalam Al-'arabi in Aleppo",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q126364934",
+  "en": "Tārīkh Al-Buṣrawī (Dār Al-Maʼmūn 1988)",
+  "ar": "تاريخ البصروي (دار المأمون 1988)",
+  "desc": "The 1st edition of \"Tārīkh Al-Buṣrawī\" published by Dār Al-Maʼmūn in 1408 AH = 1988 CE",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q126365042",
+  "en": "Al-Tārīkh Al-Andalusī Min Al-Fatḥ Al-Islāmī ḥattá Suqūṭ Ghirnāṭah (2nd edition)",
+  "ar": "التاريخ الأندلسي من الفتح الإسلامي حتى سقوط غرناطة (الطبعة الثانية)",
+  "desc": "The 2nd edition of \"Al-Tārīkh Al-Andalusī Min Al-Fatḥ Al-Islāmī ḥattá Suqūṭ Ghirnāṭah\". Published by Dar Al-Qalam in 1402 AH = 1981 CE",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q126382586",
+  "en": "Al-Jāliyāt Al-Ūrūbbīyah Fī Bilād Al-Shām Fī Al-ʻahd Al-ʻUthmānī",
+  "ar": "الجاليات الأوروبية في بلاد الشام في العهد العثماني",
+  "desc": "Book by Leila Sabbagh",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q126417299",
+  "en": "Maʻādin Al-Dhahab Fī Al-Aʻyān Al-Musharrafah Bi-him Ḥalab (1st ed. 1987)",
+  "ar": "معادن الذهب في الأعيان المشرفة بهم حلب (الطبعة الأولى، 1987)",
+  "desc": "The 1st edition of \"Maʻādin Al-Dhahab Fī Al-Aʻyān Al-Musharrafah Bi-him Ḥalab\". Published in 1404 AH = 1987 CE by Dār al-Mallāḥ.",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q126871177",
+  "en": "Muʻjam Al-Kalimāt Al-Muṣṭalaḥīyyā Fī Lisān Al-ʻArab:Al Ḥayawān  Wa Al-Nabāt",
+  "ar": "معجم الكلمات المصطلحية في لسان العرب: الحيوان والنبات",
+  "desc": "Dictionary by Dr. Mamdūḥ Khasārah. Published by the Arab Academy of Damascus in 2010",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q127061047",
+  "en": "Khiṭaṭ Al-Shām (Maktabat al-Nūrī)",
+  "ar": "خطط الشام (مكتبة النوري)",
+  "desc": "Maktabat al-Nūrī's edition of Khiṭaṭ Al-Shām. Published in 1983",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q131244025",
+  "en": "Al-Mawsūʻah Al-shāmilah Fī Tārīkh Al-Ḥurūb Al-Ṣalībīyah",
+  "ar": "الموسوعة الشاملة في تاريخ الحروب الصليبية",
+  "desc": "Encyclopedic work by Suhayl Zakkār",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q131244125",
+  "en": "Madkhal ilá Tārīkh Al-Ḥurūb Al-Ṣalībīyah: Al-Ḥarakāt Al-Dīnīyah Fī Ūrūbbā Al-wasīṭah Wa-Dawraha Fī Ṣunʻ Aḥdāth Al-Ḥurūb Al-Ṣalībīyah",
+  "ar": "مدخل إلى تاريخ الحروب الصليبية: الحركات الدينية في أوروبا الوسيطة ودورها في صنع أحداث الحروب الصليبيَّة",
+  "desc": "The 4th volume of \"Al-Mawsūʻah Al-shāmilah Fī Tārīkh Al-Ḥurūb Al-Ṣalībīyah\"",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189",
+   "Q13196193"
+  ]
+ },
+ {
+  "id": "Q131522981",
+  "ar": "رسائل أنسي الحاج إلى غادة السمان",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q135103570",
+  "en": "Kifah Arab Filastin",
+  "ar": "كفاح عرب فلسطين",
+  "desc": "Book by Abd al-Karim al-Karmi",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q135319147",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q137537554",
+  "en": "Al-Jāmiʻ Fī Akhbār Abī Al-ʻAlāʼ Al-Maʻarrī Wa-āthārih (Arab Academy of Damascus)",
+  "ar": "الجامع في أخبار أبي العلاء المعري وآثاره (المجمع العلمي العربي)",
+  "desc": "The Arab Academy of Damascus's print of \"Al-Jāmiʻ Fī Akhbār Abī Al-ʻAlāʼ Al-Maʻarrī Wa-āthārih\". Published in 1382 AH = 1962 CE",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q137593021",
+  "en": "Tārīkh Maʿarrat al-Nuʿmān (2nd edition)",
+  "ar": "تاريخ معرة النعمان (الطبعة الثانية)",
+  "desc": "The 2nd edition of \"Tārīkh Maʿarrat al-Nuʿmān\". Published in 1994 by the Syrian Ministry of Culture",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q138167072",
+  "en": "1 Syrian Lira coin (1950)",
+  "ar": "1 ليرة سورية معدنية (1950)",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q140197619",
+  "en": "1 Syrian Lira golden coin (1950)",
+  "ar": "1 ليرة سورية معدنية ذهبية (1950)",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q140643112",
+  "en": "Oil lamp",
+  "desc": "Oil lamp with spout channel and handle knob, cultural period: Byzantine–Early Islamic",
+  "sitelinks": 0,
+  "kind": [
+   "Q1138737",
+   "Q838948"
+  ],
+  "coord": {
+   "lat": 50.9250314,
+   "lon": 6.9258
+  }
+ },
+ {
+  "id": "Q140754248",
+  "en": "The Emergence of Islam in Late Antiquity: Allah and His People",
+  "desc": "Book by Aziz Al-Azmeh",
+  "sitelinks": 0,
+  "kind": [
+   "Q7725634"
+  ]
+ },
+ {
+  "id": "Q141374151",
+  "en": "Harbuk",
+  "ar": "حربوء",
+  "desc": "2025 book by Ahmad Nahas about startups in Syria",
+  "sitelinks": 0,
+  "kind": [
+   "Q47461344"
+  ]
+ },
+ {
+  "id": "Q141392138",
+  "en": "2-1/2 Syrian Piastres coin (1962)",
+  "ar": "2-1/2 قرش سوري معدني (1962)",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q141501746",
+  "en": "Zubdat al-ḥalab min tārīkh Ḥalab (Dār Al-Kitāb Al-Aʿrabī, 1997)",
+  "ar": "زبدة الحلب من تاريخ حلب (دار الكتاب العربي، 1997)",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q141801050",
+  "en": "Jamālīyāt al-khurūj ʻalá sulṭaṭ",
+  "ar": "جماليات الخروج على سلطة النموذج",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ },
+ {
+  "id": "Q141925495",
+  "en": "Faḍāʼāt al-maʻná : muqārabāt dalālīyah fī tajribat al-shāʻir Ṭalāl al-Ghawwār : majmūʻat maqālāt",
+  "ar": "فضاءات المعنى: مقاربات دلالية في تجربة الشاعر طلال الغوار",
+  "sitelinks": 0,
+  "kind": [
+   "Q3331189"
+  ]
+ }
+]

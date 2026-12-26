@@ -1,0 +1,33 @@
+# HDX datasets for Syria (26 Dec 2026): "<dataset name> <folder or path> [formats]". Licence is checked by scripts/hdx.py.
+# Every title, description and resource name below was screened with scripts/syria_screen.py before listing (0 hits).
+# Settlements and boundaries (the gazetteer join)
+cod-ab-syr places/hdx/cod-ab-syr geojson,xlsx
+syrian-arab-republic-pop-places places/hdx/ocha-populated-places-2020 xlsx
+hotosm_syr_populated_places places/hdx/hotosm-populated-places geojson,html,json
+whosonfirst-data-admin-syr places/hdx/whosonfirst-syr
+# Listed only, licence hdx-other (the script records the metadata and skips): the 2018 OCHA ADM4 populated places
+syrian-arab-republic-populated-places places/hdx/ocha-populated-places-2018
+# Heritage, water and the land
+syria-cultural-sites places/hdx/usdos-hiu-cultural-sites-2013 geojson,shp
+hotosm_syr_cultural_places places/hdx/hotosm-cultural-places geojson,html,json
+hydroatlas-syr land/hydroatlas-syr geopackage,pdf
+syria-infrastructure-maps-power-line-water-way-dam-highway-shapefiles land/ocha-infrastructure-2020 shp
+syria-border-crossings places/hdx/usdos-hiu-border-crossings-2015 csv,json
+# Population and displacement (UN agencies and open data only; IOM DTM and WorldPop "hdx-other" sets are listed, not fetched)
+unhcr-population-data-for-syr modern/population/unhcr-syr
+syr-forcibly-displaced-population-by-origin modern/population/unhcr-odp-syr
+idmc-idp-data-syr modern/population/idmc-idp-syr
+syr-idmc-idu-events modern/population/idmc-idu-syr
+unrwa-palestine-refugees modern/population/unrwa-palestine-refugees xlsx
+syria-subnational-boundaries-and-tabular-data modern/population/us-census-syr
+kontur-population-syrian-arab-republic modern/population/kontur-population-syr
+worldpop-population-counts-2015-2030-syr modern/population/worldpop-2015-2030-syr geotiff
+syria-refugee-sites modern/population/usdos-hiu-refugee-sites-2016 csv
+# Heritage damage (UNOSAT satellite assessments, CC BY-SA; the old city of Aleppo); the 2023 earthquake
+neighborhood-shelter-damage-percentages-in-aleppo-city modern/heritage-damage/unosat-aleppo-2016 shp
+geodata-of-damage-assessment-for-ancient-city-of-palmyra-syria-april-06-2016 modern/heritage-damage/unosat-palmyra-2016
+6-february-2023-m-7-8-marash-antep-kehramanmarash-earthquake-preliminary-satellite-based-c modern/earthquake-2023/unosat-eq20230206syr shp
+earthquake-in-southeastern-turkiye-and-northwestern-syria modern/earthquake-2023/hdx-shakemap json,html
+syria-earthquake-impact modern/earthquake-2023/acu-impact xlsx
+# Listed only (licence not open on HDX): syr-iom-dtm-from-api, syria-settlement-map (Atlas AI), worldpop-population-counts-for-syrian-arab-republic,
+# unep_wdpca_syr, the "geodata-of-..." UNOSAT sets (hdx-other); cod-ps-syr has no licence id

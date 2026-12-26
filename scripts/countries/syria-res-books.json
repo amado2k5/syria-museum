@@ -1,0 +1,30 @@
+{
+ "note": "Internet Archive items resolved by the Syria source resolver (26 Dec 2026) from the Gemini book leads in catalogue/web-sources.jsonl. Of Gemini's 22 archive.org identifiers, 16 do not exist; the 6 that do are already on the books helper's list (syria-books.json). This list holds only the real editions found for the missing rows that no Syria, Iraq or Turkey list holds for Syria, each checked with /metadata/<id> on 26 Dec 2026. Run after the books helper's books.py syria (logs/books-waiter.pid) with BOOKS_COPY_FROM, so items already on the drive are copied.",
+ "items": [
+  [
+   "travelsofibnjuba05ibnjuoft",
+   "Ibn Jubayr, Rihla, ed. W. Wright, rev. M. J. de Goeje (Leiden, 1907); on Iraq's list too, copied when Iraq holds it",
+   "pd"
+  ],
+  [
+   "in.ernet.dli.2015.107185",
+   "M. von Oppenheim, Der Tell Halaf: eine neue Kultur im ältesten Mesopotamien (Leipzig, 1931), Digital Library of India copy",
+   "pd-author"
+  ],
+  [
+   "b28770535_0001",
+   "C.-F. Volney, Voyage en Syrie et en Égypte pendant les années 1783, 1784 et 1785, vol. 1 (Paris, 1787), Wellcome Library copy (Public Domain Mark)",
+   "pd"
+  ],
+  [
+   "b28770535_0002",
+   "C.-F. Volney, Voyage en Syrie et en Égypte, vol. 2 (Paris, 1787), Wellcome Library copy (Public Domain Mark)",
+   "pd"
+  ],
+  [
+   "gtu_32400003159914_1",
+   "L. Jalabert and R. Mouterde, Inscriptions grecques et latines de la Syrie, vol. 1: Commagène et Cyrrhestique (Paris, 1929)",
+   "pd"
+  ]
+ ]
+}

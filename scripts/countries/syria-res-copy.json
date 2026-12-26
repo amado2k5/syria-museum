@@ -1,0 +1,51 @@
+[
+ [
+  "zenodo",
+  "14568765/_record",
+  "https://zenodo.org/records/14568765",
+  "datasets/zenodo/cuneiform-inscriptions-geographical-site-index-cigs/_record.json",
+  "cc-by-4.0 (Zenodo record 14568765, DOI 10.5281/zenodo.14568765)"
+ ],
+ [
+  "zenodo",
+  "14568765/cigs_v1_7_20241215.csv",
+  "https://zenodo.org/api/records/14568765/files/cigs_v1_7_20241215.csv/content",
+  "datasets/zenodo/cuneiform-inscriptions-geographical-site-index-cigs/cigs_v1_7_20241215.csv",
+  "cc-by-4.0 (Zenodo record 14568765, DOI 10.5281/zenodo.14568765)"
+ ],
+ [
+  "zenodo",
+  "14568765/cigs_v1_7_20241215.geojson",
+  "https://zenodo.org/api/records/14568765/files/cigs_v1_7_20241215.geojson/content",
+  "datasets/zenodo/cuneiform-inscriptions-geographical-site-index-cigs/cigs_v1_7_20241215.geojson",
+  "cc-by-4.0 (Zenodo record 14568765, DOI 10.5281/zenodo.14568765)"
+ ],
+ [
+  "zenodo",
+  "14568765/cigs_v1_7_20241215.kml",
+  "https://zenodo.org/api/records/14568765/files/cigs_v1_7_20241215.kml/content",
+  "datasets/zenodo/cuneiform-inscriptions-geographical-site-index-cigs/cigs_v1_7_20241215.kml",
+  "cc-by-4.0 (Zenodo record 14568765, DOI 10.5281/zenodo.14568765)"
+ ],
+ [
+  "zenodo",
+  "14568765/cigs_v1_7_20241215.pdf",
+  "https://zenodo.org/api/records/14568765/files/cigs_v1_7_20241215.pdf/content",
+  "datasets/zenodo/cuneiform-inscriptions-geographical-site-index-cigs/cigs_v1_7_20241215.pdf",
+  "cc-by-4.0 (Zenodo record 14568765, DOI 10.5281/zenodo.14568765)"
+ ],
+ [
+  "zenodo",
+  "3744507/_record",
+  "https://zenodo.org/records/3744507",
+  "datasets/zenodo/prochazka-arabic-iraq-syria-turkey/_record.json",
+  "cc-by-4.0 (Zenodo record 3744507, DOI 10.5281/zenodo.3744507)"
+ ],
+ [
+  "zenodo",
+  "3744507/235-4.pdf",
+  "https://zenodo.org/api/records/3744507/files/235-4.pdf/content",
+  "datasets/zenodo/prochazka-arabic-iraq-syria-turkey/235-4.pdf",
+  "cc-by-4.0 (Zenodo record 3744507, DOI 10.5281/zenodo.3744507)"
+ ]
+]
