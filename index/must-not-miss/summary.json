@@ -2,10 +2,10 @@
  "states_and_dynasties": 70,
  "state_keys_with_rulers": 31,
  "ruler_rows": 1110,
- "people-top-1500.json": 1483,
+ "people-top-1500.json": 1472,
  "places-top-1000.json": 1000,
  "buildings-and-sites-top-800.json": 767,
  "events-top-800.json": 647,
  "works-top-500.json": 67,
- "rows_left_out_by_the_hard_block": 33
+ "rows_left_out_by_the_hard_block": 44
 }
