@@ -1265,23 +1265,6 @@
   ]
  },
  {
-  "id": "Q17612464",
-  "en": "Jihadi John",
-  "ar": "جون الجهادي",
-  "fr": "Mohammed Emwazi",
-  "desc": "British terrorist and murderer",
-  "sitelinks": 43,
-  "wiki_en": "Jihadi John",
-  "born": 1988,
-  "died": 2015,
-  "occupation": [
-   "Q5482740",
-   "Q207651",
-   "Q1250916",
-   "Q12414919"
-  ]
- },
- {
   "id": "Q310987",
   "en": "Simeon Stylites",
   "ar": "سمعان العمودي",
@@ -2169,20 +2152,6 @@
    "Q201788",
    "Q40348",
    "Q185351"
-  ]
- },
- {
-  "id": "Q381970",
-  "en": "Imad Mughniyah",
-  "ar": "عماد مغنية",
-  "fr": "Imad Moughniyah",
-  "desc": "Lebanese militant leader (1962–2008)",
-  "sitelinks": 33,
-  "wiki_en": "Imad Mughniyeh",
-  "born": 1962,
-  "died": 2008,
-  "occupation": [
-   "Q11545923"
   ]
  },
  {
@@ -4129,20 +4098,6 @@
   "occupation": [
    "Q15253558",
    "Q1930187"
-  ]
- },
- {
-  "id": "Q17544625",
-  "en": "Abu Mohammad al-Adnani",
-  "ar": "أبو محمد العدناني",
-  "fr": "Abou Mohammed al-Adnani",
-  "desc": "former official spokesman for IS (1977–2016)",
-  "sitelinks": 24,
-  "wiki_en": "Abu Mohammad al-Adnani",
-  "born": 1977,
-  "died": 2016,
-  "occupation": [
-   "Q17221"
   ]
  },
  {
@@ -6998,20 +6953,6 @@
   ]
  },
  {
-  "id": "Q18193736",
-  "en": "Abu Ali al-Anbari",
-  "ar": "أبو علي الأنباري",
-  "fr": "Abu Ali al-Anbari",
-  "desc": "IS deputy leader (died 2016)",
-  "sitelinks": 17,
-  "wiki_en": "Abu Ali al-Anbari",
-  "born": 1959,
-  "died": 2016,
-  "occupation": [
-   "Q47064"
-  ]
- },
- {
   "id": "Q20821375",
   "en": "Mohammed Osman",
   "ar": "محمد عثمان",
@@ -7022,21 +6963,6 @@
   "born": 1994,
   "occupation": [
    "Q937857"
-  ]
- },
- {
-  "id": "Q24474620",
-  "en": "Gulmurod Khalimov",
-  "ar": "جول مراد حليموف",
-  "fr": "Gulmurod Khalimov",
-  "desc": "Tajikistani military personnel (1975–2017)",
-  "sitelinks": 17,
-  "wiki_en": "Gulmurod Khalimov",
-  "born": 1975,
-  "died": 2017,
-  "occupation": [
-   "Q47064",
-   "Q42759"
   ]
  },
  {
@@ -8695,21 +8621,6 @@
   ]
  },
  {
-  "id": "Q334903",
-  "en": "Abu Daoud",
-  "ar": "محمد داود عودة",
-  "fr": "Mohammed Daoud Odeh",
-  "desc": "Palestinian militant, teacher and lawyer (1937–2010)",
-  "sitelinks": 14,
-  "wiki_en": "Abu Daoud",
-  "born": 1937,
-  "died": 2010,
-  "occupation": [
-   "Q17010072",
-   "Q40348"
-  ]
- },
- {
   "id": "Q337191",
   "en": "Acacius of Beroea",
   "fr": "Acace de Béroé",
@@ -10233,20 +10144,6 @@
    "Q42603",
    "Q1234713",
    "Q10429346"
-  ]
- },
- {
-  "id": "Q4116833",
-  "en": "Hossein Hamadani",
-  "ar": "حسين همداني",
-  "fr": "Hossein Hamadani",
-  "desc": "Iranian terrorist (1950–2015)",
-  "sitelinks": 13,
-  "wiki_en": "Hossein Hamadani",
-  "born": 1950,
-  "died": 2015,
-  "occupation": [
-   "Q47064"
   ]
  },
  {
@@ -14879,19 +14776,6 @@
   ]
  },
  {
-  "id": "Q1362148",
-  "en": "Omar Bakri Muhammad",
-  "ar": "عمر بكري فستق",
-  "fr": "Omar Bakri Muhammad",
-  "desc": "Islamist militant leader",
-  "sitelinks": 9,
-  "wiki_en": "Omar Bakri Muhammad",
-  "born": 1958,
-  "occupation": [
-   "imam"
-  ]
- },
- {
   "id": "Q1395082",
   "en": "Kamal Sido",
   "ar": "كمال سيدو",
@@ -14976,15 +14860,6 @@
   "occupation": [
    "Q2309784"
   ]
- },
- {
-  "id": "Q2042012",
-  "en": "Varoujan Garabedian",
-  "desc": "Syrian-Armenian terrorist (1954-2019)",
-  "sitelinks": 9,
-  "wiki_en": "Varoujan Garabedian",
-  "born": 1954,
-  "died": 2019
  },
  {
   "id": "Q2616390",
@@ -15912,20 +15787,6 @@
   ]
  },
  {
-  "id": "Q16125513",
-  "en": "Boubaker El Hakim",
-  "ar": "أبو بكر الحكيم",
-  "fr": "Boubaker El Hakim",
-  "desc": "French-Tunisian terrorist (1983-2016)",
-  "sitelinks": 9,
-  "wiki_en": "Boubaker El Hakim",
-  "born": 1983,
-  "died": 2016,
-  "occupation": [
-   "Q21512362"
-  ]
- },
- {
   "id": "Q16199308",
   "en": "Hafs ibn al-Walid ibn Yusuf al-Hadrami",
   "ar": "حفص بن الوليد الحضرمي",
@@ -16263,21 +16124,6 @@
   "died": 2026,
   "occupation": [
    "Q131524",
-   "Q82955"
-  ]
- },
- {
-  "id": "Q187008",
-  "en": "Shaker al-Abssi",
-  "ar": "شاكر العبسي",
-  "fr": "Chaker al-Absi",
-  "desc": "Palestinian militant (1955-2008)",
-  "sitelinks": 8,
-  "wiki_en": "Shaker al-Absi",
-  "born": 1955,
-  "died": 2008,
-  "occupation": [
-   "Q2159907",
    "Q82955"
   ]
  },

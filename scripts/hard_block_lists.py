@@ -16,3 +16,15 @@ def screen(key):
         sys.exit(f"hard_block_lists: no list {key!r} in {PATH} ({type(e).__name__}); nothing is run without its screen")
     if len(pattern) < 40: sys.exit(f"hard_block_lists: the list {key!r} looks empty")
     return pattern
+
+
+def tied_ids():
+    """Wikidata ids tied to a listed organisation although their own label does not name it (a member, an attack's page).
+    Private too; made by the shared tool hard_block_ties.py. Without the file nothing is run."""
+    p = os.path.join(os.path.dirname(PATH), "hard-block-ids.json")
+    try:
+        with open(p, encoding="utf8") as f: ids = set(json.load(f))
+    except (OSError, ValueError) as e:
+        sys.exit(f"hard_block_lists: no list of ids in {p} ({type(e).__name__}); nothing is run without its screen")
+    if len(ids) < 50: sys.exit("hard_block_lists: the list of ids looks empty")
+    return ids
