@@ -96,14 +96,14 @@ editorial method's (section 4).
 ## D8 · Names of armed parties
 
 **Decided.** The group that led the offensive of 2024 and its leader are never named; the head of state since 2025
-is named by office only until the founder answers. "The government of Bashar al-Assad", "armed opposition groups"
-and "Kurdish-led forces in the north-east" are the museum's words. Whether the movement that led the uprising at
-Hama in 1982 may be named is a question to the founder.
+is referred to by office only, for as long as the list holds that group. "The government of Bashar al-Assad", "armed
+opposition groups" and "Kurdish-led forces in the north-east" are the museum's words. The movement that led the
+uprising at Hama in 1982 is "an Islamist movement" and is not named. The founder decided both on 26 December 2026.
 
-**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). A name that the frames
-put to the founder stays out until he answers.
+**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). The founder decided the
+open names on 26 December 2026; `05-editorial-frames.md` records each one.
 
-**To reverse.** The founder's answer; then one line in `05-editorial-frames.md`.
+**To reverse.** A decision of the founder; then one line in `05-editorial-frames.md`.
 
 ## D9 · Plain words in titles
 

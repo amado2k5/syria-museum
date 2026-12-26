@@ -57,14 +57,15 @@ The wall paintings of Dura-Europos show prophets. Their record keeps its full te
   states are named; no corps or militia of theirs is.
 - A place that such a group governed: "the authorities in <city>", with the dates.
 - The group that led the offensive of November and December 2024 is listed, and islam.museum removed the biography of
-  its leader under this rule. Neither is named in this museum, in any office he holds. The state is named: "the
+  its leader under this rule. Neither is named in this museum, in any office. The state is named: "the
   transitional authorities in Damascus", "the Syrian government".
-- For Hama in 1982 the movement that led the uprising is, in general, not on islam.museum's list. Until the founder
-  answers, the stricter reading holds (decision E9 of the engine), and no organisation is named for the uprising.
+- For Hama in 1982 the movement that led the uprising is, in general, not on islam.museum's list. The founder
+  decided on 26 December 2026: no organisation is named for the uprising, and the page writes "an Islamist
+  movement".
 - No picture from the detention centres is shown, and none is described in detail. The numbers and the UN findings
   are given.
 
-## 4. Sentences that the founder sees before phase B writes
+## 4. The sentences that phase B writes, as the founder decided them
 
 These are the forms. The figures and their sources are filled in from cited UN documents.
 
@@ -81,12 +82,13 @@ These are the forms. The figures and their sources are filled in from cited UN d
 6. "On 8 December 2024 the government of Bashar al-Assad fell, after an offensive that armed groups began in the
    north-west eleven days before. The group that led it was then on the United Nations' list. Transitional
    authorities took office in Damascus."
-7. "This museum does not name armed groups of the modern period that an official list holds. It tells what was done,
-   where, when and to whom."
+7. "This museum names an armed group of the modern period only if it became a government, an army or a
+   legal party, or signed a published agreement with a state, and no official list of terrorist organisations
+   holds it. For every other group it tells what was done, where, when and to whom."
 
-Questions for the founder, asked once: may the movement that led the uprising at Hama in 1982 be named? (Its name is
-in the report to the founder, not in this file.) And how does the museum refer to the head of state since 2025: by
-office only, as written here?
+**Decided by the founder on 26 December 2026:** the movement that led the uprising at Hama in 1982 is described
+("an Islamist movement") and not named. The head of state since 2025 is referred to by office only, for as long as
+islam.museum's list holds the group that led the offensive of 2024.
 
 ## 5. Tension cards
 
@@ -120,7 +122,7 @@ One finished page for each kind, each read by a second reader before it is merge
 |---|---|
 | A | The census of 1962 in al-Hasakah |
 | B | The Golan |
-| C | A page about the war since 2011: to be chosen after the founder has seen the sentences of section 4 |
+| C | A page about the war since 2011: told in the sentences of section 4; phase A chooses the page |
 | D | The Ismailis of Masyaf and Salamiyya |
 | E | The head of John the Baptist in the Umayyad Mosque |
 | F | Siffin |
