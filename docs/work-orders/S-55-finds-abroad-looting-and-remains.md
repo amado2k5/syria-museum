@@ -5,7 +5,7 @@
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-09 |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/templates/record.ts` (`CARDS` alone), `schema/record-fixes.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; both readers Opus |
+| Model | Opus; reader A Opus, reader B Sonnet |
 | Size | 7 pages and 1 card; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the row; the page on Dura-Europos is done and counts as the example |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
 
@@ -39,17 +39,43 @@ Whoever sees a bust of Palmyra in another country can read here how it left, by 
 1. Branch `wo/S-55-finds-abroad-looting-and-remains` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. Before you open a page of a holder, a state, a body, a community or a scholar on its own host, read the host's `robots.txt` in one command, look at the answer, and fetch the page in a later command: “A text and its citations” of this folder's README says which host is only linked.
 2. **Write these pages,** each as “A framed page” says:
 
-   | Record | Kind, `order` | Labels, in this order | Way out |
-   |---|---|---|---|
-   | `monument/dura-europos-synagogue`, “The paintings of the synagogue of Dura-Europos” (Q1577089) | G | `Academic consensus` or `Academic debate`; `Official position of Syria` | `place/dura-europos` |
-   | `topic/the-finds-of-palmyra-abroad`, “The finds of Palmyra in museums abroad” | G | the same | `place/palmyra` |
-   | `topic/the-finds-of-ugarit-abroad`, “The finds of Ugarit in museums abroad” | G | the same | `place/ugarit` |
-   | `topic/the-finds-of-mari-abroad`, “The finds of Mari in museums abroad” | G | the same | `place/mari` |
-   | `topic/the-finds-of-tell-halaf-abroad`, “The finds of Tell Halaf in museums abroad” | G | the same | `place/tell-halaf` |
-   | `topic/the-looting-of-sites-since-2011`, “The looting of sites since 2011” | G | the same | `period/the-republic` |
-   | `topic/human-remains-from-the-tombs-of-palmyra`, “Human remains from the tombs of Palmyra” | G | the same | `place/palmyra` |
+   | Record | Page |
+   |---|---|
+   | `monument/dura-europos-synagogue` | “The paintings of the synagogue of Dura-Europos” (Q1577089) |
+   | `topic/the-finds-of-palmyra-abroad` | “The finds of Palmyra in museums abroad” |
+   | `topic/the-finds-of-ugarit-abroad` | “The finds of Ugarit in museums abroad” |
+   | `topic/the-finds-of-mari-abroad` | “The finds of Mari in museums abroad” |
+   | `topic/the-finds-of-tell-halaf-abroad` | “The finds of Tell Halaf in museums abroad” |
+   | `topic/the-looting-of-sites-since-2011` | “The looting of sites since 2011” |
+   | `topic/human-remains-from-the-tombs-of-palmyra` | “Human remains from the tombs of Palmyra” |
 
-   Where S-04 or S-02 made the record under another id, that id stands, and the title above goes into `label` through `schema/record-fixes.json`: the label of the data is not the museum's.
+   **The frames,** for `frames` of `schema/perspectives.json`, letter by letter, and each label also into `labels`. The labels stand in the order that the engine asks for:
+
+   ```json
+   "monument/dura-europos-synagogue":{"frame":"dura-europos-synagogue","kind":"G","labels":["Academic consensus","Official position of Syria"],"left_to_others":["gift","rescued","saved"],"way_out":"place/dura-europos"},
+   "topic/the-finds-of-palmyra-abroad":{"frame":"finds-abroad","kind":"G","labels":["Academic debate","Official position of Syria"],"left_to_others":["gift","rescued","saved"],"way_out":"place/palmyra"},
+   "topic/the-finds-of-ugarit-abroad":{"frame":"finds-abroad","kind":"G","labels":["Academic debate","Official position of Syria"],"left_to_others":["gift","rescued","saved"],"way_out":"place/ugarit"},
+   "topic/the-finds-of-mari-abroad":{"frame":"finds-abroad","kind":"G","labels":["Academic debate","Official position of Syria"],"left_to_others":["gift","rescued","saved"],"way_out":"place/mari"},
+   "topic/the-finds-of-tell-halaf-abroad":{"frame":"finds-abroad","kind":"G","labels":["Academic debate","Official position of Syria"],"left_to_others":["gift","rescued","saved"],"way_out":"place/tell-halaf"},
+   "topic/the-looting-of-sites-since-2011":{"frame":"looting-since-2011","kind":"G","labels":["Academic debate","Official position of Syria"],"left_to_others":["gift","rescued","saved"],"way_out":"period/the-republic"},
+   "topic/human-remains-from-the-tombs-of-palmyra":{"frame":"remains-from-palmyra","kind":"G","labels":["Academic debate","Official position of Syria"],"left_to_others":["gift","rescued","saved"],"way_out":"place/palmyra"}
+   ```
+
+   A label without a source of its holder is taken out of the row, and the page says so (“A framed page”, steps 1 and 4).
+
+   **The records.** For a page whose record no import made, this row goes into `ingest/selected/finds-abroad-looting-and-remains.json`; “Records by hand” says what you add. For one that an import made, its label, `desc` and `x.frame` come from here, through `schema/record-fixes.json`:
+
+   ```json
+   {"id":"monument/dura-europos-synagogue","kind":"synagogue","label":"The paintings of the synagogue of Dura-Europos","desc":"The house of prayer of the Jews of Dura-Europos, with walls that were painted in the third century.","imp":2,"x":{"frame":"dura-europos-synagogue"}},
+   {"id":"topic/the-finds-of-palmyra-abroad","kind":"history","label":"The finds of Palmyra in museums abroad","desc":"What was found at Palmyra and is kept in museums of other countries.","tie":"They were found at Palmyra.","imp":2,"x":{"frame":"finds-abroad"}},
+   {"id":"topic/the-finds-of-ugarit-abroad","kind":"history","label":"The finds of Ugarit in museums abroad","desc":"What was found at Ugarit and is kept in museums of other countries.","tie":"They were found at Ras Shamra.","imp":2,"x":{"frame":"finds-abroad"}},
+   {"id":"topic/the-finds-of-mari-abroad","kind":"history","label":"The finds of Mari in museums abroad","desc":"What was found at Mari and is kept in museums of other countries.","tie":"They were found at Tell Hariri.","imp":2,"x":{"frame":"finds-abroad"}},
+   {"id":"topic/the-finds-of-tell-halaf-abroad","kind":"history","label":"The finds of Tell Halaf in museums abroad","desc":"What was found at Tell Halaf and is kept in museums of other countries.","tie":"They were found at Tell Halaf.","imp":2,"x":{"frame":"finds-abroad"}},
+   {"id":"topic/the-looting-of-sites-since-2011","kind":"history","label":"The looting of sites since 2011","desc":"What studies and courts say of the digging without a permit at the sites of Syria since 2011.","tie":"The sites that this page names lie in Syria.","imp":2,"x":{"frame":"looting-since-2011"}},
+   {"id":"topic/human-remains-from-the-tombs-of-palmyra","kind":"history","label":"Human remains from the tombs of Palmyra","desc":"The human remains from the tombs of Palmyra that museums keep.","tie":"They come from tombs of Palmyra.","imp":2,"x":{"frame":"remains-from-palmyra"}}
+   ```
+
+   Where S-04 or S-02 made the record under another id, that id stands here and in `frames`: look by the Q number.
 3. **Write these cards** in `content/tensions/`, each with `by`, `written`, `question`, `agreed`, `open` and `readings`, as “The readings of a tension card” says, and place each by a line of `CARDS` in `site/templates/record.ts` (record id to card; a record carries one card):
 
    | Card | Readings, by the row of section 5 | Stands on |
@@ -70,7 +96,7 @@ Whoever sees a bust of Palmyra in another country can read here how it left, by 
    A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
 5. Give each museum abroad that a page names a record of the class `holder`, by hand, with its Q number and its country, where S-01 and S-05 made none; an object that is only linked has no record.
 6. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
-7. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+7. Two fresh readers for each page and each card, one after the other, named by model and role. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -98,7 +124,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
-| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `node .engine/bin/museum.ts check safety` | passes |
 | `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 7 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/monument/dura-europos-synagogue.md content/en/topic/the-finds-of-palmyra-abroad.md content/en/topic/the-finds-of-ugarit-abroad.md content/en/topic/the-finds-of-mari-abroad.md content/en/topic/the-finds-of-tell-halaf-abroad.md content/en/topic/the-looting-of-sites-since-2011.md content/en/topic/human-remains-from-the-tombs-of-palmyra.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-55-five.md 35` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 2: Order 207 of 1926 is tied to a division only by a source that ties them. Test 5: that order is known through Griswold, and the page says so. |

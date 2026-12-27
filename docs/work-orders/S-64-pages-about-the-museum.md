@@ -5,7 +5,7 @@
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-06; S-08; S-09; S-60 for the credits of the maps |
 | May run beside | every other order of group B; it shares `site/templates/tools.ts` with S-60, which comes before it |
-| Model | Opus; the reader Opus |
+| Model | Opus; the reader Sonnet |
 | Size | 8 pages, counted from section 2.24 of the information architecture: `/about/` and seven below it; their words stand in `aboutPages` of `site/templates/tools.ts` |
 | Second reader | yes: every claim against a count or a file, every credit against its licence |
 
@@ -29,10 +29,10 @@ A visitor can see who made this museum, from what, under which licences, what it
 1. Branch `wo/S-64-pages-about-the-museum` from `main`.
 2. **How it was made.** `/about/method/` says that AI agents built this museum under the direction of the founder of islam.museum, how a text is written, that the second reader of a page is an AI model with no part in the writing, what the numbers of the notes are, the labels and their order, the rule on pictures, and what a quiet page is.
 3. **The sentence on armed groups** is number 7 of section 4 of the frames, to the letter. Section 2.24 of the information architecture has a shorter wording: the frames win, because the founder decided theirs. No other wording of it stands anywhere on the site.
-4. **Sources and licences:** one line for each source with its terms as its page prints them; the credits of pictures, maps, typefaces and data sets, word for word; what is read and cited only, and why; that the records of Heidelberg, Berlin, OpenArabicPE and Wikisource stand under a share-alike licence, and which files hold them (the engine's pull request “points of the slices”).
+4. **Sources and licences:** one line for each source with its terms as its page prints them; the credits of pictures, maps, typefaces and data sets, word for word; what is read and cited only, and why; that the records of Heidelberg, Berlin, OpenArabicPE and Wikisource stand under a share-alike licence, and which files hold them (`data/*-by-sa.jsonl.gz`).
 5. **What is missing:** from `docs/work-orders/missing.md` and the frames: the communities without an account of their own, the thin lands and ages, the kind of source that nobody could open. Plain sentences, counted, on `/about/data/`.
 6. **Privacy:** what the site stores and sends, read from the built files and the headers, not from a wish: the script of the host that section 2.24 names among them.
-7. **Colophon:** the typefaces with their licences and the names that cut files carry; the engine and its commit; the drawing and its source; the note on the Golan.
+7. **Colophon:** the typefaces with their licences and the names that cut files carry; the engine and its version; the drawing and its source; the note on the Golan.
 8. Every number has a `data-claim`. The second reader checks each sentence against a file, a count or a licence page, one row each in `docs/work-orders/proof/S-64-reader.md`: page, sentence, the file, count or page, and last the answer. Repair and build.
 
 ## Rules of this order

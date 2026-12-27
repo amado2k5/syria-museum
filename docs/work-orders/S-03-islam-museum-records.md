@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
-| Needs | S-02; E-02; the engine command `museum private:check` (the engine's pull request “points of the slices”, not merged on 26 December 2026) |
+| Needs | S-02, which makes the outline; E-02 |
 | May run beside | S-08; both write `ingest/order.json` (“Files that several orders write”) |
 | Model | Haiku |
 | Size | 709 records at the commit named below (`contracts/im.md`, section 8); 18 of them have a protected role, 45 may be living, 190 stand in the harvest of Wikidata too |
@@ -21,14 +21,14 @@ The records of islam.museum that belong to this land stand in this museum too, u
 ## Inputs
 
 - islam.museum at the commit `dd36d8908e15967c3c6641aad2968990a322bd81`, from a clone of your own: `git clone https://github.com/amado2k5/islam-museum.git /Volumes/country-build/work/s-03/islam-museum`, and `export IM_REPO` to it.
-- The outline of the country for the step `im`: geoBoundaries, first level, `places/admin-divisions/geoBoundaries-SYR-ADM1-all.zip`, unpacked into `schema/geo/` as the contract says. The file of the level 0 is never used: it cuts the Golan off without a word.
+- The outline of the country for the step `im`: `schema/geo/units-1.json`, which S-02 made. This order does not change it.
 - Record classes: `person`, `place`, `monument`, `event`, `state`, `work`, `topic`, `source`, all with `own: "im"`. The slice has no example of a copied record: see the engine's `contracts/im.md`, section 7.
 - Not to be touched: `/Users/ahmedabdelaal/islam-museum`; the repository `amado2k5/islam-museum`.
 
 ## Steps
 
-1. Read the state of the harvest. Run `node .engine/bin/museum.ts private:check`. An import without the lists stops, and that is right.
-2. Write `ingest/im.json`: `v` 1; `commit` as above; `review` ["published"]; `lived_in` true; `max_records` 5000; `keep` and `leave_out` empty; `expect` {"records": 709, "within": 0.15}.
+1. Read the state of the harvest. Run `node .engine/bin/museum.ts private:check --on <today>`. An import without the lists stops, and that is right.
+2. Write `ingest/im.json`: `v` 1; `commit` as above; `review` ["published"]; `lived_in` true; `max_records` 5000; `keep` empty; `expect` {"records": 709, "within": 0.15}; `leave_out` with two rows, because the registry gives these two subjects to Egypt and S-04 writes the short record: `["polity/ayyubid-dynasty","Ayyubid dynasty","shared subject state/ayyubids"]` and `["polity/fatimid-caliphate","Fatimid Caliphate","shared subject state/fatimid-caliphate"]`. The other states of the table “The shared subjects” are drafts there and are not copied. If the plan brings one of them after all, it gets its row too.
 3. Add the step `im` after `places` in `ingest/order.json`. Plan. Read the counts by class and by the relation that brought each record in. Then import.
 4. Read the list of flags in `ingest/reports/im.md`. A Companion, a prophet or a member of the Prophet's household keeps `no-depiction`. Syria has many: Bilal Q493136, Khalid ibn al-Walid Q26918, Mu'awiya Q181154, Ammar ibn Yasir Q1110653, Zaynab bint Ali Q1111208. Look at these five by name.
 5. Compare ten copied records, chosen as every seventieth of the report, with their page on islam.museum: label, years, relations, flags.
@@ -52,7 +52,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `node .engine/bin/museum.ts private:check` | 0 numbers of a private list stand in the repository |
+| `node .engine/bin/museum.ts private:check --on <today>` | 0 numbers of a private list stand in the repository |
 | `grep -c dd36d8908e15967c3c6641aad2968990a322bd81 ingest/reports/im.md` | 1 or more; the number of records stands beside it and is within 15% of 709, else the import stops by itself |
 | `git -C "$IM_REPO" status --short` | empty |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |

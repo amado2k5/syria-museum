@@ -33,7 +33,7 @@ The founder gets one message with everything that is needed to open the museum: 
    |---|---|---|
    | `chapter_words` | 60 | 300 |
    | `chapter_citations` | 1 | 5 |
-   | `chapter_pages` | 3 | 80% to 90% of the pages of the **thinnest** age, as `derived/coverage.json` counts them after `check:launch`; 20 or more |
+   | `chapter_pages` | 3 | nine tenths of the pages of the **thinnest** age, as `derived/coverage.json` counts them after `check:launch`, rounded down; never below 20 |
    | `cornerstone_accounts` | 0.1 | 1 |
    | `major_accounts` | 0 | 0.5 |
    | `stories` | 1 | 20 |
@@ -41,9 +41,9 @@ The founder gets one message with everything that is needed to open the museum: 
    | `start_people` | 1 | 40 |
    | `typed_queries` | 1 | 12 |
    | `min_nodes` | 12 | the proposal of S-62, compared with a new `graph:plan` |
-   | `min_pages` | 30 | 80% to 90% of the pages that the build has |
+   | `min_pages` | 30 | nine tenths of the pages that the build has, rounded down to a hundred |
 
-   `connections` and `same_point` stay. A floor that cannot be reached is not lowered in silence: name the order that owes it.
+   `connections` and `same_point` stay. **These numbers are decided. Whoever builds never lowers one:** a floor that the museum does not reach goes to “Stop and ask”, with the count, the age or the page that is thin, and the order that owes it.
 2. **`max_writes` is a ceiling and no floor:** above it a deploy stops. It is 2000 today, for the slice. Take the number of files of the build, `find dist -type f -not -path 'dist/_meta/*' | wc -l`, and set `max_writes` to it, rounded up to the next thousand: a first deploy writes every file once. The pictures and the tiles have their own runs, whose number the founder reads from the plan and types into the field. Compare the sum of all (the pages twice, for UAT and production) with “R2 writes are shared” of the runbook.
 3. `node .engine/bin/museum.ts unit-lines` once more: where a governorate has a record of an age now and its entry still says `{"none":true}`, write the line as S-65 says. The other orders of group B made records after S-65.
 4. `node .engine/bin/museum.ts check:launch`. Repair each finding, or name the order that owes it and stop. What its checks read, and which order writes it:
@@ -71,6 +71,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
+- the museum does not reach a floor of step 1, or the thinnest age has fewer than 23 pages, so that nine tenths are below 20;
 - `check:launch` fails for a reason that no order owns;
 - the sum of all writes does not fit into what is left of the month's free million, less the fifth that the runbook keeps for repairs.
 

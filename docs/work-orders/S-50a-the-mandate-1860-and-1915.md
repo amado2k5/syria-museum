@@ -5,7 +5,7 @@
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-09 |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `schema/record-fixes.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; both readers Opus |
+| Model | Opus; reader A Opus, reader B Sonnet |
 | Size | 6 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the two rows of the frames |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
 
@@ -46,16 +46,40 @@ The making and unmaking of the states, the revolt, the shelled city, the killing
 1. Branch `wo/S-50a-the-mandate-1860-and-1915` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. Before you open a page of a holder, a state, a body, a community or a scholar on its own host, read the host's `robots.txt` in one command, look at the answer, and fetch the page in a later command: “A text and its citations” of this folder's README says which host is only linked.
 2. **Write these pages,** each as “A framed page” says:
 
-   | Record | Kind, `order` | Labels, in this order | Way out |
-   |---|---|---|---|
-   | `topic/the-states-of-the-mandate`, “The states of the Mandate, 1920 to 1936” | B | `Finding of the League of Nations`; `Academic consensus`; `Official position of France`, `Official position of Syria`; the own accounts Alawite, Druze, Greek Orthodox and Melkite, Sunni | `period/faisals-kingdom-and-the-french-mandate` |
-   | `event/great-syrian-revolt`, “The revolt of 1925 to 1927” (Q1968718) | A, `modern` | the same | `area/south` |
-   | `event/the-shelling-of-damascus-in-1925-and-1945`, “The shelling of Damascus in 1925 and 1945” (for 1945: Q42955668) | A, `modern` | the same, as far as each has a source | `place/damascus` |
-   | `event/the-events-of-1860-in-damascus`, “The events of 1860 in Damascus” | A, `modern` | `Academic consensus`; the own accounts Greek Orthodox and Melkite, Maronite, Sunni, Druze | `place/damascus` |
-   | `event/the-famine-of-1915-to-1918`, “The famine of 1915 to 1918” | A, `modern` | `Academic consensus` or `Academic debate`; the own accounts of those concerned | `period/ottoman` |
-   | `event/deir-ez-zor-camps`, “The deportees of 1915 at Deir ez-Zor” (Q2038729) | A, `modern` | `Academic consensus`; `Official position of Turkey`; Armenian, Syriac | `place/deir-ez-zor` |
+   | Record | Page |
+   |---|---|
+   | `topic/the-states-of-the-mandate` | “The states of the Mandate, 1920 to 1936” |
+   | `event/great-syrian-revolt` | “The revolt of 1925 to 1927” (Q1968718) |
+   | `event/the-shelling-of-damascus-in-1925-and-1945` | “The shelling of Damascus in 1925 and 1945” (for 1945: Q42955668) |
+   | `event/the-events-of-1860-in-damascus` | “The events of 1860 in Damascus” |
+   | `event/the-famine-of-1915-to-1918` | “The famine of 1915 to 1918” |
+   | `event/deir-ez-zor-camps` | “The deportees of 1915 at Deir ez-Zor” (Q2038729) |
 
-   Where S-04 or S-02 made the record under another id, that id stands, and the title above goes into `label` through `schema/record-fixes.json`: the label of the data is not the museum's.
+   **The frames,** for `frames` of `schema/perspectives.json`, letter by letter, and each label also into `labels`. The labels stand in the order that the engine asks for:
+
+   ```json
+   "topic/the-states-of-the-mandate":{"frame":"states-of-the-mandate","kind":"B","labels":["Finding of the League of Nations","Academic consensus","Official position of France","Official position of Syria","Alawite's own account","Druze's own account","Greek Orthodox and Melkite's own account","Sunni's own account"],"left_to_others":["bandits","separatism","minorities policy"],"way_out":"period/faisals-kingdom-and-the-french-mandate"},
+   "event/great-syrian-revolt":{"frame":"states-of-the-mandate","kind":"A","order":"modern","labels":["Finding of the League of Nations","Academic consensus","Official position of France","Official position of Syria","Alawite's own account","Druze's own account","Greek Orthodox and Melkite's own account","Sunni's own account"],"left_to_others":["bandits","separatism","minorities policy"],"way_out":"area/south"},
+   "event/the-shelling-of-damascus-in-1925-and-1945":{"frame":"states-of-the-mandate","kind":"A","order":"modern","labels":["Finding of the League of Nations","Academic consensus","Official position of France","Official position of Syria","Alawite's own account","Druze's own account","Greek Orthodox and Melkite's own account","Sunni's own account"],"left_to_others":["bandits","separatism","minorities policy"],"way_out":"place/damascus"},
+   "event/the-events-of-1860-in-damascus":{"frame":"damascus-in-1860","kind":"A","order":"modern","labels":["Academic consensus","Greek Orthodox and Melkite's own account","Maronite's own account","Sunni's own account","Druze's own account"],"left_to_others":["massacre","genocide"],"way_out":"place/damascus"},
+   "event/the-famine-of-1915-to-1918":{"frame":"famine-of-1915","kind":"A","order":"modern","labels":["Academic consensus","Greek Orthodox and Melkite's own account","Maronite's own account","Sunni's own account"],"left_to_others":["massacre","genocide"],"way_out":"period/ottoman"},
+   "event/deir-ez-zor-camps":{"frame":"deportees-of-1915","kind":"A","order":"modern","labels":["Academic consensus","Official position of Turkey","Armenian's own account","Syriac's own account"],"left_to_others":["massacre","genocide"],"way_out":"place/deir-ez-zor"}
+   ```
+
+   A label without a source of its holder is taken out of the row, and the page says so (“A framed page”, steps 1 and 4).
+
+   **The records.** For a page whose record no import made, this row goes into `ingest/selected/the-mandate-1860-and-1915.json`; “Records by hand” says what you add. For one that an import made, its label, `desc` and `x.frame` come from here, through `schema/record-fixes.json`:
+
+   ```json
+   {"id":"topic/the-states-of-the-mandate","kind":"political","label":"The states of the Mandate, 1920 to 1936","desc":"The states into which France divided Syria under the Mandate, from 1920 to 1936.","tie":"France divided Syria into states under the Mandate.","imp":2,"flags":["contested"],"x":{"frame":"states-of-the-mandate"}},
+   {"id":"event/great-syrian-revolt","kind":"revolt","label":"The revolt of 1925 to 1927","desc":"The revolt against the French Mandate that began in the Hauran in 1925 and ended in 1927.","imp":2,"flags":["contested"],"x":{"frame":"states-of-the-mandate"}},
+   {"id":"event/the-shelling-of-damascus-in-1925-and-1945","kind":"bombardment","label":"The shelling of Damascus in 1925 and 1945","desc":"The shelling of Damascus by French forces in October 1925 and in May 1945.","imp":2,"flags":["contested"],"x":{"frame":"states-of-the-mandate"}},
+   {"id":"event/the-events-of-1860-in-damascus","kind":"event","label":"The events of 1860 in Damascus","desc":"The killing of Christians of Damascus and the burning of their quarter in July 1860.","imp":2,"flags":["contested"],"x":{"frame":"damascus-in-1860"}},
+   {"id":"event/the-famine-of-1915-to-1918","kind":"famine","label":"The famine of 1915 to 1918","desc":"The hunger in Syria and Lebanon during the First World War.","tie":"People in Syria starved in these years.","imp":2,"flags":["contested"],"x":{"frame":"famine-of-1915"}},
+   {"id":"event/deir-ez-zor-camps","kind":"expulsion","label":"The deportees of 1915 at Deir ez-Zor","desc":"The camps at Deir ez-Zor to which people were deported in 1915 and 1916.","imp":2,"flags":["contested"],"x":{"frame":"deportees-of-1915"}}
+   ```
+
+   Where S-04 or S-02 made the record under another id, that id stands here and in `frames`: look by the Q number.
 
    The page on the states has one paragraph for each decree with its number and day. Write the page on the states first.
 3. No tension card belongs to this order by section 5 of the frames.
@@ -72,7 +96,7 @@ The making and unmaking of the states, the revolt, the shelled city, the killing
 
    A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
 5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
-6. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+6. Two fresh readers for each page and each card, one after the other, named by model and role. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -99,7 +123,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
-| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `node .engine/bin/museum.ts check safety` | passes |
 | `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 6 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/topic/the-states-of-the-mandate.md content/en/event/great-syrian-revolt.md content/en/event/the-shelling-of-damascus-in-1925-and-1945.md content/en/event/the-events-of-1860-in-damascus.md content/en/event/the-famine-of-1915-to-1918.md content/en/event/deir-ez-zor-camps.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-50a-five.md 30` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 2: a decree of the High Commissioner is tied to a rising only by a source that ties them. |

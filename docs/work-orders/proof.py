@@ -16,6 +16,7 @@ Run it from the root of the museum:  python3 -I docs/work-orders/proof.py <comma
   names <order>                 the Q numbers under "must have a page" in that order: record, and page in dist/; a row of QUESTIONS.md excuses one
   lies <order>                  the pairs "Q… north of Q…" and "Q… east of Q…" of that order, against the records
   table <file> [n]              the rows of the first table of a file; a row whose last cell is empty is open; n is the least number
+  shared <order>                the table “The shared subjects” of README.md: each record that the order makes is there, with the right `own`
   base                          the lists of S-01: ages, holders, sources, states.json, caution.json, former.json, the own files
   contested                     the rows "contested" of ingest/places.json and ingest/wikidata.json against the flags in data/
   pictures                      pictures that wait (waiting.mjs and the Commons queue); a row of QUESTIONS.md excuses one; the rows of ingest/alt.json
@@ -327,6 +328,24 @@ def c_since(args):
     print(*bare, sep='\n') if bare else None
     print(f'{len(late)} events since {year}, {len(bare)} without the flag or a frame')
     return bare
+
+
+def c_shared(args):
+    """The shared subjects that an order makes, against the records and their key `own`."""
+    with open('docs/work-orders/README.md', encoding='utf-8') as f:
+        found = re.findall(r'(?m)^\| `([a-z]+/[a-z0-9-]+)` \| [^|]+ \| ([^|]+) \| (no key|`"own":"([a-z]+)"`) \|$', f.read())
+    mine = [(i, own or None) for i, by, _, own in found if by.strip() == args[0]]
+    if not mine:
+        sys.exit(f'no row of the table names {args[0]}')
+    recs, bad = records(), []
+    for i, own in mine:
+        if i not in recs:
+            bad.append(f'{i}: no record')
+        elif recs[i].get('own') != own:
+            bad.append(f'{i}: own is {recs[i].get("own")}, and the table says {own or "no key"}')
+    print(*bad, sep='\n') if bad else None
+    print(f'{len(mine)} shared subjects of {args[0]}, {len(bad)} faults')
+    return bad
 
 
 def c_base(_):

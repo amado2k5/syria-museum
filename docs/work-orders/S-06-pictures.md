@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
-| Needs | S-05; E-14; the engine from `2bf1a25` on, with `museum flags:lock` and the rule of `tools/safety/pictures/rule.ts` |
+| Needs | S-05; E-14 |
 | May run beside | S-07 and S-08; all three write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet for the import; Opus for every look |
 | Size | Measured on 26 December 2026: pictures in the harvest: `met` 1,326, `princeton` 239, `berlin-muenzkabinett` 158, `cleveland` 135, `wellcome` 82, `gertrude-bell` 65, `nasa` 41; `wikimedia-commons` has no line yet |
@@ -38,8 +38,8 @@ Pages have pictures with their maker, licence and a description for people who c
 
    Whatever the rule lets pass, a reader also looks at every picture of a religious subject with a human figure (icons, manuscripts, church silver, the finds of Dura-Europos), at every picture of human remains, at every picture from 1900 or later with people in it, and at every picture of a ruined building: these are the first rows of the second reader's table (step 10).
 5. **Maps and early photographs.** Each map that draws a border gets a row in `labels`: the label has the year, the credit the maker and the year, and the words “Its borders are those of its maker and its year.” The note on the Golan is printed by the page. The 101 scans of the Perry-Castañeda collection are maps of this kind. A photograph of 1860, 1925 or 1945 that shows damage goes to S-50a and stands nowhere else.
-6. Write the alt text of each picture that is the first of a record of importance 1 or 2 into `ingest/alt.json`, rows `["media/<id>", "<title of the file>", "<alt text>"]` (it comes with the engine's pull request “points of the slices”; never into `data/`): what is seen, in 20 to 160 signs, without a judgment. The four pictures of the slice keep the words of their `desc`, cut to that length.
-7. Import again. `node .engine/tools/media/derive.ts`, `node .engine/tools/media/pack.ts`, `node .engine/tools/media/share.ts`, `node .engine/tools/media/pack.ts --family cards`. **The slice's own tool `tools/pack-cards.ts` did the last step because the engine could not. When your engine puts the cards into packs itself (it came with the branch “points of the slices”), delete `tools/pack-cards.ts` in this order,** and look with `grep -rn pack-cards . --include="*.md" --include="*.json" --include="*.yml"` that nothing calls it. Then `node .engine/bin/museum.ts flags:lock`; commit `schema/flags.lock.json`.
+6. Write the alt text of each picture that is the first of a record of importance 1 or 2 into `ingest/alt.json`, rows `["media/<id>", "<title of the file>", "<alt text>"]` (never into `data/`): what is seen, in 20 to 160 signs, without a judgment. The four pictures of the slice keep the words of their `desc`, cut to that length.
+7. Import again. `node .engine/tools/media/derive.ts`, `node .engine/tools/media/pack.ts`, `node .engine/tools/media/share.ts`, `node .engine/tools/media/pack.ts --family cards`. **The slice's own tool `tools/pack-cards.ts` did the last step because the engine could not. The engine puts the cards into packs itself now, so delete `tools/pack-cards.ts` in this order,** and look with `grep -rn pack-cards . --include="*.md" --include="*.json" --include="*.yml"` that nothing calls it. Then `node .engine/bin/museum.ts flags:lock`; commit `schema/flags.lock.json`.
 8. In `schema/picture-links.json` take away each entry under `none` whose record has a picture now; the check `media` finds one that is forgotten. The entries for Zenobia and for the finds of Dura-Europos stay.
 9. Write `docs/work-orders/pictures-to-delete.md`: the files that must not be in the bucket, by file name and reason, for the founder. If there is none, the file says so with the day. It names no person.
 10. Second reader: every protective flag that was removed, and 300 pictures that passed. Repair, and run step 7 again.
@@ -66,7 +66,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check depiction` and `check licences` | both pass |
 | `python3 -I docs/work-orders/proof.py pictures` | 0 waiting pictures without a row in `docs/work-orders/QUESTIONS.md` (a picture that waits for an answer has its row there, with its id); 0 rows of `ingest/alt.json` without its three parts; 0 first pictures of importance 1 and 2 without a row |
 | `grep -c '20[0-9][0-9]-[01][0-9]-[0-3][0-9]' docs/work-orders/pictures-to-delete.md` | 1 or more: the day |
-| `ls tools` | `engine.mjs` and no `pack-cards.ts`, when the engine packs the cards itself; else a row for `engine` in `docs/work-orders/QUESTIONS.md` |
+| `ls tools` | `engine.mjs` and no `pack-cards.ts` |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-06-reader.md 300` | 300 rows or more, and every removed flag; 0 open |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
 

@@ -5,7 +5,7 @@
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-63; question 1 of the README |
 | May run beside | S-72; S-80 |
-| Model | Opus; the reader Opus, and a person who speaks the language if the founder names one |
+| Model | Opus; the reader Sonnet, and a person who speaks the language if the founder names one |
 | Size | 10 pages and the strings of `site/strings/en.json` (counted with `grep -c '": "' site/strings/en.json` on the day) |
 | Second reader | yes: a reader of that language, with the English page beside it |
 
@@ -21,7 +21,7 @@ Ten pages can be read in a second language from end to end: words, direction, ty
 ## Inputs
 
 - `site/strings/en.json`; ten finished texts.
-- The ten pages: `/`; `/course/`; `/course/the-coming-of-muslim-rule-and-the-umayyad-caliphate-at-damascus/`; `/place/aleppo/`; `/monument/umayyad-mosque/`; `/person/al-maarri/`, or the id that S-04 gave to Q277073; `/script/ugaritic-script/`; `/area/coast/`; `/map/`; `/about/method/`.
+- The ten pages: `/`; `/course/`; `/course/the-coming-of-muslim-rule-and-the-umayyad-caliphate-at-damascus/`; `/place/aleppo/`; `/monument/umayyad-mosque/`; `/person/al-maarri/`, or the id that S-04 gave to Q277073; `/script/ugaritic-alphabet/`; `/area/coast/`; `/map/`; `/about/method/`.
 - **Example:** `site/strings/en.json` for the strings; the English text of each of the ten pages.
 - No record class is changed. No framed page is among the ten.
 

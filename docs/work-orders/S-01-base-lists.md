@@ -18,7 +18,7 @@ The museum has its sixteen ages with their years, its five lands, its holders an
 - `docs/engineering/01-concept.md`, sections 4 and 5: the names of the ages and the fixed order of the lands. Its years are working spans; no page takes a year from them.
 - `docs/engineering/03-information-architecture.md`, sections 2.3 to 2.7 and 4.
 - `schema/periods.json`, `schema/areas.json`, `schema/admin.json`, `schema/holders.json`, `schema/sources.json`, `schema/former.json`: the slice's rows.
-- “The engine”, “Work folders” and “Count the harvest” of this folder's README. This order needs no engine order: it runs on the engine at `2bf1a25` or later on `main`.
+- “The engine”, “Work folders” and “Count the harvest” of this folder's README. This order needs no engine order.
 - The engine's `tools/ingest/lib/chronology.ts` (the shape of `schema/periods.json`), `tools/ingest/base.ts`, `tools/ingest/lib/states.ts` and `tools/ingest/lib/leftout.ts`: the code that reads the files of this order; `contracts/objects.md`, section 5: the ids of sources and holders.
 
 ## Inputs
@@ -27,12 +27,12 @@ The museum has its sixteen ages with their years, its five lands, its holders an
 - Example of a period, `schema/periods.json`: the slice's row `{"n":1,"id":"period/roman-and-palmyra","label":"Roman, and Palmyra","start":-63,"end":325,"src":{"start":{"periodo":"p0qwcp6c8mc", …}, …}}`.
 - Example of a holder, `schema/holders.json`: `{"id":"holder/cleveland-museum-of-art","label":"The Cleveland Museum of Art","short":"Cleveland","city":"Cleveland","country":"United States","url":"https://www.clevelandart.org/","source":"source/cleveland-open-access"}`.
 - Example of a source, `schema/sources.json`: `{"id":"source/wikidata","kind":"dataset","label":"Wikidata","lic":"cc0","url":"https://www.wikidata.org/","publisher":"Wikimedia Foundation", …}`.
-- **Files that this order writes:** the lists named above, `schema/states.json`, `schema/caution.json`, `schema/first-rank.json`, `ingest/own-manifest.jsonl` (new), `ingest/selected/palmyra.json`, three texts and their `.cites.json`, `site/strings/en.json`, `site/templates/lists.ts`, `schema/former.json`.
+- **Files that this order writes:** the lists named above, `schema/states.json`, `schema/caution.json`, `schema/first-rank.json`, `ingest/own-manifest.jsonl` (new), `ingest/selected/palmyra.json`, three texts and their `.cites.json`, `site/strings/en.json`, `site/templates/lists.ts`, `schema/former.json`, `schema/closed-sites.json`.
 - Not to be touched: `data/` by hand (the step `base` writes it); the harvest; the paths of the ground work in this repository (`scripts/`, `sources-raw/`, `catalogue/`, `manifests/`, `logs/`, `docs/kickoff/`).
 
 ## Steps
 
-1. Branch `wo/S-01-base-lists` from `main`. Get the engine as “The engine” of the README says.
+1. Branch `wo/S-01-base-lists` from `main`. `npm run engine`. If it stops, stop and tell.
 2. **The files of the slice get their manifest.** 71 files lie in `/Volumes/country-build/work/syria/own/`, and the museum has no `ingest/own-manifest.jsonl`. Write it: one line for each file whose name does not begin with `robots` or `wipo-robots`, and that a source of `schema/sources.json` rests on, in the shape that the engine's `docs/engineering/03-data-and-ingest.md` gives: `source`, `local_path`, `source_url`, `license`, `license_class`, `sha256`, `file_size_bytes`, `timestamp_utc`. The address stands in the file itself or in the source's `url`; a file whose address you cannot prove gets no line and is named in the pull request. Fetch nothing.
 3. **Write the sixteen rows of `chapters`** in `schema/periods.json`, `n` 1 to 16, letter by letter as they stand here. Every year, line and note is final; nothing is added from memory. Each was read on 26 December 2026 in the source that its `note` names. The step `base` prints the note behind the names of the two limits. The last age has `"end":null`: a missing `end` gives the record an end without a year.
 
@@ -68,50 +68,74 @@ The museum has its sixteen ages with their years, its five lands, its holders an
 
    The last two rows name two ages each, so the date of a thing chooses between them.
 5. `schema/areas.json` and `schema/admin.json` stay as they are. Read them against the concept, section 5: five lands in the order north, south, coast, Orontes, east; fourteen governorates; the steppe of Palmyra lies in the governorate of Homs and belongs to the east.
-6. `schema/holders.json`: these 21 rows, and no other. The ids are those of the engine's `contracts/objects.md`, section 5: the importer of S-05 stops when one is missing or differs. `url` is read from the item of Wikidata (P856, “official website”). The two rows of the slice keep `short` and get the new `source`. The Q number of the Münzkabinett is read from the manifest lines of `berlin-muenzkabinett` or left out, never typed from memory.
+6. `schema/holders.json`: these 21 rows, and no other, letter by letter. The ids are those of the engine's `contracts/objects.md`, section 5: the importer of S-05 stops when one is missing or differs. The numbers and addresses were read at Wikidata on 26 December 2026 (P856, “official website”). A row without `url` has none there; the Münzkabinett has no `wikidata`, because no file of the harvest gives its number.
 
-   | `id` | `label` | `city`, `country` | `wikidata` | `source` |
-   |---|---|---|---|---|
-   | `holder/metropolitan-museum-of-art` | The Metropolitan Museum of Art | New York, United States | Q160236 | `source/met` |
-   | `holder/cleveland-museum-of-art` | The Cleveland Museum of Art | Cleveland, United States | Q657415 | `source/cleveland` |
-   | `holder/princeton-university-art-museum` | Princeton University Art Museum | Princeton, United States | Q2603905 | `source/princeton` |
-   | `holder/rijksmuseum` | Rijksmuseum | Amsterdam, Netherlands | Q190804 | `source/rijksmuseum` |
-   | `holder/muenzkabinett-berlin` | Münzkabinett, Staatliche Museen zu Berlin | Berlin, Germany | look it up: step 6 | `source/berlin-muenzkabinett` |
-   | `holder/walters-art-museum` | The Walters Art Museum | Baltimore, United States | Q210081 | `source/walters` |
-   | `holder/art-institute-of-chicago` | Art Institute of Chicago | Chicago, United States | Q239303 | `source/aic` |
-   | `holder/minneapolis-institute-of-art` | Minneapolis Institute of Art | Minneapolis, United States | Q1700481 | `source/mia` |
-   | `holder/national-gallery-of-art` | National Gallery of Art | Washington, United States | Q214867 | `source/nga` |
-   | `holder/national-museum-of-american-history` | National Museum of American History | Washington, United States | Q148584 | `source/smithsonian` |
-   | `holder/cooper-hewitt` | Cooper Hewitt, Smithsonian Design Museum | New York, United States | Q1129820 | `source/smithsonian` |
-   | `holder/smithsonian-american-art-museum` | Smithsonian American Art Museum | Washington, United States | Q1192305 | `source/smithsonian` |
-   | `holder/national-museum-of-asian-art` | National Museum of Asian Art | Washington, United States | Q105749808 | `source/smithsonian` |
-   | `holder/wellcome-collection` | Wellcome Collection | London, United Kingdom | Q7981191 | `source/wellcome` |
-   | `holder/national-museum-of-damascus` | National Museum of Damascus | Damascus, Syria | Q617254 | `source/wikidata` |
-   | `holder/national-museum-of-aleppo` | National Museum of Aleppo | Aleppo, Syria | Q1164599 | `source/wikidata` |
-   | `holder/raqqa-museum` | Raqqa Museum | Raqqa, Syria | Q1961862 | `source/wikidata` |
-   | `holder/deir-ez-zor-museum` | Deir ez-Zor Museum | Deir ez-Zor, Syria | Q1954780 | `source/wikidata` |
-   | `holder/national-museum-of-latakia` | National Museum of Latakia | Latakia, Syria | Q6852338 | `source/wikidata` |
-   | `holder/idlib-museum` | Idlib Museum | Idlib, Syria | Q12238578 | `source/wikidata` |
-   | `holder/homs-museum` | Homs Museum | Homs, Syria | Q6852354 | `source/wikidata` |
+   ```json
+   {"id":"holder/metropolitan-museum-of-art","label":"The Metropolitan Museum of Art","short":"The Met","city":"New York","country":"United States","url":"https://www.metmuseum.org/","wikidata":"Q160236","source":"source/met"},
+   {"id":"holder/cleveland-museum-of-art","label":"The Cleveland Museum of Art","short":"Cleveland","city":"Cleveland","country":"United States","url":"https://www.clevelandart.org/","wikidata":"Q657415","source":"source/cleveland"},
+   {"id":"holder/princeton-university-art-museum","label":"Princeton University Art Museum","short":"Princeton","city":"Princeton","country":"United States","url":"https://artmuseum.princeton.edu/","wikidata":"Q2603905","source":"source/princeton"},
+   {"id":"holder/rijksmuseum","label":"Rijksmuseum","short":"Rijksmuseum","city":"Amsterdam","country":"Netherlands","url":"https://www.rijksmuseum.nl/","wikidata":"Q190804","source":"source/rijksmuseum"},
+   {"id":"holder/muenzkabinett-berlin","label":"Münzkabinett, Staatliche Museen zu Berlin","short":"Münzkabinett Berlin","city":"Berlin","country":"Germany","url":"https://ikmk.smb.museum/","source":"source/berlin-muenzkabinett"},
+   {"id":"holder/walters-art-museum","label":"The Walters Art Museum","short":"The Walters","city":"Baltimore","country":"United States","url":"https://thewalters.org/","wikidata":"Q210081","source":"source/walters"},
+   {"id":"holder/art-institute-of-chicago","label":"Art Institute of Chicago","short":"Chicago","city":"Chicago","country":"United States","url":"https://www.artic.edu/","wikidata":"Q239303","source":"source/aic"},
+   {"id":"holder/minneapolis-institute-of-art","label":"Minneapolis Institute of Art","short":"Minneapolis","city":"Minneapolis","country":"United States","url":"https://www.artsmia.org/","wikidata":"Q1700481","source":"source/mia"},
+   {"id":"holder/national-gallery-of-art","label":"National Gallery of Art","short":"National Gallery, Washington","city":"Washington","country":"United States","url":"https://www.nga.gov/","wikidata":"Q214867","source":"source/nga"},
+   {"id":"holder/national-museum-of-american-history","label":"National Museum of American History","short":"American History, Washington","city":"Washington","country":"United States","url":"https://americanhistory.si.edu/","wikidata":"Q148584","source":"source/smithsonian"},
+   {"id":"holder/cooper-hewitt","label":"Cooper Hewitt, Smithsonian Design Museum","short":"Cooper Hewitt","city":"New York","country":"United States","url":"https://www.cooperhewitt.org/","wikidata":"Q1129820","source":"source/smithsonian"},
+   {"id":"holder/smithsonian-american-art-museum","label":"Smithsonian American Art Museum","short":"American Art, Washington","city":"Washington","country":"United States","url":"https://americanart.si.edu/","wikidata":"Q1192305","source":"source/smithsonian"},
+   {"id":"holder/national-museum-of-asian-art","label":"National Museum of Asian Art","short":"Asian Art, Washington","city":"Washington","country":"United States","url":"https://asia.si.edu/","wikidata":"Q105749808","source":"source/smithsonian"},
+   {"id":"holder/wellcome-collection","label":"Wellcome Collection","short":"Wellcome","city":"London","country":"United Kingdom","url":"https://wellcomecollection.org/","wikidata":"Q7981191","source":"source/wellcome"},
+   {"id":"holder/national-museum-of-damascus","label":"National Museum of Damascus","short":"Damascus","city":"Damascus","country":"Syria","url":"https://dgam.gov.sy/","wikidata":"Q617254","source":"source/wikidata"},
+   {"id":"holder/national-museum-of-aleppo","label":"National Museum of Aleppo","short":"Aleppo","city":"Aleppo","country":"Syria","wikidata":"Q1164599","source":"source/wikidata"},
+   {"id":"holder/raqqa-museum","label":"Raqqa Museum","short":"Raqqa","city":"Raqqa","country":"Syria","url":"https://raqqa-museum.com/","wikidata":"Q1961862","source":"source/wikidata"},
+   {"id":"holder/deir-ez-zor-museum","label":"Deir ez-Zor Museum","short":"Deir ez-Zor","city":"Deir ez-Zor","country":"Syria","wikidata":"Q1954780","source":"source/wikidata"},
+   {"id":"holder/national-museum-of-latakia","label":"National Museum of Latakia","short":"Latakia","city":"Latakia","country":"Syria","wikidata":"Q6852338","source":"source/wikidata"},
+   {"id":"holder/idlib-museum","label":"Idlib Museum","short":"Idlib","city":"Idlib","country":"Syria","wikidata":"Q12238578","source":"source/wikidata"},
+   {"id":"holder/homs-museum","label":"Homs Museum","short":"Homs","city":"Homs","country":"Syria","wikidata":"Q6852354","source":"source/wikidata"}
+   ```
 
    The Penn Museum (`holder/penn-museum`) and the National Museum of Natural History get a row on the day on which an order switches them on (S-80). A museum that only a framed page names, such as the Louvre, gets its row from S-55.
-7. `schema/sources.json`: 42 rows. Each new row has the licence words as the source's own page prints them (`terms`), read on that page after its robots file.
+7. `schema/sources.json`: 42 rows: the slice's 18 and the 24 below.
    - Of the slice's 18 rows 15 stay as they are. **Three ids become those of the contract,** because the museum has one id for one source: `source/met-open-access` → `source/met`, `source/cleveland-open-access` → `source/cleveland`, `source/princeton-art-museum` → `source/princeton`. Change them in `schema/sources.json`, `schema/holders.json`, `ingest/selected/palmyra.json`, `ingest/ledger/`, and in `{cite:…}` of `content/en/topic/the-finds-of-dura-europos.md`, `content/en/topic/palmyrene-script.md` and `content/en/story/three-years.md`, and in `content/tensions/` if a card names one. Then `uv run python .engine/tools/cite/verify.py <the text>` writes each `.cites.json` again.
-   - **`main` has published the old addresses,** so `former` of `schema/former.json` gets the three rows `"source/met-open-access":"source/met"`, `"source/cleveland-open-access":"source/cleveland"`, `"source/princeton-art-museum":"source/princeton"`. Without them the check `addresses` says that they lead nowhere.
-   - Collections: `source/mia`, `source/nga`, `source/rijksmuseum`, `source/berlin-muenzkabinett`, `source/walters`, `source/aic`, `source/smithsonian`, `source/wellcome`.
-   - Places, roads, persons and pictures: `source/pleiades`, `source/al-thurayya`, `source/itiner-e`, `source/syriaca`, `source/ocha-syria`, `source/wikimedia-commons`, `source/gertrude-bell`, `source/nasa`.
-   - The map: `source/copernicus-dem`, `source/esa-worldcover`, `source/openstreetmap`, `source/natural-earth`, `source/geoboundaries`, with the credits of the engine's `contracts/maps.md`, section 3.
-   - Others: `source/oracc`, `source/zenodo`, `source/islam-museum`.
+   - **`main` has published the old addresses,** so `former` of `schema/former.json` gets, **in the last step and after the import,** the three rows `"source/met-open-access":"source/met"`, `"source/cleveland-open-access":"source/cleveland"`, `"source/princeton-art-museum":"source/princeton"`. Without them the check `addresses` says that they lead nowhere.
+   - **The 24 new rows,** letter by letter. `lic` and `terms` were read on 26 December 2026 in the lines of the manifests; `link-only` means that each file or set has a licence of its own, or none that names its version (OCHA), and that the record of the museum carries that one. The whole credit of the map stands in the engine's `contracts/maps.md`, section 3.2, and is printed by the map.
+
+   ```json
+   {"id":"source/mia","kind":"museum-collection","label":"Minneapolis Institute of Art: collection records","desc":"The open records of the collection of the Minneapolis Institute of Art","lic":"cc0","url":"https://collections.artsmia.org/","publisher":"Minneapolis Institute of Art","terms":"metadata CC0 1.0"},
+   {"id":"source/nga","kind":"museum-collection","label":"National Gallery of Art: open data","desc":"The open records and pictures of the National Gallery of Art in Washington","lic":"cc0","url":"https://www.nga.gov/open-access-images.html","publisher":"National Gallery of Art","terms":"CC0 1.0"},
+   {"id":"source/rijksmuseum","kind":"museum-collection","label":"Rijksmuseum: collection data","desc":"The open records of the collection of the Rijksmuseum; its pictures are not copied here","lic":"cc0","url":"https://data.rijksmuseum.nl/","publisher":"Rijksmuseum","terms":"metadata CC0 1.0"},
+   {"id":"source/berlin-muenzkabinett","kind":"museum-collection","label":"Münzkabinett Berlin: interactive catalogue","desc":"The catalogue of the coins of the Staatliche Museen zu Berlin; its pictures carry the Public Domain Mark","lic":"cc-by-sa","url":"https://ikmk.smb.museum/","publisher":"Münzkabinett, Staatliche Museen zu Berlin","terms":"CC BY-SA 4.0"},
+   {"id":"source/walters","kind":"museum-collection","label":"The Walters Art Museum: open data","desc":"The open records and pictures of the Walters Art Museum","lic":"cc0","url":"https://art.thewalters.org/","publisher":"The Walters Art Museum","terms":"CC0 1.0"},
+   {"id":"source/aic","kind":"museum-collection","label":"Art Institute of Chicago: open data","desc":"The open records of the Art Institute of Chicago","lic":"cc0","url":"https://api.artic.edu/docs/","publisher":"Art Institute of Chicago","terms":"CC0 1.0"},
+   {"id":"source/smithsonian","kind":"museum-collection","label":"Smithsonian Open Access","desc":"The open records of the museums of the Smithsonian Institution","lic":"cc0","url":"https://www.si.edu/openaccess","publisher":"Smithsonian Institution","terms":"CC0 1.0"},
+   {"id":"source/wellcome","kind":"museum-collection","label":"Wellcome Collection: catalogue","desc":"The open records of the Wellcome Collection; each picture has a licence of its own","lic":"cc0","url":"https://wellcomecollection.org/collections","publisher":"Wellcome Collection","terms":"CC0 1.0 (catalogue data)"},
+   {"id":"source/pleiades","kind":"gazetteer","label":"Pleiades","desc":"A gazetteer of ancient places, with their names and positions","lic":"cc-by","url":"https://pleiades.stoa.org/","publisher":"Institute for the Study of the Ancient World","terms":"CC BY 3.0"},
+   {"id":"source/al-thurayya","kind":"gazetteer","label":"al-Thurayya","desc":"A gazetteer of places of the early Islamic world, after the atlas of Georgette Cornu","lic":"cc-by","url":"https://althurayya.github.io/","publisher":"Masoumeh Seydi and Maxim Romanov","terms":"CC BY 4.0"},
+   {"id":"source/itiner-e","kind":"dataset","label":"Itiner-e","desc":"A digital atlas of the roads of the Roman Empire","lic":"cc-by","url":"https://itiner-e.org/","publisher":"Itiner-e","terms":"CC BY 4.0"},
+   {"id":"source/syriaca","kind":"reference","label":"Syriaca.org","desc":"Records of persons, places and works of Syriac history","lic":"cc-by","url":"https://syriaca.org/","publisher":"Syriaca.org","terms":"CC BY 3.0"},
+   {"id":"source/ocha-syria","kind":"dataset","label":"OCHA: populated places of Syria","desc":"A list of the towns and villages of Syria with their units and positions, of 2020","lic":"link-only","url":"https://data.humdata.org/dataset/syrian-arab-republic-pop-places","publisher":"OCHA Syria","terms":"Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)"},
+   {"id":"source/wikimedia-commons","kind":"media-collection","label":"Wikimedia Commons","desc":"Pictures by many makers, each with a licence of its own","lic":"link-only","url":"https://commons.wikimedia.org/","publisher":"Wikimedia Foundation","terms":"each file has its own licence"},
+   {"id":"source/gertrude-bell","kind":"archive","label":"Gertrude Bell Archive","desc":"Photographs that Gertrude Bell took on her journeys, with the captions of the archive","lic":"cc-by-sa","url":"https://gertrudebell.ncl.ac.uk/","publisher":"Newcastle University","terms":"CC BY-SA 4.0"},
+   {"id":"source/nasa","kind":"media-collection","label":"NASA: images","desc":"Pictures of the Earth from space and from the air","lic":"us-gov","url":"https://images.nasa.gov/","publisher":"NASA","terms":"not protected by copyright unless noted"},
+   {"id":"source/copernicus-dem","kind":"dataset","label":"Copernicus DEM GLO-30","desc":"The heights of the land in squares of 30 metres","lic":"copernicus","url":"https://registry.opendata.aws/copernicus-dem/","publisher":"European Space Agency","terms":"Copernicus DEM GLO-30 licence"},
+   {"id":"source/esa-worldcover","kind":"dataset","label":"ESA WorldCover 2021","desc":"What covers the land, in squares of 10 metres: fields, trees, steppe, water, houses","lic":"cc-by","url":"https://esa-worldcover.org/","publisher":"ESA WorldCover project","terms":"CC BY 4.0"},
+   {"id":"source/openstreetmap","kind":"map","label":"OpenStreetMap","desc":"A map of the world that many people make together","lic":"odbl","url":"https://www.openstreetmap.org/copyright","publisher":"OpenStreetMap contributors","terms":"Open Database License 1.0"},
+   {"id":"source/natural-earth","kind":"map","label":"Natural Earth","desc":"Coasts, rivers and lakes of the world, drawn for small maps","lic":"pd","url":"https://www.naturalearthdata.com/","publisher":"Natural Earth","terms":"in the public domain"},
+   {"id":"source/geoboundaries","kind":"dataset","label":"geoBoundaries: governorates of Syria","desc":"The shapes of the fourteen governorates as the United Nations drew them in 2017","lic":"cc-by","url":"https://www.geoboundaries.org/","publisher":"geoBoundaries","terms":"CC BY 3.0 IGO"},
+   {"id":"source/oracc","kind":"dataset","label":"Oracc","desc":"Editions of cuneiform texts, among them those of Ebla, Ugarit and Alalakh","lic":"cc0","url":"https://oracc.museum.upenn.edu/","publisher":"Oracc","terms":"CC0"},
+   {"id":"source/zenodo","kind":"archive","label":"Zenodo","desc":"An archive of research data; each set has a licence and a record of its own","lic":"link-only","url":"https://zenodo.org/","publisher":"CERN","terms":"each set has its own licence"},
+   {"id":"source/islam-museum","kind":"reference","label":"islam.museum","desc":"The records of islam.museum that belong to this land","lic":"cc-by-sa","url":"https://islam.museum/","publisher":"islam.museum","terms":"CC BY-SA 4.0"}
+   ```
 
    Books and articles get their records from S-08.
-8. **The framed page changes, so it is read again.** Step 7 changes citations of `topic/the-finds-of-dura-europos` and perhaps of its card, so their lines in `content/reviews/pages.json` no longer hold (`saw` is the hash of the words). Two fresh readers read what `node .engine/tools/check/second-reader.ts topic/the-finds-of-dura-europos` prints, compare that nothing but the three ids changed, and write both lines again. Until then the build leaves the page out, and that is right.
+8. **The framed page changes, so it is read again.** Step 7 changes citations of `topic/the-finds-of-dura-europos` and perhaps of its card, so their lines in `content/reviews/pages.json` no longer hold (`saw` is the hash of the words). Two fresh readers (named as “A framed page”, step 10, says) read what `node .engine/tools/check/second-reader.ts topic/the-finds-of-dura-europos` prints, compare that nothing but the three ids changed, and write both lines again. Until then the build leaves the page out, and that is right.
 9. **Write the two lists that the importers read, in the shape of the code.**
    - `schema/states.json`: the slice's row of `line` stays (`["state/palmyra","Q877875","Palmyrene Empire"]`); the other four lists stay empty. S-04 fills them.
    - `schema/caution.json`: this file leaves people **out**; it flags nobody. The slice's patterns would take persons and events of Syria out of the museum by a single word. This museum leaves nobody out by a word, so each is a pattern that matches nothing: `{"about":"This museum leaves no person and no event out by the words of a description. “(?!)” matches nothing. Who is left out by name stands in leave_out of ingest/wikidata.json.","keep":[],"person_desc":"(?!)","person_occupation":"(?!)","event_desc":"(?!)"}`.
 10. **One sentence for names without a page.** Add `"page.unwritten": "Its page is not written yet."` to `site/strings/en.json`, and print it in `rowItem` of `site/templates/lists.ts`: a row of the class `group` that has no `url` ends with this sentence, as a `<p class="row-says">`. So the communities on `/person/` and the list `/az/group/` both print it. S-30a to S-30c and S-53 only check it. No community has a record yet: look at it once in a build with one made-up `group` that is taken out again.
-11. Send one message to `ground-work` (“Ask the ground work”) with these requests: the extract of OpenStreetMap; the pictures of Wikimedia Commons; the scanned books of `scripts/countries/syria-books.json` in the order in which “A book that is queued” lists them; and the list “What the orders need and the harvest lacks” of this folder's README.
-12. **The note of the lands.** `data/area/schema-00.jsonl` says that an area is “a natural and historical region, not an administrative one”, while this museum's lands are made of whole governorates but for the steppe of Palmyra. The sentence stands in the engine, `tools/ingest/base.ts`. If your engine still has it, write a row for `engine` into `docs/work-orders/QUESTIONS.md` that asks for the note from the museum's `schema/areas.json`.
-13. Run the step `base` and then the list of the slice: `node .engine/bin/museum.ts ingest --plan`, then `node .engine/bin/museum.ts ingest --on <today>`. Then `npm run check`, `npm run build`, `node .engine/bin/museum.ts addresses:lock`.
+11. **Closed hosts.** `sites` of `schema/closed-sites.json` gets three rows more: `documents.un.org`, `undocs.org` and `un.org`, each with the reason “Closed to our programs: a paper is saved by hand and cited by its number” and the day `2026-12-26`.
+12. Send one message to `ground-work` (“Ask the ground work”) with these requests: the pictures of Wikimedia Commons; the scanned books of `scripts/countries/syria-books.json` in the order in which “A book that is queued” lists them; and the list “What the orders need and the harvest lacks” of this folder's README.
+13. Run the step `base` and then the list of the slice: `node .engine/bin/museum.ts ingest --plan`, then `node .engine/bin/museum.ts ingest --on <today>`. Now add the three rows of step 7 to `former` of `schema/former.json`; the import writes its own rows there, so none is written before it. Then `npm run check`, `npm run build`, `node .engine/bin/museum.ts addresses:lock`.
 
 ## Rules of this order
 
@@ -124,7 +148,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
 - a source that you open states another year than the `note` that names it: write both into the question, and leave the year of this order;
-- the engine cannot be fetched (README, “The engine”).
+- `npm run engine` stops;
+- a printed row of a holder or a source is refused by the step `base`: give the row and the words of the step.
 
 ## Done when
 
@@ -140,4 +165,4 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 ## Hand back
 
-“Hand back, in every order” of this folder's README. Also: the text of the message of step 11; the files of the slice that got no line in the manifest, each with the reason.
+“Hand back, in every order” of this folder's README. Also: the text of the message of step 13; the files of the slice that got no line in the manifest, each with the reason.

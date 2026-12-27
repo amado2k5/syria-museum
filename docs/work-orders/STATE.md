@@ -1,6 +1,6 @@
 # The state of the orders
 
-One line for each order. States: `open`, `taken` (by whom, since which day), `in review` (pull request), `merged` (pull request, day), `waits` (for what).
+One line for each order. States: `open`, `taken` (by whom, since which day), `in review` (pull request), `merged` (pull request, day), `blocked` (by what).
 The last column holds the numbers of “Hand back” in one line.
 
 | ID | State | Pull request | Numbers |

@@ -28,7 +28,7 @@ The open museum is looked at with the eyes of a visitor, and a small second depl
 2. Look at the site as step 9 of the runbook lists it: one page of each of the 24 types of the information architecture (a wrong address is among them), the field with “حلب”, the page of the Golan with its note, and the preview card of a link: 27 looks, at 390 and at 1440 pixels, one row each in `docs/work-orders/proof/S-72-looks.md`.
 3. Compare ten pages with the build: the same text and the same stamp. Three redirects of section 1 of the information architecture work: `/period/mamluk/`, `/story/three-years/`, `/topic/palmyrene-script/`.
 4. Prepare a small second change that is worth making, for example ten repaired accounts. Predict the number of writes from the build's list of changed files, and write the number down **before** the founder runs it.
-5. After the founder ran it: compare. A difference of more than 10% gets a cause, or an issue in the engine.
+5. After the founder ran it: compare. A difference of more than 10% gets a cause, or a row for `engine` in `docs/work-orders/QUESTIONS.md`.
 
 ## Rules of this order
 

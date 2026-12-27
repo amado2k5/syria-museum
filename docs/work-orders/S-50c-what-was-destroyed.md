@@ -5,7 +5,7 @@
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-09 |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `schema/record-fixes.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; both readers Opus |
+| Model | Opus; reader A Opus, reader B Sonnet |
 | Size | 3 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the row of the frames |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
 
@@ -30,7 +30,7 @@ A visitor who asks what still stands gets an answer building by building, with t
    - The museum's own words: destroyed, blew up, shelled, looted, by "an armed group", by "the army", by "an air strike of <state>", as the report states.
    - Left to those who use them: a group's stated reasons, which are not repeated.
 
-- **Sources, by whose account they carry:** **UNESCO:** its reports and the decisions of the World Heritage Committee by number (its host refuses us: cite the document by its number from a copy that a UN library serves, or ask). **Damage surveys:** UNOSAT's sets of 2016 on Aleppo and Palmyra, `modern/heritage-damage/unosat-aleppo-2016/` and `unosat-palmyra-2016/`; the study of Homs and others in `zenodo`, `homs-destruction-of-cultural-heritage-dissertation` and `syria-heritage-damage-remote-sensing-mobaied`; Casana and Laugier 2017, a source of the slice; the study by satellite in `articles/pmc/PMC5708659/`; the article on the temple of Bel, `articles/mdpi/`; Baird 2020, a source of the slice. **Syria:** the Directorate-General of Antiquities and Museums in its own reports, dated (its pages may refuse us). The two resolutions of the Security Council on heritage are held by the ground work for the founder: cite them by number only when the founder has released them. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
+- **Sources, by whose account they carry:** **UNESCO:** its reports and the decisions of the World Heritage Committee by number (step 5). **Damage surveys:** UNOSAT's sets of 2016 on Aleppo and Palmyra, `modern/heritage-damage/unosat-aleppo-2016/` and `unosat-palmyra-2016/`; the study of Homs and others in `zenodo`, `homs-destruction-of-cultural-heritage-dissertation` and `syria-heritage-damage-remote-sensing-mobaied`; Casana and Laugier 2017, a source of the slice; the study by satellite in `articles/pmc/PMC5708659/`; the article on the temple of Bel, `articles/mdpi/`; Baird 2020, a source of the slice. **Syria:** the Directorate-General of Antiquities and Museums in its own reports, dated (its pages may refuse us). The two resolutions of the Security Council on heritage are held by the ground work for the founder: cite them by number only when the founder has released them. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example, for the form and not for the lengths:** `content/en/topic/the-finds-of-dura-europos.md` with its `.cites.json`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-finds-of-dura-europos-abroad.json`, its lines in `content/reviews/pages.json`. Two readers have passed it. Its two accounts have 226 and 53 words, so `proof.py views` refuses it.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; `schema/record-fixes.json`; `site/addresses.lock`. A page without a record gets it by “Records by hand”, in `ingest/selected/what-was-destroyed.json` with the step `{ "name": "what-was-destroyed", "run": "selected", "stage": "library", "list": "what-was-destroyed" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
 
@@ -39,13 +39,31 @@ A visitor who asks what still stands gets an answer building by building, with t
 1. Branch `wo/S-50c-what-was-destroyed` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. Before you open a page of a holder, a state, a body, a community or a scholar on its own host, read the host's `robots.txt` in one command, look at the answer, and fetch the page in a later command: “A text and its citations” of this folder's README says which host is only linked.
 2. **Write these pages,** each as “A framed page” says:
 
-   | Record | Kind, `order` | Labels, in this order | Way out |
-   |---|---|---|---|
-   | `topic/the-destruction-at-palmyra`, “The destruction at Palmyra, 2015 to 2017” | A, `modern` | `Finding of UNESCO`; `Academic consensus`; `Official position of Syria`, dated | `place/palmyra` |
-   | `topic/the-damage-to-aleppo`, “The damage to the old city of Aleppo since 2012” | A, `modern` | the same | `place/aleppo` |
-   | `topic/the-damage-to-bosra-the-limestone-villages-and-the-crac`, “The damage to Bosra, the limestone villages and the Crac des Chevaliers” | A, `modern` | the same | `area/orontes` |
+   | Record | Page |
+   |---|---|
+   | `topic/the-destruction-at-palmyra` | “The destruction at Palmyra, 2015 to 2017” |
+   | `topic/the-damage-to-aleppo` | “The damage to the old city of Aleppo since 2012” |
+   | `topic/the-damage-to-bosra-the-limestone-villages-and-the-crac` | “The damage to Bosra, the limestone villages and the Crac des Chevaliers” |
 
-   Where S-04 or S-02 made the record under another id, that id stands, and the title above goes into `label` through `schema/record-fixes.json`: the label of the data is not the museum's.
+   **The frames,** for `frames` of `schema/perspectives.json`, letter by letter, and each label also into `labels`. The labels stand in the order that the engine asks for:
+
+   ```json
+   "topic/the-destruction-at-palmyra":{"frame":"destroyed-monuments","kind":"A","order":"modern","labels":["Finding of UNESCO","Academic consensus","Official position of Syria"],"left_to_others":["idols","liberated"],"way_out":"place/palmyra"},
+   "topic/the-damage-to-aleppo":{"frame":"destroyed-monuments","kind":"A","order":"modern","labels":["Finding of UNESCO","Academic consensus","Official position of Syria"],"left_to_others":["idols","liberated"],"way_out":"place/aleppo"},
+   "topic/the-damage-to-bosra-the-limestone-villages-and-the-crac":{"frame":"destroyed-monuments","kind":"A","order":"modern","labels":["Finding of UNESCO","Academic consensus","Official position of Syria"],"left_to_others":["idols","liberated"],"way_out":"area/orontes"}
+   ```
+
+   A label without a source of its holder is taken out of the row, and the page says so (“A framed page”, steps 1 and 4).
+
+   **The records.** For a page whose record no import made, this row goes into `ingest/selected/what-was-destroyed.json`; “Records by hand” says what you add. For one that an import made, its label, `desc` and `x.frame` come from here, through `schema/record-fixes.json`:
+
+   ```json
+   {"id":"topic/the-destruction-at-palmyra","kind":"history","label":"The destruction at Palmyra, 2015 to 2017","desc":"What was destroyed at Palmyra between 2015 and 2017, building by building.","tie":"The temples of Bel and Baalshamin stood at Palmyra.","imp":2,"flags":["contested"],"x":{"frame":"destroyed-monuments"}},
+   {"id":"topic/the-damage-to-aleppo","kind":"history","label":"The damage to the old city of Aleppo since 2012","desc":"What was damaged in the old city of Aleppo since 2012, building by building.","tie":"The old city of Aleppo was damaged in the war.","imp":2,"flags":["contested"],"x":{"frame":"destroyed-monuments"}},
+   {"id":"topic/the-damage-to-bosra-the-limestone-villages-and-the-crac","kind":"history","label":"The damage to Bosra, the limestone villages and the Crac des Chevaliers","desc":"What was damaged at Bosra, in the limestone villages and at the Crac des Chevaliers since 2011.","tie":"These sites are on the World Heritage List for Syria.","imp":2,"flags":["contested"],"x":{"frame":"destroyed-monuments"}}
+   ```
+
+   Where S-04 or S-02 made the record under another id, that id stands here and in `frames`: look by the Q number.
 3. No tension card belongs to this order by section 5 of the frames.
 4. **What binds each record to this land.** A record without `tie`, an age, an area or an edge to a place gets no page, and no check says so. Look at the record that an import made; where it is missing, write it by hand; where it has none of these, write the row:
 
@@ -56,9 +74,17 @@ A visitor who asks what still stands gets an answer building by building, with t
    | `topic/the-damage-to-bosra-the-limestone-villages-and-the-crac` | `tie`: “These sites are on the World Heritage List for Syria.” |
 
    A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
-5. Read the accounts of the buildings that S-17, S-18, S-19b and S-19d wrote: each says what stood, one dated line on the damage, and links here once the page is read. Repair what differs.
-6. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
-7. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+5. **Papers of the United Nations** (this folder's README: nobody waits for one). Ask for each by its number, and until it is there:
+
+   | Paper | What rests on it | What the page tells without it |
+   |---|---|---|
+   | UNESCO's report on the mission to Palmyra of April 2016, and on the emergency mission to Aleppo of January 2017 | `Finding of UNESCO` on the first two pages | the surveys of UNOSAT in the harvest, Casana and Laugier 2017, PMC5708659 and Baird 2020 under the academic label; the Directorate-General under the official one. Two accounts are enough for each page |
+   | the decisions of the World Heritage Committee of 2013 on the six sites of Syria in danger | the sentence that all six are on the list of sites in danger | the sentence stands when an open study prints the decision; both are named. Else it is left out |
+
+   The closing part of the page names each paper that was not read.
+6. Read the accounts of the buildings that S-17, S-18, S-19b and S-19d wrote: each says what stood, one dated line on the damage, and links here once the page is read. Repair what differs.
+7. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
+8. Two fresh readers for each page and each card, one after the other, named by model and role. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -85,7 +111,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
-| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `node .engine/bin/museum.ts check safety` | passes |
 | `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 3 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/topic/the-destruction-at-palmyra.md content/en/topic/the-damage-to-aleppo.md content/en/topic/the-damage-to-bosra-the-limestone-villages-and-the-crac.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-50c-five.md 15` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 4: a survey by satellite that says “possible damage” is not told as “damaged”. |

@@ -28,7 +28,26 @@ A visitor sees how a thing was made: the furnace, the loom, the wheel, and one r
 
 1. Branch `wo/S-32-crafts` from `main`. **Choose by count:** a craft gets a page when the museum holds ten objects of it or more after S-05, of which two or more have a place in Syria. Write the count of each into the pull request.
 2. **The crafts to count,** with their slugs: glass (`glassmaking`), pottery and tiles (`ceramics`), seals (`seal-cutting`), metal with inlay (`metalwork`), silver (`silverwork`), silk and brocade (`weaving`), embroidery and dress (`embroidery`), carved and inlaid wood (`woodwork`), instruments (`instrument-making`), the book and its script (`bookmaking`), funerary sculpture (`stone-carving`), jewellery (`jewellery`), and two for which no holder has a thing but a source tells: the soap of Aleppo (`soap-of-aleppo`) and the waterwheels of Hama (`waterwheels`, kind `technology`). These two get a page by their sources, without a count.
-3. Write each record by hand where the harvest has none: label, names with their source, `tie` (“Glass was made in Raqqa and Damascus.”, read in a source), `made_in` with places. Tie the objects by `example_of` through a rule on the holder's classification in `ingest/objects.json`, or row by row in `schema/record-fixes.json`.
+3. Write into `ingest/selected/crafts.json` the row of each craft that gets a page, letter by letter (“Records by hand” says what you add; each `tie` is read in a source first):
+
+   ```json
+   {"id":"topic/glassmaking","kind":"craft","label":"Glassmaking","desc":"How glass was melted, blown and painted.","tie":"Glass was made at Raqqa and Damascus.","imp":2},
+   {"id":"topic/ceramics","kind":"craft","label":"Pottery and tiles","desc":"How clay was formed, glazed and fired.","tie":"Kilns with glazed pottery were found at Raqqa.","imp":2},
+   {"id":"topic/seal-cutting","kind":"craft","label":"Seal cutting","desc":"How small pictures were cut into stone to be pressed into clay.","tie":"Cylinder seals were found at Mari and Tell Brak.","imp":2},
+   {"id":"topic/metalwork","kind":"craft","label":"Metalwork with inlay","desc":"How brass was cut and filled with silver and gold.","tie":"Makers signed their inlaid brass with the word “of Damascus”.","imp":2},
+   {"id":"topic/silverwork","kind":"craft","label":"Silverwork","desc":"How silver was cast, beaten and engraved.","tie":"Church silver was found in the villages east of Hama.","imp":2},
+   {"id":"topic/weaving","kind":"craft","label":"Silk and brocade","desc":"How silk was spun, dyed and woven with patterns.","tie":"Silk was woven at Damascus and Aleppo.","imp":2},
+   {"id":"topic/embroidery","kind":"craft","label":"Embroidery and dress","desc":"How dresses were cut and stitched with patterns.","tie":"Embroidered dresses of the villages of Syria are kept in museums.","imp":2},
+   {"id":"topic/woodwork","kind":"craft","label":"Carved and inlaid wood","desc":"How wood was carved, painted and inlaid with bone and shell.","tie":"Rooms with painted wood stood in the houses of Damascus and Aleppo.","imp":2},
+   {"id":"topic/instrument-making","kind":"craft","label":"Making of instruments","desc":"How lutes and other instruments were built.","tie":"Lutes were built at Damascus and Aleppo.","imp":2},
+   {"id":"topic/bookmaking","kind":"craft","label":"The making of books","desc":"How paper was made, and books were written and bound.","tie":"Paper was made at Damascus.","imp":2},
+   {"id":"topic/stone-carving","kind":"art-form","label":"Funerary sculpture","desc":"How the reliefs of the dead were carved in limestone.","tie":"The tombs of Palmyra held such reliefs.","imp":2},
+   {"id":"topic/jewellery","kind":"craft","label":"Jewellery","desc":"How gold, silver and stones were worked into ornaments.","tie":"Ornaments were found in the tombs of Syria.","imp":2},
+   {"id":"topic/soap-of-aleppo","kind":"craft","label":"The soap of Aleppo","desc":"How soap is boiled from olive oil and laurel oil, cut and dried.","tie":"The soap is boiled at Aleppo.","imp":2},
+   {"id":"topic/waterwheels","kind":"technology","label":"The waterwheels of Hama","desc":"How large wooden wheels lifted water from the Orontes.","tie":"The wheels stand on the Orontes at Hama.","imp":2}
+   ```
+
+   `made_in` leads to the places that a source names. If the import made a record of one of these from an item, that item goes into `leave_out` of `ingest/wikidata.json`. Tie the objects by `example_of` through a rule on the holder's classification in `ingest/objects.json`, or row by row in `schema/record-fixes.json`.
 4. **The text,** 250 to 500 words, five citations from two sources: what is made and of what; how, step by step, as far as a source tells it; where and since when; who made it, with names of makers where an object is signed; what a source of today says of the craft now, with its year.
 5. The first picture is an object that passed its look and is tied to a place in Syria.
 6. Build; look at `/topic/` and every new page at 390 and 1440 pixels: each craft is a pair, the sentence and the thing.

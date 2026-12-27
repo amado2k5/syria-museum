@@ -45,7 +45,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - No account of a place retells an event under a frame. At most two sentences with their sources, and the link once the framed page is read.
 - A governorate is told by its lands and its past, never by a rank of its people. Numbers of faiths and languages stand only with the counter and the year.
 - Hama in 1925 belongs to S-50a and Hama in 1982 to S-50b: the account of the city gives each one dated line, and links once those pages are read.
-- Homs and al-Qusayr of the years after 2011: one or two dated sentences with a UN document.
+- Homs and al-Qusayr of the years after 2011: one or two dated sentences with an open source, as the README's “A paper of the United Nations” says.
 - Masyaf and Salamiyah link to the page of the Ismailis (S-30a) and tell the town.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:

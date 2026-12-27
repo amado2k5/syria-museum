@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
-| Needs | S-03; S-04; S-05; S-06; S-07; S-08; the engine from `2bf1a25` on, with `museum flags:lock` |
+| Needs | S-03; S-04; S-05; S-06; S-07; S-08 |
 | May run beside | nothing: it reads every record |
 | Model | Sonnet; the second reader Opus |
 | Size | every record of `data/`, counted with `wc -l data/*/*.jsonl`; estimated 14,000 to 20,000 after S-08, from the numbers of S-02 to S-08. The slice has 43 records in ten classes |
@@ -59,7 +59,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py since 2011` | 0 events without the flag `contested` |
 | `node .engine/bin/museum.ts ingest --on <today>` a second time, then `git status --short` | no new change |
 | `npm run check`, `npm run build`, `npm run check:built` | all pass |
-| `node .engine/bin/museum.ts private:check` and `check hard-block` | 0; no hit |
+| `node .engine/bin/museum.ts private:check --on <today>` and `check safety` | 0; passes |
 
 ## Hand back
 

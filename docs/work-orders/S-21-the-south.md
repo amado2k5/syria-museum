@@ -46,7 +46,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - No account of a place retells an event under a frame. At most two sentences with their sources, and the link once the framed page is read.
 - A governorate is told by its lands and its past, never by a rank of its people. Numbers of faiths and languages stand only with the counter and the year.
 - The Golan is a page of its own, S-51's. This page says of it: “the Golan, which Israel has held since June 1967”, gives the UN's term as the UN's, and links once that page is read. Majdal Shams, Ghajar, Banias, Caesarea Philippi and Nimrod Fortress lie there: their accounts carry the note on the Golan.
-- Douma, Darayya and the Ghouta: the attack with chemical weapons of August 2013 and the sieges belong to S-52. One dated sentence with the UN document.
+- Douma, Darayya and the Ghouta: the attack with chemical weapons of August 2013 and the sieges belong to S-52. One dated sentence with an open study that names the UN's paper.
 - Suwayda in July 2025 belongs to S-52: one dated line in the frames' words.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:

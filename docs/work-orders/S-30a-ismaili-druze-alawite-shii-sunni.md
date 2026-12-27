@@ -5,7 +5,7 @@
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-09 |
 | May run beside | every other order of group B but S-30a to S-30c: these three run one after the other, because all write `ingest/selected/communities.json`; with the others it shares `schema/perspectives.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; both readers Opus |
+| Model | Opus; reader A Opus, reader B Sonnet |
 | Size | 5 pages, each of 400 to 700 words and at least 5 citations. Counted from the list of labels in section 1 of the frames (16 communities) |
 | Second reader | yes, two fresh readers for every page, with the sources open: neither the writer nor the corrector |
 
@@ -49,10 +49,29 @@ Each community of this order has its page under the name that it uses for itself
    | Sunni | `sunni-muslims` | none | “Sunni schools taught in Damascus and Aleppo.” |
 
    **The Ismaili page is the example page of kind D** (section 7 of the frames: “The Ismailis of Masyaf and Salamiyya”). Write it first, and let both readers finish it before the next page begins. Its title is the community's name; its line names the two towns.
-3. **The frame of each page:** `kind` D; no `order`, because the engine asks for one only in the kinds A and E; `labels`, the community's account first: `<Community>'s own account`, then `Academic consensus` or `Academic debate`; `left_to_others`: the names given by others; `way_out`: a place where the community lives, or its language.
-4. **The text of each page:** the agreed facts (where people live, numbers with who counted and when, languages, since when they are attested, what they made); “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; then “Academic consensus”; the names that others gave, with who used them; the way out. The accounts stand one above the other at every width.
-5. **When no source of the community's own is in the harvest or on an open page,** the page has the agreed facts and one account, and by “A framed page”, step 4, it is not published. Look first in this order: the harvest; a church, council, institute or society of the community that has a public page (read its host's `robots.txt` in one command, look at the answer, and fetch the page in a later command; a host that refuses us is named by a link, and nothing is taken from it); a printed book by a member with a free text. Send what is missing to `ground-work`. The list of communities on `/person/` then prints “Its page is not written yet.” behind the name: S-01 wrote that sentence into the list, and this order only looks that it is there.
-6. Two fresh readers for each page, one after the other. Repair, read again, and write the lines. Then build and `addresses:lock`.
+3. **The records,** for `ingest/selected/communities.json`, letter by letter (“Records by hand” says what you add):
+
+   ```json
+   {"id":"group/ismailis","kind":"religious-community","label":"Ismailis","desc":"A Muslim community that follows a line of imams from Isma'il; in Syria its people live above all in Salamiyah and Masyaf.","tie":"Ismailis live in Salamiyah and Masyaf.","imp":2,"x":{"frame":"community-ismailis"}},
+   {"id":"group/druze","kind":"religious-community","label":"Druze","desc":"A community that calls itself al-Muwahhidun; in Syria its people live above all in the governorate of as-Suwayda.","tie":"Druze live in the governorate of as-Suwayda.","imp":2,"x":{"frame":"community-druze"}},
+   {"id":"group/alawites","kind":"religious-community","label":"Alawites","desc":"A community whose people live above all in the mountains and towns of the coast.","tie":"Alawites live in the mountains of the coast.","imp":2,"x":{"frame":"community-alawites"}},
+   {"id":"group/twelver-shia","kind":"religious-community","label":"Twelver Shi'i Muslims","desc":"Muslims who follow twelve imams; in Syria they live in quarters of Damascus and in some villages.","tie":"Twelver Shi'i Muslims live in quarters of Damascus.","imp":2,"x":{"frame":"community-twelver-shia"}},
+   {"id":"group/sunni-muslims","kind":"religious-community","label":"Sunni Muslims","desc":"Muslims of the four schools of law, who live in all parts of Syria.","tie":"Sunni schools taught in Damascus and Aleppo.","imp":2,"x":{"frame":"community-sunni-muslims"}}
+   ```
+4. **The frames,** for `frames` of `schema/perspectives.json`, letter by letter, and each label also into `labels`. The kind D has no `order`: the community's account first, then the academic one.
+
+   ```json
+   "group/ismailis":{"frame":"community-ismailis","kind":"D","labels":["Ismaili's own account","Academic debate"],"left_to_others":["Assassins","heretics"],"way_out":"place/masyaf"},
+   "group/druze":{"frame":"community-druze","kind":"D","labels":["Druze's own account","Academic debate"],"left_to_others":["heretics","sect"],"way_out":"area/south"},
+   "group/alawites":{"frame":"community-alawites","kind":"D","labels":["Alawite's own account","Academic debate"],"left_to_others":["Nusayri","heretics"],"way_out":"area/coast"},
+   "group/twelver-shia":{"frame":"community-twelver-shia","kind":"D","labels":["Twelver Shi'i's own account","Academic debate"],"left_to_others":["heretics","sect"],"way_out":"place/damascus"},
+   "group/sunni-muslims":{"frame":"community-sunni-muslims","kind":"D","labels":["Sunni's own account","Academic debate"],"left_to_others":["heretics","sect"],"way_out":"place/aleppo"}
+   ```
+
+   `Academic debate` becomes `Academic consensus` when three scholars or more were read who agree.
+5. **The text of each page:** the agreed facts (where people live, numbers with who counted and when, languages, since when they are attested, what they made); “The order of these accounts is fixed and says nothing about their weight.”; the community's own account from its own source; then the academic account; the names that others gave, with who used them; the way out. The accounts stand one above the other at every width.
+6. **When no source of the community's own is in the harvest or on an open page,** the page has the agreed facts and one account, and by “A framed page”, step 4, it is not published. Look first in this order: the harvest; a church, council, institute or society of the community that has a public page (read its host's `robots.txt` in one command, look at the answer, and fetch the page in a later command; a host that refuses us is named by a link, and nothing is taken from it); a printed book by a member with a free text. Send what is missing to `ground-work`. The list of communities on `/person/` then prints “Its page is not written yet.” behind the name: S-01 wrote that sentence into the list, and this order only looks that it is there.
+7. Two fresh readers for each page, one after the other. Repair, read again, and write the lines. Then build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -63,7 +82,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - Living members are not named as examples, unless they have a record of their own.
 - No total of a community is printed without its counter and its year; where two differ, both stand. No count of a faith in today's Syria is official: say so when an estimate is given.
 - What members of the community suffered or did after 2011 belongs to S-52: one dated line, and the link once that page is read.
-- “Nusayri” and “Assassins” are names given by others: each stands once on its page, with who used it, never in a title, a label, an address or an alt text.
+- “Nusayri” and “Assassins” are names given by others: each stands once on its page, in the academic account with who used it, never in a title, a label, an address or an alt text.
 - What Druze and Alawites keep to themselves is not told. The page says that the teaching is not public, if the community's own source says so.
 - No page says whether a community belongs to Islam: the community's own words stand, with their source and year; a ruling of a scholar of another school stands only with its name and date, and never as the last word.
 - The castles and Rashid al-Din Sinan belong to S-54b; the state on the coast from 1920 to S-50a.

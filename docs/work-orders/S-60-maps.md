@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
-| Needs | S-02; E-09; the extract of OpenStreetMap in the harvest, for the moving map alone |
+| Needs | S-02, which wrote `ingest/maps.json` and the outline; E-09. The moving map alone also needs the extract of OpenStreetMap, once the ground work says that it is whole |
 | May run beside | every order of groups A and B after S-02; it changes no record |
 | Model | Sonnet |
 | Size | frame `[33.5, 30.7, 44.5, 38.9]`, the edge of `contracts/maps.md`, zooms 4 to 12; the number of tiles comes from the plan of the builder. Measured on 26 December 2026: 79 Copernicus tiles, 9 of ESA WorldCover, 6 files of Natural Earth, 4 of geoBoundaries; no line for OpenStreetMap |
@@ -21,7 +21,7 @@ Every page of a place shows where it lies, and the map shows the land with its r
 
 ## Inputs
 
-- `$MUSEUM_RAW/osm/extracts/syria.osm.pbf` when it has come; `$MUSEUM_RAW/land/` (heights and land cover); `$MUSEUM_RAW/places/natural-earth/`; `$MUSEUM_RAW/places/admin-divisions/geoBoundaries-SYR-ADM1-all.zip` (2017, United Nations, CC BY 3.0 IGO). “Count the harvest” first; a layer without a line is asked for, and the map is built without it.
+- `$MUSEUM_RAW/osm/extracts/syria.osm.pbf`, **only when `HARVEST-STATUS.md` or an answer of the ground work says that it is whole**: it was being written on 26 December 2026, and nobody opens it before; `$MUSEUM_RAW/land/` (heights and land cover); `$MUSEUM_RAW/places/natural-earth/`; `$MUSEUM_RAW/places/admin-divisions/geoBoundaries-SYR-ADM1-all.zip` (2017, United Nations, CC BY 3.0 IGO). “Count the harvest” first; a layer without a line is asked for, and the map is built without it.
 - The slice's drawing: `site/static/drawing.svg`, made by `tools/drawing.py` from Natural Earth, with its data in `site/data/drawing.json`; `site/scripts/map.js`; `mapPage` in `site/templates/tools.ts`. The frame of `museum.json` is `[35.4, 32.2, 42.5, 37.4]`; `map.known` holds the pair Dura-Europos and Palmyra, which the check `positions` reads: it stays.
 - **Example:** the settings and the overlay of `contracts/maps.md`, section 9; a row of `pairs`: `{"shape":"Lattakia","place":"place/latakia-governorate"}`.
 - **Files that this order writes:** `ingest/maps.json`; `site/map-styles.json`; the drawing, if its frame changes; one file of points for each of the five lands, as section 2.23 says; `site/templates/tools.ts` and `site/strings/en.json` for the words of the overlay; `derived/` (not in git).
@@ -29,7 +29,7 @@ Every page of a place shows where it lies, and the map shows the land with its r
 ## Steps
 
 1. Branch `wo/S-60-maps` from `main`. Count the harvest for the map's sources.
-2. Write `ingest/maps.json` as `contracts/maps.md`, section 9, says: the frame above; `zooms` [4, 12]; the heights, the land cover and the rivers; `osm` the extract, or without it; `pairs`, one row for each of the fourteen shapes. The names in the file are Damascus, Aleppo, Rural Damascus, Homs, Hama, Lattakia, Idleb, Al-Hasakeh, Deir-ez-Zor, Tartous, Ar-Raqqa, Dar'a, As-Sweida and Quneitra; `place` is the record that S-02 made of each. `overlays` one: “Governorates of Syria, 2017, United Nations”, off at first; `notes`: the note on the Golan.
+2. Extend `ingest/maps.json`, which S-02 began with `frame`, `units` and `pairs`, as `contracts/maps.md`, section 9, says. Those three keys stay as they are. Add `zooms` [4, 12]; the heights, the land cover and the rivers; `osm` the extract, or no key `osm` while it is not whole. `overlays` one: “Governorates of Syria, 2017, United Nations”, off at first; `notes`: the note on the Golan.
 3. **Borders.** The page opens without any boundary. The overlay of the governorates has its source and its year in its name and in the legend, and shows the Golan inside Quneitra, as the United Nations drew it. The file ADM0 of geoBoundaries is never used: it cuts the Golan off without a word. **No line of the Golan (1949, 1967, 1974) and no line of the Sanjak of Alexandretta before 1939 is drawn until question 3 of the README is answered.** Then, and on every map without exception, the note stands beside it as text, linked to the page of the Golan once that is read, and is seen without a click at every size.
 4. The disputed areas of Natural Earth have words of their own: none of them is printed.
 5. Names on the map: from the records, in Latin letters and in Arabic. Neighbours have their plain names; Hatay has the frames' words where it is named. Contested names follow `contested` of `ingest/places.json`.
@@ -42,7 +42,7 @@ Every page of a place shows where it lies, and the map shows the land with its r
    | the coast | Latakia Q200030 north of Tartus Q174916 |
    | the Orontes | Hama Q173545 north of Homs Q131301 |
    | the east | Deir ez-Zor Q239097 east of Raqqa Q283368 |
-7. Build in three steps, and read the output of each before the next: `node .engine/tools/maps/inputs.ts --work "$MUSEUM_WORK"` names the files that may be used and the credits; `uv run .engine/tools/maps/build-basemap.py --work "$MUSEUM_WORK" --out derived/tiles`; `node .engine/tools/maps/tile-list.mjs --from derived/tiles --out derived/tiles.json`. The first two came with E-09: look in the engine that you have for their present names. `$MUSEUM_WORK/report.json` then has the tiles and bytes by zoom, the credit line and the Class A operations of an upload: compare them with “R2 writes are shared” of the runbook.
+7. Build in three steps, and read the output of each before the next: `node .engine/tools/maps/inputs.ts --work "$MUSEUM_WORK"` names the files that may be used and the credits; `uv run .engine/tools/maps/build-basemap.py --work "$MUSEUM_WORK" --out derived/tiles`; `node .engine/tools/maps/tile-list.mjs --from derived/tiles --out derived/tiles.json`. `$MUSEUM_WORK/report.json` then has the tiles and bytes by zoom, the credit line and the Class A operations of an upload: compare them with “R2 writes are shared” of the runbook.
 8. The locator: a small drawing of the same frame with one point stands on every record with a position; its caption has the note. Set the whole credit line on every map, from the layers that were drawn.
 9. Look at `/map/`, a place, a road and a land at 390, 768 and 1440 pixels, in both themes, with and without scripts: one row for each of the 48 looks in `docs/work-orders/proof/S-60-looks.md` (page, width, theme, scripts, the note is seen, and last what was found). The states of section 2.23 have their exact words.
 

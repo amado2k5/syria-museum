@@ -20,7 +20,7 @@ The home page and each page behind a word of the header show the real museum: tr
 
 ## Inputs
 
-- The slice's templates `site/templates/landings.ts`, `lists.ts` and `tools.ts`, `site/museum.ts`, `site/strings/en.json`; `content/home-pairs.json`; `schema/coverage.json` as S-01 left it.
+- The slice's templates `site/templates/landings.ts`, `lists.ts` and `tools.ts`, `site/museum.ts`, `site/strings/en.json`; `content/home-pairs.json`.
 - **Example:** the slice's own pages: `npm run build`, then `dist/index.html`, `dist/course/index.html`, `dist/place/index.html`.
 - The records and texts of groups A and B. Record classes: all; none is changed.
 - Not to be touched: a text of another order. A fault in one goes to its order as a line in the pull request.

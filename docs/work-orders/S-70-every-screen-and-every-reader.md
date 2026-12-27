@@ -34,7 +34,7 @@ The museum can be read on a small phone in the sun, on a school projector, on a 
 5. Without scripts: the eight journeys of `docs/engineering/02-journeys.md` can be walked. On a slow line (1.5 megabits, 300 milliseconds): the text stands before the pictures and nothing jumps.
 6. The quiet pages: no switch, no gold line, no folding, no picture in a list, the accounts one above the other at every width, the way back at the end.
 7. With reduced motion, with 200% text, and printed: the page keeps its text and its sources.
-8. Repair in the museum's theme. A fault of the engine gets an issue in `amado2k5/museum-engine` with the page, the screen and what is seen.
+8. Repair in the museum's theme. A fault of the engine is written into the pull request and as a row for `engine` in `docs/work-orders/QUESTIONS.md`, with the page, the screen and what is seen. No issue is opened in another repository.
 
 ## Rules of this order
 
@@ -59,4 +59,4 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 ## Hand back
 
-“Hand back, in every order” of this folder's README. Also: the faults by kind; the issues that were opened in the engine.
+“Hand back, in every order” of this folder's README. Also: the faults by kind; the rows for the engine in `docs/work-orders/QUESTIONS.md`.

@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
-| Needs | S-02; S-05; S-09; the engine command `museum unit-lines` and the key `record` in a row of `units` in `schema/admin.json` (the engine pull request “points of the slices”, not merged on 26 December 2026) |
+| Needs | S-02; S-05; S-09 |
 | May run beside | every other order of group B; no other order of this group writes `ingest/unit-lines.json` |
 | Model | Opus; the reader Sonnet |
 | Size | 14 governorates by 16 ages: 224 entries, counted from `units` of `schema/admin.json` and `chapters` of `schema/periods.json`. How many are lines and how many say “none” is what the command of step 2 prints |
@@ -15,7 +15,7 @@ A visitor who opens the page of a governorate sees at each of the sixteen ages o
 
 ## Read
 
-- The engine's contract of `ingest/unit-lines.json`, as that pull request brings it, and the check `places-complete` in `tools/check/launch.ts`: it asks each unit for a line for every age, and without these lines `check:launch` never passes.
+- The engine's contract of `ingest/unit-lines.json`, and the check `places-complete` in `tools/check/launch.ts`: it asks each unit for a line for every age, and without these lines `check:launch` never passes.
 - `docs/engineering/05-editorial-frames.md`, section 2; “The note on the Golan”, “A text and its citations” and “Run an import” of this folder's README.
 
 ## Inputs
@@ -34,7 +34,7 @@ A visitor who opens the page of a governorate sees at each of the sixteen ages o
 
 ## Steps
 
-1. Branch `wo/S-65-the-lines-of-the-governorates` from `main`. Look that `node .engine/bin/museum.ts --help` names `unit-lines`. If it does not, this order waits. Look also that each of the fourteen places has `x.unit` with its key: the gate writes it from `record` of `schema/admin.json`. Without it `check:launch` says “has no record” of that governorate.
+1. Branch `wo/S-65-the-lines-of-the-governorates` from `main`. Look that `node .engine/bin/museum.ts --help` names `unit-lines`. If it does not, stop and tell. Look also that each of the fourteen places has `x.unit` with its key: the gate writes it from `record` of `schema/admin.json`. Without it `check:launch` says “has no record” of that governorate.
 2. `node .engine/bin/museum.ts unit-lines` prints, for each governorate and each age, the records that the museum holds. Keep the list in `$MUSEUM_WORK/unit-lines.txt`.
 3. **One line for each governorate and age that has a record.** One sentence, at most 200 signs, that says what stood, happened, was made or was found **in this governorate in this age**. Take the record with the lowest number of importance; of two, the one with more sources in `src`; of two again, the first by the alphabet. The sentence rests on one place in one source, which was opened: `src` is the id of the source, `at` the item, the page or the article with its revision.
 4. A record under a frame gives no line while another record is there. If it is the only one, the line is a dated sentence of the agreed core of its page, once both readers have passed that page; until then the entry is missing, and the pull request names it. The age of the Republic has another record in every governorate.

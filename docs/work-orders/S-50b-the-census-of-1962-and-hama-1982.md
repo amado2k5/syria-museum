@@ -5,7 +5,7 @@
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-09 |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/templates/record.ts` (`CARDS` alone), `schema/record-fixes.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
-| Model | Opus; both readers Opus |
+| Model | Opus; reader A Opus, reader B Sonnet |
 | Size | 2 pages and 1 card; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the two rows, section 5 and section 7 of the frames |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
 
@@ -37,7 +37,7 @@ Two subjects that many families carry are told with dates, documents and counts,
    - The museum's own words: "the army's assault on Hama in February 1982, after armed men took parts of the city".
    - Left to those who use them: "massacre"; "events"; "terrorists"; the name of any armed organisation.
 
-- **Sources, by whose account they carry:** **The census:** decree 93 of 23 August 1962 and decree 49 of 7 April 2011, each with number and day to be read in a text (both missing: the README's list); the state's own words to the UN, `un/crc-c-sr-361-1997-syria.pdf`, `un/a-42-202-s-18771-letter-1987.pdf`, and the reports of the UN's rapporteurs of 2010, `un/a-hrc-17-25-add3-right-to-health-syria-2010-fr.pdf` and `un/a-hrc-16-49-add2-right-to-food-syria-2010-fr.pdf`, all below `$MUSEUM_RAW/read-only/` and read and cited only; the count of a Syrian group that documents rights, `https://stj-sy.org/en/745/`, after its robots.txt; a Kurdish author or body with a published account (missing). Numbers heard of so far: about 120,000 people who lost citizenship in 1962, and more than half a million who were at some time without it until 2011. They come from summaries: read who counted, and print none that you have not read in its source. **Hama:** reports of human rights bodies of 1983 and 2006 and academic studies (all missing); Foreign Relations and other published papers of states by document number; the state's statements of February 1982 as newspapers of those days printed them; statements of the authorities since December 2024, dated. The Sunni account is a published book or testimony of people of the city. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
+- **Sources, by whose account they carry:** **The census:** decree 93 of 23 August 1962 and decree 49 of 7 April 2011, each with number and day to be read in a text (both missing: the README's list); the state's own words to the UN, `un/crc-c-sr-361-1997-syria.pdf`, `un/a-42-202-s-18771-letter-1987.pdf`, and the reports of the UN's rapporteurs of 2010, `un/a-hrc-17-25-add3-right-to-health-syria-2010-fr.pdf` and `un/a-hrc-16-49-add2-right-to-food-syria-2010-fr.pdf`, all below `$MUSEUM_RAW/sources-raw/read-only/` and read and cited only; the count of a Syrian group that documents rights, `https://stj-sy.org/en/745/`, after its robots.txt; a Kurdish author or body with a published account (missing). Numbers heard of so far: about 120,000 people who lost citizenship in 1962, and more than half a million who were at some time without it until 2011. They come from summaries: read who counted, and print none that you have not read in its source. **Hama:** reports of human rights bodies of 1983 and 2006 and academic studies (all missing); Foreign Relations and other published papers of states by document number; the state's statements of February 1982 as newspapers of those days printed them; statements of the authorities since December 2024, dated. The Sunni account is a published book or testimony of people of the city. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example, for the form and not for the lengths:** `content/en/topic/the-finds-of-dura-europos.md` with its `.cites.json`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-finds-of-dura-europos-abroad.json`, its lines in `content/reviews/pages.json`. Two readers have passed it. Its two accounts have 226 and 53 words, so `proof.py views` refuses it.
 - **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards and their lines in `CARDS`; `content/reviews/pages.json`; `schema/record-fixes.json`; `site/addresses.lock`. A page without a record gets it by “Records by hand”, in `ingest/selected/the-census-of-1962-and-hama-1982.json` with the step `{ "name": "the-census-of-1962-and-hama-1982", "run": "selected", "stage": "library", "list": "the-census-of-1962-and-hama-1982" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
 
@@ -46,12 +46,28 @@ Two subjects that many families carry are told with dates, documents and counts,
 1. Branch `wo/S-50b-the-census-of-1962-and-hama-1982` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. Before you open a page of a holder, a state, a body, a community or a scholar on its own host, read the host's `robots.txt` in one command, look at the answer, and fetch the page in a later command: “A text and its citations” of this folder's README says which host is only linked.
 2. **Write these pages,** each as “A framed page” says:
 
-   | Record | Kind, `order` | Labels, in this order | Way out |
-   |---|---|---|---|
-   | `event/the-census-of-1962-in-al-hasakah`, “The census of 1962 in al-Hasakah”: the example page of kind A | A, `modern` | `Academic consensus`; `Official position of Syria`, dated; Kurdish | `area/east` |
-   | `event/hama-february-1982`, “Hama, February 1982” (Q730878) | A, `modern` | `Academic consensus` or `Academic debate`; `Official position of Syria` of 1982 and of today, each dated; Sunni; the own accounts of other communities of the city | `place/hama` |
+   | Record | Page |
+   |---|---|
+   | `event/the-census-of-1962-in-al-hasakah` | “The census of 1962 in al-Hasakah”: the example page of kind A |
+   | `event/hama-february-1982` | “Hama, February 1982” (Q730878) |
 
-   Where S-04 or S-02 made the record under another id, that id stands, and the title above goes into `label` through `schema/record-fixes.json`: the label of the data is not the museum's.
+   **The frames,** for `frames` of `schema/perspectives.json`, letter by letter, and each label also into `labels`. The labels stand in the order that the engine asks for:
+
+   ```json
+   "event/the-census-of-1962-in-al-hasakah":{"frame":"census-of-1962","kind":"A","order":"modern","labels":["Academic consensus","Official position of Syria","Kurdish's own account"],"left_to_others":["infiltrators","Arab belt"],"way_out":"area/east"},
+   "event/hama-february-1982":{"frame":"hama-1982","kind":"A","order":"modern","labels":["Academic consensus","Official position of Syria","Sunni's own account","Greek Orthodox and Melkite's own account"],"left_to_others":["massacre","events","terrorists"],"way_out":"place/hama"}
+   ```
+
+   A label without a source of its holder is taken out of the row, and the page says so (“A framed page”, steps 1 and 4).
+
+   **The records.** For a page whose record no import made, this row goes into `ingest/selected/the-census-of-1962-and-hama-1982.json`; “Records by hand” says what you add. For one that an import made, its label, `desc` and `x.frame` come from here, through `schema/record-fixes.json`:
+
+   ```json
+   {"id":"event/the-census-of-1962-in-al-hasakah","kind":"census","label":"The census of 1962 in al-Hasakah","desc":"The count of the people of al-Hasakah in one day of 1962, after which many lost their citizenship.","imp":2,"flags":["contested"],"x":{"frame":"census-of-1962"}},
+   {"id":"event/hama-february-1982","kind":"military-operation","label":"Hama, February 1982","desc":"The army's assault on Hama in February 1982, after armed men took parts of the city.","imp":2,"flags":["contested"],"x":{"frame":"hama-1982"}}
+   ```
+
+   Where S-04 or S-02 made the record under another id, that id stands here and in `frames`: look by the Q number.
 
    Write the census first, and let both readers finish it before Hama begins.
 3. **Write these cards** in `content/tensions/`, each with `by`, `written`, `question`, `agreed`, `open` and `readings`, as “The readings of a tension card” says, and place each by a line of `CARDS` in `site/templates/record.ts` (record id to card; a record carries one card):
@@ -67,8 +83,15 @@ Two subjects that many families carry are told with dates, documents and counts,
    | `event/hama-february-1982` | `start` February 1982, and `["occurred_at","place/hama"]` |
 
    A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
-5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
-6. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+5. **Papers of the United Nations** (this folder's README: nobody waits for one). Ask for each by its number, and until it is there:
+
+   | Paper | What rests on it | What the page tells without it |
+   |---|---|---|
+   | the committee's record CRC/C/SR.361 (1997) and the reports A/HRC/16/49/Add.2 and A/HRC/17/25/Add.3 (2010), which are in the harvest, to read and to cite | what the page on the census says of people without citizenship | nothing is missing: name the paper and its paragraph. A decree whose text has not come is told as one of these papers or a study gives it, and the closing part says that this museum has not read the decree. Hama rests on no paper of the United Nations |
+
+   The closing part of the page names each paper that was not read.
+6. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
+7. Two fresh readers for each page and each card, one after the other, named by model and role. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -95,7 +118,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 |---|---|
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
-| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `node .engine/bin/museum.ts check safety` | passes |
 | `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 2 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/the-census-of-1962-in-al-hasakah.md content/en/event/hama-february-1982.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-50b-five.md 10` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 3: every body that counted is named with its number, and the page lists the counts that it knows only through another book. |
