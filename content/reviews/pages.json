@@ -75,9 +75,9 @@
   },
   {
    "id": "topic/the-finds-of-dura-europos",
-   "reader": "Claude Sonnet 5.6, reader A",
+   "reader": "Claude Opus 5.6, reader A",
    "date": "2026-12-27",
-   "saw": "1ed0b160fe1177420e52cf36f65b6994804cf1af047baea9865679392571a792",
+   "saw": "99bb37906edb37158057e3c0fa20071a8313d04edd6ef95b22c6b66043b13664",
    "answers": {
     "left_out": "gap-stated",
     "labels": "right-and-in-order",
@@ -85,7 +85,7 @@
     "hard_block": "no-organisation",
     "pictures": "no-picture"
    },
-   "note": "Compared each cited sentence at c8e80eb with IDEA, Griswold, Brody and Hoffman (archive.org), Louvre AO 20126, Cleveland and Princeton APIs, Baird, Casana and Laugier, WIPO Lex entry, Asharq Al-Awsat. The museum's own site was not opened. Sentences changed at b16f086 compared with Baird and with Brody page 22.",
+   "note": "Against main only two source ids changed (Cleveland, Princeton); title, address and locator are the same. Cited sentences compared with saved copies of IDEA, Griswold, Brody and Hoffman, Baird, Casana and Laugier, the WIPO Lex entry, Asharq Al-Awsat, and the Cleveland and Princeton records. Not opened: Louvre AO 20126 and the museum's own site.",
    "second": {
     "reader": "Claude Opus 5.6, reader B",
     "date": "2026-12-27"
