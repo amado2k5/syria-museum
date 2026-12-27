@@ -15,7 +15,7 @@
   ],
   "from": -6000,
   "to": -1190,
-  "rulers_found": 0
+  "rulers_found": 1
  },
  {
   "id": "Q244762",
@@ -71,7 +71,7 @@
    "Nineveh",
    "Tell Leilan"
   ],
-  "rulers_found": 116
+  "rulers_found": 119
  },
  {
   "id": "Q617218",
@@ -125,7 +125,7 @@
   "capital": [
    "Tell el Fakhariya"
   ],
-  "rulers_found": 0
+  "rulers_found": 1
  },
  {
   "id": "Q481766",
@@ -143,7 +143,7 @@
   "capital": [
    "Tunip"
   ],
-  "rulers_found": 0
+  "rulers_found": 1
  },
  {
   "id": "Q283680",
@@ -159,7 +159,7 @@
   ],
   "from": -1321,
   "to": -900,
-  "rulers_found": 0
+  "rulers_found": 1
  },
  {
   "id": "Q625649",
@@ -250,7 +250,7 @@
    "Q164950"
   ],
   "from": -305,
-  "rulers_found": 44
+  "rulers_found": 48
  },
  {
   "id": "Q877875",
@@ -268,7 +268,7 @@
   "capital": [
    "Palmyra"
   ],
-  "rulers_found": 0
+  "rulers_found": 3
  },
  {
   "id": "Q8575586",
@@ -499,7 +499,7 @@
   "capital": [
    "Cairo"
   ],
-  "rulers_found": 104
+  "rulers_found": 105
  },
  {
   "id": "Q63135869",
@@ -522,7 +522,7 @@
    "Cairo",
    "Aleppo"
   ],
-  "rulers_found": 0
+  "rulers_found": 38
  },
  {
   "id": "Q123615508",
@@ -847,7 +847,7 @@
    "Q1620908",
    "Q3502482"
   ],
-  "rulers_found": 0
+  "rulers_found": 1
  },
  {
   "id": "Q83210",
@@ -1071,7 +1071,7 @@
    "Q164950"
   ],
   "to": 1962,
-  "rulers_found": 69
+  "rulers_found": 71
  },
  {
   "id": "Q6534555",

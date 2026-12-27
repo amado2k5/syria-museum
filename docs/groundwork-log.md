@@ -44,3 +44,8 @@ December 2026: "let us setup these accounts and secrets before we run fable, jus
   them as queued, and every one is resumable.
 - **The ANS** disallows ClaudeBot site-wide: refused for Syria, and Iraq's 1,728 ANS records were withdrawn the same
   day (Iraq PR 2).
+
+**27 December 2026: fuller ruler lists, and no states among the events.** Wikidata often ties a ruler to a state only in words
+("third sultan of ..."), not by a formal link. `scripts/must_not_miss.py` now reads those words and follows crowned fathers and sons. Such
+rows carry `linked_by`: they are leads, to be checked against a source before a page calls the person a ruler. A name that a state shares
+with a region stands under `region:<id>`. Former states no longer stand in the list of events. Work orders written before this day quote the older counts.
