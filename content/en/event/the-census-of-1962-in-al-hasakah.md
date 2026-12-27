@@ -20,9 +20,9 @@ The memory of the census lives in families. Human Rights Watch was told of broth
 
 :: view Academic debate
 
-**Malak Benslama-Dabdoub**, a scholar of law, writes in 2021 that the census was arbitrary. It lasted 24 hours. People had no time to find their papers or to understand what was happening, and three months to appeal. She concludes that it was a political decision that rested on discrimination by ethnic origin, and not on worry about immigration {cite:benslama-dabdoub-2021 pages 27 and 28}.
+**Malak Benslama-Dabdoub**, a scholar of law, writes in 2021 that the census was arbitrary. It lasted 24 hours. People had no time to find their papers or to understand what was happening, and three months to appeal. The study concludes that it was a political decision that rested on discrimination by ethnic origin, and not on worry about immigration {cite:benslama-dabdoub-2021 pages 27 and 28}.
 
-She looks further back as well. In her view the way that French rule sorted the communities of Syria left its mark on the later law {cite:benslama-dabdoub-2021 page 28}. She notes that an earlier government held the census, not the one in power when she wrote {cite:benslama-dabdoub-2021 page 26, note 196}. The decree of 2011, she writes, came as a favour and not as the repair of a wrong, without compensation {cite:benslama-dabdoub-2021 page 28}. This is one study. The museum has read no other scholar on the census, and so no consensus is claimed.
+The study looks further back as well. In its view the way that French rule sorted the communities of Syria left its mark on the later law {cite:benslama-dabdoub-2021 page 28}. It notes that an earlier government held the census, not the one in power in 2021 {cite:benslama-dabdoub-2021 page 26, note 196}. The decree of 2011, it says, came as a favour and not as the repair of a wrong, without compensation {cite:benslama-dabdoub-2021 page 28}. This is one study. The museum has read no other scholar on the census, and so no consensus is claimed.
 
 :: view Official position of Syria
 
@@ -36,7 +36,7 @@ She looks further back as well. In her view the way that French rule sorted the 
 
 The Kurdish Institute of Paris, a foundation, wrote about the decree in its bulletin of April 2011 {cite:kurdish-institute-2011}. It speaks of the Kurds "stripped of their nationality", and of half a century of red tape.
 
-It lets Kurds of Syria speak. The president of a Kurdish committee for human rights calls the decree a positive measure, and says that Kurds will go on asking for their civic, political, cultural and social rights. A member of a Kurdish party that had long marched for those without citizenship says that it "rectifies a half-century old injustice". He asks for schools in Kurdish and for Kurdish festivals without harassment. People who marched in Qamishli and Amuda in those days called: "We don't just want our nationality but freedom as well" {cite:kurdish-institute-2011}. The bulletin holds no memory of the day of the census itself.
+It lets Kurds of Syria speak. The president of a Kurdish committee for human rights calls the decree a positive measure, and says that Kurds will go on asking for their civic, political, cultural and social rights. A member of a Kurdish party that had long marched for those without citizenship says that it "rectifies a half-century old injustice". The same member asks for schools in Kurdish and for Kurdish festivals without harassment. People who marched in Qamishli and Amuda in those days called: "We don't just want our nationality but freedom as well" {cite:kurdish-institute-2011}. The bulletin holds no memory of the day of the census itself.
 
 :: end
 
