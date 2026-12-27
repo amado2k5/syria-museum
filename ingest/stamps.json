@@ -4,23 +4,23 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "bb7f22567782e6e1d055b461c51d8ae7d05439fe48c6312c0a33f6a498f65ed6",
+   "inputs": "6a81c260767acd88225aef933c1c9cf872f1b1300014fc3aac673456fe6ff2a6",
    "after": ""
   },
   {
    "name": "palmyra",
-   "inputs": "bc4771c647fe0bac5654ad7ce854b1665bfd7132415ad1ecb16ece39d3475146",
-   "after": "ae018f06220905ec0dfdcd65c5b19f6c34ac2322711c8672a0d43727882f8ba7"
+   "inputs": "227b998ac604a90b8917cf55d703c1d13f95002a0fdbec494c025ade357b112d",
+   "after": "0be94b2fa485f17fa31cc98d484bb0579a99dfa800ab9eb49ebc48e29e474e8a"
   },
   {
    "name": "communities",
-   "inputs": "c995023b72c90f4b55c3f99ff1869b5f6c56d7f1ff0acc3e369972096622cd16",
-   "after": "52c8f5cf7d4012f48097b89c6abbf274d5b00d09e752b62165145bb48b60826d"
+   "inputs": "779c004c8cb910c099e74786c0195ae7329d9b9b94d44a37b0e2261f247d8e48",
+   "after": "f82b93a703a5ef629c90fb44cd9abb414f87ae1d5edff6869ecad5908efeacf4"
   },
   {
    "name": "the-census-of-1962-and-hama-1982",
-   "inputs": "c8fb46e635436686ee6f58ec394c5b49c06ce82e8cc6e9a2a17b25d5b0128696",
-   "after": "61565a7d04a79b7219dbd941e51b65978db4f2ceb6f272118328840833f26bb4"
+   "inputs": "b1950a7150737b3e48e4baa1ae96b5bcc49774770eac8bc9e44ff44a0725411f",
+   "after": "975371324f94a334b77ae6e5b09826e2708d8f105cc25de87f1494e5184eb8c7"
   }
  ]
 }
