@@ -1,0 +1,67 @@
+{
+ "about": "The guides of the search, the famous names and the typed questions of the thin slice. Each typed question is a spelling and the page that it must find (docs/engineering/03-information-architecture.md, 2.22).",
+ "guides": [
+  {
+   "words": [
+    "three years",
+    "palmyrene empire"
+   ],
+   "title": "Three years",
+   "to": [
+    "story/three-years",
+    "place/palmyra"
+   ]
+  }
+ ],
+ "first": [
+  {
+   "words": [
+    "zenobia",
+    "zénobie",
+    "زنوبيا"
+   ],
+   "to": [
+    "person/zenobia"
+   ]
+  },
+  {
+   "words": [
+    "doura europos"
+   ],
+   "to": [
+    "place/dura-europos"
+   ]
+  }
+ ],
+ "start": {
+  "people": {
+   "person/zenobia": 240
+  }
+ },
+ "typed": [
+  [
+   "Palmyra",
+   "/place/palmyra/"
+  ],
+  [
+   "تدمر",
+   "/place/palmyra/"
+  ],
+  [
+   "Tadmor",
+   "/place/palmyra/"
+  ],
+  [
+   "زنوبيا",
+   "/person/zenobia/"
+  ],
+  [
+   "Odainath",
+   "/person/odaenathus/"
+  ],
+  [
+   "Doura Europos",
+   "/place/dura-europos/"
+  ]
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "about": "How the sources write the names of Syria: the Arabic article in the forms that it takes before a sun letter, and the common words of place names in English and French spelling.",
+ "particles": [
+  "al",
+  "el",
+  "il",
+  "ed",
+  "er",
+  "es",
+  "esh",
+  "ash",
+  "ad",
+  "ar",
+  "az",
+  "an",
+  "en",
+  "et",
+  "ez",
+  "at"
+ ],
+ "same": [
+  [
+   "jebel",
+   "jabal",
+   "djebel",
+   "gebel"
+  ],
+  [
+   "wadi",
+   "wady",
+   "ouadi"
+  ],
+  [
+   "qasr",
+   "kasr",
+   "ksar"
+  ],
+  [
+   "tell",
+   "tall",
+   "tel"
+  ],
+  [
+   "deir",
+   "dayr",
+   "der"
+  ],
+  [
+   "sheikh",
+   "shaykh",
+   "cheikh"
+  ],
+  [
+   "abu",
+   "abou"
+  ],
+  [
+   "tadmur",
+   "tadmor",
+   "tudmur"
+  ],
+  [
+   "dura",
+   "doura"
+  ]
+ ]
+}

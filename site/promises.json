@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "about": "What Two Stones promises its visitors, for the smoke test. It has no atlas of tiles. The map and the page of ties read one file each beside the names index.",
+ "families": {
+  "place": "/place/",
+  "course": "/course/",
+  "person": "/person/",
+  "object": "/object/",
+  "gate": "/gate/"
+ },
+ "search": [
+  "/search/index.json",
+  "/search/guides.json",
+  "/search/map.json",
+  "/search/pair.json"
+ ],
+ "atlas": false,
+ "media": ["picture"],
+ "texts": {
+  "index": "/search/text/index.json",
+  "word": "stone"
+ },
+ "graph": {
+  "record": "person/zenobia"
+ }
+}

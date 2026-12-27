@@ -1,0 +1,95 @@
+{
+ "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
+ "museum": "syria",
+ "rev": "91d6d27b931d5c56",
+ "limits": {
+  "nodes": 200000,
+  "relationships": 400000,
+  "share": 0.85
+ },
+ "budget": {
+  "nodes": 170000,
+  "relationships": 340000
+ },
+ "records": 41,
+ "nodes": 20,
+ "relationships": 21,
+ "used_percent": {
+  "nodes": 0.01,
+  "relationships": 0.01
+ },
+ "labels": {
+  "Area": 5,
+  "Holder": 2,
+  "Object": 5,
+  "Period": 1,
+  "Person": 3,
+  "Place": 2,
+  "State": 1,
+  "Topic": 1
+ },
+ "types": {
+  "BORN_IN": 3,
+  "CAPITAL_OF": 1,
+  "CHILD_OF": 2,
+  "DEDICATED_TO": 1,
+  "FOUND_AT": 4,
+  "HELD_BY": 4,
+  "LOCATED_IN": 1,
+  "RELATED_TO": 1,
+  "RULER_OF": 2,
+  "SPOUSE_OF": 2
+ },
+ "steps": [
+  {
+   "name": "first rank",
+   "records": 16,
+   "loaded": 16,
+   "left_out": 0
+  },
+  {
+   "name": "people, states, subjects",
+   "records": 0,
+   "loaded": 0,
+   "left_out": 0
+  },
+  {
+   "name": "objects with a find-place",
+   "records": 4,
+   "loaded": 4,
+   "left_out": 0
+  },
+  {
+   "name": "places",
+   "records": 0,
+   "loaded": 0,
+   "left_out": 0
+  },
+  {
+   "name": "other objects",
+   "records": 0,
+   "loaded": 0,
+   "left_out": 0
+  },
+  {
+   "name": "holders",
+   "records": 0,
+   "loaded": 0,
+   "left_out": 0
+  }
+ ],
+ "left_out": {
+  "never": {
+   "media": 4,
+   "source": 17
+  },
+  "no_step": 0,
+  "cut": 0,
+  "cut_by": null,
+  "relationships": 0
+ },
+ "properties": {
+  "in_area": 2,
+  "in_period": 3
+ }
+}

@@ -1,0 +1,249 @@
+[
+ {
+  "family": "Cardo",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/cardo-regular-latin-407bb50659.woff2",
+  "bytes": 9784,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+201C-201D",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "bb1dff8be01977e3"
+ },
+ {
+  "family": "Cardo",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/cardo-regular-latin-ext-1bd72620ea.woff2",
+  "bytes": 528,
+  "range": "U+02BD-02BE",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "bb1dff8be01977e3"
+ },
+ {
+  "family": "Cardo",
+  "weight": "400",
+  "style": "normal",
+  "subset": "grek",
+  "file": "text/cardo-regular-grek-68676c65af.woff2",
+  "bytes": 1628,
+  "range": "U+0396, U+03A3, U+03AF, U+03B1-03B2, U+03B5, U+03B7, U+03B9, U+03BC-03BD, U+03BF-03C0, U+03C4",
+  "script": "grek",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "bb1dff8be01977e3"
+ },
+ {
+  "family": "Cardo",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/cardo-bold-latin-1741477022.woff2",
+  "bytes": 13132,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+201C-201D",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "1224ea5ee6432ae0"
+ },
+ {
+  "family": "Cardo",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/cardo-bold-latin-ext-cb80c1fd8d.woff2",
+  "bytes": 560,
+  "range": "U+02BD-02BE",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "1224ea5ee6432ae0"
+ },
+ {
+  "family": "Cardo",
+  "weight": "700",
+  "style": "normal",
+  "subset": "grek",
+  "file": "text/cardo-bold-grek-08b34eefc9.woff2",
+  "bytes": 2052,
+  "range": "U+0396, U+03A3, U+03AF, U+03B1-03B2, U+03B5, U+03B7, U+03B9, U+03BC-03BD, U+03BF-03C0, U+03C4",
+  "script": "grek",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "1224ea5ee6432ae0"
+ },
+ {
+  "family": "Cardo",
+  "weight": "400",
+  "style": "italic",
+  "subset": "latin",
+  "file": "text/cardo-italic-latin-3954207693.woff2",
+  "bytes": 12920,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+201C-201D",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "a2a5eef38f9e2b77"
+ },
+ {
+  "family": "Cardo",
+  "weight": "400",
+  "style": "italic",
+  "subset": "latin-ext",
+  "file": "text/cardo-italic-latin-ext-4307d5266a.woff2",
+  "bytes": 580,
+  "range": "U+02BD-02BE",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "a2a5eef38f9e2b77"
+ },
+ {
+  "family": "Work Sans",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/work-sans-regular-latin-dc697d29be.woff2",
+  "bytes": 10004,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "a887bc1eeeca9479"
+ },
+ {
+  "family": "Work Sans",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/work-sans-regular-latin-ext-87f97f094a.woff2",
+  "bytes": 440,
+  "range": "U+02BE",
+  "scripts": [
+   "latn"
+  ],
+  "source": "a887bc1eeeca9479"
+ },
+ {
+  "family": "Work Sans",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/work-sans-bold-latin-d712809c53.woff2",
+  "bytes": 10224,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+201C-201D",
+  "scripts": [
+   "latn"
+  ],
+  "source": "5692bf3308ea5ebe"
+ },
+ {
+  "family": "Work Sans",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/work-sans-bold-latin-ext-75d31321fb.woff2",
+  "bytes": 456,
+  "range": "U+02BE",
+  "scripts": [
+   "latn"
+  ],
+  "source": "5692bf3308ea5ebe"
+ },
+ {
+  "family": "IBM Plex Sans Arabic",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/ibm-plex-sans-arabic-regular-latin-ad50716610.woff2",
+  "bytes": 984,
+  "range": "U+0020",
+  "scripts": [
+   "arab"
+  ],
+  "source": "162a586ff673c43e"
+ },
+ {
+  "family": "IBM Plex Sans Arabic",
+  "weight": "400",
+  "style": "normal",
+  "subset": "arab",
+  "file": "text/ibm-plex-sans-arabic-regular-arab-9fa6a520fc.woff2",
+  "bytes": 6356,
+  "range": "U+0623, U+0627-062A, U+062F-0633, U+0643-0648, U+064A",
+  "script": "arab",
+  "scripts": [
+   "arab"
+  ],
+  "source": "162a586ff673c43e"
+ },
+ {
+  "family": "Aref Ruqaa",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/aref-ruqaa-regular-latin-f520b92435.woff2",
+  "bytes": 464,
+  "range": "U+0020",
+  "scripts": [
+   "arab"
+  ],
+  "source": "680f7c66225cf1a8"
+ },
+ {
+  "family": "Aref Ruqaa",
+  "weight": "400",
+  "style": "normal",
+  "subset": "arab",
+  "file": "text/aref-ruqaa-regular-arab-d1f31122da.woff2",
+  "bytes": 12464,
+  "range": "U+0623, U+0627-062A, U+062F-0633, U+0643-0648, U+064A",
+  "script": "arab",
+  "scripts": [
+   "arab"
+  ],
+  "source": "680f7c66225cf1a8"
+ },
+ {
+  "family": "Noto Sans Palmyrene",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/noto-sans-palmyrene-regular-latin-d133d9bcb2.woff2",
+  "bytes": 2400,
+  "range": "U+0020",
+  "scripts": [
+   "palm"
+  ],
+  "source": "dc1af10e1eb65b05"
+ },
+ {
+  "family": "Noto Sans Palmyrene",
+  "weight": "400",
+  "style": "normal",
+  "subset": "palm",
+  "file": "text/noto-sans-palmyrene-regular-palm-bf6d64a502.woff2",
+  "bytes": 8472,
+  "range": "U+10860-10876",
+  "script": "palm",
+  "scripts": [
+   "palm"
+  ],
+  "source": "dc1af10e1eb65b05"
+ }
+]

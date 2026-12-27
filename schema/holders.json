@@ -1,0 +1,23 @@
+{
+ "about": "The museums that keep the objects of the thin slice.",
+ "holders": [
+  {
+   "id": "holder/metropolitan-museum-of-art",
+   "label": "The Metropolitan Museum of Art",
+   "short": "The Met",
+   "city": "New York",
+   "country": "United States",
+   "url": "https://www.metmuseum.org/",
+   "source": "source/met-open-access"
+  },
+  {
+   "id": "holder/cleveland-museum-of-art",
+   "label": "The Cleveland Museum of Art",
+   "short": "Cleveland",
+   "city": "Cleveland",
+   "country": "United States",
+   "url": "https://www.clevelandart.org/",
+   "source": "source/cleveland-open-access"
+  }
+ ]
+}

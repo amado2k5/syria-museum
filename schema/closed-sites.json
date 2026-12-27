@@ -1,0 +1,30 @@
+{
+ "about": "Sites that this museum does not read by program, each with the reason and the day on which it was read (robots.txt).",
+ "sites": [
+  [
+   "whc.unesco.org",
+   "Its robots.txt disallows ClaudeBot by name: cited by link only",
+   "2026-12-26"
+  ],
+  [
+   "artgallery.yale.edu",
+   "It answers a program with a bot check: cited by link only",
+   "2026-12-26"
+  ],
+  [
+   "beinecke.library.yale.edu",
+   "Its robots.txt disallows ClaudeBot by name: cited by link only",
+   "2026-12-26"
+  ],
+  [
+   "harvardartmuseums.org",
+   "Its robots.txt disallows programs of this kind: cited by link only",
+   "2026-12-26"
+  ],
+  [
+   "pleiades.stoa.org",
+   "Its robots.txt disallows a program of Anthropic by name: cited by link only",
+   "2026-12-26"
+  ]
+ ]
+}

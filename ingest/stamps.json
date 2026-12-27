@@ -1,0 +1,16 @@
+{
+ "v": 1,
+ "about": "The inputs on which each step of ingest/order.json last ran. Written by \"museum ingest\"; never by hand.",
+ "steps": [
+  {
+   "name": "base",
+   "inputs": "5a245a69c31d3226579ed80f7f7cebf7202538d0f5d0591799afd3384dc701fb",
+   "after": ""
+  },
+  {
+   "name": "palmyra",
+   "inputs": "a54f883550bb4ff788006f080e68baa27ce181b2d98f9197a63ad0561386167e",
+   "after": "75ced28719080bea14d08fa7233d366c5febbe1d8308e049f0dda7960d61652f"
+  }
+ ]
+}

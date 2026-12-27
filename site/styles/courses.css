@@ -1,0 +1,76 @@
+/* The courses. A page is laid like a wall in two stones: pale courses tell, dark ones show, and one line of mortar lies between two courses.
+   A pair stands in two columns on a screen at least 768 px wide and 480 px high, 60 to 40; else one course lies on the other. */
+.wide, .in { padding: 24px var(--pad); }
+.course, .pair, .halves, .gate-halves, .gates, .wall > li, .rows > li, .title { border-top: 2px solid var(--rule); }
+.shown, .half + .half, .gate + .gate, .gate-half + .gate-half, .row-shown { border-top: 2px solid var(--rule); }
+.lab { font-family: var(--face); font-size: var(--sm); color: var(--fg2); line-height: 1.2; margin-bottom: 12px; }
+.fi { min-height: 0; min-width: 0; }
+.told, .shown, .rest { display: grid; grid-template-rows: 1fr; grid-template-columns: minmax(0, 1fr); }
+.told > .fi, .shown > .fi, .rest > .fi { overflow: clip; overflow-clip-margin: 5px; }
+
+/* The fold: the one movement of the museum. The choice is a radio button, so it works without scripts too. */
+.told, .shown, .rest { transition: grid-template-rows var(--fold), visibility var(--fold); }
+:root:not([data-tone="quiet"]):has(#sw-tell:checked) :is(.pair:not(.keeps) > .shown, .keeps > .shown .rest),
+:root:not([data-tone="quiet"]):has(#sw-show:checked) .pair:not(.alone) > .told { grid-template-rows: 0fr; visibility: hidden; border-top-width: 0; }
+:root:not([data-tone="quiet"]):has(#sw-show:checked) .row-says { display: none; }
+:root:not([data-tone="quiet"]):has(#sw-tell:checked) .row-shown { display: none; }
+
+@media (min-width: 768px) and (min-height: 480px) {
+  .pair, .rows > li { display: grid; grid-template-columns: minmax(var(--pad), 1fr) minmax(0, 52.8rem) minmax(0, 35.2rem) minmax(0, 1fr); }
+  .pair > .told, .rows > li > .row-told { grid-column: 2; }
+  .pair > .shown, .rows > li > .row-shown { grid-column: 3 / 5; border-top: 0; border-inline-start: 2px solid var(--rule); }
+  .told > .fi > .in { padding: 32px 48px 32px 0; }
+  .shown > .fi > .in { padding: 32px 0 32px 32px; max-width: calc(var(--broad) * 0.4); }
+  .shown { padding-inline-end: var(--pad); }
+  .pair.alone > .told { grid-column: 2 / 4; }
+  .wide { max-width: calc(var(--broad) + 2 * var(--pad)); margin-inline: auto; padding-block: 32px; }
+  :root:not([data-tone="quiet"]):has(#sw-tell:checked) .pair:not(.keeps, .alone) > .told { grid-column: 2 / 4; }
+  :root:not([data-tone="quiet"]):has(#sw-tell:checked) .pair:not(.keeps, .alone) > .shown { grid-column: 1 / -1; }
+  :root:not([data-tone="quiet"]):has(#sw-show:checked) .pair:not(.alone) > .shown { grid-column: 1 / -1; border-inline-start: 0; padding-inline: max(var(--pad), calc((100vw - var(--broad)) / 2)); }
+  :root:not([data-tone="quiet"]):has(#sw-show:checked) .pair:not(.alone) > .shown .in { padding-inline: 0; max-width: none; }
+  .halves, .gate-halves, .gates { display: grid; grid-template-columns: 1fr 1fr; }
+  .half + .half, .gate + .gate, .gate-half + .gate-half { border-top: 0; border-inline-start: 2px solid var(--rule); }
+  .half > .in, .gate-in { max-width: calc(var(--broad) / 2 + var(--pad)); padding-block: 32px; }
+  .half:first-child > .in, .gate:first-child > .gate-in { margin-inline-start: auto; padding-inline-end: 32px; }
+  .half:last-child > .in, .gate:last-child > .gate-in { padding-inline-start: 32px; }
+  /* Inside a gate each half is a small wall of its own: the telling lies on what it stands on. */
+  .gate-half { display: grid; }
+  .gate-half > .pair { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; border-top: 0; }
+  .gate-half > .pair > :is(.told, .shown) { grid-column: 1; padding-inline: 0; }
+  .gate-half > .pair > .shown { border-inline-start: 0; border-top: 2px solid var(--rule); }
+  .gate-half:first-child > .pair .in { max-width: calc(var(--broad) / 2 + var(--pad)); margin-inline-start: auto; padding-inline: var(--pad) 32px; }
+  .gate-half:last-child > .pair .in { max-width: calc(var(--broad) / 2 + var(--pad)); padding-inline: 32px var(--pad); }
+}
+.gate-half > .pair { border-top: 0; }
+.gates { border-top: 2px solid var(--rule); }
+
+/* ---- The joint line and the title block ---- */
+.joint { font-family: var(--face); font-size: var(--sm); border-top: 2px solid var(--rule); }
+.joint .wide { padding-block: 8px; }
+.joint p { max-width: none; margin: 0; }
+.joint-part { display: inline-block; margin-inline-end: 24px; }
+.joint a { display: inline-block; padding-block: 8px; }
+.joint .nm { font-size: 1rem; }
+.title .wide > h1 { display: inline-block; border-bottom: 1px solid var(--gold); padding-bottom: 8px; margin-bottom: 16px; }
+.title .forms { font-size: var(--s2); line-height: 1.4; margin-bottom: 12px; }
+.form { display: inline-block; margin-inline-end: 24px; }
+.title .meta { font-family: var(--face); font-size: var(--sm); color: var(--fg2); }
+.title .meta > span + span::before { content: "· "; }
+.lede { font-size: var(--s1); line-height: 1.45; max-width: 56ch; }
+.home { text-align: start; }
+.home .wide > h1 { font-size: var(--s5); }
+@media (min-width: 768px) and (min-height: 480px) { h1 { font-size: var(--s4); } .title .wide { padding-block: 40px 32px; } }
+.inpage { font-family: var(--face); font-size: var(--sm); display: flex; flex-wrap: wrap; gap: 0 24px; }
+.inpage a { min-height: 44px; display: inline-flex; align-items: center; }
+
+/* ---- The gates ---- */
+.gate { background: var(--bg); }
+.gate-in { padding: 24px var(--pad); }
+.gate .lab { margin-bottom: 4px; }
+.gate a { font-family: var(--reading); font-weight: 700; font-size: var(--s2); line-height: 1.2; display: inline-flex; align-items: center; min-height: 44px; }
+.gate p { font-size: 1rem; }
+.gate .lab { font-size: var(--sm); }
+.big .gate a { font-size: var(--s5); }
+.big .gate p { font-family: var(--reading); font-size: var(--s1); line-height: 1.45; max-width: 24ch; }
+@media (min-width: 768px) and (min-height: 480px) { .big .gate { display: grid; align-content: end; min-height: 44vh; } .big .gate-in { width: 100%; } }
+@media (min-width: 1920px) { .big .gate { min-height: 58vh; } }

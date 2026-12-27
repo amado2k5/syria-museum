@@ -1,0 +1,35 @@
+{
+ "about": "The courses of the wall of time. The thin slice lays one course; the others follow by work order, each with the source of its two years. No date here comes from the working table of the concept.",
+ "first_sure_year": -63,
+ "first_dated_year": -63,
+ "chapters": [
+  {
+   "n": 1,
+   "id": "period/roman-and-palmyra",
+   "label": "Roman, and Palmyra",
+   "long": "Roman rule in Syria, and the years in which Palmyra stood apart from Rome",
+   "start": -63,
+   "end": 325,
+   "src": {
+    "start": {
+     "periodo": "p0qwcp6c8mc",
+     "label": "Roman",
+     "authority": "Suzanne Richard (ed.), Near Eastern Archaeology: A Reader, 2003, page 83",
+     "note": "The source gives 63 BCE to 325 CE for Israel, Lebanon, Syria and Jordan"
+    },
+    "end": {
+     "periodo": "p0qwcp6c8mc",
+     "label": "Roman",
+     "authority": "Suzanne Richard (ed.), Near Eastern Archaeology: A Reader, 2003, page 83",
+     "note": "The source gives 63 BCE to 325 CE for Israel, Lebanon, Syria and Jordan"
+    }
+   }
+  }
+ ],
+ "words": [
+  [
+   "roman",
+   "period/roman-and-palmyra"
+  ]
+ ]
+}

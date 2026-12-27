@@ -1,0 +1,200 @@
+{
+ "about": "The Palmyrene signs of the Unicode Standard, with the names that the Standard gives to them.",
+ "source": "source/unicode-palmyrene",
+ "loc": "10860 to 1087F",
+ "lang": "arc",
+ "signs": [
+  {
+   "t": "𐡠",
+   "code": "U+10860",
+   "name": "Aleph",
+   "group": "letter"
+  },
+  {
+   "t": "𐡡",
+   "code": "U+10861",
+   "name": "Beth",
+   "group": "letter"
+  },
+  {
+   "t": "𐡢",
+   "code": "U+10862",
+   "name": "Gimel",
+   "group": "letter"
+  },
+  {
+   "t": "𐡣",
+   "code": "U+10863",
+   "name": "Daleth",
+   "group": "letter"
+  },
+  {
+   "t": "𐡤",
+   "code": "U+10864",
+   "name": "He",
+   "group": "letter"
+  },
+  {
+   "t": "𐡥",
+   "code": "U+10865",
+   "name": "Waw",
+   "group": "letter"
+  },
+  {
+   "t": "𐡦",
+   "code": "U+10866",
+   "name": "Zayin",
+   "group": "letter"
+  },
+  {
+   "t": "𐡧",
+   "code": "U+10867",
+   "name": "Heth",
+   "group": "letter"
+  },
+  {
+   "t": "𐡨",
+   "code": "U+10868",
+   "name": "Teth",
+   "group": "letter"
+  },
+  {
+   "t": "𐡩",
+   "code": "U+10869",
+   "name": "Yodh",
+   "group": "letter"
+  },
+  {
+   "t": "𐡪",
+   "code": "U+1086A",
+   "name": "Kaph",
+   "group": "letter"
+  },
+  {
+   "t": "𐡫",
+   "code": "U+1086B",
+   "name": "Lamedh",
+   "group": "letter"
+  },
+  {
+   "t": "𐡬",
+   "code": "U+1086C",
+   "name": "Mem",
+   "group": "letter"
+  },
+  {
+   "t": "𐡭",
+   "code": "U+1086D",
+   "name": "Final nun",
+   "group": "letter"
+  },
+  {
+   "t": "𐡮",
+   "code": "U+1086E",
+   "name": "Nun",
+   "group": "letter"
+  },
+  {
+   "t": "𐡯",
+   "code": "U+1086F",
+   "name": "Samekh",
+   "group": "letter"
+  },
+  {
+   "t": "𐡰",
+   "code": "U+10870",
+   "name": "Ayin",
+   "group": "letter"
+  },
+  {
+   "t": "𐡱",
+   "code": "U+10871",
+   "name": "Pe",
+   "group": "letter"
+  },
+  {
+   "t": "𐡲",
+   "code": "U+10872",
+   "name": "Sadhe",
+   "group": "letter"
+  },
+  {
+   "t": "𐡳",
+   "code": "U+10873",
+   "name": "Qoph",
+   "group": "letter"
+  },
+  {
+   "t": "𐡴",
+   "code": "U+10874",
+   "name": "Resh",
+   "group": "letter"
+  },
+  {
+   "t": "𐡵",
+   "code": "U+10875",
+   "name": "Shin",
+   "group": "letter"
+  },
+  {
+   "t": "𐡶",
+   "code": "U+10876",
+   "name": "Taw",
+   "group": "letter"
+  },
+  {
+   "t": "𐡷",
+   "code": "U+10877",
+   "name": "Left-pointing fleuron",
+   "group": "sign"
+  },
+  {
+   "t": "𐡸",
+   "code": "U+10878",
+   "name": "Right-pointing fleuron",
+   "group": "sign"
+  },
+  {
+   "t": "𐡹",
+   "code": "U+10879",
+   "name": "One",
+   "group": "number"
+  },
+  {
+   "t": "𐡺",
+   "code": "U+1087A",
+   "name": "Two",
+   "group": "number"
+  },
+  {
+   "t": "𐡻",
+   "code": "U+1087B",
+   "name": "Three",
+   "group": "number"
+  },
+  {
+   "t": "𐡼",
+   "code": "U+1087C",
+   "name": "Four",
+   "group": "number"
+  },
+  {
+   "t": "𐡽",
+   "code": "U+1087D",
+   "name": "Five",
+   "group": "number"
+  },
+  {
+   "t": "𐡾",
+   "code": "U+1087E",
+   "name": "Ten",
+   "group": "number"
+  },
+  {
+   "t": "𐡿",
+   "code": "U+1087F",
+   "name": "Twenty",
+   "group": "number"
+  }
+ ]
+}

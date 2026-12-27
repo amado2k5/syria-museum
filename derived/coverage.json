@@ -1,0 +1,89 @@
+{
+ "about": "Written by \"museum check:launch\": how many records have a page, an account of their own and an open picture, by class, by importance and by chapter, with the length of the account of each chapter.",
+ "classes": {
+  "area": {
+   "records": 5,
+   "pages": 5,
+   "accounts": 0,
+   "pictures": 0
+  },
+  "holder": {
+   "records": 2,
+   "pages": 2,
+   "accounts": 0,
+   "pictures": 0
+  },
+  "object": {
+   "records": 5,
+   "pages": 5,
+   "accounts": 0,
+   "pictures": 4
+  },
+  "period": {
+   "records": 1,
+   "pages": 1,
+   "accounts": 1,
+   "pictures": 0
+  },
+  "person": {
+   "records": 3,
+   "pages": 3,
+   "accounts": 1,
+   "pictures": 0
+  },
+  "place": {
+   "records": 2,
+   "pages": 2,
+   "accounts": 2,
+   "pictures": 0
+  },
+  "state": {
+   "records": 1,
+   "pages": 1,
+   "accounts": 1,
+   "pictures": 0
+  },
+  "story": {
+   "records": 1,
+   "pages": 1,
+   "accounts": 1,
+   "pictures": 1
+  },
+  "topic": {
+   "records": 1,
+   "pages": 1,
+   "accounts": 1,
+   "pictures": 0
+  }
+ },
+ "importance": {
+  "1": {
+   "records": 3,
+   "pages": 3,
+   "accounts": 3,
+   "pictures": 0
+  },
+  "2": {
+   "records": 5,
+   "pages": 5,
+   "accounts": 2,
+   "pictures": 0
+  },
+  "3": {
+   "records": 4,
+   "pages": 4,
+   "accounts": 0,
+   "pictures": 4
+  }
+ },
+ "chapters": {
+  "period/roman-and-palmyra": {
+   "records": 10,
+   "pages": 10,
+   "accounts": 3,
+   "pictures": 4,
+   "words": 138,
+   "citations": 5
+  }
+ }
+}

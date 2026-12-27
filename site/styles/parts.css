@@ -1,0 +1,127 @@
+/* The parts inside the courses: rows, facts, pictures, letters, the wall of ages, the drawing of the country, and the parts that a script fills. */
+.rows { list-style: none; margin: 0; }
+.rows > li { max-width: none; }
+.over-rows > .wide { padding-block-end: 16px; }
+.row-told { padding: 16px var(--pad); }
+.row-name { font-size: var(--s1); line-height: 1.35; margin: 0 0 4px; }
+.row-name a { display: inline-block; padding-block: 4px; }
+.row-says { margin: 0; }
+.row-shown { padding: 16px var(--pad); display: flex; gap: 16px; align-items: center; }
+.row-shown p { margin: 0; }
+.row-shown span { display: block; }
+.m-thumb { width: 6rem; height: auto; max-height: 8rem; object-fit: contain; flex: none; }
+@media (min-width: 768px) and (min-height: 480px) { .row-told { padding: 20px 48px 20px 0; } .row-shown { padding: 20px var(--pad) 20px 32px; } }
+
+.facts { display: grid; gap: 12px; }
+.facts dt { color: var(--fg2); font-family: var(--face); font-size: var(--sm); }
+.facts dd { margin: 0; }
+.stands { margin-top: 16px; }
+.stands p { color: var(--fg2); margin-bottom: 4px; }
+.stands ul, .plain, .names, .ids { list-style: none; }
+.stands li, .names li { margin-bottom: 8px; }
+.plain li, .ids li { padding-block: 4px; }
+.names li > :first-child { font-size: var(--s2); line-height: 1.5; margin-inline-end: 8px; }
+.names :lang(en), .names :lang(la) { font-family: var(--reading); }
+.dark h2, .dark h3 { font-size: var(--s1); }
+.course.dark h2 { font-size: var(--s2); }
+.rest > .fi > * + * { margin-top: 16px; }
+.plate-name { font-size: var(--s2); display: inline-block; border-bottom: 1px solid var(--gold); padding-bottom: 4px; }
+.from { font-size: var(--s1); }
+.half-name { font-size: var(--s1); }
+
+.m-fig, .loc { margin: 0 0 16px; }
+/* The width is fixed before the picture comes, so that nothing moves; a tall picture stands at the start of its box. */
+.m-fig img { display: block; width: 100%; height: auto; max-height: min(78vh, 40rem); object-fit: contain; object-position: 0 0; }
+@media (max-height: 479px) { .m-fig img { max-height: 84vh; } }
+.m-fig figcaption, .loc figcaption { margin-top: 12px; max-width: var(--measure); }
+.m-cap { display: block; width: fit-content; font-family: var(--reading); font-size: 1rem; line-height: 1.4; border-bottom: 1px solid var(--gold); padding-bottom: 4px; margin-bottom: 8px; }
+.m-credit { color: var(--fg2); }
+.m-table { overflow-x: auto; }
+.loc svg { display: block; width: 100%; max-width: 24rem; height: auto; color: var(--rule); border: 1px solid var(--rule); }
+.loc-point { fill: var(--to); }
+.loc-ring { fill: none; stroke: var(--to); stroke-width: 5; }
+.loc figcaption { font-family: var(--face); font-size: var(--sm); color: var(--fg2); }
+
+.sources { padding-inline-start: 2.5em; }
+.sources li { max-width: none; margin-bottom: 8px; padding-inline-start: 4px; }
+.sources li::marker { font-variant-numeric: tabular-nums; }
+.sources-course p { max-width: var(--measure); }
+.cite-line { overflow-wrap: anywhere; }
+.ways, .counts { list-style: none; display: flex; flex-wrap: wrap; gap: 0 32px; font-family: var(--face); font-size: var(--sm); }
+.ways li { max-width: none; }
+.ways a { display: inline-flex; align-items: center; min-height: 44px; }
+.counts .big-n { font-size: var(--s4); font-weight: 700; }
+.back .wide, .beside .wide { padding-block: 16px; font-family: var(--face); font-size: var(--sm); }
+.back .wide p { margin: 0; }
+.back a, .beside a { display: inline-block; padding-block: 8px; }
+
+.specimen { font-size: var(--s2); line-height: 1.7; }
+.reading { font-size: var(--s1); }
+.letters { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(5.5rem, 1fr)); gap: 16px 8px; }
+.letters li { display: grid; gap: 4px; }
+.glyph { font-size: var(--s5); line-height: 1.2; justify-self: start; }
+.glyphs { font-size: var(--s2); line-height: 1.7; text-align: start; }
+
+.tension { font-family: var(--reading); }
+.readings { list-style: none; display: grid; gap: 24px; }
+@media (min-width: 1024px) and (min-height: 480px) { .readings { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; } }
+
+.rail ul, .pager ul { list-style: none; display: flex; flex-wrap: wrap; gap: 4px; margin: 0; }
+.rail li > *, .pager li > * { min-width: 44px; min-height: 44px; padding: 0 8px; display: inline-flex; align-items: center; justify-content: center; gap: 4px; }
+.rail a { font-weight: 700; }
+.rail a[aria-current], .pager a[aria-current] { text-decoration-thickness: 3px; color: var(--fg); }
+.off { color: var(--fg2); }
+
+/* The wall: every course has the same height, and its five stones the same size. */
+.wall { list-style: none; margin: 0; }
+.wall > li { max-width: none; }
+.wall .wide { min-height: 14rem; display: grid; align-content: center; justify-items: start; }
+.wall h2 { font-size: var(--s3); border-bottom: 1px solid var(--gold); padding-bottom: 8px; }
+.years { font-family: var(--face); font-size: var(--sm); color: var(--fg2); }
+.stones { --fg: var(--ink-on-ground2); --fg2: var(--ink2-on-ground2); --to: var(--link-on-ground2); --seen: var(--visited-on-ground2); --ring: var(--focus-on-ground2); list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 0; background: var(--ground2); color: var(--ink-on-ground2); border-top: 2px solid var(--rule); font-family: var(--face); font-size: var(--sm); }
+.stones li + li { border-inline-start: 2px solid var(--rule); }
+.stones a { min-height: 64px; height: 100%; padding: 12px 4px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; line-height: 1.2; }
+.stones a:focus-visible { outline-offset: -5px; }
+.stone-name { overflow-wrap: normal; }
+@media (max-width: 400px) { .stones a { font-size: 0.7rem; } }
+@media (min-width: 768px) { .stones a { flex-direction: row; gap: 12px; min-height: 5rem; } }
+
+/* The drawing of the country. The points come from a script and lie over it. */
+.country { position: relative; max-width: 60rem; margin-bottom: 16px; }
+.country svg { display: block; width: 100%; height: auto; color: var(--fg2); border: 1px solid var(--rule); }
+.lands, .points { list-style: none; margin: 0; }
+.lands li, .points li { position: absolute; }
+.lands li { transform: translate(-50%, -50%); font-family: var(--face); font-size: var(--sm); line-height: 1.2; color: var(--fg); white-space: nowrap; }
+.points a { position: absolute; width: 44px; height: 44px; transform: translate(-50%, -50%); display: grid; place-items: center; }
+.points a::before { content: ""; width: 14px; height: 14px; background: var(--to); border: 2px solid var(--bg); border-radius: 50%; }
+.points a span { position: absolute; top: 34px; white-space: nowrap; font-family: var(--reading); font-size: 1rem; }
+.points[data-many] a span { clip-path: inset(50%); }
+.map-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-bottom: 12px; }
+.map-course .status { min-height: 1.6em; }
+
+.answers .rows { margin-inline: calc(-1 * var(--pad)); border-bottom: 2px solid var(--rule); margin-bottom: 24px; }
+@media (min-width: 768px) and (min-height: 480px) { .answers .rows { margin-inline: 0; } .answers .rows > li { grid-template-columns: 0 3fr 2fr 0; } }
+.passages { list-style: none; }
+.passages li { margin-bottom: 24px; }
+.status { font-family: var(--face); font-size: var(--sm); }
+.status:empty { display: none; }
+/* The heading of the results says the same to the eye; the line stays for a screen reader. */
+.status:has(+ [data-fills="search"] h2, + [data-fills="tie"] > *) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.answers:not(:has(form)) { display: none; }
+[data-asked] .answers, [data-answered] .answers { display: block; }
+/* Room for the answer, so that nothing moves when it comes or is short; a script that does not arrive gives it back. */
+[data-asked]:not([data-broken]) :is(#results, #tie) { min-height: 60vh; }
+:root:not([data-js]) .tie, [data-broken] .tie { display: none; }
+.tie { display: grid; gap: 16px; align-items: end; margin-bottom: 24px; }
+.tie p { margin: 0; max-width: none; }
+.tie label { display: block; font-family: var(--face); font-size: var(--sm); margin-bottom: 4px; }
+.tie input { width: 100%; }
+.tie button { justify-self: start; }
+@media (min-width: 768px) and (min-height: 480px) { .tie { grid-template-columns: 1fr 1fr auto; } }
+.chain { list-style: none; font-size: var(--s1); }
+.chain li { padding: 12px 0 12px 16px; border-inline-start: 2px solid var(--rule); max-width: none; }
+.tie-word { font-family: var(--face); font-size: var(--sm); color: var(--fg2); }
+.m-notice { border: 1px solid var(--rule); padding: 16px; }
+/* A picture that stands beside the name of its place, and does not have the page to itself. */
+.pair:has(> .shown .from) .m-fig img { max-height: min(60vh, 26rem); }
+.lands .at-coast { margin-inline-start: max(3%, 1.4rem); }
