@@ -206,7 +206,7 @@ Running text (step 0) grows with the width of the screen, and every other size g
 
 | Screen | What changes |
 |---|---|
-| Phone, upright (320 to 430 wide) | Courses stack: tell, show, tell, show. The switch Tell / Show is a pair of buttons below the header, 44 px high. |
+| Phone, upright (320 to 430 wide) | Courses stack: tell, show, tell, show. The switch Tell / Show / Both is three radio buttons on the second line of the header, 44 px high. |
 | Phone, on its side (740 × 360, 844 × 390) | One column, as on the upright phone: tell, show, tell, show. A figure is never higher than the screen. |
 | Tablet (768 to 1024) | Two columns, tell on the left and show on the right, from 768 px of width on a screen at least 480 px high. |
 | Laptop (1280 to 1440) | A pair in two columns: 60 % light, 40 % dark. |

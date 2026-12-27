@@ -211,6 +211,7 @@
  "notfound.title": "No stone here",
  "notfound.text": "This address leads to no page of the museum.",
  "notfound.search": "Search the museum",
+ "story.views.note": "The museum shows each of these accounts with its own sources. It gives no verdict.",
  "story.written": "This gate was written by an AI model ({0}) on {1}, from the sources that the numbers name.",
  "places.count.none": "This museum has no place of it yet."
 }

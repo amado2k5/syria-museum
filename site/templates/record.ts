@@ -17,6 +17,7 @@ import type { R, Store } from '#engine/site/lib/store.ts';
 import { t } from '#engine/site/lib/strings.ts';
 import { ROOT } from '#engine/tools/lib/paths.ts';
 import { country } from '#engine/tools/lib/config.mjs';
+import { directionOf } from './direction.ts';
 import { locator } from './drawing.ts';
 import { classIndex, rows, rowsCourse, writeList } from './lists.ts';
 import { course, crossUrl, frame, inLine, joint, lastPair, link, linkTo, pair, pictureOf, slugOf, sources, titleBlock, wayTo, type JointPart, type LastOpts, type Way } from './shell.ts';
@@ -244,7 +245,7 @@ function scriptPage(ctx: Ctx, r: R): void {
   const n = signs ? v.sources.find((s) => s.id === signs.source)?.n : undefined;
   const letters = signs ? pair({
     told: h`<h2 id="h-letters">${t('script.letters')}</h2><p>${t('script.letters.lede')}${cites(n)}</p>`,
-    shown: h`<ul class="letters">${signs.signs.filter((x) => x.group === 'letter').map((x) => h`<li><span class="glyph" lang="${signs.lang}" dir="rtl">${raw(x.t)}</span> <span>${x.name}</span></li>`)}</ul>`,
+    shown: h`<ul class="letters">${signs.signs.filter((x) => x.group === 'letter').map((x) => h`<li><span class="glyph" lang="${signs.lang}" dir="${directionOf(x.t)}">${raw(x.t)}</span> <span>${x.name}</span></li>`)}</ul>`,
   }) : '';
   const texts = (store.byClass.get('object') ?? []).filter((x) => Array.isArray(x.x?.texts) && (x.x.texts as Text[]).some((y) => y.lang === signs?.lang));
   write(ctx, v, {
