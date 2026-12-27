@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-09 |
-| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/templates/record.ts` (`CARDS` alone), `schema/record-fixes.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/templates/record.ts` (`CARDS` alone), `ingest/frames.json`, `schema/record-fixes.json`, `ingest/order.json`, `ingest/own-manifest.jsonl`, `site/addresses.lock`, `ingest/reports/private-lists.json` and, for a new source, `schema/sources.json` (“Files that several orders write”) |
 | Model | Opus; reader A Opus, reader B Sonnet |
 | Size | 2 pages and 1 card; the core of each 400 to 600 words, each account 100 to 200 words. Counted from the two rows, section 5 and section 7 of the frames |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
@@ -38,13 +38,31 @@ The status of the Golan and the end of the Sanjak are told by resolutions, laws 
    - The museum's own words: "the Sanjak of Alexandretta, today's Hatay in Turkey": the same words as Turkey's museum.
    - Left to those who use them: "annexation"; "return"; "stolen province".
 
-- **Sources, by whose account they carry:** **UN:** Security Council resolutions 242 (1967) and 497 (1981); the General Assembly's yearly resolution on “the occupied Syrian Golan” by number; the disengagement agreement of 1974, S/11302/Add.1; the reports of the force that observes it, by symbol; counts of the displaced with who counted. **Israel:** the Golan Heights Law of 14 December 1981 (Q2667243) in the text that its foreign ministry prints. **Syria:** its statements to the United Nations, dated, the letter of 1987 in the harvest among them, `un/a-42-202-s-18771-letter-1987.pdf` below `$MUSEUM_RAW/sources-raw/read-only/`. **Druze of the Golan:** the declaration of 1981 of the people of the villages, in a printed text; the reports of a body of the villages itself (both missing). **Alexandretta:** the League's decisions of 1937, the statute of the Sanjak and the registration of voters of 1938 (missing); the treaties of 1921 and 1939, of which the Ankara agreement stands in `texts/wikisource/`; Foreign Relations, `frus`; dated statements of both states. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
+- **Sources, by whose account they carry:** **UN:** Security Council resolutions 242 (1967) and 497 (1981); the General Assembly's yearly resolution on “the occupied Syrian Golan” by number; the disengagement agreement of 1974, S/11302/Add.1; the reports of the force that observes it, by symbol; counts of the displaced with who counted. **Israel:** the Golan Heights Law of 14 December 1981 (Q2667243) in the text that its foreign ministry prints. **Syria:** its dated statements, by the table below. `un/a-42-202-s-18771-letter-1987.pdf` in the harvest is a letter of Israel on Syria's troops in Lebanon: it is no statement of Syria and says nothing on the Golan. **Druze of the Golan:** the declaration of 1981 of the people of the villages, in a printed text: **yes**; the reports of a body of the villages itself: **yes**, with who runs it (both missing); a report about them by a state or a rights body from outside: **no**. **Alexandretta:** the League's decisions of 1937, the statute of the Sanjak and the registration of voters of 1938 (missing); the treaties of 1921 and 1939, of which the Ankara agreement stands in `texts/wikisource/`; Foreign Relations, `frus`; dated statements of both states. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
+- **Each account has its document, and is needed or wished** (“A framed page”, step 4). The last column says where the document was on 26 December 2026. “Has to come” is a paper or a book whose title and year were written from catalogues and from knowledge: ask `ground-work` for it once, and compare title page and year before you cite it. A text that has not come when the page is written, or that does not say what the page needs, counts as missing.
+
+  | Page | Label | Needed or wished | Document | Where |
+  |---|---|---|---|---|
+  | `golan-heights` | `Finding of the UN Security Council` | wished | S/RES/242 (1967), `texts/wikisource/en/United_Nations_Security_Council_Resolution_242`; S/RES/497 (1981), on the list for `ground-work` | harvest |
+  | `golan-heights` | `Finding of the UN General Assembly` | wished | the last yearly resolution on “the occupied Syrian Golan” (step 5) | has to come |
+  | `golan-heights` | `Academic consensus` | needed | Muhammad Muslih, The Golan: The Road to Occupation (Washington 1999); two more scholars, or the label is `Academic debate` | has to come |
+  | `golan-heights` | `Official position of Israel` | needed | the Golan Heights Law, 5742-1981, of 14 December 1981, Sefer ha-Hukim 1034, page 6. The ministry's page `https://www.gov.il/en/pages/golan-heights-law-14-dec-1981` shows its text in a browser and gave none to a program; the report of the Law Library of Congress, Israel: Legal Aspects of Ceding Israeli Territory (October 2018), part II B, tells it with that place, `https://tile.loc.gov/storage-services/service/ll/llglrd/2019668142/2019668142.pdf` | opened on 26 December 2026 |
+  | `golan-heights` | `Official position of Syria` | needed | the president before the General Assembly, as the state's news agency reported it on 6 October 2026, `https://sana.sy/en/middle-east/2348678/`: by office, never by name | opened on 26 December 2026 |
+  | `golan-heights` | `The Druze of the Golan's own account` | needed | the document of the Syrian citizens of the occupied heights of 25 March 1981. The Institute for Palestine Studies keeps a print, `https://archive.palestine-studies.org/ar/node/1080`; its host refuses us, so it is a link, and a print of the text comes from `ground-work`. Or Tayseer Mara'i and Usama Halabi, Life under Occupation in the Golan Heights, Journal of Palestine Studies 22 (1992) | has to come |
+  | `the-sanjak-of-alexandretta` | `Finding of the League of Nations` | wished | Collection of Texts concerning the Sanjak of Alexandretta (Geneva, 21 June 1937), with the reports of 27 January and 29 May 1937, the Statute and the Fundamental Law | has to come |
+  | `the-sanjak-of-alexandretta` | `Academic consensus` | needed | Majid Khadduri, The Alexandretta Dispute, American Journal of International Law 39 (1945); Keith Watenpaugh, Creating Phantoms, International Journal of Middle East Studies 28 (1996); Sarah Shields, Fezzes in the River (New York 2011) | has to come |
+  | `the-sanjak-of-alexandretta` | `Official position of Turkey` | needed | the communiqué of the Turkish government of July 1938, as the ambassador of the United States reports it on 13 July 1938, Foreign Relations 1938, volume II, document 851, `modern/frus/volumes/frus1938v02.xml`; the agreement of 23 June 1939, League of Nations Official Journal, July and August 1939, pages 356 to 360, on the list | harvest |
+  | `the-sanjak-of-alexandretta` | `Official position of Syria` | needed | none known: a dated protest of the Syrian government or chamber of 1937 to 1939 | missing |
+  | `the-sanjak-of-alexandretta` | `Armenian's own account` | needed | none known: a text by a person of the villages that left the province in 1939 | missing |
+  | `the-sanjak-of-alexandretta` | `Turkmen's own account`, `Alawite's own account`, `Greek Orthodox and Melkite's own account` | wished | none known of the province | missing |
+
+  **What is missing today.** **Waits today, a warning and no decision,** because step 1 looks first: `the-sanjak-of-alexandretta`: without `Official position of Syria`, `Armenian's own account`. Look at: the notes of the Syrian government and the debates of its chamber of 1936 to 1939; for the Armenians the prelacy of Aleppo, the associations of the villages of Musa Dagh and Kessab, and theses. A wished account that is missing leaves the row of its page, and the closing part names it.
 - **Example, for the form and not for the lengths:** `content/en/topic/the-finds-of-dura-europos.md` with its `.cites.json`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-finds-of-dura-europos-abroad.json`, its lines in `content/reviews/pages.json`. Two readers have passed it. Its two accounts have 226 and 53 words, so `proof.py views` refuses it.
-- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards and their lines in `CARDS`; `content/reviews/pages.json`; `schema/record-fixes.json`; `site/addresses.lock`. A page without a record gets it by “Records by hand”, in `ingest/selected/the-golan-and-alexandretta.json` with the step `{ "name": "the-golan-and-alexandretta", "run": "selected", "stage": "library", "list": "the-golan-and-alexandretta" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards and their lines in `CARDS`; `content/reviews/pages.json`; `ingest/frames.json` and `schema/record-fixes.json`; `site/addresses.lock`; `ingest/reports/private-lists.json`; for a new source `schema/sources.json` and what `ingest base` makes of it. A page without a record gets it by “Records by hand”, in `ingest/selected/the-golan-and-alexandretta.json` with the step `{ "name": "the-golan-and-alexandretta", "run": "selected", "stage": "library", "list": "the-golan-and-alexandretta" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
 
 ## Steps
 
-1. Branch `wo/S-51-the-golan-and-alexandretta` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. Before you open a page of a holder, a state, a body, a community or a scholar on its own host, read the host's `robots.txt` in one command, look at the answer, and fetch the page in a later command: “A text and its citations” of this folder's README says which host is only linked.
+1. Branch `wo/S-51-the-golan-and-alexandretta` from `main`. **First look, for real, for each needed account that the table of “Inputs” calls missing,** where “A framed page”, step 4, and the table say, and note each place for the hand-back. Then open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. Before you open a page of a holder, a state, a body, a community or a scholar on its own host, read the host's `robots.txt` in one command, look at the answer, and fetch the page in a later command: “A text and its citations” of this folder's README says which host is only linked.
 2. **Write these pages,** each as “A framed page” says:
 
    | Record | Page |
@@ -59,19 +77,21 @@ The status of the Golan and the end of the Sanjak are told by resolutions, laws 
    "topic/the-sanjak-of-alexandretta":{"frame":"sanjak-of-alexandretta","kind":"B","labels":["Finding of the League of Nations","Academic consensus","Official position of Syria","Official position of Turkey","Turkmen's own account","Alawite's own account","Armenian's own account","Greek Orthodox and Melkite's own account"],"left_to_others":["annexation","return","stolen province"],"way_out":"period/faisals-kingdom-and-the-french-mandate"}
    ```
 
-   A label without a source of its holder is taken out of the row, and the page says so (“A framed page”, steps 1 and 4).
+   What becomes of a label without a source of its holder is said in “A framed page”, step 4: one needed account may stand open with its one sentence; a wished one without a source leaves the row; with two needed ones missing the page waits, and nothing of it is committed but its record.
 
-   **The records.** For a page whose record no import made, this row goes into `ingest/selected/the-golan-and-alexandretta.json`; “Records by hand” says what you add. For one that an import made, its label, `desc` and `x.frame` come from here, through `schema/record-fixes.json`:
+   **The records.** Label, `desc`, `tie` and frame of each:
 
    ```json
    {"id":"place/golan-heights","kind":"region","label":"The Golan","desc":"The high land between Mount Hermon and the Yarmouk, which Israel has held since June 1967.","imp":2,"flags":["contested"],"x":{"frame":"the-golan"}},
    {"id":"topic/the-sanjak-of-alexandretta","kind":"history","label":"The Sanjak of Alexandretta, 1936 to 1939","desc":"The Sanjak of Alexandretta, today's Hatay in Turkey, between 1936 and 1939.","tie":"The Sanjak was part of Syria under the French Mandate until 1938.","imp":2,"flags":["contested"],"x":{"frame":"sanjak-of-alexandretta"}}
    ```
 
-   Where S-04 or S-02 made the record under another id, that id stands here and in `frames`: look by the Q number.
+   “A frame on a record” of this folder's README says where they go. A record that no import made: the row, as it stands here, goes into `ingest/selected/the-golan-and-alexandretta.json`, and “Records by hand” says what you add. A record that an import made (a Q number stands in the first table; look in `data/` by it, and take the id from there): the frame goes into `ingest/frames.json`, the label into `labels` and the `desc` into `descs` of `schema/record-fixes.json`, the flag into `contested` where S-04 has not written it, and the kind stays as the import has it.
 
-   Write the Golan first. When no source of the Druze of the Golan has been read, the card leaves the label out and says so in `open`.
-3. **Write these cards** in `content/tensions/`, each with `by`, `written`, `question`, `agreed`, `open` and `readings`, as “The readings of a tension card” says, and place each by a line of `CARDS` in `site/templates/record.ts` (record id to card; a record carries one card):
+   Where S-04 or S-02 made the record under another id, that id stands here, in `frames`, in `ingest/frames.json` and in the name of the text.
+
+   Write the Golan first. The record is a place that S-02 or its frame brings, so its frame stands in `ingest/frames.json`; `schema/flags.json` of the engine did not allow the flag `below-floor` on a place on 26 December 2026 (the row for `engine` in `docs/work-orders/QUESTIONS.md`): if the import stops there, stop and tell. When no source of the Druze of the Golan has been read, their account on the page stands open with its one sentence, and the card leaves the label out and says so in `open`.
+3. **Write these cards** in `content/tensions/`, each in the shape that “The readings of a tension card” prints, its accounts in the order of the framed page of the same subject, and place each by a line of `CARDS` in `site/templates/record.ts` (record id to card; a record carries one card):
 
    | Card | Readings, by the row of section 5 | Stands on |
    |---|---|---|
@@ -80,7 +100,7 @@ The status of the Golan and the end of the Sanjak are told by resolutions, laws 
 
    | Record | Carries |
    |---|---|
-   | `place/golan-heights` | `["part_of","area/south"]`, as S-02 made it |
+   | `place/golan-heights` | `["in_area","area/south"]`, which the importer writes when the item states the governorate of Quneitra, Q219690. If it does not, a row of `rels` in `schema/record-fixes.json` with `"pred":"in_area","target":"area/south"`, `"alone":true` and the words of its source |
    | `topic/the-sanjak-of-alexandretta` | `tie`: “The Sanjak was part of Syria under the French Mandate until 1938.” |
 
    A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
@@ -96,8 +116,8 @@ The status of the Golan and the end of the Sanjak are told by resolutions, laws 
 
    The closing part of the page names each paper that was not read.
 6. Read `/area/south/`, `/map/`, `/place/`, the pages of the towns of the Golan and the colophon: “The note on the Golan” stands on each, and no page says more about the status than the row does. Repair what S-21 wrote, and give S-30c the words of this page.
-7. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
-8. Two fresh readers for each page and each card, one after the other, named by model and role. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+7. Count the needed accounts that are still missing, by “A framed page”, step 4: write the sentence of the one gap, or let the page wait. Ask `ground-work` once for the sources that are missing. A page with one gap does not wait for the answer.
+8. Two fresh readers for each page and each card, one after the other, named by model and role. Repair, read again, and write the lines into `content/reviews/pages.json`. Then run the import once more, because it takes `below-floor` from the records of `ingest/frames.json`; then `private:check`, build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -127,9 +147,9 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check safety` | passes |
-| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 2 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| `python3 -I docs/work-orders/proof.py views core=400-600 account=100-200 content/en/place/golan-heights.md content/en/topic/the-sanjak-of-alexandretta.md` | core 400 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-51-five.md 10` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 3: every state that the resolutions name, and the United States for 2019, stands on the page or in its list of gaps. |
+| `node .engine/tools/check/second-reader.ts <id>` for each page and card of this order | the line in `content/reviews/pages.json` holds for the present words; a page that waits has a row in `docs/work-orders/QUESTIONS.md` instead |
+| `python3 -I docs/work-orders/proof.py views core=400-600 account=100-200 content/en/place/golan-heights.md content/en/topic/the-sanjak-of-alexandretta.md` | core 400 to 600 words; two accounts or more, each with a citation and at most 200 words, and at most one that stands open; a WARNING on a short account or on the measure 1.5 is answered by the sentence of “A framed page”, step 3. A page that waits has its id in `docs/work-orders/QUESTIONS.md` and is passed over |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-51-five.md 5 content/en/place/golan-heights.md content/en/topic/the-sanjak-of-alexandretta.md` | 0 open, 5 rows for each page: one for each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 3: every state that the resolutions name, and the United States for 2019, stands on the page or in its list of gaps. |
 | `for p in place/golan-heights topic/the-sanjak-of-alexandretta; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines. Where an import made the record, use its id |
 | `npm run check:built` | passes; it holds the pages of the kinds A, B and C to the quiet page, without a card with a picture and without a picture as decoration |
 | `grep -L "The Golan, which Israel has held since June 1967" dist/area/south/index.html dist/map/index.html dist/place/index.html dist/place/golan-heights/index.html` | prints nothing |
@@ -138,4 +158,4 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 ## Hand back
 
-“Hand back, in every order” of this folder's README. Also: for each page: its accounts, each with its source; the accounts that are missing and why; the answers of both readers; the last page read of each source that ends in a judgment or a count.
+“Hand back, in every order” of this folder's README. Also: for each page: its accounts, each with its source; for each account that is missing where you looked, with address and day; which page waits and for what; the answers of both readers; the last page read of each source that ends in a judgment or a count.

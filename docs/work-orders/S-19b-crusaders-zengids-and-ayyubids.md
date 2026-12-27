@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-09 |
-| May run beside | every other order of group B; it shares `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| May run beside | every other order of group B; it shares `content/reviews/pages.json`, `ingest/own-manifest.jsonl`, `site/addresses.lock`, `ingest/reports/private-lists.json` and, for a new source, `schema/sources.json` with what `ingest base` makes of it (“Files that several orders write”) |
 | Model | Opus |
 | Size | estimated: 45 to 75 accounts, from 92 persons of the check list, 16 castles and mosques and 9 battles. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | yes: the page, and every sentence about the taking of a city |
@@ -24,7 +24,7 @@ The page “Crusaders, Zengids and Ayyubids” at `/course/crusaders-zengids-and
 - The record `period/crusaders-zengids-and-ayyubids` of `schema/periods.json`; every record whose age it is, in the classes `state`, `person`, `event`, `monument`, `object`, `work`.
 - **Sources, in the order in which they are opened:** Usama ibn Munqidh in Hitti's translation, `arabsyriangentle00usma`; Ibn al-Qalanisi in Gibb's, `in.ernet.dli.2015.323690`; the Recueil des historiens des croisades, `recueildeshistor01acad` and the next four; Baha al-Din on Saladin, `lifesaladin00condgoog`; van Berchem's journey, `MIFAO37`; the article on the mosque and waterwheels of Hama, `articles/mdpi/`; the volumes on Aleppo of the harvest. Paths of the harvest stand below `$MUSEUM_RAW`. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/period/roman-and-palmyra.md` for the voice and the citations (it is short and has no part for each land; this age needs both); `content/en/person/zenobia.md` and `content/en/state/palmyra.md` for an account.
-- **Files that this order writes:** `content/en/period/crusaders-zengids-and-ayyubids.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; the tension card, if step 6 names one. Nothing under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
+- **Files that this order writes:** `content/en/period/crusaders-zengids-and-ayyubids.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; the tension card, if step 6 names one; `ingest/reports/private-lists.json`. **For a source that has no record:** its row in `schema/sources.json`, and what `ingest base` makes of it: `data/source/`, `ingest/stamps.json`, `ingest/state.json` (“A text and its citations”). Nothing else under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
 
 ## Steps
 
@@ -36,7 +36,9 @@ The page “Crusaders, Zengids and Ayyubids” at `/course/crusaders-zengids-and
    - The coast: Tartus, Margat, Saladin's castle, Arwad to the end
    - The Orontes: Crac des Chevaliers; Shaizar and Usama; the castles of the Ismailis, with a link to S-54b
    - The east: Raqqa and its ware; Ja'bar, where Zengi was killed; Rahba
-3. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026): Saladin Q8581, Nur ad-Din Q312973, Imad ad-Din Zengi Q189550, Usama ibn Munqidh Q451427, Ibn al-Qalanisi Q1356575, Ibn Asakir Q565665, Ibn Arabi Q46420, Shihab al-Din Suhrawardi Q282883, Yaqut al-Hamawi Q316364, Ismat ad-Din Khatun Q6084969, Al-Kamil Q293464, Al-Adil I Q285133, Zengid dynasty Q189545, Ayyubid dynasty Q180114, Burid dynasty Q2294218, County of Tripoli Q272033, Krak des Chevaliers Q177549, Citadel of Salah Ed-Din Q277531, Margat Q906516, Citadel of Aleppo Q206231, Citadel of Damascus Q206246, Nur al-Din Bimaristan Q632127, Great Mosque of al-Nuri Q3397423, Al-Firdaws Madrasa Q4702401, Qal'at Ja'bar Q1857888, Cathedral of Our Lady of Tortosa Q1749276, Battle of Ager Sanguinis Q622184, Siege of Damascus Q382967, Battle of Inab Q1328380, Battle of Harim Q2034912, 1170 Syria earthquake Q55600341, Battle of Ain Jalut Q244356. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
+3. **Places, states, events and works that must have a page** (the Q numbers were read in the harvest on 26 December 2026): Zengid dynasty Q189545, Ayyubid dynasty Q180114, Burid dynasty Q2294218, County of Tripoli Q272033, Krak des Chevaliers Q177549, Citadel of Salah Ed-Din Q277531, Margat Q906516, Citadel of Aleppo Q206231, Citadel of Damascus Q206246, Nur al-Din Bimaristan Q632127, Great Mosque of al-Nuri Q3397423, Al-Firdaws Madrasa Q4702401, Qal'at Ja'bar Q1857888, Cathedral of Our Lady of Tortosa Q1749276, Battle of Ager Sanguinis Q622184, Siege of Damascus Q382967, Battle of Inab Q1328380, Battle of Harim Q2034912, 1170 Syria earthquake Q55600341, Battle of Ain Jalut Q244356. One of these without a record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
+
+   **Persons who get a page where they have a record:** Saladin Q8581, Nur ad-Din Q312973, Imad ad-Din Zengi Q189550, Usama ibn Munqidh Q451427, Ibn al-Qalanisi Q1356575, Ibn Asakir Q565665, Ibn Arabi Q46420, Shihab al-Din Suhrawardi Q282883, Yaqut al-Hamawi Q316364, Ismat ad-Din Khatun Q6084969, Al-Kamil Q293464, Al-Adil I Q285133. Nobody writes down which of them has none, and nobody asks why: the engine leaves out whom it must, and `proof.py names` prints a number.
 4. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
 5. **The five stones.** Open `/course/crusaders-zengids-and-ayyubids/north/` and the same for south, coast, orontes and east. Compare ten records of each with their sources for the right land and age. A wrong one is repaired as “A repair of a record” of this folder's README says.
 6. **The tension cards:** none of its own by section 5 of the frames. If two sources differ on a date, both stand in the text.
@@ -65,10 +67,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py cited 10/4 content/en/period/crusaders-zengids-and-ayyubids.md` | 10 citations or more, 4 sources or more |
 | `python3 -I docs/work-orders/proof.py lands content/en/period/crusaders-zengids-and-ayyubids.md` | the five headings “The north”, “The south”, “The coast”, “The Orontes”, “The east”, in this order, each with a sentence and a citation or with the plain sentence that little is known |
 | `python3 -I docs/work-orders/proof.py accounts S-19b`, after the build | 0 missing, outside the form (120 to 300 words) or without a page |
-| `python3 -I docs/work-orders/proof.py names S-19b`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py names S-19b`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md`; of the persons without a record it prints a number alone |
 | `test -f dist/course/crusaders-zengids-and-ayyubids/index.html && echo there` | there |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back
 
-“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; accounts written; names that are not in the import.
+“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; accounts written; the places, states, events and works of step 3 that are not in the import, and of its persons the number alone.

@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-40 |
-| May run beside | every other order of group B, the other two orders of gates among them; it shares `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| May run beside | every other order of group B, the other two orders of gates among them; it shares `ingest/own-manifest.jsonl`, `ingest/alt.json`, `site/addresses.lock`, `ingest/reports/private-lists.json` and, for a new source, `schema/sources.json` (“Files that several orders write”) |
 | Model | Opus |
 | Size | Six gates of 600 to 1,200 words, each with five to eight parts |
 | Second reader | no: no gate touches a subject of the frames |
@@ -23,7 +23,7 @@ Six more gates stand open: the numbers 7 to 12 of the list. Each sets two things
 - `docs/work-orders/stories-for-the-founder.md`, the numbers 7 to 12: title, line, kind, halves, stops by record id, sources.
 - **Example:** `content/en/story/three-years.md` with its `.cites.json`: the head has `title`, `kind` and `line`; a part has `:: place`, `:: period`, `:: picture` and `:: see`.
 - The records and accounts of the stops. Record class: `story`, made by the build from the file; no record of another class is changed.
-- Files that this order writes: `content/en/story/<slug>.md`, one for each gate, with its `.cites.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
+- Files that this order writes: `content/en/story/<slug>.md`, one for each gate, with its `.cites.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; rows of `ingest/alt.json`; `ingest/reports/private-lists.json`; for a new source `schema/sources.json` and what `ingest base` makes of it.
 
 ## Steps
 
@@ -38,7 +38,7 @@ Six more gates stand open: the numbers 7 to 12 of the list. Each sets two things
 
 The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
 
-- The title, the halves and the stops are those of the list. Nobody swaps one gate for another.
+- The title, the halves and the stops are those of the list; only a stop whose record has gone is replaced, as step 1 says. Nobody swaps one gate for another.
 - No sentence on a subject of the frames beyond one dated line. No “imagine”, no invented speech, no feeling put into a person of the past.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
@@ -49,10 +49,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `git diff --name-only --diff-filter=A main -- content/en/story` piped to `grep -c '\.md$'` | six: the numbers 7 to 12 of the list, or fewer with a row in `docs/work-orders/QUESTIONS.md` |
+| `git diff --name-only --diff-filter=A main...HEAD -- content/en/story` piped to `grep -c '\.md$'` | six: the numbers 7 to 12 of the list, or fewer with a row in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py parts` with the new gates | each 600 to 1,200 words and five to eight parts; the first two name a picture, a place or a record; each part has a citation |
 | `python3 -I docs/work-orders/proof.py cited 5/3` with the new gates | 5 citations or more and 3 sources or more in each |
-| `for f in content/en/story/*.md; do s=$(basename $f .md); if ! test -f dist/gate/$s/index.html; then echo $s; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md` |
+| `for f in $(git diff --name-only --diff-filter=A main...HEAD -- content/en/story | grep "\.md$"); do s=$(basename $f .md); if ! test -f dist/gate/$s/index.html; then echo $s; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md` |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

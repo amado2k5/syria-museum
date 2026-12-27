@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-09 |
-| May run beside | every other order of group B; it shares `ingest/places.json` and `ingest/order.json` with the other lands when it repairs a record, and `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` with all (“Files that several orders write”) |
+| May run beside | every other order of group B; it shares `ingest/places.json` and `ingest/order.json` with the other lands when it repairs a record, and `content/reviews/pages.json`, `ingest/own-manifest.jsonl`, `site/addresses.lock`, `ingest/reports/private-lists.json` and, for a new source, `schema/sources.json` with what `ingest base` makes of it, with all (“Files that several orders write”) |
 | Model | Opus |
 | Size | estimated: 50 to 75 accounts of places. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | no |
@@ -24,14 +24,14 @@ The page “The east” at `/area/east/` tells this land with its rivers, towns,
 - The record `area/east` in `data/area/schema-00.jsonl`; the places, monuments, events and roads whose land it is.
 - **Measured on 26 December 2026** with the units of the UN of 2017 over `index/wikidata/compact.jsonl.gz` and the check lists: 2,884 items with a position in the governorates of Raqqa, Deir ez-Zor and al-Hasakah and in the eastern parts of Homs and Hama; 103 of the 1,000 best-known places and 97 buildings and sites of the check lists.
 - **Sources, in the order in which they are opened:** Musil, `palmyrenatopogra00musi` and `middleeuphratest00musi_0`; Bell's diaries and pictures (`gertrude-bell`); Sarre and Herzfeld, `archaologischere01sarr`; Oppenheim on Tell Halaf, `dertellhalafundd0010oppe`, read and cited; the open sets on kites and herders, `zenodo` in `globalkites-desert-kites`; the item and article of each town; the Handbook, `handbksyria`. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
-- **Example:** `content/en/place/palmyra.md` and `content/en/place/dura-europos.md`; `data/place/palmyra-00.jsonl`.
-- **Files that this order writes:** `content/en/area/east.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. Nothing under `data/` by hand: a record is repaired as “A repair of a record” of this folder's README says.
+- **Example:** `content/en/place/palmyra.md` and `content/en/place/dura-europos.md`; `data/place/selected-palmyra-00.jsonl`.
+- **Files that this order writes:** `content/en/area/east.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `ingest/reports/private-lists.json`. **For a source that has no record:** its row in `schema/sources.json`, and what `ingest base` makes of it: `data/source/`, `ingest/stamps.json`, `ingest/state.json` (“A text and its citations”). Nothing else under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
 
 ## Steps
 
 1. Branch `wo/S-24-east` from `main`. List the records of the land by class, age and importance.
 2. **The text of the land,** as “A land”, step 1, says. It must tell, each with a source: the Euphrates with its two rivers from the north, Balikh and Khabur; the steppe and its herders, wells and salt; Palmyra's spring; the mounds of the Jazira; new towns of the 1920s and later; the dam of 1973 and its lake; cotton, wheat and oil; the languages Arabic, Kurdish, Syriac and Armenian where a source counts or names them.
-3. **Towns that must have a page** (Q numbers read in the harvest): Palmyra Q5747, Tadmur Q938457, Raqqa Q283368, Deir ez-Zor Q239097, Hasakah Q311321, Qamishli Q212757, Abu Kamal Q152828, Tell Abyad Q1896205, Mayadin Q310895, Tabqa Q1822804, ديرك المدينة الكوردية Q2603127, Amoudah Q481427, Ras al-Ayn Q1023330, Ayn Issa Q12247256, Al-Sukhnah Q2053494.
+3. **Towns that must have a page** (Q numbers read in the harvest): Palmyra Q5747, Tadmur Q938457, Raqqa Q283368, Deir ez-Zor Q239097, Hasakah Q311321, Qamishli Q212757, Abu Kamal Q152828, Tell Abyad Q1896205, Mayadin Q310895, Tabqa Q1822804, al-Malikiyah Q2603127, Amoudah Q481427, Ras al-Ayn Q1023330, Ayn Issa Q12247256, Al-Sukhnah Q2053494.
 4. **Rivers, mountains and lakes that must have a page:** Euphrates Q34589, Khabur River Q685344, Balikh River Q815591, Çağ Çağ Creek Q3309873, Jebel Bishri Q12204720, Syrian Desert Q339162, Upper Mesopotamia Q311819, Euphrates Lake Q979315.
 5. **Sites that must have a page:** Mari Q244762, Dura-Europos Q464266, Tell Abu Hureyra Q1754526, Tell Halaf Q2142541, Tell Brak Q978443, Circesium Q1092772, Terqa Q644872, Tell Leilan Q588192, Resafa Q631407, Qasr al-Hayr al-Sharqi Q1149473, Hamoukar Q1536445, Tell el Fakhariya Q1149666, Halabiye Q903630, Zalabiye Q144924, Chagar Bazar Q4120161, Tell Beydar Q1658146, Dūr-Katlimmu Q487614, Tell Sabi Abyad Q1147286, Qalʿat ar-Rahba Q1309261, Tell Chuera Q1693787, Tell Barri Q3822951, Tell Zeidan Q7697534, Bouqras Q4950065, Fakhr-al-Din al-Maani Castle Q458776. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
 6. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: places and roads. The account of a building or of a battle belongs to its age. For a town: where it lies, since when it is attested and by what, what its people lived from, and what a visitor of today would see, each only as far as a source says so.
@@ -64,7 +64,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py accounts S-24`, after the build | 0 missing, outside the form (120 to 300 words) or without a page |
 | `python3 -I docs/work-orders/proof.py names S-24`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md` |
 | `test -f dist/area/east/index.html && echo there` | there |
-| `git diff --stat main -- ingest/places.json ingest/wikidata.json data` | empty, or the rows of the repair and the records that they changed |
+| `git diff --stat main -- ingest/places.json ingest/wikidata.json data` | the records of new sources in `data/source/`, the rows of a repair and the records that they changed, and nothing else |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

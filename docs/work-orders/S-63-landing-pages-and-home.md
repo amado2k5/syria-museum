@@ -33,7 +33,8 @@ The home page and each page behind a word of the header show the real museum: tr
 4. Places, Alphabets, Crafts, People, Gates and the lists A to Z, each with its blocks in the order written in its section. Each number is counted from the data and has its `data-claim`, as section 6 asks.
 5. **The Orontes as a third column.** The concept and section 7 leave it to the number of records. The rule: count the records of the Orontes, the north and the south in each age (S-09's table). When the Orontes has at least four fifths of the smaller of the other two in nine ages or more, it gets a third column on screens of 1,200 pixels or wider, in the blocks 4 and 6 of section 2.4 alone. Else nothing changes. Write the count and the answer into `docs/engineering/decisions.md`.
 6. The pages `/course/<age>/<land>/`: all eighty are there. One without a record says so in the words of `cross.none`, and leads on to the next age of the same land.
-7. Walk from every word of the header to a record and back without the browser's Back key. Repair in the theme.
+7. **What the museum promises.** The smoke test of a deploy asks for one page of each family in `families` of `site/promises.json`. The content orders have made families that the slice did not have. Add one line, sorted by name, for each class that now has a page in `dist/`: `area`, `event`, `group`, `holder`, `monument`, `route`, `source`, `state`, `topic`, `work`, each as `"event": "/event/"`; the script pages as `"script": "/script/"`. A class without a page gets no line. No other part of the file changes: `atlas` belongs to S-60.
+8. Walk from every word of the header to a record and back without the browser's Back key. Repair in the theme.
 
 ## Rules of this order
 
@@ -53,11 +54,12 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `npm run check:built` | passes; every `data-claim` equals its count |
+| `node .engine/tools/deploy/smoke.mjs --files-only`, after the build | passes |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-63-blocks.md 9` | one row for each landing page: address, the blocks that its section names, the blocks in the built page in their order, and last “the same” or what was left out by which rule; 0 open |
 | `ls -d dist/course/*/*/` piped to `wc -l` | 80 |
 | `grep -o 'id="c-[a-z0-9-]*"' dist/course/index.html` piped to `sort -u` and `wc -l` | 16 |
 | `grep -c -i orontes docs/engineering/decisions.md` | 1 or more: the count and the answer of step 5 |
-| `npm run check`, `npm run build`, `npm run check:built`, `npm run check:browser` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, and then `npm run check`, `npm run build`, `npm run check:built`, `npm run check:browser` | all pass; `ingest/reports/private-lists.json` is committed, and made again after `main` is merged in |
 
 ## Hand back
 

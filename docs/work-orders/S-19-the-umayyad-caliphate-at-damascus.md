@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-09; S-54b for the links, which wait until those pages are read |
-| May run beside | every other order of group B; it shares `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| May run beside | every other order of group B; it shares `content/reviews/pages.json`, `ingest/own-manifest.jsonl`, `site/addresses.lock`, `ingest/reports/private-lists.json` and, for a new source, `schema/sources.json` with what `ingest base` makes of it (“Files that several orders write”) |
 | Model | Opus |
 | Size | estimated: 60 to 110 accounts: the check list has 225 persons who died in these years, most of them known from the whole Muslim world; the half of importance 2 decides which of them get one. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | yes: the page, and every account of a Companion, of a caliph and of a battle of these years |
@@ -24,7 +24,7 @@ The page “The coming of Muslim rule and the Umayyad caliphate at Damascus” a
 - The record `period/the-coming-of-muslim-rule-and-the-umayyad-caliphate-at-damascus` of `schema/periods.json`; every record whose age it is, in the classes `state`, `person`, `event`, `monument`, `object`, `work`.
 - **Sources, in the order in which they are opened:** al-Baladhuri in Hitti's English, printed in 1916 (`originsofislamic01albauoft`, in the queue of the ground work: count its line first); until it comes, the Arabic text; Ibn Kathir on the taking of Damascus, `texts/wikisource/ar/`; Wellhausen 1902, `dasarabischerei00wellgoog`; Lammens, `LammensYazid`, for facts and never for his judgments; Michael the Syrian, `chroniquedemiche01mich`; the early mosques of Open Context, `early-islamic-mosques`; the article on the mosque with its revision; Unicode and the coins for the first Arabic money. Paths of the harvest stand below `$MUSEUM_RAW`. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/period/roman-and-palmyra.md` for the voice and the citations (it is short and has no part for each land; this age needs both); `content/en/person/zenobia.md` and `content/en/state/palmyra.md` for an account.
-- **Files that this order writes:** `content/en/period/the-coming-of-muslim-rule-and-the-umayyad-caliphate-at-damascus.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; the tension card, if step 6 names one. Nothing under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
+- **Files that this order writes:** `content/en/period/the-coming-of-muslim-rule-and-the-umayyad-caliphate-at-damascus.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; the tension card, if step 6 names one; `ingest/reports/private-lists.json`. **For a source that has no record:** its row in `schema/sources.json`, and what `ingest base` makes of it: `data/source/`, `ingest/stamps.json`, `ingest/state.json` (“A text and its citations”). Nothing else under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
 
 ## Steps
 
@@ -36,7 +36,9 @@ The page “The coming of Muslim rule and the Umayyad caliphate at Damascus” a
    - The coast: the first ships; Arwad
    - The Orontes: Homs as an army's district; Khalid ibn al-Walid
    - The east: the palaces of the steppe, Qasr al-Hayr al-Sharqi and al-Gharbi; Resafa under Hisham; Raqqa
-3. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026): Umayyad Caliphate Q8575586, Umayyad dynasty Q45646, Umayyad Mosque Q183562, Abd al-Malik ibn Marwan Q36788, Al-Walid I Q284003, Umar II Q298403, Hisham ibn Abd al-Malik Q128332, Sulayman ibn Abd al-Malik Q284233, Yazid I Q217442, John of Damascus Q51884, Al-Akhtal al-Taghlibi Q2385789, Ibn Shihab al-Zuhri Q3791575, Khalid ibn al-Walid Q26918, Qasr al-Hayr al-Sharqi Q1149473, Qasr al-Hayr al-Gharbi Q2277692, Jabiyah Q3607443, Battle of Bosra Q2756897, Siege of Damascus Q639827, Siege of Emesa Q3625476, Battle of Yarmouk Q194226, Siege of Aleppo Q2563208, Battle of Marj al-Rahit Q2281774, Battle of the Zab Q289492, Qubbat al-Khazna Q7269646. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
+3. **Places, states, events and works that must have a page** (the Q numbers were read in the harvest on 26 December 2026): Umayyad Caliphate Q8575586, Umayyad dynasty Q45646, Umayyad Mosque Q183562, Qasr al-Hayr al-Sharqi Q1149473, Qasr al-Hayr al-Gharbi Q2277692, Jabiyah Q3607443, Battle of Bosra Q2756897, Siege of Damascus Q639827, Siege of Emesa Q3625476, Battle of Yarmouk Q194226, Siege of Aleppo Q2563208, Battle of Marj al-Rahit Q2281774, Battle of the Zab Q289492, Qubbat al-Khazna Q7269646. One of these without a record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
+
+   **Persons who get a page where they have a record:** Abd al-Malik ibn Marwan Q36788, Al-Walid I Q284003, Umar II Q298403, Hisham ibn Abd al-Malik Q128332, Sulayman ibn Abd al-Malik Q284233, Yazid I Q217442, John of Damascus Q51884, Al-Akhtal al-Taghlibi Q2385789, Ibn Shihab al-Zuhri Q3791575, Khalid ibn al-Walid Q26918. Nobody writes down which of them has none, and nobody asks why: the engine leaves out whom it must, and `proof.py names` prints a number.
 4. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
 5. **The five stones.** Open `/course/the-coming-of-muslim-rule-and-the-umayyad-caliphate-at-damascus/north/` and the same for south, coast, orontes and east. Compare ten records of each with their sources for the right land and age. A wrong one is repaired as “A repair of a record” of this folder's README says.
 6. **The tension card** “The Umayyads, praised and blamed” is written by S-54b and stands on this page once it has its line. This order writes none.
@@ -66,10 +68,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py cited 10/4 content/en/period/the-coming-of-muslim-rule-and-the-umayyad-caliphate-at-damascus.md` | 10 citations or more, 4 sources or more |
 | `python3 -I docs/work-orders/proof.py lands content/en/period/the-coming-of-muslim-rule-and-the-umayyad-caliphate-at-damascus.md` | the five headings “The north”, “The south”, “The coast”, “The Orontes”, “The east”, in this order, each with a sentence and a citation or with the plain sentence that little is known |
 | `python3 -I docs/work-orders/proof.py accounts S-19`, after the build | 0 missing, outside the form (120 to 300 words) or without a page |
-| `python3 -I docs/work-orders/proof.py names S-19`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py names S-19`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md`; of the persons without a record it prints a number alone |
 | `test -f dist/course/the-coming-of-muslim-rule-and-the-umayyad-caliphate-at-damascus/index.html && echo there` | there |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back
 
-“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; accounts written; names that are not in the import.
+“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; accounts written; the places, states, events and works of step 3 that are not in the import, and of its persons the number alone.

@@ -58,12 +58,12 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `wc -l data/object/*.jsonl` | at least 800 and at most 2,200 records; the number is named by holder |
+| `python3 -I docs/work-orders/proof.py count "ingest/objects-*" object least=800 most=2200` | at least 800 and at most 2,200 records of the importers of holders, with the number of each holder. The records of S-08 are not among them |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-05-reader.md 100` | 100 rows, 0 open: object, sentence on its provenance, the holder's words, and last the answer |
-| `cat data/object/*.jsonl` piped to `grep -v held_by` and `wc -l` | 1: the column of Palmyra, which stands in its place |
+| `python3 -I docs/work-orders/proof.py count "ingest/objects-*" object lacks=held_by most=0` | 0 of them are without a holder |
 | `grep -rl -e altar-95-28 -e funerary-relief-98-19-3 -e funerary-relief-01-25-6 -e cloth-of-twill-weave data content site ingest schema` | `schema/former.json` and `site/addresses.lock`, nothing else |
 | `node .engine/bin/museum.ts check addresses` | passes |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, and then `npm run check`, `npm run build`, `npm run check:built` | all pass; `ingest/reports/private-lists.json` is committed, and made again after `main` is merged in |
 
 ## Hand back
 

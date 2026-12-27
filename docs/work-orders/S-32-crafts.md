@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-05; S-06; S-09 |
-| May run beside | every other order of group B; it shares `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| May run beside | every other order of group B; it shares `ingest/order.json`, `ingest/own-manifest.jsonl`, `site/addresses.lock`, `ingest/reports/private-lists.json` and, for a new source, `schema/sources.json` (“Files that several orders write”) |
 | Model | Opus |
 | Size | 8 to 12 pages of crafts. Measured on 26 December 2026 in the 1,327 records of the Met: 358 of ceramics, 213 of glass, 269 seals, 40 of metal and 25 of silver and copper, 38 textiles and 8 dresses, 31 musical instruments, 26 leaves and books, 20 of jewellery, 19 funerary reliefs, 11 of wood |
 | Second reader | no; the second reader of S-05 has read the holders' words |
@@ -22,7 +22,7 @@ A visitor sees how a thing was made: the furnace, the loom, the wheel, and one r
 
 - **Sources:** the holders' own texts on each kind of thing; the study of Islamic glass, `articles/pmc/PMC10246801/`; that on calligraphy at Hama and those on houses, `articles/mdpi/`; Russell 1794, `naturalhistoryof01russ`; the Handbook of Syria, `handbksyria`, on industries; Kurd Ali on trades, `books-public-domain/aco/auc_aco000349/` and the volumes beside it; UNESCO's pages on living heritage, a link only, because their host refuses us. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - Record class: `topic`, kinds `craft`, `art-form` and `technology`. The slice has none of these kinds: see `topic/palmyrene-script` for the form of a topic, and the engine's `docs/engineering/02-architecture.md`, section 5.
-- **Files that this order writes:** `ingest/selected/crafts.json` and its step; `schema/record-fixes.json` for edges `example_of`; `content/en/topic/<slug>.md`; `ingest/own-manifest.jsonl`.
+- **Files that this order writes:** `ingest/selected/crafts.json`, and at the end of `ingest/order.json` its step `{ "name": "crafts", "run": "selected", "stage": "library", "list": "crafts" }`; for a new source `schema/sources.json` and what `ingest base` makes of it; `ingest/reports/private-lists.json`; `schema/record-fixes.json` for edges `example_of`; `content/en/topic/<slug>.md`; `ingest/own-manifest.jsonl`.
 
 ## Steps
 
@@ -70,7 +70,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `python3 -I docs/work-orders/proof.py words 250-500 content/en/topic/*.md` with the texts of this order | each 250 to 500 words |
+| `python3 -I docs/work-orders/proof.py words 250-500` with `content/en/topic/<slug>.md` of each craft that gets a page, by name | each 250 to 500 words |
 | `python3 -I docs/work-orders/proof.py cited 5/2` with the texts of this order | 5 citations or more, 2 sources or more in each |
 | `for p in topic/glassmaking topic/ceramics topic/seal-cutting topic/metalwork topic/weaving topic/woodwork topic/stone-carving topic/soap-of-aleppo topic/waterwheels; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The other crafts by their count |
 | `grep -c "The first crafts are not laid yet" dist/topic/index.html` | 0 |

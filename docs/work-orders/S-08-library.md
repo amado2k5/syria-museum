@@ -35,7 +35,7 @@ Every book, article and inscription that a page cites has its own page: title, a
 6. Add the steps `library` and `inscriptions` after the routes. Plan, import. The slice's column of Zenobia is number 293 of the edition that the table of Palmyra names: one stone, one record. Look which id the importer gives it, and let the slice's record win by its `ext`. If the import gave the stone another id all the same, the row of `schema/former.json` is written after the import.
 7. For each book that a content order names, look whether its title page and its page index are there. What is missing goes into one request to `ground-work`: the item, and the pages that are cited.
 8. Write `docs/work-orders/books-by-order.md`: a part `## S-…` for each order from S-10 to S-55 with the sources of the harvest that serve it, by `source/…` id: the volumes on Damascus (224 of the 400), Aleppo (38), Homs and Hama; the articles by their place; the archives of Oracc by their city. The content orders read this list first.
-9. **The communities' own books,** in the same file under `## S-30a`, `## S-30b` and `## S-30c`: the volumes whose author says that they belong to the community. Known so far, by the folder below `books-public-domain/aco/`: Druze `aub_aco000253`, `aub_aco001906`; Alawite `nyu_aco001345`, `princeton_aco001553`; Syriac `aub_aco000557`, `aub_aco001635`; Maronite `aub_aco000377` to `aub_aco000379`; Orthodox and Melkite `aub_aco000353`, `aub_aco001311`, `nyu_aco001004`, `nyu_aco001698`. Read each title page and preface, and write down who the author says to be, with the page.
+9. **The communities' own books,** in the same file under `## S-30a`, `## S-30b` and `## S-30c`: the volumes whose author or publisher belongs to the community. For every volume the file says **yes** or **no**, with the page on which the author says so; a book about a community by somebody else is a no. The list to begin with, by the folder below `books-public-domain/aco/`, stands in S-30a and S-30b with its first answers, which come from the catalogue: read each title page and preface, and write down who the author says to be. An answer that the book changes goes to these orders in the pull request.
 10. Import again, check, build, `addresses:lock`.
 
 ## Rules of this order
@@ -56,11 +56,12 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `wc -l data/source/*.jsonl` | 42 in `schema-00.jsonl`, and in the files of the library one record for each distinct work of the inputs; the plan's number and this one are the same |
+| `python3 -I docs/work-orders/proof.py count ingest/base source least=43` | 43 or more: the sources of S-01, and those that another order has added since |
+| `python3 -I docs/work-orders/proof.py count ingest/library source least=1` | one record for each distinct work of the inputs; the plan's number and this one are the same |
 | `grep -c '^## S-' docs/work-orders/books-by-order.md` | 39: one part for each order from S-10 to S-55; a part without a source names the request |
 | `grep -c PAT docs/work-orders/proof/S-08-palmyra.md` | 1 or more: the table of ten inscriptions of Palmyra that were compared with the data file, one of them the column of Zenobia |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-08-palmyra.md 10` | 10 rows, 0 open |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, and then `npm run check`, `npm run build`, `npm run check:built` | all pass; `ingest/reports/private-lists.json` is committed, and made again after `main` is merged in |
 
 ## Hand back
 

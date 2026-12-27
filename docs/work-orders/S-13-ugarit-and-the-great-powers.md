@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-09 |
-| May run beside | every other order of group B; it shares `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| May run beside | every other order of group B; it shares `content/reviews/pages.json`, `ingest/own-manifest.jsonl`, `site/addresses.lock`, `ingest/reports/private-lists.json` and, for a new source, `schema/sources.json` with what `ingest base` makes of it (“Files that several orders write”) |
 | Model | Opus |
 | Size | estimated: 12 to 25 accounts, from 5 persons, 14 places and 1 battle of the check lists, and the tablets of S-08. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | yes: the page, and every sentence about the alphabet and about the battle of Kadesh |
@@ -24,7 +24,7 @@ The page “Ugarit and the great powers” at `/course/ugarit-and-the-great-powe
 - The record `period/ugarit-and-the-great-powers` of `schema/periods.json`; every record whose age it is, in the classes `state`, `person`, `event`, `monument`, `object`, `work`.
 - **Sources, in the order in which they are opened:** Oracc `aemw-ugarit`, `aemw-alalakh-idrimi`, `aemw-amarna` and `aemw` (`cc0`); the open table of the tablets of Ugarit, `zenodo` 12820382; the letters of Amarna in Knudtzon, `dieelamarnatafel01knud` and `dieelamarnatafel02knud`; Breasted on Kadesh 1903, `battleofkadeshst00breauoft`; the Met's things of Mitanni. Paths of the harvest stand below `$MUSEUM_RAW`. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example:** `content/en/period/roman-and-palmyra.md` for the voice and the citations (it is short and has no part for each land; this age needs both); `content/en/person/zenobia.md` and `content/en/state/palmyra.md` for an account.
-- **Files that this order writes:** `content/en/period/ugarit-and-the-great-powers.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; the tension card, if step 6 names one. Nothing under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
+- **Files that this order writes:** `content/en/period/ugarit-and-the-great-powers.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; the tension card, if step 6 names one; `ingest/reports/private-lists.json`. **For a source that has no record:** its row in `schema/sources.json`, and what `ingest base` makes of it: `data/source/`, `ingest/stamps.json`, `ingest/state.json` (“A text and its citations”). Nothing else under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
 
 ## Steps
 
@@ -36,7 +36,9 @@ The page “Ugarit and the great powers” at `/course/ugarit-and-the-great-powe
    - The coast: Ugarit: its harbour, its merchants, its queens, its scribes and their signs, its last letters; the seals and ivories; Amurru
    - The Orontes: Kadesh: the battle by the Egyptian and by the Hittite account; Qatna's royal tomb
    - The east: Washukanni, whose place is not sure; Terqa and the Khabur
-3. **Names that must have a page** (the Q numbers were read in the harvest on 26 December 2026): Ugarit Q191369, Royal Palace of Ugarit Q3273822, Minet el-Beida Q3314947, Ras Ibn Hani Q1438447, Mitanni Q178665, Amurru kingdom Q481766, Kadesh Q690035, Battle of Kadesh Q203729, Emar Q1196243, Ain Dara Q1807968, Benteshina Q181253, Niqmepa Q365686, Ahatmilku Q4695015, Piyassili Q264523, Baal with Thunderbolt Q3501413, Baal Cycle Q2735731, Royal Hypogeum of Qatna Q113540761. The coffin of the king of Qatna and the last letters of Ugarit may have a page from S-08: look at the library first. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
+3. **Places, states, events and works that must have a page** (the Q numbers were read in the harvest on 26 December 2026): Ugarit Q191369, Royal Palace of Ugarit Q3273822, Minet el-Beida Q3314947, Ras Ibn Hani Q1438447, Mitanni Q178665, Amurru kingdom Q481766, Kadesh Q690035, Battle of Kadesh Q203729, Emar Q1196243, Ain Dara Q1807968, Baal with Thunderbolt Q3501413, Baal Cycle Q2735731, Royal Hypogeum of Qatna Q113540761. The coffin of the king of Qatna and the last letters of Ugarit may have a page from S-08: look at the library first. One of these without a record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
+
+   **Persons who get a page where they have a record:** Benteshina Q181253, Niqmepa Q365686, Ahatmilku Q4695015, Piyassili Q264523. Nobody writes down which of them has none, and nobody asks why: the engine leaves out whom it must, and `proof.py names` prints a number.
 4. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: 120 to 300 words, three citations, two sources.
 5. **The five stones.** Open `/course/ugarit-and-the-great-powers/north/` and the same for south, coast, orontes and east. Compare ten records of each with their sources for the right land and age. A wrong one is repaired as “A repair of a record” of this folder's README says.
 6. **The tension cards:** none of its own by section 5 of the frames. If two sources differ on a date, both stand in the text.
@@ -65,10 +67,10 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py cited 10/4 content/en/period/ugarit-and-the-great-powers.md` | 10 citations or more, 4 sources or more |
 | `python3 -I docs/work-orders/proof.py lands content/en/period/ugarit-and-the-great-powers.md` | the five headings “The north”, “The south”, “The coast”, “The Orontes”, “The east”, in this order, each with a sentence and a citation or with the plain sentence that little is known |
 | `python3 -I docs/work-orders/proof.py accounts S-13`, after the build | 0 missing, outside the form (120 to 300 words) or without a page |
-| `python3 -I docs/work-orders/proof.py names S-13`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py names S-13`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md`; of the persons without a record it prints a number alone |
 | `test -f dist/course/ugarit-and-the-great-powers/index.html && echo there` | there |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back
 
-“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; accounts written; names that are not in the import.
+“Hand back, in every order” of this folder's README. Also: the number of words and citations of the page; accounts written; the places, states, events and works of step 3 that are not in the import, and of its persons the number alone.

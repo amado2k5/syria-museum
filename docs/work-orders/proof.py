@@ -5,7 +5,9 @@ Run it from the root of the museum:  python3 -I docs/work-orders/proof.py <comma
   words [600-900] <text> …      words of each text, without its head, headings, citations and directives; with limits: which text is outside
   cited [10/4] <text> …         citations, and the number of different sources; with limits: the least of each
   views [core=300-600] [account=100-200] [page=400-700] <text> …
-                                words of the agreed core and of each `:: view`; the longest account against the shortest, at most 1.5
+                                words of the agreed core and of each `:: view`; a short account and a longest one above 1.5 times the shortest give a
+                                WARNING and no fault: an account may be short when its sources say no more, and the page says so.
+                                One account may be the sentence "The museum has found no published text of ..." with its citation, and has no limit
   lands <text of an age> …      the five headings in their order, each with a citation or with the sentence that little is known; an opening before them
   since <year>                  the events that began in that year or later: which have neither the flag `contested` nor a frame
   parts <gate> …                words and citations of each part, the stops without a record; the first two parts name a picture, a place or a record
@@ -13,9 +15,14 @@ Run it from the root of the museum:  python3 -I docs/work-orders/proof.py <comma
   accounts <order>              the rows of docs/work-orders/accounts.md of that order: no text, outside the form (120 to 300 words, 3 citations,
                                 2 sources), or no page in dist/
   accounts all                  the whole table: rows by order, records that stand twice, unknown orders, first ranks without a row
-  names <order>                 the Q numbers under "must have a page" in that order: record, and page in dist/; a row of QUESTIONS.md excuses one
+  names <order>                 the Q numbers under "must have a page" in that order: record, and page in dist/; a row of QUESTIONS.md excuses one.
+                                Persons stand under "get a page where they have a record": one without a record is counted and never named
+  count <prov.by> <class> [has=<word>] [lacks=<word>] [least=<n>] [most=<n or n%>]
+                                the records of one importer ("ingest/objects-*" is all of a kind), and those of them that have or lack a word
+  unwritten                     how often the pages of /az/group/ say "Its page is not written yet." against the records of the class group without a page
   lies <order>                  the pairs "Q… north of Q…" and "Q… east of Q…" of that order, against the records
   table <file> [n]              the rows of the first table of a file; a row whose last cell is empty is open; n is the least number
+                                with texts after n: n rows for each text that goes in (a page that waits is not counted)
   shared <order>                the table “The shared subjects” of README.md: each record that the order makes is there, with the right `own`
   base                          the lists of S-01: ages, holders, sources, states.json, caution.json, former.json, the own files
   contested                     the rows "contested" of ingest/places.json and ingest/wikidata.json against the flags in data/
@@ -25,6 +32,7 @@ Run it from the root of the museum:  python3 -I docs/work-orders/proof.py <comma
 It ends with 1 when something is missing.
 """
 import collections
+import fnmatch
 import glob
 import hashlib
 import json
@@ -34,6 +42,7 @@ import re
 import subprocess
 import sys
 
+GAP = re.compile(r'(?m)^The museum has found no published text of ')
 CITE = re.compile(r'\{cite:([^\s}]+)[^}]*\}')
 
 
@@ -195,16 +204,21 @@ def c_views(args):
             elif not views:
                 core.append(line)
         n = words('\n'.join(core))
-        say = [(n, 'agreed core', out(n, 'core'))]
+        say, gaps = [(n, 'agreed core', out(n, 'core'))], []
         for label, lines in views:
             body = '\n'.join(lines)
-            wrong = out(words(body), 'account') or ('' if CITE.search(body) else 'NO CITATION')
-            say.append((words(body), label, wrong))
+            gap = bool(GAP.search(body))
+            n = words(body)
+            short = bool(size['account']) and n < size['account'][0] and not gap
+            wrong = ('' if gap or short else out(n, 'account')) or ('' if CITE.search(body) else 'NO CITATION')
+            gaps.append(gap)
+            say.append((n, label + (f' - WARNING: below {size["account"][0]}; does the page say that its sources say no more?' if short else ''), wrong))
         whole = words(text(f))
         say.append((whole, 'the whole page', out(whole, 'page')))
-        sizes = [words('\n'.join(x)) for _, x in views]
+        sizes = [words('\n'.join(x)) for (_, x), gap in zip(views, gaps) if not gap]
         ratio = max(sizes) / max(min(sizes), 1) if sizes else 0
-        say.append((f'{ratio:.2f}', 'longest against shortest', 'MORE THAN 1.5' if ratio > 1.5 else ''))
+        say.append((f'{ratio:.2f}', 'longest against shortest' + (' - WARNING: more than 1.5; does the page say that a source says no more?' if ratio > 1.5 else ''), ''))
+        say.append((sum(gaps), 'accounts without a published text', 'MORE THAN 1: THE PAGE WAITS' if sum(gaps) > 1 else ''))
         say.append((len(views), 'accounts', 'FEWER THAN 2' if len(views) < 2 else ''))
         print(f)
         for row in say:
@@ -358,13 +372,13 @@ def c_base(_):
         bad.append('the last age needs "end": null')
     bad += [f'age {c["n"]} has no line' for c in chapters if not c.get('long')]
     units = load('schema/admin.json')['units']
-    held = [u for a in load('schema/areas.json')['areas'] for u in a.get('units', [])]
+    held = [u for a in load('schema/areas.json')['areas'] for u in a.get('units', []) if not re.fullmatch(r'Q\d+', u)]
     if len(units) != 14 or sorted(held) != sorted(u['unit'] for u in units):
         bad.append(f'{len(units)} governorates, and the lands hold {len(held)}; both are 14')
     known = {s['id'] for s in load('schema/sources.json')['sources']}
     holders = load('schema/holders.json')['holders']
-    if len(holders) < 21 or len(known) < 42:
-        bad.append(f'{len(holders)} holders and {len(known)} sources; at least 21 and 42 are asked')
+    if len(holders) < 21 or len(known) < 43:
+        bad.append(f'{len(holders)} holders and {len(known)} sources; at least 21 and 43 are asked')
     former = load('schema/former.json')['former']
     for old, new in (('source/met-open-access', 'source/met'), ('source/cleveland-open-access', 'source/cleveland'), ('source/princeton-art-museum', 'source/princeton')):
         if former.get(old) != new:
@@ -397,10 +411,7 @@ def c_contested(_):
         want.update({r[0]: r[1] for r in load(f)['contested']})
     by = {str(r['ext']['wikidata']): r for r in records().values() if r.get('ext', {}).get('wikidata')}
     bare = [by[q]['id'] for q in want if q in by and 'contested' not in by[q].get('flags', [])]
-    for q in want:
-        if q not in by:
-            print('no record:', q, want[q], sep='\t')
-    print(f'{len(want)} rows, {len(bare)} records without the flag', *bare)
+    print(f'{len(want)} rows, {sum(q not in by for q in want)} of them without a record, {len(bare)} records without the flag', *bare)
     return bare
 
 
@@ -429,25 +440,62 @@ def c_pictures(_):
 
 def c_names(args):
     steps = order_file(args[0]).split('\n## Steps')[1].split('\n## Rules')[0]
-    want = []
+    want, people = [], []
     for line in steps.splitlines():
-        if 'must have a page' in line:
-            want += re.findall(r'\bQ\d+\b', line.split('must have a page', 1)[1])
+        for head, into in (('must have a page', want), ('get a page where they have a record', people)):
+            if head in line:
+                into += re.findall(r'\bQ\d+\b', line.split(head, 1)[1])
     recs, excused = records(), asked()
     by = {str(r['ext']['wikidata']): r for r in recs.values() if r.get('ext', {}).get('wikidata')}
     lost = told = 0
-    for q in dict.fromkeys(want):
+    for q in dict.fromkeys(want + [p for p in people if p in by]):
         r = by.get(q)
         say = 'no record' if not r else '' if page(r) else 'no page in dist/'
         if say:
-            if q in excused:
+            if q in excused or r and r['id'] in excused:
                 told += 1
                 say += ', and a row in QUESTIONS.md'
             else:
                 lost += 1
             print(q, r['id'] if r else '-', say, sep='\t')
-    print(f'{len(set(want))} names, {lost} without a page and without a row in QUESTIONS.md, {told} with a row')
-    return lost or not want
+    # Nobody can read here who was left out: a person without a record is one of a number.
+    away = sum(p not in by for p in set(people))
+    many = away * 4 > len(set(people))
+    print(f'{len(set(want))} names and {len(set(people))} persons, {lost} without a page and without a row in QUESTIONS.md, {told} with a row')
+    print(f'{away} persons have no record' + ('. MORE THAN A QUARTER: ask, with this number alone' if many else ''))
+    return lost or many or not want + people
+
+
+def c_count(args):
+    if len(args) < 2:
+        sys.exit('name an importer and a class: count "ingest/objects-*" object')
+    limit = dict(a.split('=', 1) for a in args[2:])
+    if set(limit) - {'has', 'lacks', 'least', 'most'}:
+        sys.exit('the limits are has=, lacks=, least= and most=')
+    mine = [r for i, r in records().items() if i.startswith(args[1] + '/') and fnmatch.fnmatchcase(str((r.get('prov') or {}).get('by')), args[0])]
+    got = mine
+    for key in ('has', 'lacks'):
+        if key in limit:
+            got = [r for r in got if (limit[key] in json.dumps(r, ensure_ascii=False)) == (key == 'has')]
+    for by, n in sorted(collections.Counter(r['prov']['by'] for r in mine).items()):
+        print(n, by, sep='\t')
+    share = 100 * len(got) / len(mine) if mine else 0
+    most = limit.get('most', '')
+    bad = not mine or len(got) < int(limit.get('least', 0)) or bool(most) and (share > float(most[:-1]) if most.endswith('%') else len(got) > int(most))
+    print(f'{len(got)} of {len(mine)} records ({share:.1f}%)', 'OUTSIDE' if bad else '')
+    return bad
+
+
+def c_unwritten(_):
+    bare = [i for i, r in records().items() if i.startswith('group/') and not page(r)]
+    # The pages of the letters hold each record once; a class without such pages has the one list.
+    files = [f for f in glob.glob('dist/az/group/*/**/index.html', recursive=True) if f.split('/')[3] != 'kind'] or glob.glob('dist/az/group/index.html')
+    said = 0
+    for path in files:
+        with open(path, encoding='utf-8') as f:
+            said += f.read().count('Its page is not written yet.')
+    print(f'{said} times on {len(files)} pages of the list, {len(bare)} records of the class group without a page')
+    return not files or said != len(bare)
 
 
 def c_lies(args):
@@ -472,7 +520,7 @@ def c_table(args):
     for r in openrows:
         print('open:', *r[:3], sep='\t')
     print(f'{len(got)} rows, {len(openrows)} open')
-    return bool(openrows) or len(got) < int(args[1] if len(args) > 1 else 0)
+    return bool(openrows) or len(got) < int(args[1] if len(args) > 1 else 0) * max(1, len(args[2:]))
 
 
 def c_lines(_):
@@ -548,12 +596,30 @@ def c_stories(_):
     return bad or faults
 
 
+def goes_in(args):
+    """The arguments without the texts of pages that wait: a text that is not there, and whose id has a row in QUESTIONS.md."""
+    left = []
+    for a in args:
+        m = re.fullmatch(r'content/[a-z]{2}/([a-z-]+/[^/]+)\.md', a)
+        if m and not os.path.exists(a):
+            with open('docs/work-orders/QUESTIONS.md', encoding='utf-8') as f:
+                waits = re.search(r'(?<![\w/-])' + re.escape(m[1]) + r'(?![\w-])', f.read())
+            if waits:
+                print(f'waits, with a row in QUESTIONS.md: {m[1]}')
+                continue
+        left.append(a)
+    if any(a.endswith('.md') and a.startswith('content/') for a in args) and not any(a.startswith('content/') for a in left):
+        print('every page of this order waits')
+        sys.exit(0)
+    return left
+
+
 COMMANDS = {k[2:]: v for k, v in globals().items() if k.startswith('c_')}
 if __name__ == '__main__':
     if len(sys.argv) < 2 or sys.argv[1] not in COMMANDS:
         sys.exit(__doc__)
     try:
-        failed = COMMANDS[sys.argv[1]](sys.argv[2:])
+        failed = COMMANDS[sys.argv[1]](goes_in(sys.argv[2:]))
     except FileNotFoundError as e:
         sys.exit(f'the file {e.filename} is not there')
     except json.JSONDecodeError as e:

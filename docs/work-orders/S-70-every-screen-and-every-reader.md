@@ -23,7 +23,7 @@ The museum can be read on a small phone in the sun, on a school projector, on a 
 - The built site: `npm run build` then `node .engine/bin/museum.ts serve`; `site/check-pages.json`.
 - Screens: 390×844, 844×390, 740×360, 768×1024, 1280×720, 1440×900, 1920×1080; themes “Limestone page” and “Basalt page”.
 - **Example** of a row of the table of looks: `| /course/roman-and-palmyra/ | 740×360 | Basalt page | the figure is higher than the screen | repaired in site/styles/ |`.
-- Record classes: none is changed. Repairs stand in `site/styles/`, `site/templates/` and `site/strings/en.json`.
+- Record classes: none is changed. **Files that this order writes:** `site/check-pages.json`, `docs/work-orders/proof/S-70-looks.md` and `S-70-journeys.md`; repairs stand in `site/styles/`, `site/templates/` and `site/strings/en.json`.
 
 ## Steps
 
@@ -31,7 +31,7 @@ The museum can be read on a small phone in the sun, on a school projector, on a 
 2. Look at each at the seven screens in both themes, one row for each look in `docs/work-orders/proof/S-70-looks.md`: nothing is cut, nothing lies on something else, no line runs beside the screen; told and shown follow each other in turns on a phone; Syriac, Arabic and cuneiform are whole above and below their line; a name of a right-to-left script does not turn its neighbour.
 3. With the keyboard alone: skip link, header, the switch Tell, Show, Both, the field, the notes, the wall's eighty stones, the map's list, the theme switch in the footer. The focus is always seen, also from three metres.
 4. The outline that a screen reader gets: one first heading, headings in order, “Told” and “Shown” spoken, each foreign string with its language, each picture with its text, each stone with the name of its land and age.
-5. Without scripts: the eight journeys of `docs/engineering/02-journeys.md` can be walked. On a slow line (1.5 megabits, 300 milliseconds): the text stands before the pictures and nothing jumps.
+5. Without scripts: the eight journeys of `docs/engineering/02-journeys.md` can be walked, one row for each in `docs/work-orders/proof/S-70-journeys.md`. On a slow line (1.5 megabits, 300 milliseconds): the text stands before the pictures and nothing jumps.
 6. The quiet pages: no switch, no gold line, no folding, no picture in a list, the accounts one above the other at every width, the way back at the end.
 7. With reduced motion, with 200% text, and printed: the page keeps its text and its sources.
 8. Repair in the museum's theme. A fault of the engine is written into the pull request and as a row for `engine` in `docs/work-orders/QUESTIONS.md`, with the page, the screen and what is seen. No issue is opened in another repository.
@@ -55,7 +55,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-70-looks.md 378` | 378 rows (27 pages, 7 screens, 2 themes): page, screen, theme, what is seen, and last “right” or its repair; 0 open |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-70-journeys.md 8` | the eight journeys without scripts, and last what was repaired; 0 open |
 | `npm run check:browser` | passes on all pages of `site/check-pages.json` |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, and then `npm run check`, `npm run build`, `npm run check:built` | all pass; `ingest/reports/private-lists.json` is committed, and made again after `main` is merged in |
 
 ## Hand back
 

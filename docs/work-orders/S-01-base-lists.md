@@ -6,7 +6,7 @@
 | Needs | the thin slice (merged as `75986ed`) |
 | May run beside | nothing: every other order of this folder waits for it |
 | Model | Sonnet |
-| Size | 16 ages, 5 lands, 14 governorates, 21 holders, 42 sources; 71 files of the slice (counted with `ls /Volumes/country-build/work/syria/own` piped to `wc -l`). |
+| Size | 16 ages, 5 lands, 14 governorates, 21 holders, 43 sources; 71 files of the slice (counted with `ls /Volumes/country-build/work/syria/own` piped to `wc -l`). |
 | Second reader | no |
 
 ## Goal
@@ -27,7 +27,7 @@ The museum has its sixteen ages with their years, its five lands, its holders an
 - Example of a period, `schema/periods.json`: the slice's row `{"n":1,"id":"period/roman-and-palmyra","label":"Roman, and Palmyra","start":-63,"end":325,"src":{"start":{"periodo":"p0qwcp6c8mc", …}, …}}`.
 - Example of a holder, `schema/holders.json`: `{"id":"holder/cleveland-museum-of-art","label":"The Cleveland Museum of Art","short":"Cleveland","city":"Cleveland","country":"United States","url":"https://www.clevelandart.org/","source":"source/cleveland-open-access"}`.
 - Example of a source, `schema/sources.json`: `{"id":"source/wikidata","kind":"dataset","label":"Wikidata","lic":"cc0","url":"https://www.wikidata.org/","publisher":"Wikimedia Foundation", …}`.
-- **Files that this order writes:** the lists named above, `schema/states.json`, `schema/caution.json`, `schema/first-rank.json`, `ingest/own-manifest.jsonl` (new), `ingest/selected/palmyra.json`, three texts and their `.cites.json`, `site/strings/en.json`, `site/templates/lists.ts`, `schema/former.json`, `schema/closed-sites.json`.
+- **Files that this order writes:** the lists named above, `schema/states.json`, `schema/caution.json`, `schema/first-rank.json`, `ingest/own-manifest.jsonl` (new), `ingest/selected/palmyra.json`, three texts and their `.cites.json`, `site/strings/en.json`, `site/templates/lists.ts`, `schema/former.json`, `schema/closed-sites.json`, `ingest/reports/private-lists.json`.
 - Not to be touched: `data/` by hand (the step `base` writes it); the harvest; the paths of the ground work in this repository (`scripts/`, `sources-raw/`, `catalogue/`, `manifests/`, `logs/`, `docs/kickoff/`).
 
 ## Steps
@@ -95,10 +95,10 @@ The museum has its sixteen ages with their years, its five lands, its holders an
    ```
 
    The Penn Museum (`holder/penn-museum`) and the National Museum of Natural History get a row on the day on which an order switches them on (S-80). A museum that only a framed page names, such as the Louvre, gets its row from S-55.
-7. `schema/sources.json`: 42 rows: the slice's 18 and the 24 below.
-   - Of the slice's 18 rows 15 stay as they are. **Three ids become those of the contract,** because the museum has one id for one source: `source/met-open-access` → `source/met`, `source/cleveland-open-access` → `source/cleveland`, `source/princeton-art-museum` → `source/princeton`. Change them in `schema/sources.json`, `schema/holders.json`, `ingest/selected/palmyra.json`, `ingest/ledger/`, and in `{cite:…}` of `content/en/topic/the-finds-of-dura-europos.md`, `content/en/topic/palmyrene-script.md` and `content/en/story/three-years.md`, and in `content/tensions/` if a card names one. Then `uv run python .engine/tools/cite/verify.py <the text>` writes each `.cites.json` again.
+7. `schema/sources.json`: 43 rows: the slice's 18 and the 25 below.
+   - Of the slice's 18 rows 15 stay as they are. **Three ids become those of the contract,** because the museum has one id for one source: `source/met-open-access` → `source/met`, `source/cleveland-open-access` → `source/cleveland`, `source/princeton-art-museum` → `source/princeton`. Change them in `schema/sources.json`, `schema/holders.json`, `ingest/selected/palmyra.json`, `ingest/ledger/`, and in `{cite:…}` of `content/en/topic/the-finds-of-dura-europos.md`, `content/en/topic/palmyrene-script.md` and `content/en/story/three-years.md`, and in `content/tensions/` if a card names one. In `ingest/ledger/` only the value `source/met-open-access` changes, and never a path: `met-open-access/…` and `cleveland-open-access/…` are folders of the harvest, in the ledger and in `data/media/`, and stay. Then `node .engine/bin/museum.ts ingest base --on <today>` writes the new records of the sources, and `uv run python .engine/tools/cite/verify.py <the text>` writes each `.cites.json` again.
    - **`main` has published the old addresses,** so `former` of `schema/former.json` gets, **in the last step and after the import,** the three rows `"source/met-open-access":"source/met"`, `"source/cleveland-open-access":"source/cleveland"`, `"source/princeton-art-museum":"source/princeton"`. Without them the check `addresses` says that they lead nowhere.
-   - **The 24 new rows,** letter by letter. `lic` and `terms` were read on 26 December 2026 in the lines of the manifests; `link-only` means that each file or set has a licence of its own, or none that names its version (OCHA), and that the record of the museum carries that one. The whole credit of the map stands in the engine's `contracts/maps.md`, section 3.2, and is printed by the map.
+   - **The 25 new rows,** letter by letter. `lic` and `terms` were read on 26 December 2026 in the lines of the manifests; `link-only` means that each file or set has a licence of its own, or none that names its version (OCHA), and that the record of the museum carries that one. The whole credit of the map stands in the engine's `contracts/maps.md`, section 3.2, and is printed by the map.
 
    ```json
    {"id":"source/mia","kind":"museum-collection","label":"Minneapolis Institute of Art: collection records","desc":"The open records of the collection of the Minneapolis Institute of Art","lic":"cc0","url":"https://collections.artsmia.org/","publisher":"Minneapolis Institute of Art","terms":"metadata CC0 1.0"},
@@ -116,26 +116,27 @@ The museum has its sixteen ages with their years, its five lands, its holders an
    {"id":"source/ocha-syria","kind":"dataset","label":"OCHA: populated places of Syria","desc":"A list of the towns and villages of Syria with their units and positions, of 2020","lic":"link-only","url":"https://data.humdata.org/dataset/syrian-arab-republic-pop-places","publisher":"OCHA Syria","terms":"Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)"},
    {"id":"source/wikimedia-commons","kind":"media-collection","label":"Wikimedia Commons","desc":"Pictures by many makers, each with a licence of its own","lic":"link-only","url":"https://commons.wikimedia.org/","publisher":"Wikimedia Foundation","terms":"each file has its own licence"},
    {"id":"source/gertrude-bell","kind":"archive","label":"Gertrude Bell Archive","desc":"Photographs that Gertrude Bell took on her journeys, with the captions of the archive","lic":"cc-by-sa","url":"https://gertrudebell.ncl.ac.uk/","publisher":"Newcastle University","terms":"CC BY-SA 4.0"},
-   {"id":"source/nasa","kind":"media-collection","label":"NASA: images","desc":"Pictures of the Earth from space and from the air","lic":"us-gov","url":"https://images.nasa.gov/","publisher":"NASA","terms":"not protected by copyright unless noted"},
+   {"id":"source/nasa","kind":"media-collection","label":"NASA: images","desc":"Pictures of the Earth from space and from the air","lic":"us-gov","url":"https://images.nasa.gov/","publisher":"NASA","terms":"US government work: NASA material is not protected by copyright unless noted"},
    {"id":"source/copernicus-dem","kind":"dataset","label":"Copernicus DEM GLO-30","desc":"The heights of the land in squares of 30 metres","lic":"copernicus","url":"https://registry.opendata.aws/copernicus-dem/","publisher":"European Space Agency","terms":"Copernicus DEM GLO-30 licence"},
    {"id":"source/esa-worldcover","kind":"dataset","label":"ESA WorldCover 2021","desc":"What covers the land, in squares of 10 metres: fields, trees, steppe, water, houses","lic":"cc-by","url":"https://esa-worldcover.org/","publisher":"ESA WorldCover project","terms":"CC BY 4.0"},
    {"id":"source/openstreetmap","kind":"map","label":"OpenStreetMap","desc":"A map of the world that many people make together","lic":"odbl","url":"https://www.openstreetmap.org/copyright","publisher":"OpenStreetMap contributors","terms":"Open Database License 1.0"},
-   {"id":"source/natural-earth","kind":"map","label":"Natural Earth","desc":"Coasts, rivers and lakes of the world, drawn for small maps","lic":"pd","url":"https://www.naturalearthdata.com/","publisher":"Natural Earth","terms":"in the public domain"},
+   {"id":"source/natural-earth","kind":"map","label":"Natural Earth","desc":"Coasts, rivers and lakes of the world, drawn for small maps","lic":"pd","url":"https://www.naturalearthdata.com/","publisher":"Natural Earth","terms":"in the public domain, by the statement of the makers"},
    {"id":"source/geoboundaries","kind":"dataset","label":"geoBoundaries: governorates of Syria","desc":"The shapes of the fourteen governorates as the United Nations drew them in 2017","lic":"cc-by","url":"https://www.geoboundaries.org/","publisher":"geoBoundaries","terms":"CC BY 3.0 IGO"},
    {"id":"source/oracc","kind":"dataset","label":"Oracc","desc":"Editions of cuneiform texts, among them those of Ebla, Ugarit and Alalakh","lic":"cc0","url":"https://oracc.museum.upenn.edu/","publisher":"Oracc","terms":"CC0"},
    {"id":"source/zenodo","kind":"archive","label":"Zenodo","desc":"An archive of research data; each set has a licence and a record of its own","lic":"link-only","url":"https://zenodo.org/","publisher":"CERN","terms":"each set has its own licence"},
-   {"id":"source/islam-museum","kind":"reference","label":"islam.museum","desc":"The records of islam.museum that belong to this land","lic":"cc-by-sa","url":"https://islam.museum/","publisher":"islam.museum","terms":"CC BY-SA 4.0"}
+   {"id":"source/islam-museum","kind":"reference","label":"islam.museum","desc":"The records of islam.museum that belong to this land","lic":"cc-by-sa","url":"https://islam.museum/","publisher":"islam.museum","terms":"CC BY-SA 4.0"},
+   {"id":"source/wikipedia-en","kind":"encyclopedia","label":"Wikipedia, the English edition","desc":"Single articles, each named with its title and its revision where a text cites it","lic":"cc-by-sa","url":"https://en.wikipedia.org/","publisher":"Wikimedia Foundation","terms":"CC BY-SA 4.0"}
    ```
 
-   Books and articles get their records from S-08.
+   The last row, `source/wikipedia-en`, stands for every article: a citation names the title and the revision (“A text and its citations”), and nobody makes a second row for Wikipedia. The words of `terms` were run through the engine's `classOfLine`: each reads as its `lic`, and a row with `link-only` as a link alone. Books and articles get their records from S-08.
 8. **The framed page changes, so it is read again.** Step 7 changes citations of `topic/the-finds-of-dura-europos` and perhaps of its card, so their lines in `content/reviews/pages.json` no longer hold (`saw` is the hash of the words). Two fresh readers (named as “A framed page”, step 10, says) read what `node .engine/tools/check/second-reader.ts topic/the-finds-of-dura-europos` prints, compare that nothing but the three ids changed, and write both lines again. Until then the build leaves the page out, and that is right.
 9. **Write the two lists that the importers read, in the shape of the code.**
    - `schema/states.json`: the slice's row of `line` stays (`["state/palmyra","Q877875","Palmyrene Empire"]`); the other four lists stay empty. S-04 fills them.
-   - `schema/caution.json`: this file leaves people **out**; it flags nobody. The slice's patterns would take persons and events of Syria out of the museum by a single word. This museum leaves nobody out by a word, so each is a pattern that matches nothing: `{"about":"This museum leaves no person and no event out by the words of a description. “(?!)” matches nothing. Who is left out by name stands in leave_out of ingest/wikidata.json.","keep":[],"person_desc":"(?!)","person_occupation":"(?!)","event_desc":"(?!)"}`.
+   - `schema/caution.json`: this file leaves people **out**; it flags nobody. The slice's patterns would take persons and events of Syria out of the museum by a single word. This museum leaves nobody out by a word, so each is a pattern that matches nothing: `{"about":"This museum leaves no person and no event out by the words of a description. “(?!)” matches nothing.","keep":[],"person_desc":"(?!)","person_occupation":"(?!)","event_desc":"(?!)"}`.
 10. **One sentence for names without a page.** Add `"page.unwritten": "Its page is not written yet."` to `site/strings/en.json`, and print it in `rowItem` of `site/templates/lists.ts`: a row of the class `group` that has no `url` ends with this sentence, as a `<p class="row-says">`. So the communities on `/person/` and the list `/az/group/` both print it. S-30a to S-30c and S-53 only check it. No community has a record yet: look at it once in a build with one made-up `group` that is taken out again.
 11. **Closed hosts.** `sites` of `schema/closed-sites.json` gets three rows more: `documents.un.org`, `undocs.org` and `un.org`, each with the reason “Closed to our programs: a paper is saved by hand and cited by its number” and the day `2026-12-26`.
 12. Send one message to `ground-work` (“Ask the ground work”) with these requests: the pictures of Wikimedia Commons; the scanned books of `scripts/countries/syria-books.json` in the order in which “A book that is queued” lists them; and the list “What the orders need and the harvest lacks” of this folder's README.
-13. Run the step `base` and then the list of the slice: `node .engine/bin/museum.ts ingest --plan`, then `node .engine/bin/museum.ts ingest --on <today>`. Now add the three rows of step 7 to `former` of `schema/former.json`; the import writes its own rows there, so none is written before it. Then `npm run check`, `npm run build`, `node .engine/bin/museum.ts addresses:lock`.
+13. Run the step `base` and then the list of the slice: `node .engine/bin/museum.ts ingest --plan`, then `node .engine/bin/museum.ts ingest --on <today>`. Now add the three rows of step 7 to `former` of `schema/former.json`; the import writes its own rows there, so none is written before it. Then `node .engine/bin/museum.ts private:check --on <today>`, and commit `ingest/reports/private-lists.json`. Then `npm run check`, `npm run build`, `node .engine/bin/museum.ts addresses:lock`.
 
 ## Rules of this order
 
@@ -155,13 +156,14 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `python3 -I docs/work-orders/proof.py base` | 16 ages in order, the last without an end, each touching the next; 14 governorates; at least 21 holders and 42 sources, and the `source` of each holder has its row; the three rows of `former`; three patterns that match nothing; every line of `ingest/own-manifest.jsonl` has its file with the same `sha256` |
-| `wc -l data/period/schema-00.jsonl data/area/schema-00.jsonl data/holder/schema-00.jsonl data/source/schema-00.jsonl` | 16, 5, 21 and 42 lines |
-| `grep -rl -e met-open-access -e cleveland-open-access -e princeton-art-museum schema ingest content data` | `schema/former.json` and nothing else |
+| `python3 -I docs/work-orders/proof.py base` | 16 ages in order, the last without an end, each touching the next; 14 governorates; at least 21 holders and 43 sources, and the `source` of each holder has its row; the three rows of `former`; three patterns that match nothing; every line of `ingest/own-manifest.jsonl` has its file with the same `sha256` |
+| `wc -l data/period/schema-00.jsonl data/area/schema-00.jsonl data/holder/schema-00.jsonl data/source/schema-00.jsonl` | 16, 5, 21 and 43 lines |
+| `grep -rl -e source/met-open-access -e source/cleveland-open-access -e source/princeton-art-museum schema ingest content data` | `schema/former.json` and nothing else. The words `met-open-access/` and `cleveland-open-access/` without `source/` before them are folders of the harvest and stay |
+| `grep -rlE "cite:(met-open-access|cleveland-open-access|princeton-art-museum)" content` | prints nothing |
 | `node .engine/bin/museum.ts check addresses` and `check second-reader` | both pass |
 | `grep -c "Its page is not written yet" site/strings/en.json` and `grep -c page.unwritten site/templates/lists.ts` | 1 and 1 |
 | `grep -o 'id="c-[a-z-]*"' dist/course/index.html` piped to `sort -u` and `wc -l` | 16 |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, and then `npm run check`, `npm run build`, `npm run check:built` | all pass; `ingest/reports/private-lists.json` is committed, and made again after `main` is merged in |
 
 ## Hand back
 

@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-09 |
-| May run beside | every other order of group B; it shares `ingest/places.json` and `ingest/order.json` with the other lands when it repairs a record, and `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` with all (“Files that several orders write”) |
+| May run beside | every other order of group B; it shares `ingest/places.json` and `ingest/order.json` with the other lands when it repairs a record, and `content/reviews/pages.json`, `ingest/own-manifest.jsonl`, `site/addresses.lock`, `ingest/reports/private-lists.json` and, for a new source, `schema/sources.json` with what `ingest base` makes of it, with all (“Files that several orders write”) |
 | Model | Opus |
 | Size | estimated: 35 to 55 accounts of places. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | no |
@@ -24,15 +24,15 @@ The page “The coast” at `/area/coast/` tells this land with its rivers, town
 - The record `area/coast` in `data/area/schema-00.jsonl`; the places, monuments, events and roads whose land it is.
 - **Measured on 26 December 2026** with the units of the UN of 2017 over `index/wikidata/compact.jsonl.gz` and the check lists: 1,522 items with a position in the governorates of Latakia and Tartus; 101 of the 1,000 best-known places and 38 buildings and sites of the check lists.
 - **Sources, in the order in which they are opened:** Walpole, `ansayriiassassin01walp`, and Dussaud, `histoireetrelig00dussgoog`, for places and roads alone (the people are S-30a's); van Berchem's journey, `MIFAO37`; the Handbook, `handbksyria`; the flora of Post, `floraofsyriapale00post`; the table of the tablets of Ugarit, `zenodo` 12820382; the item and article of each town. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
-- **Example:** `content/en/place/palmyra.md` and `content/en/place/dura-europos.md`; `data/place/palmyra-00.jsonl`.
-- **Files that this order writes:** `content/en/area/coast.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. Nothing under `data/` by hand: a record is repaired as “A repair of a record” of this folder's README says.
+- **Example:** `content/en/place/palmyra.md` and `content/en/place/dura-europos.md`; `data/place/selected-palmyra-00.jsonl`.
+- **Files that this order writes:** `content/en/area/coast.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `ingest/reports/private-lists.json`. **For a source that has no record:** its row in `schema/sources.json`, and what `ingest base` makes of it: `data/source/`, `ingest/stamps.json`, `ingest/state.json` (“A text and its citations”). Nothing else under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
 
 ## Steps
 
 1. Branch `wo/S-22-coast` from `main`. List the records of the land by class, age and importance.
 2. **The text of the land,** as “A land”, step 1, says. It must tell, each with a source: the narrow plain between the sea and the mountains; the only island, Arwad; the harbours Latakia and Tartus and what they shipped; tobacco, citrus and olives; the forests of the north; the castles above the roads; the mound of Ugarit; the winters that bring the rain.
-3. **Towns that must have a page** (Q numbers read in the harvest): Latakia Q200030, Tartus Q174916, Baniyas Q263922, Gabala Q175923, Arwad Q377802, Safita Q1002557, Qardaha Q2121450, Kesab Q1026301, Al-Haffah Q2371098, Duraykish Q4120566, Slinfah Q986334, Al-Shaykh Badr Q2132653, Al-Qadmus Q305241, Mashta al-Helu Q1004715, Al-Kafrun Q387249, Salma Q7405356, Al-Hamidiyah Q2369490.
-4. **Rivers, mountains and lakes that must have a page:** the coastal mountains Q978233, Nahr al-Kabir al-Janoubi Q2553222, Hazzi Q383473, Jabal al Akrad Q17064640, Ras al-Bassit Q4119291.
+3. **Towns that must have a page** (Q numbers read in the harvest): Latakia Q200030, Tartus Q174916, Baniyas Q263922, Jableh Q175923, Arwad Q377802, Safita Q1002557, Qardaha Q2121450, Kesab Q1026301, Al-Haffah Q2371098, Duraykish Q4120566, Slinfah Q986334, Al-Shaykh Badr Q2132653, Al-Qadmus Q305241, Mashta al-Helu Q1004715, Al-Kafrun Q387249, Salma Q7405356, Al-Hamidiyah Q2369490.
+4. **Rivers, mountains and lakes that must have a page:** the coastal mountains Q978233, Nahr al-Kabir al-Janoubi Q2553222, Jabal al-Aqra Q383473, Jabal al Akrad Q17064640, Ras al-Bassit Q4119291.
 5. **Sites that must have a page:** Ugarit Q191369, Minet el-Beida Q3314947, Amrit Q290054, Tell Kazel Q3398568, Tell Tweini Q7697529, Siyano Q54864291, Hosn Suleiman Q609197, Citadel of Salah Ed-Din Q277531, Margat Q906516, Chastel Rouge Q653936, Khawabi Q6401026, Areimeh Castle Q12233397, Mahalibeh Castle Q6832851, Roman Theatre of Jableh Q56376871. A name that has no record gets a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason; one row may hold several.
 6. **The accounts** of this order, all rows of `docs/work-orders/accounts.md`: places and roads. The account of a building or of a battle belongs to its age. For a town: where it lies, since when it is attested and by what, what its people lived from, and what a visitor of today would see, each only as far as a source says so.
 7. **The pages of the ages** at `/area/coast/` lead to `/course/<age>/coast/`: open each of the sixteen, compare ten records with their sources for the right land and age. A wrong one is repaired as “A repair of a record” of this folder's README says: the row in the settings file, the import, and the changed records in the same pull request.
@@ -63,7 +63,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py accounts S-22`, after the build | 0 missing, outside the form (120 to 300 words) or without a page |
 | `python3 -I docs/work-orders/proof.py names S-22`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md` |
 | `test -f dist/area/coast/index.html && echo there` | there |
-| `git diff --stat main -- ingest/places.json ingest/wikidata.json data` | empty, or the rows of the repair and the records that they changed |
+| `git diff --stat main -- ingest/places.json ingest/wikidata.json data` | the records of new sources in `data/source/`, the rows of a repair and the records that they changed, and nothing else |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

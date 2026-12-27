@@ -7,7 +7,7 @@
 | May run beside | S-07 and S-08; all three write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet for the import; Opus for every look |
 | Size | Measured on 26 December 2026: pictures in the harvest: `met` 1,326, `princeton` 239, `berlin-muenzkabinett` 158, `cleveland` 135, `wellcome` 82, `gertrude-bell` 65, `nasa` 41; `wikimedia-commons` has no line yet |
-| Second reader | yes: an independent reader for every protective flag that was removed, and for a sample of 300 pictures that passed; two readers where the rule asks for two |
+| Second reader | yes: an independent reader for every picture that waited and that a look let pass, and for a sample of 300 pictures that the rule let pass; two readers where the rule asks for two |
 
 ## Goal
 
@@ -42,12 +42,13 @@ Pages have pictures with their maker, licence and a description for people who c
 7. Import again. `node .engine/tools/media/derive.ts`, `node .engine/tools/media/pack.ts`, `node .engine/tools/media/share.ts`, `node .engine/tools/media/pack.ts --family cards`. **The slice's own tool `tools/pack-cards.ts` did the last step because the engine could not. The engine puts the cards into packs itself now, so delete `tools/pack-cards.ts` in this order,** and look with `grep -rn pack-cards . --include="*.md" --include="*.json" --include="*.yml"` that nothing calls it. Then `node .engine/bin/museum.ts flags:lock`; commit `schema/flags.lock.json`.
 8. In `schema/picture-links.json` take away each entry under `none` whose record has a picture now; the check `media` finds one that is forgotten. The entries for Zenobia and for the finds of Dura-Europos stay.
 9. Write `docs/work-orders/pictures-to-delete.md`: the files that must not be in the bucket, by file name and reason, for the founder. If there is none, the file says so with the day. It names no person.
-10. Second reader: every protective flag that was removed, and 300 pictures that passed. Repair, and run step 7 again.
+10. Second reader: every picture that waited and that a look let pass, and 300 that the rule let pass. Repair, and run step 7 again.
 
 ## Rules of this order
 
 The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
 
+- No flag of `schema/flags.lock.json` is removed. A look is a line in `content/reviews/media.json`, and the engine's rule reads it.
 - A picture that waits is not shown. Nobody shortens the wait by changing the words of a record.
 - No upload. The founder starts the media workflow.
 - No picture of destruction as decoration, and no pair “before and after”. A picture of a damaged building stands only on the page that tells of the damage (S-50c), with its date and its maker.
@@ -67,8 +68,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py pictures` | 0 waiting pictures without a row in `docs/work-orders/QUESTIONS.md` (a picture that waits for an answer has its row there, with its id); 0 rows of `ingest/alt.json` without its three parts; 0 first pictures of importance 1 and 2 without a row |
 | `grep -c '20[0-9][0-9]-[01][0-9]-[0-3][0-9]' docs/work-orders/pictures-to-delete.md` | 1 or more: the day |
 | `ls tools` | `engine.mjs` and no `pack-cards.ts` |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-06-reader.md 300` | 300 rows or more, and every removed flag; 0 open |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-06-reader.md 300` | 300 rows or more, and one for every picture that waited and passed; 0 open |
+| `node .engine/bin/museum.ts private:check --on <today>`, and then `npm run check`, `npm run build`, `npm run check:built` | all pass; `ingest/reports/private-lists.json` is committed, and made again after `main` is merged in |
 
 ## Hand back
 

@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-09 |
-| May run beside | every other order of group B; it shares `ingest/places.json` and `ingest/order.json` with the other lands when it repairs a record, and `content/reviews/pages.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` with all (“Files that several orders write”) |
+| May run beside | every other order of group B; it shares `ingest/places.json` and `ingest/order.json` with the other lands when it repairs a record, and `content/reviews/pages.json`, `ingest/own-manifest.jsonl`, `site/addresses.lock`, `ingest/reports/private-lists.json` and, for a new source, `schema/sources.json` with what `ingest base` makes of it, with all (“Files that several orders write”) |
 | Model | Opus |
 | Size | estimated: 70 to 100 accounts of places. The exact number of accounts is the row count of this order in `docs/work-orders/accounts.md` |
 | Second reader | no |
@@ -24,8 +24,8 @@ The page “The north” at `/area/north/` tells this land with its rivers, town
 - The record `area/north` in `data/area/schema-00.jsonl`; the places, monuments, events and roads whose land it is.
 - **Measured on 26 December 2026** with the units of the UN of 2017 over `index/wikidata/compact.jsonl.gz` and the check lists: 3,711 items with a position in the governorates of Aleppo and Idlib; 344 of the 1,000 best-known places and 178 buildings and sites of the check lists.
 - **Sources, in the order in which they are opened:** Russell on Aleppo 1794, `naturalhistoryof01russ` and `naturalhistoryof02russ`; the volumes on Aleppo of the harvest, `books-public-domain/aco/aub_aco001672/` to `aub_aco001675` (1923) and `aub_aco001265` (1909); Vogüé on the limestone villages, `syriecentralearc01vogu`; the articles on the houses of Aleppo, `articles/mdpi/`; Burton and Drake, `unexploredsyriav01burt`; the Handbook of Syria, `handbksyria`; the English Wikipedia's article on each town with its revision, for its first sources. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
-- **Example:** `content/en/place/palmyra.md` and `content/en/place/dura-europos.md`; `data/place/palmyra-00.jsonl`.
-- **Files that this order writes:** `content/en/area/north.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest. Nothing under `data/` by hand: a record is repaired as “A repair of a record” of this folder's README says.
+- **Example:** `content/en/place/palmyra.md` and `content/en/place/dura-europos.md`; `data/place/selected-palmyra-00.jsonl`.
+- **Files that this order writes:** `content/en/area/north.md` with its `.cites.json`; the accounts; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `ingest/reports/private-lists.json`. **For a source that has no record:** its row in `schema/sources.json`, and what `ingest base` makes of it: `data/source/`, `ingest/stamps.json`, `ingest/state.json` (“A text and its citations”). Nothing else under `data/`: a record is repaired as “A repair of a record” of this folder's README says.
 
 ## Steps
 
@@ -61,7 +61,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py accounts S-20`, after the build | 0 missing, outside the form (120 to 300 words) or without a page |
 | `python3 -I docs/work-orders/proof.py names S-20`, after the build | 0 without a page and without a row in `docs/work-orders/QUESTIONS.md` |
 | `test -f dist/area/north/index.html && echo there` | there |
-| `git diff --stat main -- ingest/places.json ingest/wikidata.json data` | empty, or the rows of the repair and the records that they changed |
+| `git diff --stat main -- ingest/places.json ingest/wikidata.json data` | the records of new sources in `data/source/`, the rows of a repair and the records that they changed, and nothing else |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back

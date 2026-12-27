@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-02; S-05; S-09 |
-| May run beside | every other order of group B; no other order of this group writes `ingest/unit-lines.json` |
+| May run beside | every other order of group B; no other order of this group writes `ingest/unit-lines.json`; it shares `ingest/state.json`, `schema/flags.lock.json` and `ingest/reports/private-lists.json` (“Files that several orders write”) |
 | Model | Opus; the reader Sonnet |
 | Size | 14 governorates by 16 ages: 224 entries, counted from `units` of `schema/admin.json` and `chapters` of `schema/periods.json`. How many are lines and how many say “none” is what the command of step 2 prints |
 | Second reader | yes: every line against its source, and every line on Quneitra, Rif Dimashq, as-Suwayda and Latakia against the frames |
@@ -67,7 +67,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-65-reader.md 1` | one row for each line, 0 open |
 | `node .engine/bin/museum.ts check:launch --list` piped to `grep -c -e 'has no line for' -e 'has no record'` | 0 |
 | `python3 -I -c "import json,os;print([u['unit'] for u in json.load(open('schema/admin.json'))['units'] if not os.path.exists('dist/'+u['record']+'/index.html')])"`, after the build | `[]` |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, and then `npm run check`, `npm run build`, `npm run check:built` | all pass; `ingest/reports/private-lists.json` is committed, and made again after `main` is merged in |
 
 ## Hand back
 

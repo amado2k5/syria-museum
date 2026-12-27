@@ -22,7 +22,7 @@ A visitor can follow a road stop by stop: the caravans of Palmyra, the pilgrims'
 
 - Record class: `route`. The slice has no example: see `contracts/routes.md`, section 8.1, for `route/palmyra-soura`, and the engine's `fixture/data/route/test-00.jsonl`: `"stops":[{"id":"place/test-town-alpha","s":0},{"t":"Test Milestone","geo":[5,5.2],"s":0},…]`.
 - Harvest: `datasets/itiner-e/route-segments-syria.ndjson` (CC BY 4.0); `zenodo` in the folder `via-tariq-medieval-roads`: read its terms first.
-- **Files that this order writes:** `ingest/routes.json`; `ingest/selected/routes.json`; two steps in `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `data/route/` by the import; `site/addresses.lock`.
+- **Files that this order writes:** `ingest/routes.json`; `ingest/selected/routes.json`; two steps in `ingest/order.json`; a row of `schema/sources.json` for a source that has none; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest; `data/route/` by the import; `site/addresses.lock`.
 - Not to be touched: places. A stop without a record stays a named point.
 
 ## Steps
@@ -74,10 +74,11 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `python3 -I docs/work-orders/proof.py shared S-07` | the three shared roads have their records, with the right `own`; 0 faults |
-| `wc -l data/route/*.jsonl` | 47 records of Itiner-e, and at least 7 and at most 11 by hand (nine, and the two short ones) |
+| `python3 -I docs/work-orders/proof.py count ingest/routes route least=47 most=47` | 47 records of Itiner-e, or the number of the plan with the reason in the pull request |
+| `python3 -I docs/work-orders/proof.py count ingest/selected-routes route least=7 most=11` | at least 7 and at most 11 by hand (nine, and the two short ones) |
 | `for r in caravans-of-palmyra damascus-pilgrim-road pilgrim-road-aleppo-to-damascus post-of-the-mamluk-sultans ibn-battuta-in-syria-1326 gertrude-bell-1905 strata-diocletiana hejaz-railway-in-syria baghdad-railway-in-syria; do if ! test -f dist/route/$r/index.html; then echo $r; fi; done`, after the build | prints only the roads that wait for a book, each named in the pull request |
 | `python3 -I docs/work-orders/proof.py road ingest/selected/routes.json` | each road has three stops or more, each stop its `s`, and the distances show no jump back that the source does not tell |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, and then `npm run check`, `npm run build`, `npm run check:built` | all pass; `ingest/reports/private-lists.json` is committed, and made again after `main` is merged in |
 
 ## Hand back
 

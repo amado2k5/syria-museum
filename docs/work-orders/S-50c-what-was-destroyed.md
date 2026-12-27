@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-09 |
-| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `schema/record-fixes.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `ingest/frames.json`, `schema/record-fixes.json`, `ingest/order.json`, `ingest/own-manifest.jsonl`, `site/addresses.lock`, `ingest/reports/private-lists.json` and, for a new source, `schema/sources.json` (“Files that several orders write”) |
 | Model | Opus; reader A Opus, reader B Sonnet |
 | Size | 3 pages; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the row of the frames |
 | Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
@@ -31,12 +31,23 @@ A visitor who asks what still stands gets an answer building by building, with t
    - Left to those who use them: a group's stated reasons, which are not repeated.
 
 - **Sources, by whose account they carry:** **UNESCO:** its reports and the decisions of the World Heritage Committee by number (step 5). **Damage surveys:** UNOSAT's sets of 2016 on Aleppo and Palmyra, `modern/heritage-damage/unosat-aleppo-2016/` and `unosat-palmyra-2016/`; the study of Homs and others in `zenodo`, `homs-destruction-of-cultural-heritage-dissertation` and `syria-heritage-damage-remote-sensing-mobaied`; Casana and Laugier 2017, a source of the slice; the study by satellite in `articles/pmc/PMC5708659/`; the article on the temple of Bel, `articles/mdpi/`; Baird 2020, a source of the slice. **Syria:** the Directorate-General of Antiquities and Museums in its own reports, dated (its pages may refuse us). The two resolutions of the Security Council on heritage are held by the ground work for the founder: cite them by number only when the founder has released them. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
+- **Each account has its document, and is needed or wished** (“A framed page”, step 4). The last column says where the document was on 26 December 2026. “Has to come” is a paper or a book whose title and year were written from catalogues and from knowledge: ask `ground-work` for it once, and compare title page and year before you cite it. A text that has not come when the page is written, or that does not say what the page needs, counts as missing.
+
+  | Page | Label | Needed or wished | Document | Where |
+  |---|---|---|---|---|
+  | `the-destruction-at-palmyra` | `Finding of UNESCO` | wished | the report on the mission to Palmyra of April 2016 (step 5) | has to come |
+  | `the-damage-to-aleppo` | `Finding of UNESCO` | wished | UNESCO and UNITAR-UNOSAT, Five Years of Conflict: The State of Cultural Heritage in the Ancient City of Aleppo (Paris 2018) | has to come |
+  | `the-damage-to-bosra-the-limestone-villages-and-the-crac` | `Finding of UNESCO` | wished | the decision of the World Heritage Committee of June 2013 on the six sites (step 5) | has to come |
+  | `the-destruction-at-palmyra`, `the-damage-to-aleppo`, `the-damage-to-bosra-the-limestone-villages-and-the-crac` | `Academic consensus` | needed | Casana and Laugier 2017 and Baird 2020, both sources of the slice; `articles/pmc/PMC5708659/`; for Aleppo and Palmyra the sets of UNOSAT of 2016 in `modern/heritage-damage/` | harvest |
+  | `the-destruction-at-palmyra`, `the-damage-to-aleppo`, `the-damage-to-bosra-the-limestone-villages-and-the-crac` | `Official position of Syria` | needed for `the-damage-to-aleppo`, `the-damage-to-bosra-the-limestone-villages-and-the-crac`; else wished | none known: a dated report of the Directorate-General of Antiquities and Museums, by title and address. A search names figures of its director on Aleppo of May 2017 and an assessment of Palmyra of April 2017, in the state's news agency and on the Directorate's own site: look there first | missing |
+
+  **What is missing today.** No page waits today. **One gap:** `the-damage-to-aleppo`: `Official position of Syria` is the one stated gap. `the-damage-to-bosra-the-limestone-villages-and-the-crac`: `Official position of Syria` is the one stated gap. A wished account that is missing leaves the row of its page, and the closing part names it.
 - **Example, for the form and not for the lengths:** `content/en/topic/the-finds-of-dura-europos.md` with its `.cites.json`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-finds-of-dura-europos-abroad.json`, its lines in `content/reviews/pages.json`. Two readers have passed it. Its two accounts have 226 and 53 words, so `proof.py views` refuses it.
-- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; `schema/record-fixes.json`; `site/addresses.lock`. A page without a record gets it by “Records by hand”, in `ingest/selected/what-was-destroyed.json` with the step `{ "name": "what-was-destroyed", "run": "selected", "stage": "library", "list": "what-was-destroyed" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; `content/reviews/pages.json`; `ingest/frames.json` and `schema/record-fixes.json`; `site/addresses.lock`; `ingest/reports/private-lists.json`; for a new source `schema/sources.json` and what `ingest base` makes of it. A page without a record gets it by “Records by hand”, in `ingest/selected/what-was-destroyed.json` with the step `{ "name": "what-was-destroyed", "run": "selected", "stage": "library", "list": "what-was-destroyed" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
 
 ## Steps
 
-1. Branch `wo/S-50c-what-was-destroyed` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. Before you open a page of a holder, a state, a body, a community or a scholar on its own host, read the host's `robots.txt` in one command, look at the answer, and fetch the page in a later command: “A text and its citations” of this folder's README says which host is only linked.
+1. Branch `wo/S-50c-what-was-destroyed` from `main`. **First look, for real, for each needed account that the table of “Inputs” calls missing,** where “A framed page”, step 4, and the table say, and note each place for the hand-back. Then open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. Before you open a page of a holder, a state, a body, a community or a scholar on its own host, read the host's `robots.txt` in one command, look at the answer, and fetch the page in a later command: “A text and its citations” of this folder's README says which host is only linked.
 2. **Write these pages,** each as “A framed page” says:
 
    | Record | Page |
@@ -53,9 +64,9 @@ A visitor who asks what still stands gets an answer building by building, with t
    "topic/the-damage-to-bosra-the-limestone-villages-and-the-crac":{"frame":"destroyed-monuments","kind":"A","order":"modern","labels":["Finding of UNESCO","Academic consensus","Official position of Syria"],"left_to_others":["idols","liberated"],"way_out":"area/orontes"}
    ```
 
-   A label without a source of its holder is taken out of the row, and the page says so (“A framed page”, steps 1 and 4).
+   What becomes of a label without a source of its holder is said in “A framed page”, step 4: one needed account may stand open with its one sentence; a wished one without a source leaves the row; with two needed ones missing the page waits, and nothing of it is committed but its record.
 
-   **The records.** For a page whose record no import made, this row goes into `ingest/selected/what-was-destroyed.json`; “Records by hand” says what you add. For one that an import made, its label, `desc` and `x.frame` come from here, through `schema/record-fixes.json`:
+   **The records.** Label, `desc`, `tie` and frame of each:
 
    ```json
    {"id":"topic/the-destruction-at-palmyra","kind":"history","label":"The destruction at Palmyra, 2015 to 2017","desc":"What was destroyed at Palmyra between 2015 and 2017, building by building.","tie":"The temples of Bel and Baalshamin stood at Palmyra.","imp":2,"flags":["contested"],"x":{"frame":"destroyed-monuments"}},
@@ -63,7 +74,9 @@ A visitor who asks what still stands gets an answer building by building, with t
    {"id":"topic/the-damage-to-bosra-the-limestone-villages-and-the-crac","kind":"history","label":"The damage to Bosra, the limestone villages and the Crac des Chevaliers","desc":"What was damaged at Bosra, in the limestone villages and at the Crac des Chevaliers since 2011.","tie":"These sites are on the World Heritage List for Syria.","imp":2,"flags":["contested"],"x":{"frame":"destroyed-monuments"}}
    ```
 
-   Where S-04 or S-02 made the record under another id, that id stands here and in `frames`: look by the Q number.
+   “A frame on a record” of this folder's README says where they go. A record that no import made: the row, as it stands here, goes into `ingest/selected/what-was-destroyed.json`, and “Records by hand” says what you add. A record that an import made (a Q number stands in the first table; look in `data/` by it, and take the id from there): the frame goes into `ingest/frames.json`, the label into `labels` and the `desc` into `descs` of `schema/record-fixes.json`, the flag into `contested` where S-04 has not written it, and the kind stays as the import has it.
+
+   Where S-04 or S-02 made the record under another id, that id stands here, in `frames`, in `ingest/frames.json` and in the name of the text.
 3. No tension card belongs to this order by section 5 of the frames.
 4. **What binds each record to this land.** A record without `tie`, an age, an area or an edge to a place gets no page, and no check says so. Look at the record that an import made; where it is missing, write it by hand; where it has none of these, write the row:
 
@@ -83,8 +96,8 @@ A visitor who asks what still stands gets an answer building by building, with t
 
    The closing part of the page names each paper that was not read.
 6. Read the accounts of the buildings that S-17, S-18, S-19b and S-19d wrote: each says what stood, one dated line on the damage, and links here once the page is read. Repair what differs.
-7. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
-8. Two fresh readers for each page and each card, one after the other, named by model and role. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+7. Count the needed accounts that are still missing, by “A framed page”, step 4: write the sentence of the one gap, or let the page wait. Ask `ground-work` once for the sources that are missing. A page with one gap does not wait for the answer.
+8. Two fresh readers for each page and each card, one after the other, named by model and role. Repair, read again, and write the lines into `content/reviews/pages.json`. Then run the import once more, because it takes `below-floor` from the records of `ingest/frames.json`; then `private:check`, build and `addresses:lock`.
 
 ## Rules of this order
 
@@ -112,13 +125,13 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
 | `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
 | `node .engine/bin/museum.ts check safety` | passes |
-| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 3 pages, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
-| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/topic/the-destruction-at-palmyra.md content/en/topic/the-damage-to-aleppo.md content/en/topic/the-damage-to-bosra-the-limestone-villages-and-the-crac.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
-| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-50c-five.md 15` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 4: a survey by satellite that says “possible damage” is not told as “damaged”. |
+| `node .engine/tools/check/second-reader.ts <id>` for each page of this order | the line in `content/reviews/pages.json` holds for the present words; a page that waits has a row in `docs/work-orders/QUESTIONS.md` instead |
+| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/topic/the-destruction-at-palmyra.md content/en/topic/the-damage-to-aleppo.md content/en/topic/the-damage-to-bosra-the-limestone-villages-and-the-crac.md` | core 300 to 600 words; two accounts or more, each with a citation and at most 200 words, and at most one that stands open; a WARNING on a short account or on the measure 1.5 is answered by the sentence of “A framed page”, step 3. A page that waits has its id in `docs/work-orders/QUESTIONS.md` and is passed over |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-50c-five.md 5 content/en/topic/the-destruction-at-palmyra.md content/en/topic/the-damage-to-aleppo.md content/en/topic/the-damage-to-bosra-the-limestone-villages-and-the-crac.md` | 0 open, 5 rows for each page: one for each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 4: a survey by satellite that says “possible damage” is not told as “damaged”. |
 | `for p in topic/the-destruction-at-palmyra topic/the-damage-to-aleppo topic/the-damage-to-bosra-the-limestone-villages-and-the-crac; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines. Where an import made the record, use its id |
 | `npm run check:built` | passes; it holds the pages of the kinds A, B and C to the quiet page, without a card with a picture and without a picture as decoration |
 | “The proof of a content order” of this folder's README | all rows |
 
 ## Hand back
 
-“Hand back, in every order” of this folder's README. Also: for each page: its accounts, each with its source; the accounts that are missing and why; the answers of both readers; the last page read of each source that ends in a judgment or a count.
+“Hand back, in every order” of this folder's README. Also: for each page: its accounts, each with its source; for each account that is missing where you looked, with address and day; which page waits and for what; the answers of both readers; the last page read of each source that ends in a judgment or a count.

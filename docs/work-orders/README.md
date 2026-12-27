@@ -13,7 +13,7 @@ when the engine has its first version and this museum is pinned to it.
 
 | ID | Title | Needs | May run beside | Model | Second reader | Size |
 |---|---|---|---|---|---|---|
-| S-01 | [The base lists](S-01-base-lists.md) | the thin slice (merged as `75986ed`) | nothing: every other order of this folder waits for it | Sonnet | no | 16 ages, 5 lands, 14 governorates, 21 holders, 42 sources; 71 files of the slice (counted with … |
+| S-01 | [The base lists](S-01-base-lists.md) | the thin slice (merged as `75986ed`) | nothing: every other order of this folder waits for it | Sonnet | no | 16 ages, 5 lands, 14 governorates, 21 holders, 43 sources; 71 files of the slice (counted with … |
 | S-02 | [Places: the gazetteer](S-02-places.md) | S-01; E-01; E-09, for the outline | nothing: S-03 to S-08 read what it makes | Sonnet | no | Measured on 26 December 2026 in `index/wikidata/compact.jsonl.gz` (36,888 items): 15,185 items … |
 | S-03 | [islam.museum's records of this land](S-03-islam-museum-records.md) | S-02, which makes the outline; E-02 | S-08; both write `ingest/order.json` (“Files that several orders write”) | Haiku | no | 709 records at the commit named below (`contracts/im.md`, section 8); 18 of them have a … |
 | S-04 | [States, rulers, persons, events and works](S-04-states-rulers-persons.md) | S-03; E-03 | S-08; both write `ingest/order.json` (“Files that several orders write”) | Sonnet | yes | Measured on 26 December 2026 in `index/must-not-miss/summary.json`: 70 states and dynasties, … |
@@ -61,7 +61,7 @@ when the engine has its first version and this museum is pinned to it.
 | S-54a | [Places of belief: John the Baptist, Paul, Abel, the cave on Qasiyun, Abraham](S-54a-places-of-belief.md) | S-09 | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 5 framed pages |
 | S-54b | [Siffin, Mu'awiya, the house of 'Ali, Sayyida Zaynab, and the castles of the Ismailis](S-54b-siffin-the-umayyads-and-the-castles.md) | S-09 | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 5 framed pages, 1 card |
 | S-55 | [Finds abroad, looting, and human remains](S-55-finds-abroad-looting-and-remains.md) | S-09 | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 7 framed pages, 1 card |
-| S-60 | [The maps](S-60-maps.md) | S-02; E-09; OpenStreetMap extract | every order of groups A and B after S-02; it changes no record | Sonnet | no | frame `[33.5, 30.7, 44.5, 38.9]`, the edge of `contracts/maps.md`, zooms 4 to 12; the number … |
+| S-60 | [The maps](S-60-maps.md) | S-02; E-09; E-15 | every other order of group B after S-02; it changes no record, and shares … | Sonnet; the second reader Opus | yes | frame of the land `[33.5, 30.7, 44.5, 38.9]`, zooms 4 to 12, two archives, together about 17 … |
 | S-61 | [Search](S-61-search.md) | S-09; S-31 for the letters | every other order of group B | Sonnet | no | 50 guides, 12 typed queries and 40 known people (the floors that S-71 sets), and a list of 200 … |
 | S-62 | [The graph and the pair](S-62-graph.md) | S-09 | every other order of group B | Haiku | no | the number of records after S-09; limits 170,000 nodes and 340,000 relations (85% is 144,500 … |
 | S-63 | [The home page, the wall and the landing pages](S-63-landing-pages-and-home.md) | S-10 to S-19f; S-20 to S-24 | S-50a to S-55, S-61, S-62 | Opus for the words; Sonnet for the templates | no | 9 landing pages (`/`, `/course/`, `/place/`, `/script/`, `/topic/`, `/person/`, `/gate/`, … |
@@ -103,6 +103,7 @@ by office only, and the words for Hama in 1982 are among them. Until an answer i
 | 3 | From which source are two lines drawn: the lines at the Golan (the armistice line of 1949, the line of 1967, the area of separation of 1974), and the boundary of the Sanjak of Alexandretta before 1939? The harvest has no UN geodata with clear terms, and no measured boundary of the Sanjak. | (a) From the UN's own geodata, after its terms are cleared in writing, and from a scanned map of the Mandate that is free. (b) From the public-domain data of the United States Department of State, compared with the UN's map. (c) No line, for good: the note alone. | S-60 and S-51, for the lines only | No line is drawn. “The note on the Golan” stands on every map. |
 
 **Settled on 26 December 2026 by the lead, and written into the orders:** the order of the accounts for the kinds D, E, F and G, as the rows of the frames now have it (decision E28);
+1915 has on every museum's page the labels `Academic consensus`, `Official position of Turkey`, `Armenian's own account` and, where it is told, `Syriac's own account`, in this order (S-50a);
 “The war in Syria since 2011” is the example page of kind C (S-52), the Ismailis are that of kind D (S-30a); the gates are chosen by count (S-40); a people with a published source of
 its own gets a label (S-53); this museum leaves nobody out by a word of a description (S-01); no page has notes in its margin and no age has a seal.
 
@@ -194,7 +195,10 @@ Counted on 27 December 2026 at 00:58 UTC, in 55 manifest files, while the harves
 | `ground-work-index` | 16 | 15 `cc0`, 1 `odbl` |
 | `un-digital-library`, `un-treaties`, `unstats`, `constitutionnet`, `constituteproject`, `wipo-lex`, `world-bank`, `openfootball` | 14 | read each line: 6 are `read-only`, 1 is `nc-nd` |
 
-No line yet for the extract of OpenStreetMap, for Wikimedia Commons, or for any scanned book of archive.org.
+No line yet for Wikimedia Commons, or for any scanned book of archive.org.
+
+**The extract of OpenStreetMap is whole** and lies beside the harvest, not in it: `/Volumes/LaCie/country-museums/osm/extracts/syria.osm.pbf`, 233,893,940 bytes, sha256
+`22393937025af68989e10b78b6390847f8439448847123ee0f97bf98ce0dd581`, cut from the planet file of 21 December 2026, under the Open Database License 1.0 (`odbl`). `SHA256SUMS` stands beside it. S-60 alone reads it.
 
 ### Read the state first
 
@@ -233,16 +237,19 @@ The order in which S-01 asks for them, the books that most orders open first:
 ### What the orders need and the harvest lacks
 
 On 27 December 2026 none of these was in the harvest. S-01 sends the list to `ground-work` as one request. An order looks first whether its row has come. Until then
-its sentences rest on what is there, and an account without a source of its holder stays away.
+its sentences rest on what is there; “A framed page”, step 4, says what becomes of an account without a source of its holder.
 
 | What | Orders |
 |---|---|
-| The extract of OpenStreetMap, `osm/extracts/syria.osm.pbf`. It is being written: nobody reads it before the ground work says that it is whole, even when the file is there | S-60 |
+| Typefaces, each with its licence file: Noto Serif Hebrew, Noto Serif Armenian, and Noto Sans Old North Arabian for Safaitic | S-31. Until then these three pages give the signs in words and Latin letters |
 | Pictures of Wikimedia Commons, by `schema/commons-places.json` | S-06 |
 | The 260 scanned books, in the order of “A book that is queued” | all of group B |
 | Papers of the United Nations, which the founder saves by hand (“A paper of the United Nations”): the Commission of Inquiry on Syria, A/HRC/20/CRP.1, A/HRC/21/50, A/HRC/34/64, A/HRC/58/66; on the coast in 2025 A/HRC/59/CRP.4; on Suwayda in 2025 A/HRC/61/CRP.7; and A/HRC/61/62 | S-52, S-50c |
 | The UN human rights office on civilian deaths, A/HRC/50/68 (by hand too); the findings of the Organisation for the Prohibition of Chemical Weapons, by document | S-52, S-19f |
-| League of Nations: the decisions and the statute on the Sanjak of Alexandretta, 1937, and the registration of 1938; the minutes of the Permanent Mandates Commission on the revolt and the shelling of 1925 | S-51, S-50a |
+| League of Nations: Collection of Texts concerning the Sanjak of Alexandretta, Geneva, 21 June 1937; Official Journal, July and August 1939, pages 356 to 360; Permanent Mandates Commission, Minutes of the Eighth (Extraordinary) Session, Rome 1926, C.174.M.65.1926.VI; France's report to the League for 1925 | S-51, S-50a |
+| Letters of states to the Security Council, by hand: S/2015/789, S/2015/792, S/2015/563, S/2014/695, and Israel's letter of 9 December 2024 | S-52 |
+| Dated statements of Syria that were not found: on the revolt of 1925, on the Sanjak in 1937 to 1939, on Hama in 1982 and today, of the Directorate-General on Aleppo, Palmyra and finds abroad | S-50a to S-50c, S-51, S-55 |
+| **The books and papers of the tables “Each account has its document”** that say “has to come” | S-30a to S-30c, S-50a to S-55 |
 | Decree 93 of 1962 and Decree 49 of 2011, in the official text; open studies on the census of 1962 | S-50b |
 | Hama in 1982: open academic studies, and the reports of human rights bodies of 1983 and 2006 | S-50b |
 | An open study on the famine of 1915 to 1918; the consular reports of 1860 | S-50a |
@@ -264,7 +271,7 @@ from a list that the ground-work session keeps. So:
 2. If not, ask for it **by its document number** (“Ask the ground work”), and go on. **No order waits for such a paper.**
 3. **Another open source may carry the finding,** when it prints it and names the paper: a study, a page of Wikisource, a paper of a state. The page then names both: “The Commission of
    Inquiry, in A/HRC/21/50, as <the source> prints it”. The account under `Finding of …` may rest on such a source. A newspaper's summary of a paper is none.
-4. Without both, the label `Finding of …` stays out of the page and out of its row in `frames`, no number of that paper is printed, and the closing part of the page names the gap:
+4. Without both, the label `Finding of …` stays out of the page and out of its row in `frames` (this is no gap in the sense of “A framed page”, step 4), no number of that paper is printed, and the closing part of the page names the gap:
    “This museum has not read <document number>, <what it is>. It is a paper of the United Nations.” The order says what the page tells without it.
 5. When the paper comes, the page is opened again: its account is written, and two readers read the whole page (S-80, step 7).
 
@@ -352,8 +359,8 @@ answer: finish the order without the material, or take the next one. Never start
    work folder and is never copied, quoted or committed.
 6. Run the same import again. It must change no file (`git status --short` prints the same list).
 7. `node .engine/bin/museum.ts flags:lock`, and commit `schema/flags.lock.json`.
-8. `npm run check`, then the command of step 1 once more; commit `ingest/reports/private-lists.json`.
-   The report gives **one number** for all private lists together, and never an id or a name.
+8. The command of step 1 once more, and only then `npm run check`: after any change in `content/`, `data/` or `schema/` the check `private-lists` fails until the mark is new.
+   Commit `ingest/reports/private-lists.json`. The report gives **one number** for all private lists together, and never an id or a name.
 9. **Rows of `schema/former.json` are written now and not before:** the import writes its own rows. Run `node .engine/tools/ingest/former.ts`, look which rows are there, add
    those that the order names and that are missing, and run `node .engine/bin/museum.ts check addresses`.
 
@@ -369,8 +376,10 @@ A record under `data/` is never changed by hand. A wrong land, age, name or date
 | a list by hand (`ingest/selected-…`) | that list in `ingest/selected/` |
 | any of them, for one label, name, date or relation that a book or a page proves | `schema/record-fixes.json`, with its evidence (the keys stand in the engine's `tools/ingest/lib/fixes.ts`) |
 
+**No person ever stands in `leave_out`:** the repository would show who was left out. When a person must go, the id goes to the lead in your closing message, and the pull request gives a number.
+
 `prov.by` of the record names its importer. Then run the import as “Run an import” says, and commit the settings and the changed records together: these are the
-only lines of `data/` that an order of group B changes. More than ten repairs of one kind are one fault of a setting: write it as one row for `museum` into
+only lines of `data/` that an order of group B changes, with the records of its new sources (“A text and its citations”). More than ten repairs of one kind are one fault of a setting: write it as one row for `museum` into
 `docs/work-orders/QUESTIONS.md` instead.
 
 ### Files that several orders write
@@ -382,15 +391,20 @@ The engine's `docs/work-orders/README.md` gets a part with this name; it binds. 
 | `ingest/order.json`, `ingest/stamps.json`, `ingest/state.json`, `schema/flags.lock.json` | S-01, S-02 to S-09, S-30a to S-32, S-50a to S-55, S-65, S-80, and an order that repairs a record | the later one merges `main`, keeps every step, and runs the import and `flags:lock` again; the last three files are never merged by hand |
 | `ingest/own-manifest.jsonl` | S-01, and every order that opens a page outside the harvest | add your lines at the end, one for each file; change no other line. Two orders that opened the same page keep one line: the first that was merged |
 | `schema/former.json` | S-01, S-05, S-08, S-80 | add rows **after** the import, which writes its own; no row is ever taken out |
-| `ingest/maps.json`, `schema/geo/units-1.json` | S-02, then S-60 | S-02 writes the frame, `units` and `pairs` and makes the outline; S-60 adds the other keys and changes none of these three |
+| `ingest/maps.json`, `schema/geo/units-1.json`, `site/map-styles.json` | S-02, then S-60 | S-02 writes the frame, `units` and `pairs` and makes the outline; S-60 adds the other keys and changes none of these three |
 | `ingest/selected/shared.json`, `ingest/selected/routes.json`, `ingest/selected/scripts.json` | S-04; S-07; S-31 | the shared subjects: each record stands in one list alone |
-| `schema/sources.json`, `schema/holders.json` | S-01, then an order that brings a source or a holder | add complete rows, change no other row |
+| `schema/sources.json`, `data/source/`, `ingest/stamps.json`, `ingest/state.json` | S-01, then every order that cites a source without a record, those of the ages and lands among them | add complete rows, change no other row; of two rows for one source the first that was merged stays. After `main` is merged in, `node .engine/bin/museum.ts ingest base --on <today>` runs again and settles the other three; none of them is merged by hand |
+| `schema/own-voice.json` | S-04, then every order that needs a settled name | add rows, sorted by name; merged row by row (“Settled names that hold a refused word”) |
+| `site/promises.json` | S-60 (`atlas`, `search`, `about`); S-63 (`families`); then any order that adds or takes away a page family or a file that a page reads | change your own line alone; `node .engine/tools/deploy/smoke.mjs --files-only` after a build passes |
+| `ingest/reports/private-lists.json` | every order that changes `content/`, `data/`, `schema/`, `ingest/` or `site/` | never merged by hand: after `main` is merged in, `private:check --on <today>` runs again and the file is committed |
+| `ingest/frames.json` | S-30a to S-30c, S-50a to S-52, S-54a to S-55 | add rows, change no other row; then the import |
+| `schema/holders.json` | S-01, then an order that brings a holder | add complete rows, change no other row |
 | `ingest/selected/communities.json`, `data/group/` | S-30a, S-30b, S-30c | one after the other, in this order |
 | `ingest/places.json`, `ingest/wikidata.json`, `schema/record-fixes.json` | S-02, S-04, S-05, S-09, then any repair | add rows, change no other row |
 | `schema/first-rank.json`, `schema/picture-links.json` | S-01, S-04, S-06 | one after the other |
 | `ingest/objects.json` | S-05, S-32 | one after the other |
 | `schema/perspectives.json`, `content/reviews/pages.json` | S-17, S-30a to S-31, S-50a to S-55 | add rows, change no other row |
-| `schema/admin.json` | S-02 alone writes `record`; S-01, S-09 and S-65 read it | S-65 waits for it |
+| `schema/admin.json`, `schema/areas.json` | S-02 alone writes `item`, `record` and the district of Tadmur; S-01, S-09 and S-65 read it | S-65 waits for it |
 | `site/templates/record.ts` | S-17, S-31, S-50b, S-51, S-52, S-54b, S-55 | `CARDS`: add your own lines, one for each record; a record carries one card. S-31 changes the page of a script and nothing in `CARDS` |
 | `site/templates/lists.ts`, `site/templates/landings.ts`, `site/templates/tools.ts` | S-01, S-31, S-60, S-63, S-64 | the later one merges `main` and looks at the pages of the earlier one again |
 | `site/addresses.lock` | every order that makes a page | never merged by hand: merge `main`, build, `addresses:lock` |
@@ -414,6 +428,8 @@ node docs/work-orders/waiting.mjs met            # the pictures of one source
 - **A source** in `proof.py cited` is one record of `data/source/`: ten articles of one encyclopedia are one source.
 - **A table that “Done when” names** stands in `docs/work-orders/proof/`, in the file that the row names, not in the pull request. Its last column holds the answer, and
   an empty last cell is an open row. Such a table names records by id. It holds no name of a private list and no name that `check safety` refuses.
+- **Nobody can read in this repository who was left out.** No table, question, report, proof or pull request names a person without a record, and none describes one, gives a number of an item, a
+  label or a reason. The engine leaves out whom it must; what is told is one number. States, places, monuments and works that are missing may be named, with the reason.
 
 ### The look at a picture
 
@@ -428,6 +444,27 @@ node docs/work-orders/waiting.mjs met            # the pictures of one source
   photograph of the dead, the wounded or the detained; a picture that comes from a place of detention; a ruined building as decoration; weapons, parades and flags of a side in the war as
   decoration; a photograph of human remains, a mummy or an opened grave until a reviewer has marked it.
 
+### Settled names that hold a refused word
+
+The engine refuses sixteen words in the museum's own voice (its `schema/own-voice.json`), also in the label of a record: “liberation”, “occupation”, “conquest”, “revolution”, “invasion” and others.
+
+1. **An official name** of a state, a party, an army, a treaty, a holiday or an institution goes into the museum's own `schema/own-voice.json`:
+   `{"names":[{"name":"<letter for letter>","why":"<whose official name it is>"}]}`. The engine takes a name of more than one word, with a capital letter, that holds such a word, and with its `why`. S-04 writes the
+   file first; a later order adds rows. The rows are sorted by name.
+2. **The label of an event** that merely needs the word gets plain words in `schema/record-fixes.json`: who did what, where, when. “Army officers take power in Damascus, 8 March 1963”; “French troops in Egypt and Syria, 1798 to 1801”.
+3. **A name that a side gives to an event** is no settled name. It stands inside that side's labelled account, and nowhere else. A name with “revolution” or “liberation” for the years since 2011 is of this kind, also where a state paper prints it.
+4. A word that a settled name on the page holds is not repeated in `left_to_others`.
+5. `node .engine/tools/check/own-voice.ts` prints the labels that still wait for a decision. `check:launch` fails while one is left. A name of the hard block is never written into any of these files.
+
+### Before every commit
+
+```sh
+python3 -I /private/tmp/claude-501/s/999995619400/scratchpad/strip-held.py --check $(git ls-files -c -o --exclude-standard docs/work-orders docs/engineering)
+```
+
+It says 0. If the program is not at this path, ask the lead for it and do not commit without it. It prints counts and no name; when it counts something, take the sentence out and write what was done, where and when. The private lists behind it grow, so an old text can fail tomorrow. No order and no pull request lists the items of
+attacks, of armed groups or of their members by number: the import brings the class, and the engine leaves out what it must.
+
 ### Records by hand
 
 A record that no importer makes is written into a list `ingest/selected/<list>.json` and made by the step
@@ -440,8 +477,9 @@ text is written for it, and no check says so (the engine's `site/lib/floor.ts`).
 the page of each text that it writes is there in `dist/`: an age at `dist/course/<slug>/`, a gate at `dist/gate/<slug>/`, a script at `dist/script/<slug>/`, any other record at
 `dist/<class>/<slug>/`. **A source that has no record yet** gets a row in `schema/sources.json` with `id`, `kind`, `label`, `desc`, `lic`, `url`, `publisher` and `terms`, the licence words as its page prints them. **The
 licence follows this rule and is not a choice:** `cc0`, `cc-by`, `cc-by-sa`, `pd` or `odbl` only when the page of the work itself names that licence with its version, or when the work is
-older than the law's term by a year that is printed in it; every other source is `link-only`, which means that it is read and cited and that nothing of it is copied. The second reader of the
-order looks at each such row; an order without a second reader lists them in the pull request, and S-09 looks at them. A page that was opened alone gets its line in `ingest/own-manifest.jsonl` and its
+older than the law's term by a year that is printed in it; every other source is `link-only`, which means that it is read and cited and that nothing of it is copied. The words
+of `terms` must read as the class in `lic`: `pd` needs its reason beside it, `us-gov` the words “US government work”. The row becomes a record by the command in “A text and its citations”. The second
+reader of the order looks at each such row; an order without a second reader lists them in the pull request. A page that was opened alone gets its line in `ingest/own-manifest.jsonl` and its
 file in `MUSEUM_OWN_RAW`; its host's `robots.txt` is read first. The hosts of `schema/closed-sites.json` are closed to us: `whc.unesco.org`, `documents.un.org`, `undocs.org`, `un.org`, `artgallery.yale.edu`,
 `beinecke.library.yale.edu`, `harvardartmuseums.org` and `pleiades.stoa.org` are cited by link only. No identifier is typed: it is read from the file that stands beside it.
 
@@ -452,6 +490,10 @@ file in `MUSEUM_OWN_RAW`; its host's `robots.txt` is read first. The hosts of `s
 - Every statement has `{cite:<source> <place>}`: a printed page, an item number, or an article with its revision.
   `uv run python .engine/tools/cite/verify.py <the text>` writes `<slug>.cites.json` beside it. A sentence without a source is
   not written.
+- **A source must have its record in `data/source/` before a text cites it.** Look there first. An article of Wikipedia is always `{cite:wikipedia-en <title>, revision <number>}`, and nobody adds a row for
+  one. Any other source without a record gets one so: (1) its row in `schema/sources.json`, as “Records by hand” says, with an id made from publisher and short title; (2)
+  `node .engine/bin/museum.ts ingest base --on <today>`, which writes `data/source/`, `ingest/stamps.json` and `ingest/state.json`; (3) `verify.py`; (4) `private:check --on <today>`. All four files are
+  committed with the text. Every order of group B may do this. “Files that several orders write” says what happens when two do.
 - **Which source comes first:** an inscription, a tablet or a document of the time, in a published edition; a study with an open licence that was read; then a scanned book, by its
   printed page; then the holder's record; then Wikidata; then Wikipedia, at its `/wiki/` address with the revision that was
   read. Two of them where a date or a number differs, each named.
@@ -502,8 +544,9 @@ section 2.4. The voice is that of `content/en/period/roman-and-palmyra.md`.
    “This museum knows little of the coast in this age.” After the east a sixth part, `## Beyond the border`, only when a source names a place outside today's Syria that the
    age cannot be told without. The last sentence says what came next.
 3. **The accounts** of this order in `docs/work-orders/accounts.md`, all of them.
-4. **The names that the page must hold.** Each name of the order has a page, or a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason, and stands in the
-   pull request under "Not in the import". Nobody adds one from memory.
+4. **The names that the page must hold.** Each place, state, event and work that the order names has a page, or a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason, and stands
+   in the pull request under "Not in the import". A person whom the order names has a page where there is a record; how many have none is one number, without a name, a reason or a question.
+   Nobody adds one from memory.
 5. **The tension cards** that the order names, in `content/tensions/<slug>.json`, and their lines in `CARDS` of
    `site/templates/record.ts`. A card waits until its line stands in `content/reviews/pages.json`.
 6. **The lead picture,** at most one: a picture that passed its look, of a place or an object, never under a frame, never
@@ -530,18 +573,32 @@ The orders S-30a to S-30c and S-50a to S-55 make pages with accounts (`docs/engi
 `content/tensions/the-finds-of-dura-europos-abroad.json` and its lines in `content/reviews/pages.json`. Two readers have passed it.
 
 1. **Write the frame** into `frames` of `schema/perspectives.json`: `frame`; `kind`; `order` only for the kinds A (`modern`)
-   and E (`ancient`); where a row of the frames has two kinds, the record carries the first; `labels`: only the accounts that the page has, because the check
+   and E (`ancient`); where a row of the frames has two kinds, the record carries the first; `labels`: the accounts that stand on the page, because the check
    asks for each label of the frame, in the order of the row; `left_to_others`, `way_out`. Add each label that is new to `labels`; only labels of
-   `docs/engineering/05-editorial-frames.md`, section 1. The order of work prints the whole row; take out each label whose account is not written. `Academic consensus` becomes `Academic debate` when
+   `docs/engineering/05-editorial-frames.md`, section 1. The order of work prints the whole row; step 4 says which label without a source stays and which goes out. `Academic consensus` becomes `Academic debate` when
    fewer than three scholars were read who agree. A word that the engine's own list `schema/own-voice.json` refuses everywhere is not repeated in `left_to_others`, where the page prints a sentence of the founder that holds it.
 2. **The agreed core:** 300 to 600 words of dated facts and counted figures, each figure with who counted it and when,
    and the range where counts differ. Its last paragraph says how the subject is remembered.
-3. **The accounts,** each under `:: view <label>`, 100 to 200 words each, the longest at most one and a half times the
-   shortest. Each has its own `{cite:…}`, from a source **of its holder**: a published statement of that state with its
+3. **The accounts,** each under `:: view <label>`, 100 to 200 words each. They should be of
+   one size: that the longest has at most one and a half times the words of the shortest is an aim and no gate, and `proof.py views` prints a warning. An account is short when its sources say no more, and
+   then the page says so: “The sources of this account that the museum has read say no more.” No account is filled up or cut for the measure. Each has its own `{cite:…}`, from a source **of its holder**: a published statement of that state with its
    date, or a publication of that community. They stand one above the other at every width, never side by side.
-4. After `:: end`: **every account of the row that is missing, by its label, and why:** “This museum has read no source of
-   its own for the … account yet.” A missing account is never filled from another's words. A page with fewer than two
-   accounts is not published; it stays a branch, and the question goes to `docs/work-orders/QUESTIONS.md`.
+4. **An account without a source of its holder** is never filled from another's words. Some accounts are **needed**, the others are **wished**; the order says which.
+   - **Needed are three kinds:** the academic view; the official position of the state whose act or claim the page tells; the own account of each people that the page names as a victim. On a page of a tradition it is the
+     tradition whose place, person or story the page tells. Every other label of the row is wished: a third state, a second community, a holder, a neighbour. When your text names one more people as a victim, its account becomes needed.
+   - **Look first, before anything is written,** for each needed account without a document: the community's own associations, churches, foundations, newspapers and archives; the ministry's site and the official journal; open books
+     and theses; each host after its `robots.txt`. Write into the hand-back where you looked, also when nothing was found. Only then is something a gap.
+   - **One needed account may stand open.** Its label stays in `frames` and has its `:: view`, and under it stands this one sentence: “The museum has found no published text of <whose account>;
+     it looked in <the study, the catalogue or the list>.”, with the `{cite:…}` of that work, because the check asks every account for one. The readers answer `gap-stated`.
+   - **A wished account without a source is no gap** and never makes a page wait. Its label is taken out of the row of this page and named after `:: end`: “This museum has read no source of its own for the … account yet.”
+   - **At least two accounts have a source,** always.
+   - A `Finding of …` whose paper of the United Nations has not come is no gap: “A paper of the United Nations”, step 4.
+   - **With two needed accounts without a source, with fewer than two accounts that have one, or when the own account is missing on the page of a community itself (kind D), the page waits, and nothing of it is half done.** Not committed are: its row in `frames`, its text and
+     citations, `x.frame`, `x.tensions`, its row in `ingest/frames.json`, a card. The record keeps `"flags":["below-floor"]`, and `contested` where it has it; it gets no tie or edge from the order. So it has no page and no
+     link, and `check frames` stays green. One row in `docs/work-orders/QUESTIONS.md` has its id with the class, `event/<slug>`, and the source that is wanted: `proof.py` reads the id there and passes over the
+     missing text. The other pages of the order are merged without it.
+   - **Each framed order has a table, “Each account has its document”:** for each label the author or office, the title, the year or day, and the address or the place in the harvest, or “none known”. Under it stands what is
+     missing today, page by page. For a state it is one paper that speaks for that state, which you open and read, after `robots.txt` when it is a page. A newspaper's report of a statement is no such paper; the state's own news agency is, and the page says that it is the source.
 5. **The words that people use:** each word that the row leaves to others stands **inside a labelled account:** in that of the people who use it, or in the academic one with who used it, each with a source. The check refuses it in the core, after `:: end`, in the label, `desc` and `tie`, also between quotation marks. A name of the hard block is no such word: it is not given, not even as a quotation.
 6. **A doubt that a cited source states** about the page's central fact is told in the core and attributed.
 7. **A source is read to its outcome.** A judgment is cited with its appeal, a claim with its answer, a count with its
@@ -553,7 +610,8 @@ The orders S-30a to S-30c and S-50a to S-55 make pages with accounts (`docs/engi
     engine's `docs/engineering/08-editorial-method.md`, section 9. When both give the same answers, the line goes into
     `content/reviews/pages.json`. A change of one word makes the line stale: read again.
     A reader is named by model and role: `Claude Opus 5.6, reader A` in `reader`, `Claude Sonnet 5.6, reader B` in `reader` of `second`.
-11. **The build makes the page only when the line stands** and holds for the present words. Before that `dist/` has no page, and that is right. After the line: `npm run build`, then `node .engine/bin/museum.ts addresses:lock`, and commit `site/addresses.lock`.
+11. **The build makes the page only when the line stands** and holds for the present words. Before that `dist/` has no page, and that is right. After the line: `node .engine/bin/museum.ts ingest --on <today>`
+    when the record has its frame from `ingest/frames.json`, because only the import takes `below-floor` away again; then `private:check --on <today>`, `npm run build`, then `node .engine/bin/museum.ts addresses:lock`, and commit `site/addresses.lock`.
 12. A page of the kinds A, B or C is quiet: the text card, no colour of a side, no movement, no picture as decoration. A page of
     the kinds D to G has the same blocks in the museum's usual frame.
 13. **The five tests.** The first framed pages of four museums were stopped at their first reading, each time by one of these. The reader answers all five for each page, one row each in
@@ -569,14 +627,64 @@ The orders S-30a to S-30c and S-50a to S-55 make pages with accounts (`docs/engi
     - The person who gave an order, the deed itself, and those who survived are named when a source names them and no rule of the frames forbids the name.
     - A day that only a statement of Wikidata without a reference gives is no fact.
     - A card needs a source that shows the disagreement.
-15. The slice's page shows the form. Its accounts have 226 and 53 words, so it is no measure of length: `proof.py views` is,
-    and it refuses the slice's page.
+15. The slice's page shows the form. Its accounts have 226 and 53 words, so it is no measure of length: `proof.py views` is.
+    It refuses the first for its length and warns of the second.
+
+16. **Whose voice an own account is.** A text is a community's own account when its author or its publisher belongs to the community; the first sentence of the account names both the text and its year. It is one
+    also when a scholar prints it, and then the scholar is named too. A colonial officer, a traveller, a consul or a novelist from outside is never a community's voice. The orders say **yes** or **no** behind each
+    source; a source that you find yourself gets its yes or no, with the page that proves it, in the pull request.
+
+### A frame on a record
+
+The check `frames` asks for both: a row of `frames` in `schema/perspectives.json`, and the same word as `x.frame` on the record. An order prints label, `desc`, `tie` and frame of each record. Where they go depends on who made it.
+
+- **No import made the record.** The printed row goes into the order's list in `ingest/selected/`, with its `x.frame`, as “Records by hand” says.
+- **An import made it** (`prov.by` is not `ingest/selected-…`). Its id is read from `data/` by the Q number and never guessed from the label; this id stands in `frames`, in the name of the text and in the cards. Then:
+
+| What the order prints | Where it goes for a record of an import |
+|---|---|
+| `x.frame` | `ingest/frames.json`, `{ "<id>": "<frame>" }`. The import puts it on the record, and stops at an id or a frame that is not there. Until both readers' lines stand in `content/reviews/pages.json` it also sets the flag `below-floor` |
+| `label` | a row of `labels` in `schema/record-fixes.json`: `["Q…", "<label of the source>", "<label of the record>", "<reason>"]` |
+| `desc` | a row of `descs` there: `["Q…", "<label>", "<description of the source>", "<description of the record>", "<evidence>"]` |
+| `tie`, or an edge | a row of `rels` there: `{"wikidata":"Q…","label":"…","pred":"…","target":"…","targetLabel":"…","src":{"id":"source/…","loc":"…"},"says":"…"}`; `"alone":true` when it takes the place of what the import says |
+| the flag `contested` | `contested` of `ingest/places.json` for a place, of `ingest/wikidata.json` for all others; S-04 has written most. The flag stays on the record for good: the frame and the two lines open the page, never the removal of a flag |
+| `kind` | nowhere: the kind stays as the import has it |
+
+Then the import runs (“Run an import”), the readers read, their lines are written, and the import runs once more.
 
 ### The readings of a tension card
 
-The check of a card wants each reading under a label of the closed list, and asks for no order. What section 5 of the frames
+A card is a file `content/tensions/<slug>.json`. `agreed` and `open` are plain texts. Each reading has `label`, `says` and `sources`, a list with one id or more. No other key. The card of the slice, whole, but for the length of its texts:
+
+```json
+{
+ "by": "Claude Fable 5.2, Claude Opus 5.6 and Claude Sonnet 5.6",
+ "written": "2026-12-26",
+ "question": "On what ground are finds of Dura-Europos kept outside Syria?",
+ "agreed": "The finds of 1928 to 1937 were divided under agreements of the excavation, between Yale and Syria, with a smaller number going to Paris. Most of the objects are today at Yale University and in the National Museum of Damascus.",
+ "open": "This museum has read no statement of the Syrian state, nor of the National Museum of Damascus, on the finds that are kept at Yale or in Paris. No source that it has read says under which law the finds of Dura-Europos were divided.",
+ "readings": [
+  {
+   "label": "Academic debate",
+   "says": "J. A. Baird ties the excavation to the colonial project: local people were made to dig and to send the finds away, and the painted buildings were taken apart.",
+   "sources": [
+    "source/baird-ruination-2020"
+   ]
+  },
+  {
+   "label": "Academic debate",
+   "says": "Sarah Griswold calls it quite accurate that the laws on antiquities served foreign institutions and the mandatory powers. Archaeologists disagreed about division, the Louvre's curators pushed for it and prevailed, and the dispute gave local people no leading part.",
+   "sources": [
+    "source/griswold-antiquities-norms"
+   ]
+  }
+ ]
+}
+```
+
+The check of a card wants each reading under a label of the closed list, and asks for no order; the order of work does: **a card gives its accounts in the order of the framed page of the same subject.** What section 5 of the frames
 calls “the inscriptions”, “Roman writers”, “the Arabic tradition”, “the early chronicles” or “Holder's statement” is no label: it stands in `agreed`, attributed and dated.
-A count stands under the label of who counted. A card with fewer than two readings waits.
+A count stands under the label of who counted. A card with fewer than two readings waits. The checks that look at a card are `check frames` and `check second-reader`.
 
 ### The note on the Golan
 
@@ -602,6 +710,7 @@ Stop the order, write one row into `docs/work-orders/QUESTIONS.md`, and take the
 
 | Command | Result |
 |---|---|
+| `node .engine/bin/museum.ts private:check --on <today>`, before the next row | 0 numbers of a private list; `ingest/reports/private-lists.json` is committed. After `main` is merged in it runs again, or `npm run check` fails |
 | `npm run check` | passes |
 | `npm run build`, then `npm run check:built` | both pass |
 | `npm run check:browser` | passes |
@@ -615,5 +724,5 @@ A finding that belongs to the engine or to another repository goes into the pull
 
 The pull request in `amado2k5/syria-museum` from the branch `wo/<id>-<short-name>`: the state of the harvest and the day;
 the numbers of "Done when", each copied from a command; what the second reader found and what was repaired; what is "Not in
-the import"; the request that was sent to `ground-work`. In the same pull request, the order's line in
+the import" (of persons one number alone); the request that was sent to `ground-work`. In the same pull request, the order's line in
 `docs/work-orders/STATE.md`: state, pull request, and the numbers in one line. The text of the pull request follows the frames like a page: no name of the hard block, not even to say that it is blocked.

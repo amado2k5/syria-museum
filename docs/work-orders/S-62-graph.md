@@ -22,7 +22,7 @@ The connections of the museum fit into the graph database with room to spare, an
 
 - `data/`; `node .engine/bin/museum.ts graph:plan`.
 - **Example:** the pair Zenobia and Palmyra in `site/check-pages.json` (`/pair/?from=person/zenobia&to=place/palmyra`); the slice's own plan: run it on `main` first, and note the number.
-- Not to be touched: the database. This order writes no node. The list “Pairs to start with” on `/pair/` holds the gates, as section 2.21 says; no file of pairs is made.
+- Not to be touched: the database. This order writes no node. **Files that it writes:** `schema/graph.json`, when step 2 cuts; `docs/work-orders/proof/S-62-chains.py` and `S-62-pairs.md`; its row in `docs/work-orders/STATE.md`; `ingest/reports/private-lists.json`; for a repair, what “A repair of a record” names. The list “Pairs to start with” on `/pair/` holds the gates, as section 2.21 says; no file of pairs is made.
 
 ## Steps
 
@@ -52,7 +52,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `node .engine/bin/museum.ts graph:plan` | at most 144,500 nodes and 289,000 relations |
 | `grep S-62 docs/work-orders/STATE.md` | the planned nodes and relations, and the proposal for `floors.min_nodes` |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-62-pairs.md 12` | 12 rows, 0 open |
-| `npm run check`, `npm run build`, `npm run check:built` | all pass |
+| `node .engine/bin/museum.ts private:check --on <today>`, and then `npm run check`, `npm run build`, `npm run check:built` | all pass; `ingest/reports/private-lists.json` is committed, and made again after `main` is merged in |
 
 ## Hand back
 
