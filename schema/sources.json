@@ -204,6 +204,46 @@
    "lic": "link-only",
    "url": "https://www.unicode.org/charts/PDF/U10860.pdf",
    "publisher": "Unicode, Inc."
+  },
+  {
+   "id": "source/iis-salamiyya",
+   "kind": "web-page",
+   "label": "The Institute of Ismaili Studies: Salamiyya",
+   "desc": "An article on the town of Salamiyah by Farhad Daftary and J. H. Kramers, on the site of the Institute of Ismaili Studies; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://www.iis.ac.uk/scholarly-contributions/salamiyya/",
+   "publisher": "The Institute of Ismaili Studies",
+   "terms": "© Encyclopaedia of Islam. © 2007 The Institute of Ismaili Studies"
+  },
+  {
+   "id": "source/iis-medieval-syria",
+   "kind": "article",
+   "label": "Farhad Daftary and Azim Nanji: The Ismailis and their Role in the History of Medieval Syria and the Near East",
+   "desc": "A paper of the Institute of Ismaili Studies on the castles of the Ismailis in Syria; pages 1 to 10 were read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://www.iis.ac.uk/wp-content/uploads/2024/10/the-ismailis-and-their-role-in-the-history-of-medieval-syria-and-the-near-east-logo-1-292429620.pdf",
+   "publisher": "The Institute of Ismaili Studies",
+   "terms": "Copyright of the Institute of Ismaili Studies; read and cited only"
+  },
+  {
+   "id": "source/douwes-ismailis-of-syria",
+   "kind": "article",
+   "label": "Dick Douwes: Modern History of the Nizari Ismailis of Syria, 2010",
+   "desc": "Chapter 2 of A Modern History of the Ismailis, edited by Farhad Daftary, London 2010, pages 19 to 43; read to page 40 on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://library.oapen.org/handle/20.500.12657/101409",
+   "publisher": "I.B. Tauris with the Institute of Ismaili Studies",
+   "terms": "CC BY-NC-ND 4.0; read and cited only"
+  },
+  {
+   "id": "source/chantin-nizaris-2018",
+   "kind": "article",
+   "label": "Jean-Pierre Chantin: chapter 3 of De sectes en hérésies, 2018",
+   "desc": "A historian's chapter, in French, on the Nizari Ismailis and on the names that others gave them, pages 59 to 78; read to paragraph 16 on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://books.openedition.org/pul/32718",
+   "publisher": "Presses universitaires de Lyon",
+   "terms": "Open to read at OpenEdition Books; read and cited only"
   }
  ]
 }

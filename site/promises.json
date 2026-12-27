@@ -6,7 +6,8 @@
   "course": "/course/",
   "person": "/person/",
   "object": "/object/",
-  "gate": "/gate/"
+  "gate": "/gate/",
+  "group": "/group/"
  },
  "search": [
   "/search/index.json",

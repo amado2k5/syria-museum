@@ -4,13 +4,18 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "5a245a69c31d3226579ed80f7f7cebf7202538d0f5d0591799afd3384dc701fb",
+   "inputs": "02f4531e385359faad4826ec5db92f4694b041880312d7e8d9725174f44e67de",
    "after": ""
   },
   {
    "name": "palmyra",
-   "inputs": "a54f883550bb4ff788006f080e68baa27ce181b2d98f9197a63ad0561386167e",
-   "after": "75ced28719080bea14d08fa7233d366c5febbe1d8308e049f0dda7960d61652f"
+   "inputs": "62ee441a782195cb561c18d6911e418501af190620ac9d99b62e1a41305123e5",
+   "after": "b1a380f684c1d3fd22d1dd4662314925c928478cacfcc04f329642cbb9ec83be"
+  },
+  {
+   "name": "communities",
+   "inputs": "7a7506665b6b6f77893be228ba9ef17e92af645800a094118ad100904f12dfec",
+   "after": "ff542c49005a5279324af512d137d7cd442c316c64db0e23f01439a0aeed8e26"
   }
  ]
 }
