@@ -4,7 +4,8 @@
   "Academic consensus",
   "Academic debate",
   "Official position of Syria",
-  "Official position of Turkey"
+  "Official position of Turkey",
+  "Ismaili's own account"
  ],
  "frames": {
   "topic/the-finds-of-dura-europos": {
@@ -20,6 +21,19 @@
     "saved"
    ],
    "way_out": "place/dura-europos"
+  },
+  "group/ismailis": {
+   "frame": "community-ismailis",
+   "kind": "D",
+   "labels": [
+    "Ismaili's own account",
+    "Academic debate"
+   ],
+   "left_to_others": [
+    "Assassins",
+    "heretics"
+   ],
+   "way_out": "place/masyaf"
   }
  }
 }

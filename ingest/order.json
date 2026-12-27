@@ -11,6 +11,12 @@
    "run": "selected",
    "stage": "objects",
    "list": "palmyra"
+  },
+  {
+   "name": "communities",
+   "run": "selected",
+   "stage": "library",
+   "list": "communities"
   }
  ]
 }

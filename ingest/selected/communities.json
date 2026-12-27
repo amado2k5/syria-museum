@@ -1,0 +1,165 @@
+{
+ "v": 1,
+ "about": "The communities of Syria, each under the name that it uses for itself, with the towns that its page cannot stand without. Every value was read in the source that its row names.",
+ "by": "Claude, for the example page of kind D",
+ "model": "Claude Opus 5.6",
+ "records": [
+  {
+   "id": "place/masyaf",
+   "kind": "town",
+   "label": "Masyaf",
+   "imp": 2,
+   "names": [
+    {
+     "t": "مصياف",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "A town about forty kilometres west of Hama. In the 12th century its castle became the seat of the Ismaili leaders in Syria.",
+   "geo": [
+    35.065342,
+    36.342086
+   ],
+   "geop": "approx",
+   "rel": [
+    [
+     "in_area",
+     "area/orontes",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q825818",
+     "line": "wikidata/entities/part-00001.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00001.jsonl.gz",
+     "loc": "Q825818",
+     "url": "https://www.wikidata.org/wiki/Q825818"
+    },
+    {
+     "id": "source/iis-medieval-syria",
+     "loc": "page 5"
+    },
+    {
+     "id": "source/syria-museum",
+     "loc": "the lands and the courses of the museum",
+     "note": "The five lands are a choice of the museum: the governorate of Hama belongs to the Orontes."
+    }
+   ]
+  },
+  {
+   "id": "place/salamiyah",
+   "kind": "town",
+   "label": "Salamiyah",
+   "imp": 2,
+   "names": [
+    {
+     "t": "سلمية",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "A town on the edge of the Syrian steppe, south-east of Hama. Ismailis from the mountains settled it again in the 19th century.",
+   "geo": [
+    35.011111,
+    37.053056
+   ],
+   "geop": "approx",
+   "rel": [
+    [
+     "in_area",
+     "area/orontes",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q75621",
+     "line": "wikidata/entities/part-00000.jsonl.gz"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 1,
+     "geo": 0,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00000.jsonl.gz",
+     "loc": "Q75621",
+     "url": "https://www.wikidata.org/wiki/Q75621"
+    },
+    {
+     "id": "source/iis-salamiyya",
+     "loc": "Salamiyya"
+    },
+    {
+     "id": "source/syria-museum",
+     "loc": "the lands and the courses of the museum",
+     "note": "The five lands are a choice of the museum: the governorate of Hama belongs to the Orontes."
+    }
+   ]
+  },
+  {
+   "id": "group/ismailis",
+   "kind": "religious-community",
+   "label": "Ismailis",
+   "imp": 2,
+   "desc": "Shi'i Muslims who follow a line of imams from Isma'il; in Syria, the community of Salamiyah and Masyaf.",
+   "tie": "Most of the people of Salamiyah are Ismailis, and Masyaf was the seat of their leaders in the 12th century.",
+   "rel": [
+    [
+     "lived_in",
+     "place/salamiyah",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "lived_in",
+     "place/masyaf",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "frame": "community-ismailis",
+    "s": {
+     "desc": 1,
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/iis-salamiyya",
+     "loc": "Salamiyya"
+    },
+    {
+     "id": "source/iis-medieval-syria",
+     "loc": "pages 1 and 5"
+    }
+   ]
+  }
+ ]
+}

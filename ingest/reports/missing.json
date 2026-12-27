@@ -10,6 +10,14 @@
    "no_licence": 0,
    "no_second_source": 5
   },
+  "group": {
+   "records": 1,
+   "no_date": 1,
+   "no_place": 0,
+   "no_picture": 1,
+   "no_licence": 0,
+   "no_second_source": 0
+  },
   "holder": {
    "records": 2,
    "no_date": 2,
@@ -51,20 +59,20 @@
    "no_second_source": 1
   },
   "place": {
-   "records": 2,
-   "no_date": 1,
+   "records": 4,
+   "no_date": 3,
    "no_place": 0,
-   "no_picture": 2,
+   "no_picture": 4,
    "no_licence": 0,
    "no_second_source": 0
   },
   "source": {
-   "records": 18,
-   "no_date": 18,
-   "no_place": 18,
-   "no_picture": 18,
+   "records": 22,
+   "no_date": 22,
+   "no_place": 22,
+   "no_picture": 22,
    "no_licence": 0,
-   "no_second_source": 18
+   "no_second_source": 22
   },
   "state": {
    "records": 1,
