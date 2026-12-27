@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "reviewed": [
+  {
+   "id": "tension/the-finds-of-dura-europos-abroad",
+   "reader": "Claude Sonnet 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "bd54ba43d7577b90b506f3f3794a5a57a3c0315fed94824d0d19d3fe8900357e",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Compared the agreed part, open part and both readings at c8e80eb with Griswold, Baird, Brody and Snow, Louvre AO 20126, Cleveland and Princeton records and IDEA. Sentences changed at b16f086 compared with Baird and with Brody page 22.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "topic/the-finds-of-dura-europos",
+   "reader": "Claude Sonnet 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "1ed0b160fe1177420e52cf36f65b6994804cf1af047baea9865679392571a792",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Compared each cited sentence at c8e80eb with IDEA, Griswold, Brody and Hoffman (archive.org), Louvre AO 20126, Cleveland and Princeton APIs, Baird, Casana and Laugier, WIPO Lex entry, Asharq Al-Awsat. The museum's own site was not opened. Sentences changed at b16f086 compared with Baird and with Brody page 22.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  }
+ ]
+}
