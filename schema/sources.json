@@ -229,11 +229,21 @@
    "id": "source/douwes-ismailis-of-syria",
    "kind": "article",
    "label": "Dick Douwes: Modern History of the Nizari Ismailis of Syria, 2010",
-   "desc": "Chapter 2 of A Modern History of the Ismailis, edited by Farhad Daftary, London 2010, pages 19 to 43; read to page 40 on 26 December 2026",
+   "desc": "Chapter 2 of A Modern History of the Ismailis, edited by Farhad Daftary, London 2010, pages 19 to 43; read on 27 December 2026 in the open copy at https://www.bloomsburycollections.com/ (DOI 10.5040/9780755610259)",
    "lic": "link-only",
    "url": "https://library.oapen.org/handle/20.500.12657/101409",
    "publisher": "I.B. Tauris with the Institute of Ismaili Studies",
    "terms": "CC BY-NC-ND 4.0; read and cited only"
+  },
+  {
+   "id": "source/euaa-ismailis-2025",
+   "kind": "web-page",
+   "label": "European Union Agency for Asylum: Country Focus Syria, Ismailis, July 2025",
+   "desc": "Section 2.4.3 of a report on Syria, on the Ismailis; it takes its number from a news report; read on 27 December 2026",
+   "lic": "link-only",
+   "url": "https://euaa.europa.eu/coi/syria/2025/country-focus/24-ethno-religious-minorities/243-ismailis",
+   "publisher": "European Union Agency for Asylum",
+   "terms": "© European Union Agency for Asylum; read and cited only"
   },
   {
    "id": "source/chantin-nizaris-2018",
@@ -336,6 +346,26 @@
    "terms": "© United Nations; read and cited only"
   },
   {
+   "id": "source/coi-59-crp4",
+   "kind": "document",
+   "label": "UN Commission of Inquiry on Syria: A/HRC/59/CRP.4 (August 2025)",
+   "desc": "Violations against civilians in the coastal and western-central regions of Syria, January to March 2025; pages 1 and 2, read on 27 December 2026 in the copy that ecoi.net holds",
+   "lic": "link-only",
+   "url": "https://www.ecoi.net/en/document/2132228.html",
+   "publisher": "United Nations, Human Rights Council",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/coi-61-crp7",
+   "kind": "document",
+   "label": "UN Commission of Inquiry on Syria: A/HRC/61/CRP.7 (March 2026)",
+   "desc": "The violence in Suwayda in July 2025; pages 1 and 2, read on 27 December 2026 in the copy that ecoi.net holds",
+   "lic": "link-only",
+   "url": "https://www.ecoi.net/en/document/2139064.html",
+   "publisher": "United Nations, Human Rights Council",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
    "id": "source/ohchr-civilian-deaths",
    "kind": "document",
    "label": "UN human rights office: Civilian deaths in the Syrian Arab Republic, A/HRC/50/68",
@@ -409,7 +439,7 @@
    "id": "source/unhcr-syria-data",
    "kind": "dataset",
    "label": "UN refugee agency: population data for Syria",
-   "desc": "The yearly totals of refugees from Syria and of people displaced inside it; read on 26 December 2026",
+   "desc": "The yearly totals of refugees from Syria and of people displaced inside it, added up from the file of end-year totals by origin, columns Refugees and Internally displaced persons; read on 27 December 2026",
    "lic": "link-only",
    "url": "https://data.humdata.org/dataset/unhcr-population-data-for-syr",
    "publisher": "UNHCR, through the Humanitarian Data Exchange",
