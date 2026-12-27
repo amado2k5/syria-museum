@@ -17,7 +17,7 @@ function rowItem(store: Store, row: Row): Raw {
   const facts = [row.kind, row.when, row.where, row.doubt].filter(Boolean);
   const pic = row.thumb ? thumb(store, row.r) : '';
   return h`<li><div class="row-told"><p class="row-name">${row.url ? h`<a class="nm" href="${row.url}">${row.label}</a>` : h`<span class="nm">${row.label}</span>`}${row.names.map((n) => h` ${name(n.text, n.lang)}`)}</p>${
-    row.desc ? h`<p class="row-says">${row.desc}</p>` : ''}</div><div class="row-shown dark">${pic}${facts.length ? h`<p>${facts.map((f) => h`<span>${f}</span> `)}</p>` : ''}</div></li>`;
+    row.desc ? h`<p class="row-says">${row.desc}</p>` : ''}${row.r.cls === 'group' && !row.url ? h`<p class="row-says">${t('page.unwritten')}</p>` : ''}</div><div class="row-shown dark">${pic}${facts.length ? h`<p>${facts.map((f) => h`<span>${f}</span> `)}</p>` : ''}</div></li>`;
 }
 export const rows = (store: Store, list: readonly Row[]): Raw => h`<ul class="rows">${list.map((r) => rowItem(store, r))}</ul>`;
 

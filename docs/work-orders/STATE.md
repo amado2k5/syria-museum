@@ -5,7 +5,7 @@ The last column holds the numbers of “Hand back” in one line.
 
 | ID | State | Pull request | Numbers |
 |---|---|---|---|
-| S-01 | open | | |
+| S-01 | in review | wo/S-01-base-lists | 16 ages, 5 lands, 14 governorates, 21 holders, 75 sources, 12 own files; the framed page on Dura-Europos waits for its two readers |
 | S-02 | open | | |
 | S-03 | open | | |
 | S-04 | open | | |

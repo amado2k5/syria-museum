@@ -29,6 +29,16 @@
    "Its robots.txt disallows a program of Anthropic by name: cited by link only",
    "2026-12-26",
    "programs"
+  ],
+  [
+   "documents.un.org",
+   "Closed to our programs: a paper is saved by hand and cited by its number",
+   "2026-12-26"
+  ],
+  [
+   "undocs.org",
+   "Closed to our programs: a paper is saved by hand and cited by its number",
+   "2026-12-26"
   ]
  ]
 }

@@ -594,7 +594,7 @@
    ],
    "src": [
     {
-     "id": "source/met-open-access",
+     "id": "source/met",
      "line": "met-open-access/metadata/322372.json"
     }
    ]
@@ -617,7 +617,7 @@
    },
    "src": [
     {
-     "id": "source/met-open-access",
+     "id": "source/met",
      "line": "met-open-access/images/322372.jpg"
     }
    ]
@@ -672,7 +672,7 @@
    ],
    "src": [
     {
-     "id": "source/met-open-access",
+     "id": "source/met",
      "line": "met-open-access/metadata/322268.json"
     }
    ]
@@ -695,7 +695,7 @@
    },
    "src": [
     {
-     "id": "source/met-open-access",
+     "id": "source/met",
      "line": "met-open-access/images/322268.jpg"
     }
    ]
@@ -749,7 +749,7 @@
    ],
    "src": [
     {
-     "id": "source/met-open-access",
+     "id": "source/met",
      "line": "met-open-access/metadata/322265.json"
     }
    ]
@@ -772,7 +772,7 @@
    },
    "src": [
     {
-     "id": "source/met-open-access",
+     "id": "source/met",
      "line": "met-open-access/images/322265.jpg"
     }
    ]
@@ -827,7 +827,7 @@
    ],
    "src": [
     {
-     "id": "source/cleveland-open-access",
+     "id": "source/cleveland",
      "line": "cleveland-open-access/metadata/117795.json"
     }
    ]
@@ -850,7 +850,7 @@
    },
    "src": [
     {
-     "id": "source/cleveland-open-access",
+     "id": "source/cleveland",
      "line": "cleveland-open-access/images/117795.jpg"
     }
    ]

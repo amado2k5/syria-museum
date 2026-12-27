@@ -1,5 +1,5 @@
 {
- "about": "The museums that keep the objects of the thin slice.",
+ "about": "The museums that keep objects of this land which the museum shows or is to show.",
  "holders": [
   {
    "id": "holder/metropolitan-museum-of-art",
@@ -8,7 +8,8 @@
    "city": "New York",
    "country": "United States",
    "url": "https://www.metmuseum.org/",
-   "source": "source/met-open-access"
+   "wikidata": "Q160236",
+   "source": "source/met"
   },
   {
    "id": "holder/cleveland-museum-of-art",
@@ -17,7 +18,192 @@
    "city": "Cleveland",
    "country": "United States",
    "url": "https://www.clevelandart.org/",
-   "source": "source/cleveland-open-access"
+   "wikidata": "Q657415",
+   "source": "source/cleveland"
+  },
+  {
+   "id": "holder/princeton-university-art-museum",
+   "label": "Princeton University Art Museum",
+   "short": "Princeton",
+   "city": "Princeton",
+   "country": "United States",
+   "url": "https://artmuseum.princeton.edu/",
+   "wikidata": "Q2603905",
+   "source": "source/princeton"
+  },
+  {
+   "id": "holder/rijksmuseum",
+   "label": "Rijksmuseum",
+   "short": "Rijksmuseum",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "url": "https://www.rijksmuseum.nl/",
+   "wikidata": "Q190804",
+   "source": "source/rijksmuseum"
+  },
+  {
+   "id": "holder/muenzkabinett-berlin",
+   "label": "Münzkabinett, Staatliche Museen zu Berlin",
+   "short": "Münzkabinett Berlin",
+   "city": "Berlin",
+   "country": "Germany",
+   "url": "https://ikmk.smb.museum/",
+   "source": "source/berlin-muenzkabinett"
+  },
+  {
+   "id": "holder/walters-art-museum",
+   "label": "The Walters Art Museum",
+   "short": "The Walters",
+   "city": "Baltimore",
+   "country": "United States",
+   "url": "https://thewalters.org/",
+   "wikidata": "Q210081",
+   "source": "source/walters"
+  },
+  {
+   "id": "holder/art-institute-of-chicago",
+   "label": "Art Institute of Chicago",
+   "short": "Chicago",
+   "city": "Chicago",
+   "country": "United States",
+   "url": "https://www.artic.edu/",
+   "wikidata": "Q239303",
+   "source": "source/aic"
+  },
+  {
+   "id": "holder/minneapolis-institute-of-art",
+   "label": "Minneapolis Institute of Art",
+   "short": "Minneapolis",
+   "city": "Minneapolis",
+   "country": "United States",
+   "url": "https://www.artsmia.org/",
+   "wikidata": "Q1700481",
+   "source": "source/mia"
+  },
+  {
+   "id": "holder/national-gallery-of-art",
+   "label": "National Gallery of Art",
+   "short": "National Gallery, Washington",
+   "city": "Washington",
+   "country": "United States",
+   "url": "https://www.nga.gov/",
+   "wikidata": "Q214867",
+   "source": "source/nga"
+  },
+  {
+   "id": "holder/national-museum-of-american-history",
+   "label": "National Museum of American History",
+   "short": "American History, Washington",
+   "city": "Washington",
+   "country": "United States",
+   "url": "https://americanhistory.si.edu/",
+   "wikidata": "Q148584",
+   "source": "source/smithsonian"
+  },
+  {
+   "id": "holder/cooper-hewitt",
+   "label": "Cooper Hewitt, Smithsonian Design Museum",
+   "short": "Cooper Hewitt",
+   "city": "New York",
+   "country": "United States",
+   "url": "https://www.cooperhewitt.org/",
+   "wikidata": "Q1129820",
+   "source": "source/smithsonian"
+  },
+  {
+   "id": "holder/smithsonian-american-art-museum",
+   "label": "Smithsonian American Art Museum",
+   "short": "American Art, Washington",
+   "city": "Washington",
+   "country": "United States",
+   "url": "https://americanart.si.edu/",
+   "wikidata": "Q1192305",
+   "source": "source/smithsonian"
+  },
+  {
+   "id": "holder/national-museum-of-asian-art",
+   "label": "National Museum of Asian Art",
+   "short": "Asian Art, Washington",
+   "city": "Washington",
+   "country": "United States",
+   "url": "https://asia.si.edu/",
+   "wikidata": "Q105749808",
+   "source": "source/smithsonian"
+  },
+  {
+   "id": "holder/wellcome-collection",
+   "label": "Wellcome Collection",
+   "short": "Wellcome",
+   "city": "London",
+   "country": "United Kingdom",
+   "url": "https://wellcomecollection.org/",
+   "wikidata": "Q7981191",
+   "source": "source/wellcome"
+  },
+  {
+   "id": "holder/national-museum-of-damascus",
+   "label": "National Museum of Damascus",
+   "short": "Damascus",
+   "city": "Damascus",
+   "country": "Syria",
+   "url": "https://dgam.gov.sy/",
+   "wikidata": "Q617254",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/national-museum-of-aleppo",
+   "label": "National Museum of Aleppo",
+   "short": "Aleppo",
+   "city": "Aleppo",
+   "country": "Syria",
+   "wikidata": "Q1164599",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/raqqa-museum",
+   "label": "Raqqa Museum",
+   "short": "Raqqa",
+   "city": "Raqqa",
+   "country": "Syria",
+   "url": "https://raqqa-museum.com/",
+   "wikidata": "Q1961862",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/deir-ez-zor-museum",
+   "label": "Deir ez-Zor Museum",
+   "short": "Deir ez-Zor",
+   "city": "Deir ez-Zor",
+   "country": "Syria",
+   "wikidata": "Q1954780",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/national-museum-of-latakia",
+   "label": "National Museum of Latakia",
+   "short": "Latakia",
+   "city": "Latakia",
+   "country": "Syria",
+   "wikidata": "Q6852338",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/idlib-museum",
+   "label": "Idlib Museum",
+   "short": "Idlib",
+   "city": "Idlib",
+   "country": "Syria",
+   "wikidata": "Q12238578",
+   "source": "source/wikidata"
+  },
+  {
+   "id": "holder/homs-museum",
+   "label": "Homs Museum",
+   "short": "Homs",
+   "city": "Homs",
+   "country": "Syria",
+   "wikidata": "Q6852354",
+   "source": "source/wikidata"
   }
  ]
 }

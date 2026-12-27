@@ -1,8 +1,8 @@
 {"v":1,"cites":[
 {"s":"source/edh","loc":"HD027799","hash":"1fe72ae8b99bb58c","status":"unverifiable-by-index"},
 {"s":"source/edh","loc":"HD027799","hash":"b296ebb9d9aaee03","status":"unverifiable-by-index"},
-{"s":"source/met-open-access","loc":"01.25.6","hash":"6a977f6903445406","status":"unverifiable-by-index"},
-{"s":"source/met-open-access","loc":"95.28","hash":"4820d292623c4c25","status":"unverifiable-by-index"},
+{"s":"source/met","loc":"01.25.6","hash":"6a977f6903445406","status":"unverifiable-by-index"},
+{"s":"source/met","loc":"95.28","hash":"4820d292623c4c25","status":"unverifiable-by-index"},
 {"s":"source/palmyra-public-inscriptions","loc":"Language","hash":"b98566560cb1e29d","status":"unverifiable-by-index"},
 {"s":"source/palmyra-public-inscriptions","loc":"PAT 291","hash":"0c835cfb764c3988","status":"unverifiable-by-index"},
 {"s":"source/palmyra-public-inscriptions","loc":"PAT 292","hash":"c01b304083fea185","status":"unverifiable-by-index"},

@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "syria",
- "rev": "e165d46d62264089",
+ "rev": "5e6fd74085020700",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,31 +11,31 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 81,
- "nodes": 26,
- "relationships": 24,
+ "records": 138,
+ "nodes": 59,
+ "relationships": 38,
  "used_percent": {
-  "nodes": 0.01,
+  "nodes": 0.03,
   "relationships": 0.01
  },
  "labels": {
   "Area": 5,
   "Event": 2,
   "Group": 1,
-  "Holder": 2,
+  "Holder": 21,
   "Object": 5,
-  "Period": 1,
+  "Period": 16,
   "Person": 3,
   "Place": 4,
   "State": 1,
-  "Topic": 2
+  "Topic": 1
  },
  "types": {
-  "ABOUT": 1,
   "BORN_IN": 3,
   "CAPITAL_OF": 1,
   "CHILD_OF": 2,
   "DEDICATED_TO": 1,
+  "FOLLOWS": 15,
   "FOUND_AT": 4,
   "HELD_BY": 4,
   "LIVED_IN": 2,
@@ -47,8 +47,8 @@
  "steps": [
   {
    "name": "first rank",
-   "records": 22,
-   "loaded": 22,
+   "records": 55,
+   "loaded": 55,
    "left_out": 0
   },
   {
@@ -85,7 +85,7 @@
  "left_out": {
   "never": {
    "media": 4,
-   "source": 51
+   "source": 75
   },
   "no_step": 0,
   "cut": 0,
@@ -94,6 +94,6 @@
  },
  "properties": {
   "in_area": 5,
-  "in_period": 4
+  "in_period": 3
  }
 }

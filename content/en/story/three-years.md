@@ -17,7 +17,7 @@ From 270 to 273 Palmyra stood apart from Rome {cite:wikidata Q877875}. This gate
 
 :: see object/funerary-relief-01-25-6, object/funerary-relief-98-19-3
 
-The people of the town had their likenesses cut in limestone for their tombs. This bearded man was carved between about 200 and 273. The museum that keeps the stone bought it in 1901 and says that it comes from Palmyra {cite:met-open-access 01.25.6}.
+The people of the town had their likenesses cut in limestone for their tombs. This bearded man was carved between about 200 and 273. The museum that keeps the stone bought it in 1901 and says that it comes from Palmyra {cite:met 01.25.6}.
 
 ## The letters
 
@@ -29,7 +29,7 @@ The people of the town had their likenesses cut in limestone for their tombs. Th
 
 :: see topic/palmyrene-script, object/altar-95-28
 
-Palmyra wrote its Aramaic in letters of its own. On this small altar of about 232, nine lines fill the shaft {cite:met-open-access 95.28}. An open table counts 1,135 public inscriptions of the town: 677 of them are in Palmyrene alone, and 199 in Greek and Palmyrene side by side {cite:palmyra-public-inscriptions Language}.
+Palmyra wrote its Aramaic in letters of its own. On this small altar of about 232, nine lines fill the shaft {cite:met 95.28}. An open table counts 1,135 public inscriptions of the town: 677 of them are in Palmyrene alone, and 199 in Greek and Palmyrene side by side {cite:palmyra-public-inscriptions Language}.
 
 ## The king of kings
 

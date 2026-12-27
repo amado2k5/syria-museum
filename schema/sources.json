@@ -1,5 +1,5 @@
 {
- "about": "The sources of the thin slice. Each is a record of the class source. A source of the licence class link-only gives facts and its address, and no text and no picture.",
+ "about": "The sources of the museum. Each is a record of the class source. A source of the licence class link-only gives facts and its address, and no text and no picture.",
  "sources": [
   {
    "id": "source/syria-museum",
@@ -29,7 +29,7 @@
    "publisher": "PeriodO"
   },
   {
-   "id": "source/met-open-access",
+   "id": "source/met",
    "kind": "museum-collection",
    "label": "The Metropolitan Museum of Art: Open Access",
    "desc": "The open records and pictures of the collection of the Metropolitan Museum of Art",
@@ -38,7 +38,7 @@
    "publisher": "The Metropolitan Museum of Art"
   },
   {
-   "id": "source/cleveland-open-access",
+   "id": "source/cleveland",
    "kind": "museum-collection",
    "label": "The Cleveland Museum of Art: Open Access",
    "desc": "The open records and pictures of the collection of the Cleveland Museum of Art",
@@ -47,7 +47,7 @@
    "publisher": "The Cleveland Museum of Art"
   },
   {
-   "id": "source/princeton-art-museum",
+   "id": "source/princeton",
    "kind": "museum-collection",
    "label": "Princeton University Art Museum: collection records",
    "desc": "The records of the collection of the Princeton University Art Museum; this museum takes facts from them and links to them",
@@ -534,6 +534,246 @@
    "url": "https://www.institutkurde.org/en/publications/bulletins/396.html",
    "publisher": "Fondation-Institut kurde de Paris",
    "terms": "Read and cited only"
+  },
+  {
+   "id": "source/mia",
+   "kind": "museum-collection",
+   "label": "Minneapolis Institute of Art: collection records",
+   "desc": "The open records of the collection of the Minneapolis Institute of Art",
+   "lic": "cc0",
+   "url": "https://collections.artsmia.org/",
+   "publisher": "Minneapolis Institute of Art",
+   "terms": "metadata CC0 1.0"
+  },
+  {
+   "id": "source/nga",
+   "kind": "museum-collection",
+   "label": "National Gallery of Art: open data",
+   "desc": "The open records and pictures of the National Gallery of Art in Washington",
+   "lic": "cc0",
+   "url": "https://www.nga.gov/open-access-images.html",
+   "publisher": "National Gallery of Art",
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/rijksmuseum",
+   "kind": "museum-collection",
+   "label": "Rijksmuseum: collection data",
+   "desc": "The open records of the collection of the Rijksmuseum; its pictures are not copied here",
+   "lic": "cc0",
+   "url": "https://data.rijksmuseum.nl/",
+   "publisher": "Rijksmuseum",
+   "terms": "metadata CC0 1.0"
+  },
+  {
+   "id": "source/berlin-muenzkabinett",
+   "kind": "museum-collection",
+   "label": "Münzkabinett Berlin: interactive catalogue",
+   "desc": "The catalogue of the coins of the Staatliche Museen zu Berlin; its pictures carry the Public Domain Mark",
+   "lic": "cc-by-sa",
+   "url": "https://ikmk.smb.museum/",
+   "publisher": "Münzkabinett, Staatliche Museen zu Berlin",
+   "terms": "CC BY-SA 4.0"
+  },
+  {
+   "id": "source/walters",
+   "kind": "museum-collection",
+   "label": "The Walters Art Museum: open data",
+   "desc": "The open records and pictures of the Walters Art Museum",
+   "lic": "cc0",
+   "url": "https://art.thewalters.org/",
+   "publisher": "The Walters Art Museum",
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/aic",
+   "kind": "museum-collection",
+   "label": "Art Institute of Chicago: open data",
+   "desc": "The open records of the Art Institute of Chicago",
+   "lic": "cc0",
+   "url": "https://api.artic.edu/docs/",
+   "publisher": "Art Institute of Chicago",
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/smithsonian",
+   "kind": "museum-collection",
+   "label": "Smithsonian Open Access",
+   "desc": "The open records of the museums of the Smithsonian Institution",
+   "lic": "cc0",
+   "url": "https://www.si.edu/openaccess",
+   "publisher": "Smithsonian Institution",
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/wellcome",
+   "kind": "museum-collection",
+   "label": "Wellcome Collection: catalogue",
+   "desc": "The open records of the Wellcome Collection; each picture has a licence of its own",
+   "lic": "cc0",
+   "url": "https://wellcomecollection.org/collections",
+   "publisher": "Wellcome Collection",
+   "terms": "CC0 1.0 (catalogue data)"
+  },
+  {
+   "id": "source/al-thurayya",
+   "kind": "gazetteer",
+   "label": "al-Thurayya",
+   "desc": "A gazetteer of places of the early Islamic world, after the atlas of Georgette Cornu",
+   "lic": "cc-by",
+   "url": "https://althurayya.github.io/",
+   "publisher": "Masoumeh Seydi and Maxim Romanov",
+   "terms": "CC BY 4.0"
+  },
+  {
+   "id": "source/itiner-e",
+   "kind": "dataset",
+   "label": "Itiner-e",
+   "desc": "A digital atlas of the roads of the Roman Empire",
+   "lic": "cc-by",
+   "url": "https://itiner-e.org/",
+   "publisher": "Itiner-e",
+   "terms": "CC BY 4.0"
+  },
+  {
+   "id": "source/syriaca",
+   "kind": "reference",
+   "label": "Syriaca.org",
+   "desc": "Records of persons, places and works of Syriac history",
+   "lic": "cc-by",
+   "url": "https://syriaca.org/",
+   "publisher": "Syriaca.org",
+   "terms": "CC BY 3.0"
+  },
+  {
+   "id": "source/ocha-syria",
+   "kind": "dataset",
+   "label": "OCHA: populated places of Syria",
+   "desc": "A list of the towns and villages of Syria with their units and positions, of 2020",
+   "lic": "link-only",
+   "url": "https://data.humdata.org/dataset/syrian-arab-republic-pop-places",
+   "publisher": "OCHA Syria",
+   "terms": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)"
+  },
+  {
+   "id": "source/wikimedia-commons",
+   "kind": "media-collection",
+   "label": "Wikimedia Commons",
+   "desc": "Pictures by many makers, each with a licence of its own",
+   "lic": "link-only",
+   "url": "https://commons.wikimedia.org/",
+   "publisher": "Wikimedia Foundation",
+   "terms": "each file has its own licence"
+  },
+  {
+   "id": "source/gertrude-bell",
+   "kind": "archive",
+   "label": "Gertrude Bell Archive",
+   "desc": "Photographs that Gertrude Bell took on her journeys, with the captions of the archive",
+   "lic": "cc-by-sa",
+   "url": "https://gertrudebell.ncl.ac.uk/",
+   "publisher": "Newcastle University",
+   "terms": "CC BY-SA 4.0"
+  },
+  {
+   "id": "source/nasa",
+   "kind": "media-collection",
+   "label": "NASA: images",
+   "desc": "Pictures of the Earth from space and from the air",
+   "lic": "us-gov",
+   "url": "https://images.nasa.gov/",
+   "publisher": "NASA",
+   "terms": "US government work: NASA material is not protected by copyright unless noted"
+  },
+  {
+   "id": "source/copernicus-dem",
+   "kind": "dataset",
+   "label": "Copernicus DEM GLO-30",
+   "desc": "The heights of the land in squares of 30 metres",
+   "lic": "copernicus",
+   "url": "https://registry.opendata.aws/copernicus-dem/",
+   "publisher": "European Space Agency",
+   "terms": "Copernicus DEM GLO-30 licence"
+  },
+  {
+   "id": "source/esa-worldcover",
+   "kind": "dataset",
+   "label": "ESA WorldCover 2021",
+   "desc": "What covers the land, in squares of 10 metres: fields, trees, steppe, water, houses",
+   "lic": "cc-by",
+   "url": "https://esa-worldcover.org/",
+   "publisher": "ESA WorldCover project",
+   "terms": "CC BY 4.0"
+  },
+  {
+   "id": "source/openstreetmap",
+   "kind": "map",
+   "label": "OpenStreetMap",
+   "desc": "A map of the world that many people make together",
+   "lic": "odbl",
+   "url": "https://www.openstreetmap.org/copyright",
+   "publisher": "OpenStreetMap contributors",
+   "terms": "Open Database License 1.0"
+  },
+  {
+   "id": "source/natural-earth",
+   "kind": "map",
+   "label": "Natural Earth",
+   "desc": "Coasts, rivers and lakes of the world, drawn for small maps",
+   "lic": "pd",
+   "url": "https://www.naturalearthdata.com/",
+   "publisher": "Natural Earth",
+   "terms": "in the public domain, by the statement of the makers"
+  },
+  {
+   "id": "source/geoboundaries",
+   "kind": "dataset",
+   "label": "geoBoundaries: governorates of Syria",
+   "desc": "The shapes of the fourteen governorates as the United Nations drew them in 2017",
+   "lic": "cc-by",
+   "url": "https://www.geoboundaries.org/",
+   "publisher": "geoBoundaries",
+   "terms": "CC BY 3.0 IGO"
+  },
+  {
+   "id": "source/oracc",
+   "kind": "dataset",
+   "label": "Oracc",
+   "desc": "Editions of cuneiform texts, among them those of Ebla, Ugarit and Alalakh",
+   "lic": "cc0",
+   "url": "https://oracc.museum.upenn.edu/",
+   "publisher": "Oracc",
+   "terms": "CC0"
+  },
+  {
+   "id": "source/zenodo",
+   "kind": "archive",
+   "label": "Zenodo",
+   "desc": "An archive of research data; each set has a licence and a record of its own",
+   "lic": "link-only",
+   "url": "https://zenodo.org/",
+   "publisher": "CERN",
+   "terms": "each set has its own licence"
+  },
+  {
+   "id": "source/islam-museum",
+   "kind": "reference",
+   "label": "islam.museum",
+   "desc": "The records of islam.museum that belong to this land",
+   "lic": "cc-by-sa",
+   "url": "https://islam.museum/",
+   "publisher": "islam.museum",
+   "terms": "CC BY-SA 4.0"
+  },
+  {
+   "id": "source/wikipedia-en",
+   "kind": "encyclopedia",
+   "label": "Wikipedia, the English edition",
+   "desc": "Single articles, each named with its title and its revision where a text cites it",
+   "lic": "cc-by-sa",
+   "url": "https://en.wikipedia.org/",
+   "publisher": "Wikimedia Foundation",
+   "terms": "CC BY-SA 4.0"
   }
  ]
 }

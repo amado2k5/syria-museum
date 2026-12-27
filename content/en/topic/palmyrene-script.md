@@ -6,4 +6,4 @@ The people of [Palmyra](/place/palmyra/) wrote their Aramaic in letters of their
 
 The Unicode Standard, which gives every letter of the world's scripts a number for use in computers, has 23 signs for the Palmyrene letters: 22 letters, one of which, nun, has a second form for the end of a word. It has seven signs for numbers as well, from one to twenty, and two small ornaments {cite:unicode-palmyrene 10860 to 1087F}.
 
-A small altar of about 232 carries nine lines in these letters {cite:met-open-access 95.28}. In 271 two generals had a text in honour of [Zenobia](/person/zenobia/) cut in Greek and in Palmyrene on one column of the main street {cite:palmyra-public-inscriptions PAT 293}.
+A small altar of about 232 carries nine lines in these letters {cite:met 95.28}. In 271 two generals had a text in honour of [Zenobia](/person/zenobia/) cut in Greek and in Palmyrene on one column of the main street {cite:palmyra-public-inscriptions PAT 293}.

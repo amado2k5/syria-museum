@@ -1,5 +1,9 @@
 {
- "about": "Former addresses of the museum. None yet.",
- "former": {},
+ "about": "Former addresses of the museum.",
+ "former": {
+  "source/cleveland-open-access": "source/cleveland",
+  "source/met-open-access": "source/met",
+  "source/princeton-art-museum": "source/princeton"
+ },
  "gone": {}
 }

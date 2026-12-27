@@ -36,3 +36,15 @@ Written by every `museum ingest`. A line that cannot be read stops nothing; a li
 - IGO licence without a version: 23, such as `modern/population/idmc-idp-syr/_dataset.json`, `modern/population/idmc-idp-syr/internal-displacements-new-displacements-associated-with-disasters_syr.csv`, `modern/population/idmc-idp-syr/internal-displacements-new-displacements-idps_syr.csv`, `modern/population/idmc-idu-syr/_dataset.json`, `modern/population/idmc-idu-syr/syr_idmc_idu_events.csv`, `modern/population/unhcr-syr/_dataset.json`, `modern/population/unhcr-syr/asylum_applications_originating_syr.csv`, `modern/population/unhcr-syr/asylum_applications_residing_syr.csv`, `modern/population/unhcr-syr/asylum_decisions_originating_syr.csv`, `modern/population/unhcr-syr/asylum_decisions_residing_syr.csv`
 - a class that the engine does not know: 18, such as `modern/law/constitutions/constitution-2012-en-constituteproject.pdf`, `scripts-and-languages/unicode/ScriptExtensions.txt`, `scripts-and-languages/unicode/U0370-greek.pdf`, `scripts-and-languages/unicode/U0530-armenian.pdf`, `scripts-and-languages/unicode/U0600-arabic.pdf`, `scripts-and-languages/unicode/U0700-syriac.pdf`, `scripts-and-languages/unicode/U0750-arabic-supplement.pdf`, `scripts-and-languages/unicode/U0860-syriac-supplement.pdf`, `scripts-and-languages/unicode/U08A0-arabic-extended-a.pdf`, `scripts-and-languages/unicode/U10380-ugaritic.pdf`
 - no known restrictions: 5, such as `modern/population/usdos-hiu-refugee-sites-2016/_dataset.json`, `modern/population/usdos-hiu-refugee-sites-2016/syria_refugeesites_2016jan21_hiu_dos.csv`, `places/hdx/usdos-hiu-border-crossings-2015/_dataset.json`, `places/hdx/usdos-hiu-border-crossings-2015/syria-bordercrossings-2015jun11-hiu-usdos.csv`, `places/hdx/usdos-hiu-cultural-sites-2013/_dataset.json`
+
+## The manifests (own-manifest.jsonl)
+
+- 1 files, 12 lines, 12 different paths
+- 0 paths are withdrawn; 0 of them have a live line that lost
+- 0 paths wait: their file is not finished
+- 12 paths are left to import
+- 0 lines cannot be read
+
+## Not copied, by the class of the ground work (own-manifest.jsonl)
+
+- read-only: 8, such as `aawsat.html`, `cross-meta.json`, `cross.txt`, `idea-history.html`, `inalco.html`, `inalco.html.txt`, `unitar.html`, `wipo-10817.html`
