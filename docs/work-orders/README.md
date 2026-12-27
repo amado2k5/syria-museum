@@ -234,26 +234,11 @@ order to `ground-work`. The rest comes with S-80.
 
 ### A book that is queued
 
-`scripts/countries/syria-books.json` lists 260 books of archive.org, and `sources-raw/syria-books-curation-notes.md` says what each gives. On 26 December 2026
-none of them was in the harvest; the 400 volumes of `aco` were. A number such as `b22017355` or `syriecentralearc01vogu` is the item's name at archive.org. A number with `_aco` in it
-is a volume of `aco` and is in the harvest. So:
+`scripts/countries/syria-books.json` lists 261 books of archive.org, and `sources-raw/syria-books-curation-notes.md` says what each gives. On 27 December 2026
+all of them were in the harvest, and so are the volumes of `aco`. A number such as `b22017355` or `syriecentralearc01vogu` is the item's name at archive.org. So:
 
-1. Look first whether the book has come: `grep -l <number> "$MUSEUM_RAW"/manifests/*.jsonl`.
-2. If not, **read the single pages that the text needs** at `https://archive.org/details/<number>`, after `https://archive.org/robots.txt`, and cite
-   them by their printed page. The page that was opened gets its line in `ingest/own-manifest.jsonl` and its file in `MUSEUM_OWN_RAW`, as
-   “Records by hand” says. Never fetch a whole book.
-3. A **whole** book, for a table, an index or many pages, is asked of `ground-work` (“Ask the ground work”).
-4. **No order waits for one book alone.** A sentence that only that book carries is left out, and the pull request names it.
-
-The order in which S-01 asks for them, the books that most orders open first:
-
-| Order | Books, by their number |
-|---|---|
-| 1. Travellers and measured buildings | `b22017355` (Burckhardt), `fiveyearsindamas01port`, `fiveyearsindamas02port`, `syriadesertsownw00belluoft`, `naturalhistoryof01russ`, `naturalhistoryof02russ`, `syriecentralearc01vogu`, `syriecentralearc02vogu`, `publicationsdivi01prinuoft`, `voyagearchologi00maclgoog`, `archaologischere01sarr` |
-| 2. The east and its digs | `palmyrenatopogra00musi`, `middleeuphratest00musi_0`, `dertellhalafundd0010oppe`, `excavationsatdur01yale`, `textbookofnorths00cookuoft`, `semiticinscripti00littuoft` |
-| 3. Chronicles and lives | `in.ernet.dli.2015.323690` (Ibn al-Qalanisi), `arabsyriangentle00usma`, `voyagestextearab01ibnb`, `recueildeshistor01acad`, `chroniquedemiche01mich`, `travelsmacarius01pauluoft`, `sefernamehrelati01nasiuoft`, `lasyrielpoquedes0000gaud`, `dasarabischerei00wellgoog` |
-| 4. The Mandate | `rapportsurlasitu01fran`, `rapportsurlasitu02fran`, `levolutionpoliti00rabb`, `lemandatfranai00catr` |
-| 5. The others | in the order of `syria-books.json` |
+1. Find the book by its number: `grep -l <number> "$MUSEUM_RAW"/manifests/*.jsonl`, and read it from the harvest. Cite it by its printed page.
+2. **No order waits for one book alone.** A sentence that only a missing book carries is left out, and the pull request names it.
 
 ### What the orders need and the harvest lacks
 
@@ -264,7 +249,6 @@ its sentences rest on what is there; “A framed page”, step 4, says what beco
 |---|---|
 | Typefaces, each with its licence file: Noto Serif Hebrew, Noto Serif Armenian, and Noto Sans Old North Arabian for Safaitic | S-31. Until then these three pages give the signs in words and Latin letters |
 | Pictures of Wikimedia Commons, by `schema/commons-places.json` | S-06 |
-| The 260 scanned books, in the order of “A book that is queued” | all of group B |
 | Papers of the United Nations, which the founder saves by hand (“A paper of the United Nations”): the Commission of Inquiry on Syria, A/HRC/20/CRP.1, A/HRC/21/50, A/HRC/34/64, A/HRC/58/66; on the coast in 2025 A/HRC/59/CRP.4; on Suwayda in 2025 A/HRC/61/CRP.7; and A/HRC/61/62 | S-52, S-50c |
 | The UN human rights office on civilian deaths, A/HRC/50/68 (by hand too); the findings of the Organisation for the Prohibition of Chemical Weapons, by document | S-52, S-19f |
 | League of Nations: Collection of Texts concerning the Sanjak of Alexandretta, Geneva, 21 June 1937; Official Journal, July and August 1939, pages 356 to 360; Permanent Mandates Commission, Minutes of the Eighth (Extraordinary) Session, Rome 1926, C.174.M.65.1926.VI; France's report to the League for 1925 | S-51, S-50a |

@@ -229,3 +229,13 @@ nearly black patch on a brown page. A place has at least 3.1 to 1 against every 
 `map-styles` of the engine passes.
 
 **To reverse.** Take the dark theme of `site/map-styles.json` from the commit before, with D14: the two belong together.
+
+## D18 · No record rests on a source that is a link only
+
+**Decided.** On 27 December 2026 the row of the Princeton University Art Museum in `schema/holders.json` rests on
+`source/wikidata`: its number, address and town were read there for order S-01. The engine's next version refuses a record
+that rests on `source/princeton`, which is a link only. The source stays, for the citations.
+
+**Why the holder stays.** The importer of order S-05 asks for this id. The item Q2603905 itself is not in the harvest.
+
+**To reverse.** Give the row another source that may be used, and run the step `base`.
