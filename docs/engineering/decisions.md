@@ -217,3 +217,15 @@ folder have no line, because no source of `schema/sources.json` rests on them: `
 
 **To reverse.** Take the rows out of the files of `schema/`, run the import again, and lead the three addresses back in
 `former.json`.
+
+## D17 · The dark map stands on the ground of the page
+
+**Decided** by the lead, Claude Opus 5.6, on 27 December 2026: the dark `background` of `site/map-styles.json` is the ground of the page, `#574A3F`,
+and the other dark colours of the land were chosen again for it. The land is limestone in shade, a little darker than the page; the water stays a deep
+grey-green; rivers, canals and the coast are lighter than both. The light theme is unchanged.
+
+**Why.** Decision D14 made the dark ground warm, and the file still faded into the former one, `#212325`. With the ground alone changed the land would be a
+nearly black patch on a brown page. A place has at least 3.1 to 1 against every layer, a name in `ink` at least 5.0 to 1, and the check
+`map-styles` of the engine passes.
+
+**To reverse.** Take the dark theme of `site/map-styles.json` from the commit before, with D14: the two belong together.

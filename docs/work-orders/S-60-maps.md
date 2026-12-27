@@ -11,7 +11,7 @@
 
 ## Goal
 
-Every page of a place shows where it lies, and the map shows the land in limestone and basalt: neutral stone, soft relief, the farmland of the olives, grey-green water, its five lands and their places. The note on the Golan stands beside every map.
+Every page of a place shows where it lies, and the map shows the land in limestone: neutral stone, soft relief, the farmland of the olives, grey-green water, its five lands and their places. The note on the Golan stands beside every map.
 
 ## Read
 
@@ -47,7 +47,7 @@ Every page of a place shows where it lies, and the map shows the land in limesto
    - `osm`: `{"path":"/Volumes/country-build/work/maps/osm/syria.osm.pbf","sha256":"<the hash of step 2>","planet":"2026-12-21"}`;
    - `notes`: one sentence, the first and only one: “The Golan, which Israel has held since June 1967. The UN's term is “the occupied Syrian Golan”.”;
    - `no_points`: `["kind:arsenal","kind:prison","kind:cemetery","kind:necropolis","kind:tomb","kind:tumulus","kind:cave-site","kind:archaeological-site","kind:settlement-site","flag:human-remains"]`. An unguarded site is shown by the town or the ancient city that it belongs to; its own page and the lists keep it;
-   - `overlays`, one row: `name` “Governorates of Syria, 2017, United Nations”; `from` the file of the level 1; `date` 2017; `frame` “05-editorial-frames.md, the Golan”; `asked_in` “2.23”; `note` the sentence above.
+   - `overlays`, one row with seven keys: `name` `governorates-2017`, the name of its file; `label` “Governorates of Syria, 2017, United Nations”, the words for the visitor; `from` the file of the level 1; `date` 2017; `frame` “05-editorial-frames.md, the Golan”; `asked_in` “2.23”; `note` the sentence above.
 4. **Borders.** The land has none, and the page opens without any: the overlay is off until a visitor turns it on, with its source and its year in its name. Its lines come from the file of the United Nations, which shows the Golan inside Quneitra. **No line comes from OpenStreetMap,** which draws who controls the ground; the tools stop at such an overlay. The file of the level 0 of geoBoundaries is never used: it cuts the Golan off without a word. **No line of the Golan (1949, 1967, 1974) and no line of the Sanjak of Alexandretta before 1939 is drawn until question 3 of the README is answered.** Then, and on every map without exception, the note stands beside it as text, linked to the page of the Golan once that is read, and is seen without a click at every size.
 5. **One known pair for each land.** Before a tile is built, prove that no source has its columns exchanged:
 
@@ -68,7 +68,7 @@ Every page of a place shows where it lies, and the map shows the land in limesto
    ```
 
    The first names the files that may be used and the credits, and stops when something is held, missing or in a wrong colour; the second makes `light-<yyyymmdd>.pmtiles` and `dark-<yyyymmdd>.pmtiles`; the third `schema/geo/water.json`, the outline and the overlay; the fourth the list with `credit`, name, hash and size. `$MUSEUM_WORK/report.json` then has the tiles and bytes by zoom and the Class A operations of an upload: 2 by the contract. After the third command `git diff schema/geo/units-1.json` is empty: S-02 made the same file. An archive never changes under its name: a new build has a new day.
-7. **The page.** `mapPage` calls `mapPart(ctx, o)` of `#engine/site/kit/atlas.ts` and puts `part` into the page, `scripts` at the end of the body and `styles` into the head. Title, lede, sources and the last pair stay. The options:
+7. **The page.** `mapPage` calls `mapPart(ctx, o)` of `#engine/site/kit/atlas.ts` and puts `part` into the page, `scripts` at the end of the body and `styles` into the head. The map stands in a course on `ground` and no longer in the dark course of the slice, because the land fades into `ground`. Title, lede, sources and the last pair stay. The options:
 
    - `still`: `country(store)`, the slice's drawing with its text for people who do not see it;
    - `lists`: the slice's list of the five lands, each with **all** its places as links. The slice cuts each land at 40 (`mine.slice(0, 40)` in `site/templates/tools.ts`): the cut goes, because the contract wants the lists whole and a rough place stands nowhere else on the page. A place whose position is rough stands here and says so on its page. **The moving map shows no sign for a rough position,** no open ring and no paler point: a place without a sure position is no point;
