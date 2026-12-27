@@ -99,8 +99,8 @@ when the engine has its first version and this museum is pinned to it.
 
 ## Open for the founder
 
-Three questions. The founder's decisions of 26 December 2026 (E25 in the engine) are not asked again; the seven sentences of section 4 of the frames, the head of state
-by office only, and the words for Hama in 1982 are among them. Until an answer is there, the stricter reading holds, as each row says.
+Three questions. The founder's decisions of 26 December 2026 (E25 in the engine) are not asked again; the seven sentences of section 4 of the frames, an office
+that the engine gives without a name, and the words for Hama in 1982 are among them. Until an answer is there, the stricter reading holds, as each row says.
 
 | No. | Question | Answers to choose from | Waits | Until the answer |
 |---|---|---|---|---|
@@ -420,7 +420,7 @@ The engine's `docs/work-orders/README.md` gets a part with this name; it binds. 
 | `docs/work-orders/accounts-found.md` | S-09a writes it; S-30a to S-30c and S-50a to S-55 read it | a later order that finds an account adds its row at the end of the first table, and changes no other row |
 | `ingest/own-manifest.jsonl` | S-01, S-09a, and every order that opens a page outside the harvest | add your lines at the end, one for each file; change no other line. Two orders that opened the same page keep one line: the first that was merged |
 | `schema/former.json` | S-01, S-05, S-08, S-80 | add rows **after** the import, which writes its own; no row is ever taken out |
-| `ingest/maps.json`, `schema/geo/units-1.json`, `site/map-styles.json` | S-02, then S-60 | S-02 writes the frame, `units` and `pairs` and makes the outline; S-60 adds the other keys and changes none of these three |
+| `ingest/maps.json`, `schema/geo/units-1.json` | S-02, then S-60 | S-02 writes the frame, `units` and `pairs` and makes the outline; S-60 adds the other keys and changes none of these three. `site/map-styles.json` is final: no order writes it |
 | `ingest/selected/shared.json`, `ingest/selected/routes.json`, `ingest/selected/scripts.json` | S-04; S-07; S-31 | the shared subjects: each record stands in one list alone |
 | `schema/sources.json`, `data/source/`, `ingest/stamps.json`, `ingest/state.json` | S-01, then every order that cites a source without a record, those of the ages and lands among them | add complete rows, change no other row; of two rows for one source the first that was merged stays. After `main` is merged in, `node .engine/bin/museum.ts ingest base --on <today>` runs again and settles the other three; none of them is merged by hand |
 | `schema/own-voice.json` | S-04, then every order that needs a settled name | add rows, sorted by name; merged row by row (“Settled names that hold a refused word”) |
@@ -624,7 +624,8 @@ The orders S-30a to S-30c and S-50a to S-55 make pages with accounts (`docs/engi
      it looked in <the study, the catalogue or the list>.”, with the `{cite:…}` of that work, because the check asks every account for one. The readers answer `gap-stated`.
    - **A wished account without a source is no gap** and never makes a page wait. Its label is taken out of the row of this page and named after `:: end`: “This museum has read no source of its own for the … account yet.”
    - **At least two accounts have a source,** always.
-   - A `Finding of …` whose paper of the United Nations has not come is no gap: “A paper of the United Nations”, step 4.
+   - A `Finding of …` of a court, a commission or a body of the United Nations is needed only when it is the only source of the core. Each order says what its page tells without the paper, so no core of this folder rests
+     on a finding alone; then a paper that has not come is no gap: “A paper of the United Nations”, step 4. A core that you could write from the finding alone waits for it.
    - **With two needed accounts without a source, with fewer than two accounts that have one, or when the own account is missing on the page of a community itself (kind D), the page waits, and nothing of it is half done.** Not committed are: its row in `frames`, its text and
      citations, `x.frame`, `x.tensions`, its row in `ingest/frames.json`, a card. The record keeps `"flags":["below-floor"]`, and `contested` where it has it; it gets no tie or edge from the order. So it has no page and no
      link, and `check frames` stays green. One row in `docs/work-orders/QUESTIONS.md` has its id with the class, `event/<slug>`, and the source that is wanted: `proof.py` reads the id there and passes over the

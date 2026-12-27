@@ -25,9 +25,9 @@ Every page of a place shows where it lies, and the map shows the land in limesto
 - **Raw files, read-only:** `$MUSEUM_RAW/land/` (heights and land cover); `$MUSEUM_RAW/places/natural-earth/`; `$MUSEUM_RAW/places/admin-divisions/geoBoundaries-SYR-ADM1-all.zip` (2017, United Nations, CC BY 3.0 IGO); the extract `/Volumes/LaCie/country-museums/osm/extracts/syria.osm.pbf`, of which step 2 makes a copy.
 - **The slice's own drawing is the still map and stays:** `site/static/drawing.svg`, drawn on the page by `country(store)` of `site/templates/drawing.ts`. So `build-locator.py` is not run and there is no `site/static/map-syria.svg`. `map.frame` of `museum.json`, `[35.4, 32.2, 42.5, 37.4]`, is the first view; it stays, and so does `map.known`.
 - **What the slice has and this order replaces:** `mapPage` in `site/templates/tools.ts`, which writes `/search/map.json`; `site/scripts/map.js`, which reads it; the entry `map` under `scripted` in `site/check-pages.json`; `"atlas": false` in `site/promises.json`.
-- **The colours are decided:** `/Volumes/country-build/work/design/map-styles/syria.json`. If `site/map-styles.json` is not in the museum yet, copy that file there, letter by letter. No value is changed.
+- **The colours are decided:** `site/map-styles.json` is in the museum, and section 12 of `docs/engineering/04-design-system.md` explains it. It is final (decision E30 of the engine): no order changes it.
 - **Example:** the page of the test museum, above; a row of `pairs`: `{"shape":"Lattakia","place":"place/latakia-governorate"}`; a point: `[34.5504,38.2698,"place/palmyra","Palmyra","east",1,80,"تدمر","ar"]`.
-- **Files that this order writes:** `ingest/maps.json`; `site/map-styles.json`, as a copy; `derived/tiles/tiles.json` (in git, this path and no other); `schema/geo/water.json`; `schema/geo/units-1.json`, made again by the tool; `derived/geo/overlays/governorates-2017.json`; `mapPage` and the page of the colophon in `site/templates/tools.ts`; `site/templates/map-points.ts`, new, with `groups` and `cut`; `site/scripts/map-address.js`, new; `site/scripts/map.js`, deleted; the four custom properties in `site/styles/parts.css`; `site/strings/en.json`; `site/check-pages.json`; `site/promises.json`; `docs/work-orders/proof/S-60-looks.md` and `S-60-reader.md`. **Not written by the museum:** the index, the files of points and the scripts of the moving map; the kit makes them. The two archives are not in git.
+- **Files that this order writes:** `ingest/maps.json`; `derived/tiles/tiles.json` (in git, this path and no other); `schema/geo/water.json`; `schema/geo/units-1.json`, made again by the tool; `derived/geo/overlays/governorates-2017.json`; `mapPage` and the page of the colophon in `site/templates/tools.ts`; `site/templates/map-points.ts`, new, with `groups` and `cut`; `site/scripts/map-address.js`, new; `site/scripts/map.js`, deleted; the four custom properties in `site/styles/parts.css`; `site/strings/en.json`; `site/check-pages.json`; `site/promises.json`; `docs/work-orders/proof/S-60-looks.md` and `S-60-reader.md`. **Not written by the museum:** the index, the files of points and the scripts of the moving map; the kit makes them. The two archives are not in git.
 
 ## Steps
 
@@ -133,7 +133,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `cmp site/map-styles.json /Volumes/country-build/work/design/map-styles/syria.json`, and `node .engine/bin/museum.ts check map-styles` | the first prints nothing; the second passes |
+| `git diff --stat origin/main -- site/map-styles.json`, and `node .engine/bin/museum.ts check map-styles` | the first prints nothing; the second passes |
 | `git status --short site/static/drawing.svg` | prints nothing: the still map is that of the slice |
 | `python3 -I docs/work-orders/proof.py lies S-60` | five pairs, all right |
 | `python3 -I -c "import json;d=json.load(open('ingest/maps.json'));print(sorted(d),len(d['pairs']),len(d['overlays']),len(d['notes']),d['osm']['planet'])"` | the nine keys of the contract, section 9, and then 14, 1, 1 and 2026-12-21 |

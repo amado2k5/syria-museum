@@ -108,7 +108,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 - Nobody writes a sentence of a page here, and nobody decides that a page waits: the order of the page does, after its own look.
 - A blocked organisation is never written down, not as an author, not as a place where you looked, and not to say that it is blocked: “a source that the hard block stops” is enough, without its address.
-- The head of the state since 2025 is named by office only. A living private person who is no author and no speaker of a body is not named.
+- Where the engine gives an office without a name (its decision E25), the page writes the office and the date. A living private person who is no author and no speaker of a body is not named.
 - No book is asked for or bought, nobody writes to an author, and no account is made at any site.
 - The same text may serve several pages: each page has its own row, with the place that speaks on its own subject.
 

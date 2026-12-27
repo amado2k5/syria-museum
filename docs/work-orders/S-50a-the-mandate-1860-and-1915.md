@@ -33,7 +33,7 @@ The making and unmaking of the states, the revolt, the shelled city, the killing
 2. **The row “The events of 1860 in Damascus; the famine of 1915 to 1918; the deportees of 1915 at Deir ez-Zor”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: A.
    - The agreed core is taken from: Consular and Ottoman records; counts with who counted.
-   - Perspectives, in this order: Academic consensus; accounts of the communities concerned.
+   - Perspectives, in this order: Academic consensus; on the deportees of 1915, Official position of Turkey after it; accounts of the communities concerned, on 1915 the Armenian account, and the Syriac and Assyrian account where it is told.
    - The museum's own words: killed, burned, starved; for 1915, the same words as Turkey's museum: "the deportations and killings of 1915".
    - Left to those who use them: "massacre" and "genocide" stand under the label of who uses them.
 

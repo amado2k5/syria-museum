@@ -51,7 +51,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - No year comes from the working table of the concept.
 - A land of which little is known gets its heading and one plain sentence that says so. It is never left out and never filled with what happened elsewhere.
 - Every sentence on Hama, on the census of 1962, on the Golan and on the years since 2011 belongs to S-50b, S-50c, S-51 and S-52. This page gives the date in one plain line in the frames' words, and links once the page is read.
-- The seven sentences of section 4 of the frames are used as they stand there. The head of state since 2025 is named by office only.
+- The seven sentences of section 4 of the frames are used as they stand there. Where the engine gives an office without a name (its decision E25), the page writes the office and the date.
 - No armed group is named. The words are “an armed group”, “armed opposition groups”, “Kurdish-led forces in the north-east”.
 - The living: no day of birth, no kin, no private address, no health, no view on the war unless the person published it and the account needs it.
 - The age has not ended: “to the present”.

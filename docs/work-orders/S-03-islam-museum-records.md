@@ -41,7 +41,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 - Nothing of `content/` and no picture is copied from islam.museum.
 - The report gives one number for the private lists, never an id or a name.
-- A person whom the frames describe by office only (section 3 of the frames) has no record here, whatever the source holds.
+- Section 3 of the frames says which person has no record: none is made here either, whatever the source holds.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 

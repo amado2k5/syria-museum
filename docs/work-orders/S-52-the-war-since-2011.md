@@ -35,7 +35,7 @@ A person who lived through it, and a person who knows only the news, find the sa
    - The agreed core is taken from: UN documents; official statements, dated.
    - Perspectives, in this order: Findings of UN bodies; Academic debate; Official position of Syria, dated; the accounts of each community.
    - The museum's own words: "the fall of the government of Bashar al-Assad on 8 December 2024"; "the transitional authorities in Damascus".
-   - Left to those who use them: the name of the group that led the offensive; the name of its leader, in any office.
+   - Left to those who use them: the name of the group that led the offensive.
 
 3. **The row “The killings on the coast in March 2025 and in Suwayda in July 2025”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: A and C.
@@ -147,7 +147,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - No organisation that the hard block covers is named, quoted or pointed to, not in a note, a citation, a file name or a commit message. A source whose title or address names one is not cited.
 - **The seven sentences** of section 4 of the frames are written as they stand there. Only `<number>`, `<date>`, `<document>` and `<finding>` are filled, each from a document that was read; a sentence whose paper is missing is left out or cut as the table of papers says. **Sentence 3 is used word for word, both halves, as the founder decided it.** `check own-voice` lets exactly this sentence pass and nothing shorter: no half of it, no other wording and no other use of its last word. It is copied from the frames and not retyped; behind it stands the source that names the forces of the states. Everywhere else the words “terrorist”, “regime”, “revolution” and “martyr” are refused on every page by the check `own-voice`, so `left_to_others` does not repeat them. The page of the war opens with the seventh, as section 2.18 of the information architecture says of kind C; it is copied from the frames, letter by letter.
 - **No organisation is named** that the seventh sentence does not allow: “an armed group”, “armed opposition groups”, “Kurdish-led forces in the north-east”, “the forces of <state>”. This holds for those who fought the government, for those who fought for it and for those from neighbouring lands. States are named; no corps or militia of theirs is.
-- Section 3 of the frames says who is told by office alone, and the engine leaves out whom it must. The state is “the transitional authorities in Damascus” or “the Syrian government”; **the head of state since 2025 is named by office only.**
+- Section 3 of the frames says which person has no record, and the engine leaves out whom it must. The state is “the transitional authorities in Damascus” or “the Syrian government”. **Where the engine gives an office without a name (its decision E25), the page writes the office and the date.**
 - For 2025: “killed, by whom as the UN report states it without a group's name”. “remnants”, “outlaws” and “cleansing” stand with those who use them; “cleansing” in the UN's account only if the UN body uses it.
 - The dead are not listed by name. Children are never named. Torture and detention are told by the findings and the numbers, without detail.
 - **No picture on any page of this order,** and no map of fronts.
