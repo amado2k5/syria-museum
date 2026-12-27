@@ -36,7 +36,7 @@ Where a row has two kinds, the first letter is the kind that the record carries,
 | The states of the Mandate, 1920 to 1936; the revolt of 1925 to 1927; the shelling of Damascus in 1925 and 1945 | A and B | The Mandate's decrees; League of Nations records; counts with who counted | Finding of the League's commission; Academic consensus; Official positions of France and Syria; Alawite, Druze, Christian and Sunni accounts | divided, joined, shelled, exiled | "pacification"; "bandits"; "separatism"; "minorities policy" as a judgment |
 | The Sanjak of Alexandretta, 1936 to 1939 | B | League of Nations decisions; the vote of 1938 | Finding of the League; Academic consensus; Official positions of Syria and Turkey; accounts of the communities of the province | "the Sanjak of Alexandretta, today's Hatay in Turkey": the same words as Turkey's museum | "annexation"; "return"; "stolen province" |
 | The Golan | B | UN Security Council resolutions 242 and 497; the armistice and disengagement lines; counts of the displaced | Findings of the Security Council and General Assembly; Academic consensus; Official positions of Israel and Syria; account of the Druze of the Golan | "the Golan, which Israel has held since June 1967"; the page gives the UN's term, "the occupied Syrian Golan", as the UN's; every map carries the same note | "liberated"; "annexed" as a settled fact; "disputed" |
-| The events of 1860 in Damascus; the famine of 1915 to 1918; the deportees of 1915 at Deir ez-Zor | A | Consular and Ottoman records; counts with who counted | Academic consensus; accounts of the communities concerned | killed, burned, starved; for 1915, the same words as Turkey's museum: "the deportations and killings of 1915" | "massacre" and "genocide" stand under the label of who uses them |
+| The events of 1860 in Damascus; the famine of 1915 to 1918; the deportees of 1915 at Deir ez-Zor | A | Consular and Ottoman records; counts with who counted | Academic consensus; on the deportees of 1915, Official position of Turkey after it; accounts of the communities concerned, on 1915 the Armenian account, and the Syriac and Assyrian account where it is told | killed, burned, starved; for 1915, the same words as Turkey's museum: "the deportations and killings of 1915" | "massacre" and "genocide" stand under the label of who uses them |
 | The Damascus affair of 1840 | A | Consular reports of 1840; the studies of it; the community's own publications | Academic consensus; Official positions of the states of the time (dated); the Jewish community's own account | accused, arrested, tortured, died in prison, released; "the accusation was false" | "ritual murder" outside the words "the false accusation of"; "affair" as if both sides had a case |
 | The census of 1962 in al-Hasakah | A | The decree; counts of those who lost citizenship; the decree of 2011 | Academic consensus; Official position of Syria; Kurdish account | lost citizenship, were registered as foreigners | "infiltrators"; "Arab belt" as a judgment |
 | Hama, February 1982 | A | Academic studies; reports of human rights bodies; counts, which differ widely, each with who counted | Academic consensus or debate; Official position of Syria at the time and today; Sunni account; accounts of other communities of the city | "the army's assault on Hama in February 1982, after armed men took parts of the city" | "massacre"; "events"; "terrorists"; the name of any armed organisation |
@@ -98,13 +98,13 @@ islam.museum's list holds the group that led the offensive of 2024.
 
 | Card | Readings |
 |---|---|
-| What to call the years since 2011 | Official positions of Syria, dated; Findings of UN bodies; the accounts of the communities; Academic debate |
+| What to call the years since 2011 | Findings of UN bodies; Academic debate; Official positions of Syria, dated; the accounts of the communities |
 | How many died at Hama in 1982 | each count with who counted and how |
 | Whose is the Golan | Findings of the Security Council; Official positions of Israel and Syria; account of the Druze of the Golan |
 | Zenobia: rebel, queen, empress | the Roman writers; the Arabic tradition; the inscriptions; Academic consensus |
 | Who invented the alphabet | the tablets of Ugarit; the Phoenician inscriptions; the earlier signs of Sinai; Academic debate |
 | The Umayyads, praised and blamed | Sunni sources; Academic consensus or debate; Shi'i account |
-| The division of finds under the Mandate: law or loss | the laws of the time; Official position of Syria; holders' statements |
+| The division of finds under the Mandate: law or loss | the laws of the time and the holders' statements, in the agreed core; Academic debate; Official position of Syria |
 
 ## 6. What the check says, and what the writer does
 

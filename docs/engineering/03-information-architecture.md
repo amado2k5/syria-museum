@@ -255,8 +255,8 @@ The sentences are given below.
   10. **The courses beside it:** "Lies on: <the earlier age>" and "Carries: <the later age>".
   11. The source list, "How to cite this page", and the last pair.
 - **Data:** `chapterView` for the age, its record, `earlier` and `later`; `crossingView` once for each of the five
-  lands; `connections` for the states. The account is `content/en/period/<slug>.md`, with one heading for each land
-  in the fixed order. The template cuts it at those headings.
+  lands; `connections` for the states. The account is `content/en/period/<slug>.md`, with one heading for each land in
+  the fixed order. The page prints it whole, before the bands of the lands.
 - **Fields needed:** the period's `label`, `names`, `start`, `end`, `desc`, `src`; the account; `area`, `chapter`,
   `imp` of the records.
 - **Below 768 px, and on a phone held sideways:** the bands alternate: the north told, the north shown, the south
@@ -674,6 +674,18 @@ accounts, under the sentence of block 4.
   Syrian Golan”." It links to the Golan's page. The note stands as text beside the map, not only inside it.
 - **Data:** `areaView` for the list; one file of points for each land; the tiles of the engine. Boundaries are off
   when the page opens. Each has its source and date.
+- **The moving map** is the engine's part of order E-15: `site/kit/atlas.ts` prints its element, and
+  `site/scripts/atlas.js` fills it, with the colours of `site/map-styles.json` (`04-design-system.md`, section 12).
+  The still map and the lists stand first, and the page is complete with them. The script lays the moving map over the
+  still one only when the tiles, the index and the points are there. Nothing is asked of another host.
+- **Its files.** The index is `/map/index.json`: `{ "frame", "tiles": { "light", "dark" }, "first", "files": [{
+  "file", "box", "group" }], "groups", "notes", "credits" }`. A point is `[lat, lon, id, name, group, step 1 to 3,
+  rank 0 to 99, name in its own script or null, its language or null]`. There is one file for each of the five lands.
+  No file is above 100 KB. The files hold only records with a sure position, and none that `no_points` of
+  `ingest/maps.json` names.
+- **Its address** is `#<zoom>/<lat>/<lon>`. A function of the museum reads its own form, `#<land>`.
+- **Lines and credit.** The picture of the land holds no border. Overlays are off at first, each with its source and
+  date. The museum's sentence on borders and the full credit stand under the map and are always visible.
 - **Without scripts:** the drawing and the list of lands. Nothing asks for a script.
 
 | State | The exact words |
