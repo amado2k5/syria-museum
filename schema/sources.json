@@ -93,6 +93,15 @@
    "publisher": "International (Digital) Dura-Europos Archive"
   },
   {
+   "id": "source/louvre-ao-20126",
+   "kind": "museum-collection",
+   "label": "Louvre: collections database, record AO 20126",
+   "desc": "The record of the Louvre of a marble statue of Aphrodite from Dura-Europos, with the way it came to the museum; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://collections.louvre.fr/ark:/53355/cl010123458",
+   "publisher": "Musée du Louvre"
+  },
+  {
    "id": "source/syria-law-on-antiquities",
    "kind": "web-page",
    "label": "Law on Antiquities of the Syrian Arab Republic (Legislative Decree No. 222 of 1963), in the register WIPO Lex",

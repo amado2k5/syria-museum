@@ -1,5 +1,5 @@
 {
- "about": "The labels of the museum and its frames (docs/engineering/05-editorial-frames.md). The frame of the finds of Dura-Europos is of kind G, in the order \"modern\" of the engine: what each holder states about its objects stands in the agreed core, attributed and dated; then the academic work; then the official position of Syria.",
+ "about": "The labels of the museum and its frames (docs/engineering/05-editorial-frames.md). The frame of the finds of Dura-Europos is of kind G, in the order \"modern\" of the engine: what each holder states about its objects stands in the agreed core, attributed and dated; then the academic work, under the label of debate while no consensus of several scholars has been read; then the official position of Syria.",
  "labels": [
   "Academic consensus",
   "Academic debate",
@@ -10,7 +10,6 @@
    "frame": "dura-europos-finds",
    "kind": "G",
    "labels": [
-    "Academic consensus",
     "Academic debate",
     "Official position of Syria"
    ],
