@@ -41,7 +41,7 @@ Where a row has two kinds, the first letter is the kind that the record carries,
 | The census of 1962 in al-Hasakah | A | The decree; counts of those who lost citizenship; the decree of 2011 | Academic consensus; Official position of Syria; Kurdish account | lost citizenship, were registered as foreigners | "infiltrators"; "Arab belt" as a judgment |
 | Hama, February 1982 | A | Academic studies; reports of human rights bodies; counts, which differ widely, each with who counted | Academic consensus or debate; Official position of Syria at the time and today; Sunni account; accounts of other communities of the city | "the army's assault on Hama in February 1982, after armed men took parts of the city" | "massacre"; "events"; "terrorists"; the name of any armed organisation |
 | The war since 2011 | C | Reports of the UN Commission of Inquiry; counts of the UN human rights office; findings on chemical weapons; UN refugee counts | Findings of UN bodies; Academic consensus or debate; Official positions of Syria (dated) and of the states that took part; the accounts of each community | "the war in Syria since 2011"; "the government of Bashar al-Assad"; "armed opposition groups"; "an armed group"; "Kurdish-led forces in the north-east"; "the forces of <state>" | "regime"; "revolution"; "crisis"; "conspiracy"; "civil war" as the museum's own term; "terrorist"; "martyr"; "liberated" |
-| December 2024 and after | C | UN documents; official statements, dated | Findings of UN bodies; Academic debate; Official position of Syria, dated; the accounts of each community | "the fall of the government of Bashar al-Assad on 8 December 2024"; "the transitional authorities in Damascus" | the name of the group that led the offensive; the name of its leader, in any office |
+| December 2024 and after | C | UN documents; official statements, dated | Findings of UN bodies; Academic debate; Official position of Syria, dated; the accounts of each community | "the fall of the government of Bashar al-Assad on 8 December 2024"; "the transitional authorities in Damascus" | the name of the group that led the offensive |
 | The killings on the coast in March 2025 and in Suwayda in July 2025 | A and C | UN reports; the findings of the official inquiry; counts with who counted | Findings of UN bodies; Academic debate; Official position of Syria; Alawite and Druze accounts | killed, by whom as the UN report states it without a group's name | "remnants"; "outlaws"; "cleansing" unless a UN body uses the word |
 | The destruction at Palmyra, Aleppo, Bosra, the limestone villages and the Crac des Chevaliers | A and G | UNESCO reports; academic damage surveys | Finding of UNESCO; Academic consensus; Official position of Syria | destroyed, blew up, shelled, looted, by "an armed group", by "the army", by "an air strike of <state>", as the report states | a group's stated reasons, which are not repeated |
 | Each community of the land | D | each community's own published sources | The community's own account first; Academic consensus below it | the name the community uses for itself: Alawite, Ismaili, Druze (*Muwahhidun*) | names given by others ("Nusayri", "Assassins") |
@@ -60,9 +60,10 @@ The wall paintings of Dura-Europos show prophets. Their record keeps its full te
 - "Iran's forces", "Russia's forces", "Turkey's forces", "Israel's air force", "a coalition led by the United States":
   states are named; no corps or militia of theirs is.
 - A place that such a group governed: "the authorities in <city>", with the dates.
-- The group that led the offensive of November and December 2024 is listed, and islam.museum removed the biography of
-  its leader under this rule. Neither is named in this museum, in any office. The state is named: "the
-  transitional authorities in Damascus", "the Syrian government".
+- The group that led the offensive of November and December 2024 is listed. It is not named in this museum. A person
+  who cannot be told without naming an organisation that section 4 leaves unnamed has no record. The engine leaves out
+  whom it must; no document says who. The state is named: "the transitional authorities in Damascus", "the Syrian
+  government".
 - For Hama in 1982 the movement that led the uprising is, in general, not on islam.museum's list. The founder
   decided on 26 December 2026: no organisation is named for the uprising, and the page writes "an Islamist
   movement".
@@ -90,9 +91,9 @@ These are the forms. The figures and their sources are filled in from cited UN d
    legal party, or signed a published agreement with a state, and no official list of terrorist organisations
    holds it. For every other group it tells what was done, where, when and to whom."
 
-**Decided by the founder on 26 December 2026:** the movement that led the uprising at Hama in 1982 is described
-("an Islamist movement") and not named. The head of state since 2025 is referred to by office only, for as long as
-islam.museum's list holds the group that led the offensive of 2024.
+**Decided by the founder on 26 December 2026:** the movement that led the uprising at Hama in 1982 is described ("an
+Islamist movement") and not named. Where the engine gives an office without a name (its decision E25), the page writes
+the office and the date.
 
 ## 5. Tension cards
 
@@ -115,7 +116,7 @@ islam.museum's list holds the group that led the offensive of 2024.
 | A sentence that names a listed organisation, on any side | Writes "an armed group" or "armed groups", keeps the date, the place and the count |
 | A source whose title or address names one | Finds another source for the fact, or leaves the fact out |
 | A person known only as a member or leader of one | Does not write the record |
-| A head of state or minister whose biography islam.museum removed | Writes the office and the date, not the name |
+| An office that the engine gives without a name (its decision E25) | Writes the office and the date, not the name |
 | A picture of the dead, the wounded or the detained, or of a ruined street as decoration | Does not use it; tells it in words and counts |
 
 ## 7. The example pages

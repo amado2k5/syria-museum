@@ -890,7 +890,8 @@ country no source gives is counted in neither group, and the page says how many 
 
 The two questions of the frames on names no longer wait. The founder decided them on 26 December 2026
 (`05-editorial-frames.md`, section 4): the page on Hama in February 1982 says "an Islamist movement" and names no
-organisation, and the head of state since 2025 is referred to by office only. Both concern only quiet pages (2.18).
+organisation, and an office that the engine gives without a name (its decision E25) is written as the office. Both
+concern only quiet pages (2.18).
 
 ## 8. Choices made in this document
 
