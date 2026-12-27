@@ -49,7 +49,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - No year comes from the working table of the concept.
 - A land of which little is known gets its heading and one plain sentence that says so. It is never left out and never filled with what happened elsewhere.
 - The events of 1860 in Damascus, the famine of 1915 to 1918 and the deportees of 1915 belong to S-50a: one dated line in the frames' words, and the link once the page is read.
-- The Damascus affair of 1840: a charge against Jews of the city that was false; who was accused, tortured and killed, who intervened, with the sources of the community and of the consuls. No word of the charge is repeated as if it could be true. It has a line here, and its page belongs to S-30c.
+- The Damascus affair of 1840: a charge against Jews of the city that was false; who was accused, tortured and killed, who intervened, with the sources of the community and of the consuls. No word of the charge is repeated as if it could be true. It has a line here, and its page belongs to S-30b.
 - “Turkish rule”, “four hundred years of darkness” and “golden age” stand with those who say them.
 - A consul's or a traveller's judgment of a people is not repeated.
 

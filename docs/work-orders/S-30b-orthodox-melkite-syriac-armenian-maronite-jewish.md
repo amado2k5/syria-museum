@@ -26,9 +26,16 @@ Each community of this order has its page under the name that it uses for itself
 1. **The row “Each community of the land”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: D.
    - The agreed core is taken from: each community's own published sources.
-   - Perspectives, in this order: The community's own account first; Academic consensus beside it.
+   - Perspectives, in this order: The community's own account first; Academic consensus below it.
    - The museum's own words: the name the community uses for itself: Alawite, Ismaili, Druze (*Muwahhidun*).
    - Left to those who use them: names given by others ("Nusayri", "Assassins").
+
+2. **The row “The Damascus affair of 1840”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+   - Kind: A.
+   - The agreed core is taken from: Consular reports of 1840; the studies of it; the community's own publications.
+   - Perspectives, in this order: Academic consensus; Official positions of the states of the time (dated); the Jewish community's own account.
+   - The museum's own words: accused, arrested, tortured, died in prison, released; "the accusation was false".
+   - Left to those who use them: "ritual murder" outside the words "the false accusation of"; "affair" as if both sides had a case.
 
 - **Sources of the communities themselves, and beside them:** Greek Orthodox and Melkite: `books-public-domain/aco/aub_aco000353/` (1903), `aub_aco001311` (1911), `nyu_aco001004` (1907), `nyu_aco001698` (1926); the journey of the patriarch Macarius by his son Paul, `travelsmacarius01pauluoft`. Syriac: Benni 1871, `traditionofsyria00bennuoft`, a bishop on his own church; `aub_aco000557` (1909), `aub_aco001635` (Homs 1943, citation only), `columbia_aco000894` (Mosul 1905); beside them Syriaca.org. Maronite: `aub_aco000377` to `aub_aco000379` (1900) and `aub_aco000422`. Armenian: no account of their own is in the harvest; the Armenian prelacy of Aleppo and the book of a member are the first to be looked for. Jewish: a letter and a memoir of the community of Damascus in 1840, printed in `persecutionjews00jewsgoog`, for that year alone; an account of the whole community is missing; beside them the item of the Aleppo Codex. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
 - **Example, for the form and not for the lengths:** `content/en/topic/the-finds-of-dura-europos.md` with its `.cites.json`, its entry in `frames` of `schema/perspectives.json`, its card and its lines in `content/reviews/pages.json`. It is a page of kind G; a page of kind D has the community's own account first.
@@ -84,13 +91,19 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 - “Syriac”, “Assyrian”, “Aramean” and “Chaldean” are names that people use for themselves: each stands with the body that uses it, and none is put above another.
 - “Monophysite”, “Jacobite”, “Nestorian” and “schismatic” are names given by others.
 - The deportees of 1915 belong to S-50a, in the same words as Turkey's museum: one dated line and the link.
-- **The Damascus affair of 1840** has its own page, `event/` as S-04 made it (Q1158270), under a frame that this order writes, letter by letter: `"event/<slug>":{"frame":"damascus-in-1840","kind":"A","order":"modern","labels":["Academic consensus","Jewish's own account"],"left_to_others":["ritual murder"],"way_out":"place/damascus"}`. Its label is “The affair of Damascus in 1840” and its kind `persecution`, both through `schema/record-fixes.json` when the import gave others. A monk and his servant vanished; Jews of the city were falsely accused and tortured, and some died; they were released after appeals from abroad. The charge is called false in the museum's voice, because every study says so. No detail of the charge is told. The page has two readers like the others.
+- **The Damascus affair of 1840** has its own page, `event/` as S-04 made it (Q1158270), under a frame of kind A that this order writes, letter by letter:
+
+   ```json
+   "event/<slug>":{"frame":"damascus-in-1840","kind":"A","order":"modern","labels":["Academic consensus","Official position of Austria","Official position of France","Official position of the Ottoman Empire","Official position of the United Kingdom","Jewish's own account"],"left_to_others":["ritual murder"],"way_out":"place/damascus"}
+   ```
+
+   The four states are those of 1840: each label stands only when the page has read a statement of that state of the time, with its date, and is taken out of the row if not. A consul's report is one when the source prints it. Through `schema/record-fixes.json` the record gets the label “The Damascus affair of 1840”, the kind `persecution`, the flag `contested`, `x.frame` “damascus-in-1840” and the `desc` “In 1840 Jews of Damascus were falsely accused, arrested and tortured, and some died in prison.” The core uses the words of the row: accused, arrested, tortured, died in prison, released; “the accusation was false”. The row allows the name of the charge after “the false accusation of” alone; the check knows no exception and refuses it in the museum's words, so the core says “the false accusation” and the name stands inside an account. “Affair” stands in the title and nowhere as if both sides had a case. A monk and his servant vanished; Jews of the city were falsely accused and tortured, and some died; they were released after appeals from abroad. The charge is called false in the museum's voice, because every study says so. No detail of the charge is told. The page has two readers like the others.
 - The Jews of Aleppo in December 1947 and the departure until the 1990s: dated, with counts and who counted.
 - The Aleppo Codex: where it was kept, what burned, how it came to Jerusalem by the accounts of more than one witness. No word “rescued” or “stolen” in the museum's voice.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 
-- the frames have no row for the affair of 1840 beyond section 1's labels: if the readers find that it needs one, stop this page and write the question;
+- a state of 1840 is known only through what another state reports of it;
 - a community has two bodies with two histories and one source.
 
 ## Done when

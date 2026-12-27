@@ -26,7 +26,7 @@ The first war among Muslims, the caliph who ruled from Damascus, a shrine that m
 1. **The row “Siffin and the rule of Mu'awiya; the Umayyads and the house of 'Ali; the shrine of Sayyida Zaynab; the castles of the Ismailis”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: F.
    - The agreed core is taken from: dated events from the early sources.
-   - Perspectives, in this order: Sunni sources first; Academic consensus; Shi'i, Alawite and Ismaili accounts.
+   - Perspectives, in this order: Sunni sources first; Academic consensus or debate; Shi'i, Alawite and Ismaili accounts.
    - The museum's own words: fought, ruled, was buried, is visited.
    - Left to those who use them: words of praise or blame for either side.
 

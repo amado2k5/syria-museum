@@ -26,7 +26,7 @@ A Bedouin, a Chechen or a Dom who looks for their people under “People” find
 1. **The row “Each community of the land”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
    - Kind: D.
    - The agreed core is taken from: each community's own published sources.
-   - Perspectives, in this order: The community's own account first; Academic consensus beside it.
+   - Perspectives, in this order: The community's own account first; Academic consensus below it.
    - The museum's own words: the name the community uses for itself: Alawite, Ismaili, Druze (*Muwahhidun*).
    - Left to those who use them: names given by others ("Nusayri", "Assassins").
 

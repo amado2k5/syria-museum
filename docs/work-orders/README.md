@@ -530,7 +530,7 @@ The orders S-30a to S-30c and S-50a to S-55 make pages with accounts (`docs/engi
 `content/tensions/the-finds-of-dura-europos-abroad.json` and its lines in `content/reviews/pages.json`. Two readers have passed it.
 
 1. **Write the frame** into `frames` of `schema/perspectives.json`: `frame`; `kind`; `order` only for the kinds A (`modern`)
-   and E (`ancient`); `labels`: only the accounts that the page has, because the check
+   and E (`ancient`); where a row of the frames has two kinds, the record carries the first; `labels`: only the accounts that the page has, because the check
    asks for each label of the frame, in the order of the row; `left_to_others`, `way_out`. Add each label that is new to `labels`; only labels of
    `docs/engineering/05-editorial-frames.md`, section 1. The order of work prints the whole row; take out each label whose account is not written. `Academic consensus` becomes `Academic debate` when
    fewer than three scholars were read who agree. A word that the engine's own list `schema/own-voice.json` refuses everywhere is not repeated in `left_to_others`, where the page prints a sentence of the founder that holds it.
