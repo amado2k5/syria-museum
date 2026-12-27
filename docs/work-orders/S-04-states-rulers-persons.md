@@ -6,7 +6,7 @@
 | Needs | S-03; E-03 |
 | May run beside | S-08; both write `ingest/order.json` (“Files that several orders write”) |
 | Model | Sonnet |
-| Size | Measured on 26 December 2026 in `index/must-not-miss/summary.json`: 70 states and dynasties, 31 of them with rulers, 1,110 ruler rows, 1,463 persons, 647 events, 67 works. Expected from `contracts/wikidata.md`: 10,348 records, among them 6,406 persons, 1,385 monuments, 925 events, 493 works, 501 topics, 388 groups, 116 states |
+| Size | Measured on 27 December 2026 in `index/must-not-miss/summary.json`: 70 states and dynasties, 41 keys with rulers, 1,175 ruler rows, 1,466 persons, 619 events, 67 works. Expected from `contracts/wikidata.md`: 10,348 records, among them 6,406 persons, 1,385 monuments, 925 events, 493 works, 501 topics, 388 groups, 116 states |
 | Second reader | yes: the whole join report, the dropped names, and a sample of 200 persons against their items |
 
 ## Goal
@@ -21,7 +21,7 @@ The museum knows who ruled each part of this land, who lived here, what happened
 
 ## Inputs
 
-- Manifest source `wikidata`, 77 paths; the compact file and the six lists of `index/must-not-miss/`.
+- Manifest source `wikidata`, 77 paths; the compact file and the six lists of `index/must-not-miss/`. A ruler row with `linked_by` was found only in the words of a page: it is a lead, checked against a source before a page calls the person a ruler (queens are often wives, some “rulers” were governors); a key `region:<id>` stands for a name that a state shares with a region.
 - Schema files to write: `schema/rulers.json`, `schema/states.json`, `schema/wikidata-types.json`, `schema/values.json`, `schema/names-guard.json`, `schema/living.json` (the slice's `born_from` 1916 stays), `schema/first-rank.json`, `schema/picture-links.json`; the slice's rows stay in each. New: `schema/own-voice.json`, and rows of `schema/record-fixes.json`.
 - Record classes made: `state`, `person`, `event`, `work`, `group`, `monument`, `topic`, `holder`. Example of a person and of a state, `ingest/selected/palmyra.json`: `{"id":"person/vaballathus","kind":"person","label":"Vaballathus","imp":2,…,"end":{"y":273,"p":"year","s":0},…}` and `{"id":"state/palmyra","kind":"kingdom","label":"Palmyra under Odaenathus and Zenobia","imp":1,…}`.
 - The slice has no example of the classes `event`, `group`, `monument` and `work`. See the engine's `docs/engineering/02-architecture.md`, section 5, and its made-up records in `fixture/data/event/test-00.jsonl`, `fixture/data/group/test-00.jsonl`, `fixture/data/monument/test-00.jsonl` and `fixture/data/work/test-00.jsonl`.
