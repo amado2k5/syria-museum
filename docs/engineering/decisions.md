@@ -198,3 +198,22 @@ fold them away.
 **To reverse.** Take `HELP` and the emblem out of `site/templates/shell.ts`, and the calls of `volunteerPage` and
 `donatePage` out of `site/museum.ts`. The two addresses were published, so give each a row in the redirect table that
 leads to `/about/`, and write `site/addresses.lock` anew. The former sign and icons are in git, at the commit before.
+
+## D16 · The base lists (order S-01)
+
+**Decided.** On 27 December 2026 the museum got its sixteen ages, 21 holders and the sources of the order, letter by letter as
+the order prints them. Three source ids took the form of the engine's contract (`source/met`, `source/cleveland`,
+`source/princeton`), and `former.json` leads the old addresses on. No person and no event is left out by a word of a
+description. A community without a page ends with “Its page is not written yet.” in the lists (`site/templates/lists.ts`).
+
+**Where the order could not be followed.** The order was written before later sources came. Two rows would fail the check
+`closed` and are not there: `source/pleiades` and the closed host `un.org` (`docs/work-orders/QUESTIONS.md`). The museum
+so has 75 sources. The new names need “ü”, so the typefaces were cut anew (`museum fonts:subset`).
+
+**The museum's own manifest.** `ingest/own-manifest.jsonl` has 12 files of the first records. Fourteen other files of that
+folder have no line, because no source of `schema/sources.json` rests on them: `arabnews.html`, `duraya.html`,
+`duraya.html.txt`, `idea-home.html`, `idea-search-synagogue.html`, `libna.html`, `libna.html.txt`, `media.html`,
+`media.html.txt`, `national.html`, `r.txt`, `tna.html`, `tna.html.txt`, `wipo-sy.html`.
+
+**To reverse.** Take the rows out of the files of `schema/`, run the import again, and lead the three addresses back in
+`former.json`.

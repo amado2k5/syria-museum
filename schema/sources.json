@@ -616,16 +616,6 @@
    "terms": "CC0 1.0 (catalogue data)"
   },
   {
-   "id": "source/pleiades",
-   "kind": "gazetteer",
-   "label": "Pleiades",
-   "desc": "A gazetteer of ancient places, with their names and positions",
-   "lic": "cc-by",
-   "url": "https://pleiades.stoa.org/",
-   "publisher": "Institute for the Study of the Ancient World",
-   "terms": "CC BY 3.0"
-  },
-  {
    "id": "source/al-thurayya",
    "kind": "gazetteer",
    "label": "al-Thurayya",
