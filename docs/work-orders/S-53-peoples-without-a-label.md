@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
-| Needs | S-30a; S-30b; S-30c |
+| Needs | S-09a; S-30a; S-30b; S-30c |
 | May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
 | Model | Opus; reader A Opus, reader B Sonnet |
 | Size | estimated: 6 to 12 peoples as records, and a page for each that has a published source of its own; the list of step 1 gives both numbers |

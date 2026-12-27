@@ -679,7 +679,7 @@ accounts, under the sentence of block 4.
 | State | The exact words |
 |---|---|
 | An answer | "<n> places of <the land> are on the map." |
-| An empty answer | "No place of this land has a sure position in this museum yet. The list below names them all." |
+| An empty answer | "No place with a sure position lies in this view. The list below names them all." |
 | The map away | "The moving map did not load. The drawing and the list of lands are complete without it." |
 
 - **Title:** "Map". **Card:** the museum's own.

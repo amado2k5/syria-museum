@@ -1,6 +1,6 @@
 # The work orders of Two Stones, the museum of Syria
 
-This folder holds 59 work orders that turn the thin slice into the whole museum: 9 for its foundation (A), 45 for its content (B)
+This folder holds 60 work orders that turn the thin slice into the whole museum: 10 for its foundation (A), 45 for its content (B)
 and 5 for the opening and after it (C). Whoever takes an order needs that order, this file, and the documents that the order names, and nothing else.
 
 The rules of `docs/work-orders/README.md` of the engine apply to every order. `docs/engineering/05-editorial-frames.md` stands above every order:
@@ -14,14 +14,15 @@ when the engine has its first version and this museum is pinned to it.
 | ID | Title | Needs | May run beside | Model | Second reader | Size |
 |---|---|---|---|---|---|---|
 | S-01 | [The base lists](S-01-base-lists.md) | the thin slice (merged as `75986ed`) | nothing: every other order of this folder waits for it | Sonnet | no | 16 ages, 5 lands, 14 governorates, 21 holders, 43 sources; 71 files of the slice (counted with … |
-| S-02 | [Places: the gazetteer](S-02-places.md) | S-01; E-01; E-09, for the outline | nothing: S-03 to S-08 read what it makes | Sonnet | no | Measured on 26 December 2026 in `index/wikidata/compact.jsonl.gz` (36,888 items): 15,185 items … |
+| S-02 | [Places: the gazetteer](S-02-places.md) | S-01; E-01; E-09, for the outline | S-09a; no other: S-03 to S-08 read what it makes | Sonnet | no | Measured on 26 December 2026 in `index/wikidata/compact.jsonl.gz` (36,888 items): 15,185 items … |
 | S-03 | [islam.museum's records of this land](S-03-islam-museum-records.md) | S-02, which makes the outline; E-02 | S-08; both write `ingest/order.json` (“Files that several orders write”) | Haiku | no | 709 records at the commit named below (`contracts/im.md`, section 8); 18 of them have a … |
 | S-04 | [States, rulers, persons, events and works](S-04-states-rulers-persons.md) | S-03; E-03 | S-08; both write `ingest/order.json` (“Files that several orders write”) | Sonnet | yes | Measured on 26 December 2026 in `index/must-not-miss/summary.json`: 70 states and dynasties, … |
 | S-05 | [Objects from the open collections](S-05-objects.md) | S-04; E-13 | S-08; both write `ingest/order.json` (“Files that several orders write”) | Sonnet | yes | Measured on 26 December 2026, in records of holders: `met` 1,327, `rijksmuseum` 444 files, … |
 | S-06 | [Pictures](S-06-pictures.md) | S-05; E-14 | S-07 and S-08; all three write `ingest/order.json` (“Files that several orders write”) | Sonnet for the import; Opus for every look | yes | Measured on 26 December 2026: pictures in the harvest: `met` 1,326, `princeton` 239, … |
 | S-07 | [Roads, pilgrims and railways](S-07-routes.md) | S-02; E-12 | S-03 to S-06; all write `ingest/order.json` (“Files that several orders write”) | Sonnet | no | Measured on 26 December 2026: Itiner-e has 294 segments inside Syria; `contracts/routes.md` … |
 | S-08 | [The library: books, articles, inscriptions](S-08-library.md) | S-02, which makes the outline; E-10; E-11 | S-03 to S-07; all write `ingest/order.json` (“Files that several orders write”) | Sonnet | no | Measured on 26 December 2026: 400 Arabic volumes (`aco`, 1,189 paths), 7,538 paths of … |
-| S-09 | [Flags, gaps, and the sharing out of the accounts](S-09-flags-and-gaps.md) | S-03; S-04; S-05; S-06; S-07; S-08 | nothing: it reads every record | Sonnet; the second reader Opus | yes | every record of `data/`, counted with `wc -l data/*/*.jsonl`; estimated 14,000 to 20,000 after … |
+| S-09 | [Flags, gaps, and the sharing out of the accounts](S-09-flags-and-gaps.md) | S-03; S-04; S-05; S-06; S-07; S-08 | S-09a, which touches no record; no other, because it reads every record | Sonnet; the second reader Opus | yes | every record of `data/`, counted with `wc -l data/*/*.jsonl`; estimated 14,000 to 20,000 after … |
+| S-09a | [Open sources for the framed pages](S-09a-open-sources-for-the-framed-pages.md) | S-01 | every other order of group A | Opus | yes | 33 pages, 51 accounts to look for; 20 minutes a page |
 | S-10 | [Age 1: The first villages](S-10-the-first-villages.md) | S-09 | every other order of group B; shared files in its head | Opus | no | estimated: 8 to 20 accounts, from 14 sites of the check lists; no person of this age has a … |
 | S-11 | [Age 2: The first cities](S-11-the-first-cities.md) | S-09 | every other order of group B; shared files in its head | Opus | no | estimated: 10 to 25 accounts, from 15 names of the check lists. |
 | S-12 | [Age 3: The Amorite kingdoms](S-12-the-amorite-kingdoms.md) | S-09 | every other order of group B; shared files in its head | Opus | no | estimated: 10 to 20 accounts, from 7 persons and 10 places of the check lists. |
@@ -43,24 +44,24 @@ when the engine has its first version and this museum is pinned to it.
 | S-22 | [The land “The coast”](S-22-the-coast.md) | S-09 | every other order of group B; shared files in its head | Opus | no | estimated: 35 to 55 accounts of places. |
 | S-23 | [The land “The Orontes”](S-23-the-orontes.md) | S-09 | every other order of group B; shared files in its head | Opus | no | estimated: 45 to 65 accounts of places. |
 | S-24 | [The land “The east”](S-24-the-east.md) | S-09 | every other order of group B; shared files in its head | Opus | no | estimated: 50 to 75 accounts of places. |
-| S-30a | [Communities 1: Ismaili, Druze, Alawite, Twelver Shi'i, Sunni](S-30a-ismaili-druze-alawite-shii-sunni.md) | S-09 | every other order of group B but S-30a to S-30c: one after the other | Opus; reader A Opus, reader B Sonnet | yes | 5 pages of 400 to 700 words |
-| S-30b | [Communities 2: Greek Orthodox and Melkite, Syriac, Armenian, Maronite, Jewish](S-30b-orthodox-melkite-syriac-armenian-maronite-jewish.md) | S-09; S-30a, because all three write `ingest/selected/communities.json` | every other order of group B but S-30a to S-30c: one after the other | Opus; reader A Opus, reader B Sonnet | yes | 5 pages of 400 to 700 words |
-| S-30c | [Communities 3: Kurdish, Yazidi, Turkmen, Circassian, Palestinian, the Druze of the Golan](S-30c-kurdish-yazidi-turkmen-circassian-palestinian-golan.md) | S-09; S-30b, because all three write `ingest/selected/communities.json` | every other order of group B but S-30a to S-30c: one after the other | Opus; reader A Opus, reader B Sonnet | yes | 6 pages of 400 to 700 words |
+| S-30a | [Communities 1: Ismaili, Druze, Alawite, Twelver Shi'i, Sunni](S-30a-ismaili-druze-alawite-shii-sunni.md) | S-09; S-09a | every other order of group B but S-30a to S-30c: one after the other | Opus; reader A Opus, reader B Sonnet | yes | 5 pages of 400 to 700 words |
+| S-30b | [Communities 2: Greek Orthodox and Melkite, Syriac, Armenian, Maronite, Jewish](S-30b-orthodox-melkite-syriac-armenian-maronite-jewish.md) | S-09; S-09a; S-30a, because all three write `ingest/selected/communities.json` | every other order of group B but S-30a to S-30c: one after the other | Opus; reader A Opus, reader B Sonnet | yes | 5 pages of 400 to 700 words |
+| S-30c | [Communities 3: Kurdish, Yazidi, Turkmen, Circassian, Palestinian, the Druze of the Golan](S-30c-kurdish-yazidi-turkmen-circassian-palestinian-golan.md) | S-09; S-09a; S-30b, because all three write `ingest/selected/communities.json` | every other order of group B but S-30a to S-30c: one after the other | Opus; reader A Opus, reader B Sonnet | yes | 6 pages of 400 to 700 words |
 | S-31 | [Alphabets, scripts and the rail](S-31-alphabets.md) | S-08; S-09 | every other order of group B | Opus for the texts; Sonnet for the records and the letter tables | yes | 12 pages of scripts, the rail, 1 card |
 | S-32 | [Crafts](S-32-crafts.md) | S-05; S-06; S-09 | every other order of group B | Opus | no | 8 to 12 pages of crafts, by a count |
 | S-40 | [Gates: the first gate, and the choice of the next nineteen](S-40-stories.md) | S-09; S-07 for the roads | every other order of group B | Opus | no | 30 candidates, 19 chosen by a rule |
 | S-40a | [Gates 1 to 6](S-40a-gates-1-to-6.md) | S-40 | every other order of group B | Opus | no | Six gates of 600 to 1,200 words |
 | S-40b | [Gates 7 to 12](S-40b-gates-7-to-12.md) | S-40 | every other order of group B | Opus | no | Six gates of 600 to 1,200 words |
 | S-40c | [Gates 13 to 19](S-40c-gates-13-to-19.md) | S-40 | every other order of group B | Opus | no | Seven gates of 600 to 1,200 words |
-| S-50a | [The states of the Mandate, the revolt and the shelling; 1860, the famine and 1915](S-50a-the-mandate-1860-and-1915.md) | S-09 | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 6 framed pages |
-| S-50b | [The census of 1962, and Hama in February 1982](S-50b-the-census-of-1962-and-hama-1982.md) | S-09 | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 2 framed pages, 1 card |
-| S-50c | [What was destroyed: Palmyra, Aleppo, Bosra, the limestone villages and the Crac](S-50c-what-was-destroyed.md) | S-09 | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 3 framed pages |
-| S-51 | [The Golan, and the Sanjak of Alexandretta](S-51-the-golan-and-alexandretta.md) | S-09 | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 2 framed pages, 1 card |
-| S-52 | [The war since 2011, December 2024, and the killings of 2025](S-52-the-war-since-2011.md) | S-09 | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 4 framed pages, 1 card |
-| S-53 | [Peoples for whom the museum has no label yet](S-53-peoples-without-a-label.md) | S-30a; S-30b; S-30c | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 6 to 12 records; pages by their sources |
-| S-54a | [Places of belief: John the Baptist, Paul, Abel, the cave on Qasiyun, Abraham](S-54a-places-of-belief.md) | S-09 | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 5 framed pages |
-| S-54b | [Siffin, Mu'awiya, the house of 'Ali, Sayyida Zaynab, and the castles of the Ismailis](S-54b-siffin-the-umayyads-and-the-castles.md) | S-09 | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 5 framed pages, 1 card |
-| S-55 | [Finds abroad, looting, and human remains](S-55-finds-abroad-looting-and-remains.md) | S-09 | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 7 framed pages, 1 card |
+| S-50a | [The states of the Mandate, the revolt and the shelling; 1860, the famine and 1915](S-50a-the-mandate-1860-and-1915.md) | S-09; S-09a | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 6 framed pages |
+| S-50b | [The census of 1962, and Hama in February 1982](S-50b-the-census-of-1962-and-hama-1982.md) | S-09; S-09a | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 2 framed pages, 1 card |
+| S-50c | [What was destroyed: Palmyra, Aleppo, Bosra, the limestone villages and the Crac](S-50c-what-was-destroyed.md) | S-09; S-09a | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 3 framed pages |
+| S-51 | [The Golan, and the Sanjak of Alexandretta](S-51-the-golan-and-alexandretta.md) | S-09; S-09a | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 2 framed pages, 1 card |
+| S-52 | [The war since 2011, December 2024, and the killings of 2025](S-52-the-war-since-2011.md) | S-09; S-09a | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 4 framed pages, 1 card |
+| S-53 | [Peoples for whom the museum has no label yet](S-53-peoples-without-a-label.md) | S-09a; S-30a; S-30b; S-30c | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 6 to 12 records; pages by their sources |
+| S-54a | [Places of belief: John the Baptist, Paul, Abel, the cave on Qasiyun, Abraham](S-54a-places-of-belief.md) | S-09; S-09a | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 5 framed pages |
+| S-54b | [Siffin, Mu'awiya, the house of 'Ali, Sayyida Zaynab, and the castles of the Ismailis](S-54b-siffin-the-umayyads-and-the-castles.md) | S-09; S-09a | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 5 framed pages, 1 card |
+| S-55 | [Finds abroad, looting, and human remains](S-55-finds-abroad-looting-and-remains.md) | S-09; S-09a | every other order of group B | Opus; reader A Opus, reader B Sonnet | yes | 7 framed pages, 1 card |
 | S-60 | [The maps](S-60-maps.md) | S-02; E-09; E-15 | every other order of group B after S-02; it changes no record, and shares … | Sonnet; the second reader Opus | yes | frame of the land `[33.5, 30.7, 44.5, 38.9]`, zooms 4 to 12, two archives, together about 17 … |
 | S-61 | [Search](S-61-search.md) | S-09; S-31 for the letters | every other order of group B | Sonnet | no | 50 guides, 12 typed queries and 40 known people (the floors that S-71 sets), and a list of 200 … |
 | S-62 | [The graph and the pair](S-62-graph.md) | S-09 | every other order of group B | Haiku | no | the number of records after S-09; limits 170,000 nodes and 340,000 relations (85% is 144,500 … |
@@ -79,7 +80,12 @@ when the engine has its first version and this museum is pinned to it.
   beside S-03 to S-06.
 - **S-03, S-04, S-05 and S-06 run one after the other,** because each reads the records of the one before. They and S-07 and S-08 all write
   `ingest/order.json`, `ingest/stamps.json` and `ingest/state.json`: whoever merges second runs the import again on the new `main`.
-- **S-09 stands alone.** Nobody writes an account before it is merged.
+- **S-09a needs S-01 alone and runs beside all the others of group A.** It searches and touches no record. The orders with framed pages (S-30a to S-30c, S-50a to S-55) wait for its table.
+- **S-09 stands alone** but for S-09a. Nobody writes an account before it is merged.
+
+  **The framed pages today,** counted from the tables of the orders by `python3 -I docs/work-orders/proof.py sources`: **51 pages; 18 have every needed account in hand; 8 have one gap; 25 would wait.** “In hand” is only what can be opened. The number is a
+  warning and no decision: S-09a searches first, and then the order of the page.
+
 - **After S-09 the orders of ages, lands, communities, scripts, crafts and frames may run beside each other.** Each touches only its own texts.
   Some files are shared: “Files that several orders write” names them and says who waits. Merge `main` before the pull request.
 - **S-30a, S-30b and S-30c run one after the other:** all three write `ingest/selected/communities.json`. S-53 follows them.
@@ -249,7 +255,7 @@ its sentences rest on what is there; “A framed page”, step 4, says what beco
 | League of Nations: Collection of Texts concerning the Sanjak of Alexandretta, Geneva, 21 June 1937; Official Journal, July and August 1939, pages 356 to 360; Permanent Mandates Commission, Minutes of the Eighth (Extraordinary) Session, Rome 1926, C.174.M.65.1926.VI; France's report to the League for 1925 | S-51, S-50a |
 | Letters of states to the Security Council, by hand: S/2015/789, S/2015/792, S/2015/563, S/2014/695, and Israel's letter of 9 December 2024 | S-52 |
 | Dated statements of Syria that were not found: on the revolt of 1925, on the Sanjak in 1937 to 1939, on Hama in 1982 and today, of the Directorate-General on Aleppo, Palmyra and finds abroad | S-50a to S-50c, S-51, S-55 |
-| **The books and papers of the tables “Each account has its document”** that say “has to come” | S-30a to S-30c, S-50a to S-55 |
+| **The books and papers of the tables “Each account has its document”** that say “has to come”. S-09a searches for an open text of the same account first | S-30a to S-30c, S-50a to S-55 |
 | Decree 93 of 1962 and Decree 49 of 2011, in the official text; open studies on the census of 1962 | S-50b |
 | Hama in 1982: open academic studies, and the reports of human rights bodies of 1983 and 2006 | S-50b |
 | An open study on the famine of 1915 to 1918; the consular reports of 1860 | S-50a |
@@ -274,6 +280,28 @@ from a list that the ground-work session keeps. So:
 4. Without both, the label `Finding of …` stays out of the page and out of its row in `frames` (this is no gap in the sense of “A framed page”, step 4), no number of that paper is printed, and the closing part of the page names the gap:
    “This museum has not read <document number>, <what it is>. It is a paper of the United Nations.” The order says what the page tells without it.
 5. When the paper comes, the page is opened again: its account is written, and two readers read the whole page (S-80, step 7).
+
+### Where an open source is looked for
+
+S-09a goes this way for every framed page, and each framed order after it for what is still missing. The places, in this order:
+
+1. The harvest and `own/`: `grep -il <word> "$MUSEUM_RAW"/manifests/*.jsonl`, `ls "$MUSEUM_OWN_RAW"`.
+2. **Open studies:** OpenEdition (`journals.openedition.org`, `books.openedition.org`), DOAJ, OAPEN, DOAB, the repositories and theses of universities, and the open issues of a journal. Search the subject in English, French, German and Arabic.
+3. The community's own associations, churches, mosques, foundations, archives and newspapers, in its own language too.
+4. Ministries, the state's news agency, the official journals and the debates of parliaments.
+5. Wikisource and the Internet Archive, for texts out of copyright alone (“A book that is queued”).
+
+The rules, for each of them:
+
+- **`robots.txt` first,** in a command of its own; look at the answer; the page comes in a later command, and with a pause between two pages. “A text and its citations” says when a host is closed: then its address is a link, and nothing is taken from it.
+- No login, no form, no way around a bot check or a pay wall, no mirror of a book in copyright. The hosts of `schema/closed-sites.json` stay closed.
+- **What was found on 26 December 2026:** OpenEdition, OAPEN, the Institute of Ismaili Studies, Human Rights Watch and `environmentandsociety.org` let us in; of these OAPEN asks for ten seconds between two pages, and so does the last. **Persée** closes to
+  every program but some search engines, and **HAL** names ClaudeBot: both are closed to us, and the same article often stands on OpenEdition or on the journal's own site. **eScholarship** answered even for its `robots.txt` with an empty page of the code 202, as a bot check does: it is closed too. The
+  Statelessness and Citizenship Review asks for sixty seconds between two pages. Read each file again: it can change.
+- **A page that is read is saved** to `MUSEUM_OWN_RAW`, with its line in `ingest/own-manifest.jsonl`, only when it is out of copyright or its licence is CC0, CC BY or CC BY-SA. Everything else, NC and ND among it, is read and cited: the address, the
+  day and the place in the text are noted, and no copy is kept.
+- A summary by a search engine or by another program is no reading. Whoever writes a row has opened the text and stands at the place.
+- A source whose title or address the hard block catches is not cited, and it is not written down anywhere.
 
 ### The shared subjects
 
@@ -389,7 +417,8 @@ The engine's `docs/work-orders/README.md` gets a part with this name; it binds. 
 | File | Orders | Rule |
 |---|---|---|
 | `ingest/order.json`, `ingest/stamps.json`, `ingest/state.json`, `schema/flags.lock.json` | S-01, S-02 to S-09, S-30a to S-32, S-50a to S-55, S-65, S-80, and an order that repairs a record | the later one merges `main`, keeps every step, and runs the import and `flags:lock` again; the last three files are never merged by hand |
-| `ingest/own-manifest.jsonl` | S-01, and every order that opens a page outside the harvest | add your lines at the end, one for each file; change no other line. Two orders that opened the same page keep one line: the first that was merged |
+| `docs/work-orders/accounts-found.md` | S-09a writes it; S-30a to S-30c and S-50a to S-55 read it | a later order that finds an account adds its row at the end of the first table, and changes no other row |
+| `ingest/own-manifest.jsonl` | S-01, S-09a, and every order that opens a page outside the harvest | add your lines at the end, one for each file; change no other line. Two orders that opened the same page keep one line: the first that was merged |
 | `schema/former.json` | S-01, S-05, S-08, S-80 | add rows **after** the import, which writes its own; no row is ever taken out |
 | `ingest/maps.json`, `schema/geo/units-1.json`, `site/map-styles.json` | S-02, then S-60 | S-02 writes the frame, `units` and `pairs` and makes the outline; S-60 adds the other keys and changes none of these three |
 | `ingest/selected/shared.json`, `ingest/selected/routes.json`, `ingest/selected/scripts.json` | S-04; S-07; S-31 | the shared subjects: each record stands in one list alone |
@@ -586,8 +615,11 @@ The orders S-30a to S-30c and S-50a to S-55 make pages with accounts (`docs/engi
 4. **An account without a source of its holder** is never filled from another's words. Some accounts are **needed**, the others are **wished**; the order says which.
    - **Needed are three kinds:** the academic view; the official position of the state whose act or claim the page tells; the own account of each people that the page names as a victim. On a page of a tradition it is the
      tradition whose place, person or story the page tells. Every other label of the row is wished: a third state, a second community, a holder, a neighbour. When your text names one more people as a victim, its account becomes needed.
-   - **Look first, before anything is written,** for each needed account without a document: the community's own associations, churches, foundations, newspapers and archives; the ministry's site and the official journal; open books
-     and theses; each host after its `robots.txt`. Write into the hand-back where you looked, also when nothing was found. Only then is something a gap.
+   - **In hand is only a text that can be opened today:** a file of the harvest, a file of `own/`, or an address that was opened. “Has to come”, asked for, or queued without a text is not in hand. The table of the order says it for
+     each account, and `accounts-found.md` of S-09a after it.
+   - **Look first, before anything is written,** for each needed account that is not in hand, the academic one too, as “Where an open source is looked for” says. S-09a has looked once; you look where it did not. Write into the hand-back where
+     you looked, also when nothing was found. Only then is something a gap.
+   - **The academic account never rests on a book in copyright alone.** The first document that it cites is one that anyone can open. A book in copyright stands beside it when you could read it.
    - **One needed account may stand open.** Its label stays in `frames` and has its `:: view`, and under it stands this one sentence: “The museum has found no published text of <whose account>;
      it looked in <the study, the catalogue or the list>.”, with the `{cite:…}` of that work, because the check asks every account for one. The readers answer `gap-stated`.
    - **A wished account without a source is no gap** and never makes a page wait. Its label is taken out of the row of this page and named after `:: end`: “This museum has read no source of its own for the … account yet.”

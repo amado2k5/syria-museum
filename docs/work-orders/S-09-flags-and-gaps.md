@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-03; S-04; S-05; S-06; S-07; S-08 |
-| May run beside | nothing: it reads every record |
+| May run beside | S-09a, which touches no record; no other, because it reads every record |
 | Model | Sonnet; the second reader Opus |
 | Size | every record of `data/`, counted with `wc -l data/*/*.jsonl`; estimated 14,000 to 20,000 after S-08, from the numbers of S-02 to S-08. The slice has 43 records in ten classes |
 | Second reader | yes: every record that is flagged never shown, human remains, modern dead or contested, and a sample of 200 without a flag |

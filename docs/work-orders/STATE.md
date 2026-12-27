@@ -14,6 +14,7 @@ The last column holds the numbers of “Hand back” in one line.
 | S-07 | open | | |
 | S-08 | open | | |
 | S-09 | open | | |
+| S-09a | open | | |
 | S-10 | open | | |
 | S-11 | open | | |
 | S-12 | open | | |

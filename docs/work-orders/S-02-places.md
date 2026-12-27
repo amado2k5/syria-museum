@@ -4,7 +4,7 @@
 |---|---|
 | Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
 | Needs | S-01; E-01; E-09, for the outline |
-| May run beside | nothing: S-03 to S-08 read what it makes |
+| May run beside | S-09a; no other: S-03 to S-08 read what it makes |
 | Model | Sonnet |
 | Size | Measured on 26 December 2026 in `index/wikidata/compact.jsonl.gz` (36,888 items): 15,185 items with a position inside the fourteen governorates: the south 4,189, the north 3,711, the east 2,884, the Orontes 2,879, the coast 1,522. `contracts/places.md`, section 8, expects 1,433 records under rule A |
 | Second reader | no |
@@ -25,7 +25,7 @@ The museum has the towns, villages, rivers, mountains and ancient sites of Syria
 - Manifest source `wikidata`: 68 paths `entities` and 9 more, all `cc0`; `pleiades` 4; `al-thurayya` 1; `hdx`, `places/hdx/ocha-populated-places-2020/syr_humanitarian_locations_20200816.xlsx`; `geoboundaries`, first to third level (14, 61 and 272 units of 2017).
 - The check lists `index/must-not-miss/places-top-1000.json` (1,000 rows) and `buildings-and-sites-top-800.json` (767 rows).
 - Record class made: `place`. Example, `ingest/selected/palmyra.json`: `{"id":"place/palmyra","kind":"ancient-city","label":"Palmyra","imp":1,"names":[{"t":"تدمر","lang":"ar","s":0},…],"geo":[34.550381,38.269791],"geop":"approx","rel":[["in_area","area/east",{"s":2}],…]}`.
-- **Files that this order writes:** `ingest/maps.json` with `v`, `frame`, `units` and `pairs`, and by the engine's tool `schema/geo/units-1.json`; `ingest/places.json`; rows of `schema/wikidata-types.json`, `schema/admin.json`, `schema/areas.json` and `schema/record-fixes.json`; its step in `ingest/order.json`; `ingest/reports/places-by-hand.md`; `data/place/` by the import.
+- **Files that this order writes:** `ingest/maps.json` with `frame`, `units` and `pairs`, and by the engine's tool `schema/geo/units-1.json`; `ingest/places.json`; rows of `schema/wikidata-types.json`, `schema/admin.json`, `schema/areas.json` and `schema/record-fixes.json`; its step in `ingest/order.json`; `ingest/reports/places-by-hand.md`; `data/place/` by the import.
 - Not to be touched: the ids `place/palmyra` and `place/dura-europos`, which the importer must join and not make twice.
 
 ## Steps
