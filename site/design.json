@@ -148,37 +148,37 @@
       }
     },
     "dark": {
-      "ground": "#212325",
+      "ground": "#574A3F",
       "link": "#74CFA4",
       "surfaces": [
         {
           "name": "ground",
-          "ground": "#212325",
+          "ground": "#574A3F",
           "text": [
-            "#EAE5DA",
-            "#B5AFA3",
+            "#F3EEE3",
+            "#CBC4B7",
             "#74CFA4",
             "#C2CC8F"
           ],
           "ui": [
-            "#827D73",
+            "#A69E90",
             "#74CFA4",
             "#D9B45A"
           ]
         },
         {
           "name": "ground2",
-          "ground": "#303336",
+          "ground": "#141618",
           "text": [
-            "#F1ECE1",
-            "#C6C0B4",
-            "#8EDDB6",
-            "#D3DCA6"
+            "#DDD7CA",
+            "#B0AA9D",
+            "#7FD3AA",
+            "#C9D39A"
           ],
           "ui": [
-            "#8EDDB6",
-            "#827D73",
-            "#D4AF37"
+            "#7FD3AA",
+            "#A69E90",
+            "#C9A227"
           ]
         },
         {
@@ -188,28 +188,28 @@
             "#1B1D1F"
           ],
           "ui": [
-            "#212325"
+            "#574A3F"
           ]
         }
       ],
       "tokens": {
-        "ground": "#212325",
-        "ground2": "#303336",
-        "ink": "#EAE5DA",
-        "ink2": "#B5AFA3",
-        "ink_on_ground2": "#F1ECE1",
-        "ink2_on_ground2": "#C6C0B4",
-        "rule": "#827D73",
+        "ground": "#574A3F",
+        "ground2": "#141618",
+        "ink": "#F3EEE3",
+        "ink2": "#CBC4B7",
+        "ink_on_ground2": "#DDD7CA",
+        "ink2_on_ground2": "#B0AA9D",
+        "rule": "#A69E90",
         "link": "#74CFA4",
-        "link_on_ground2": "#8EDDB6",
+        "link_on_ground2": "#7FD3AA",
         "visited": "#C2CC8F",
         "accent": "#D9B45A",
         "onAccent": "#1B1D1F",
         "focus": "#74CFA4",
-        "focus_on_ground2": "#8EDDB6",
-        "visited_on_ground2": "#D3DCA6",
-        "accent_on_ground2": "#D4AF37",
-        "focus_on_accent": "#212325"
+        "focus_on_ground2": "#7FD3AA",
+        "visited_on_ground2": "#C9D39A",
+        "accent_on_ground2": "#C9A227",
+        "focus_on_accent": "#574A3F"
       }
     }
   }

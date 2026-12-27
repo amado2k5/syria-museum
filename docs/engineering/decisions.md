@@ -59,9 +59,9 @@ built pages.
 
 ## D5 · Colour
 
-**Decided.** Light ground `#DFDCD4`, dark ground `#212325`; links `#1D6746` and `#74CFA4`. After the comparison the
-limestone was made greyer (`#DFDCD4`) and the dark basalt lighter (`#212325`), away from Indonesia, Yemen and
-Turkey. Gold on basalt has its own lighter value, and so has a visited link.
+**Decided.** Light ground `#DFDCD4`, dark ground `#574A3F`; links `#1D6746` and `#74CFA4`. After the comparison the
+limestone was made greyer (`#DFDCD4`), away from Indonesia, Yemen and Turkey. Gold on basalt has its own lighter value,
+and so has a visited link. On 27 December 2026 the two dark grounds were set apart: D14.
 
 **Why.** Each colour is measured on the surface it stands on and meets WCAG 2.2 AA; the table is in
 `04-design-system.md`. The colours are those of materials of this land, named in the concept.
@@ -162,3 +162,21 @@ write it this way, and the form of the engine, `{0}'s own account`, allows it.
 
 **To reverse.** Change the labels in `schema/perspectives.json`, in the texts, in `05-editorial-frames.md` and in the
 work orders, all at once.
+
+## D14 · Two stones at night too
+
+**Decided.** In the dark theme the telling stands on warm limestone in shade (`ground`, `#574A3F`) and the evidence on
+basalt that is nearly black (`ground2`, `#141618`). Their contrast is 2.12 to 1; before it was 1.24 to 1 (`#212325` and
+`#303336`). The colours of text, line, focus and gold follow; the link stays `#74CFA4`.
+
+**Why.** A fresh reader found on 27 December 2026 that the two stones nearly became one at night. The paler stone was
+also the one that shows, against the sentence "A light course tells". The limestone can be no lighter: the green of the
+links needs 4.5 to 1 on it, and has 4.56.
+
+**What it asks of others.** The engine holds a copy of `site/design.json` and compares the museums with it. The copy
+changes with it, and the museum moves to the release that has it. `background` in `site/map-styles.json` still has the
+former dark ground: the file is final by decision E30 of the engine, so the lead changes it and its copy together,
+before the land is drawn.
+
+**To reverse.** Change the values in `site/design.json`, run `node tools/tokens.mjs`, and let the contrast check and the
+comparison with the sisters pass again.
