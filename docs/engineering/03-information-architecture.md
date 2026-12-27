@@ -72,6 +72,7 @@ Every other class keeps its page at `/<class>/<slug>/`. A topic of any other kin
 /about/method/                      How this museum knows
 /about/sources/                     Sources and licences
 /about/data/                        Open data
+/about/api/                         Open API, and MCP for AI
 /about/cite/                        Naming a page as a source
 /about/access/                      Ways to read
 /about/privacy/                     Nothing is collected
@@ -708,7 +709,7 @@ number.
 | Address | Title | What it says |
 |---|---|---|
 | `/about/` | This museum | What it is, how many records, the address for letters, |
-| | | the emblem, and the way to the nine pages below |
+| | | the emblem, and the way to the ten pages below |
 | `/about/volunteer/` | Volunteer | What the museum lacks, each telling beside its count; safety; the address for letters |
 | `/about/donate/` | Donate | Where the money goes, what a gift does not buy, the seven ways to give |
 | `/about/method/` | How this museum knows | How this museum was made: AI agents built it under the direction of the |
@@ -717,6 +718,7 @@ number.
 | | | their order, the rule on pictures, what the graph covers |
 | `/about/sources/` | Sources and licences | Every collection of data with its licence; the text's licence; pictures |
 | `/about/data/` | Open data | The files, their terms and sizes, read from `/data/index.json` |
+| `/about/api/` | Open API | the records as JSON, the MCP server for AI, the questions to the graph, the terms. The engine writes the words (`site/kit/api-page.ts`); each heading keeps the id of the engine, because the footer leads to `#mcp`. Beside a telling stands the address it is about |
 | `/about/cite/` | Naming a page as a source | The form of a citation, with one page as the example |
 | `/about/access/` | Ways to read | The switch, the keyboard, the screen reader, what is known not to work |
 | `/about/privacy/` | Nothing is collected | No cookies, no accounts; the script `/.webmcp/bridge.js` of the host; |
@@ -806,6 +808,7 @@ age of this page". It begins with neither the home page nor the class.
 | How this museum knows | `/about/method/` |
 | Sources and licences | `/about/sources/` |
 | Open data | `/about/data/` |
+| Open API, MCP for AI (put in by the engine) | `/about/api/`, `/about/api/#mcp` |
 | Naming a page as a source | `/about/cite/` |
 | Ways to read | `/about/access/` |
 | Nothing is collected | `/about/privacy/` |
