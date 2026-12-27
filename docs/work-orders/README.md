@@ -109,7 +109,7 @@ that the engine gives without a name, and the words for Hama in 1982 are among t
 | 3 | From which source are two lines drawn: the lines at the Golan (the armistice line of 1949, the line of 1967, the area of separation of 1974), and the boundary of the Sanjak of Alexandretta before 1939? The harvest has no UN geodata with clear terms, and no measured boundary of the Sanjak. | (a) From the UN's own geodata, after its terms are cleared in writing, and from a scanned map of the Mandate that is free. (b) From the public-domain data of the United States Department of State, compared with the UN's map. (c) No line, for good: the note alone. | S-60 and S-51, for the lines only | No line is drawn. “The note on the Golan” stands on every map. |
 
 **Settled on 26 December 2026 by the lead, and written into the orders:** the order of the accounts for the kinds D, E, F and G, as the rows of the frames now have it (decision E28);
-1915 has on every museum's page the labels `Academic consensus`, `Official position of Turkey`, `Armenian's own account` and, where it is told, `Syriac's own account`, in this order (S-50a);
+1915 has on every museum's page the labels `Academic consensus`, `Official position of Turkey`, `The Armenian community's own account` and, where it is told, `The Syriac community's own account`, in this order (S-50a);
 “The war in Syria since 2011” is the example page of kind C (S-52), the Ismailis are that of kind D (S-30a); the gates are chosen by count (S-40); a people with a published source of
 its own gets a label (S-53); this museum leaves nobody out by a word of a description (S-01); no page has notes in its margin and no age has a seal.
 

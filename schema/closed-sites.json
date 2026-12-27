@@ -4,7 +4,8 @@
   [
    "whc.unesco.org",
    "Its robots.txt disallows ClaudeBot by name: cited by link only",
-   "2026-12-26"
+   "2026-12-26",
+   "programs"
   ],
   [
    "artgallery.yale.edu",
@@ -14,17 +15,20 @@
   [
    "beinecke.library.yale.edu",
    "Its robots.txt disallows ClaudeBot by name: cited by link only",
-   "2026-12-26"
+   "2026-12-26",
+   "programs"
   ],
   [
    "harvardartmuseums.org",
    "Its robots.txt disallows programs of this kind: cited by link only",
-   "2026-12-26"
+   "2026-12-26",
+   "programs"
   ],
   [
    "pleiades.stoa.org",
    "Its robots.txt disallows a program of Anthropic by name: cited by link only",
-   "2026-12-26"
+   "2026-12-26",
+   "programs"
   ]
  ]
 }

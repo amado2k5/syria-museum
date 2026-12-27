@@ -17,6 +17,18 @@
    "run": "selected",
    "stage": "library",
    "list": "communities"
+  },
+  {
+   "name": "the-census-of-1962-and-hama-1982",
+   "run": "selected",
+   "stage": "library",
+   "list": "the-census-of-1962-and-hama-1982"
+  },
+  {
+   "name": "the-war-since-2011",
+   "run": "selected",
+   "stage": "library",
+   "list": "the-war-since-2011"
   }
  ]
 }

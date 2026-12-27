@@ -3,6 +3,7 @@
 import type { Ctx } from '#engine/site/kit/museum.ts';
 import { repositoryUrl } from '#engine/site/kit/views.ts';
 import { addressOf } from '#engine/site/lib/address.ts';
+import { typefaceCredits } from '#engine/site/lib/assets.ts';
 import { hasPage } from '#engine/site/lib/floor.ts';
 import { h, num, raw, type Raw } from '#engine/site/lib/html.ts';
 import { capital } from '#engine/site/lib/labels.ts';
@@ -14,7 +15,6 @@ import { config, family } from '#engine/tools/lib/config.mjs';
 import { country, mapFrame, spot } from './drawing.ts';
 import { allLists } from './lists.ts';
 import { course, frame, gates, lastPair, linkTo, pair, placeField, slugOf, titleBlock } from './shell.ts';
-import fonts from '../fonts/sources.json' with { type: 'json' };
 
 const words = (keys: readonly string[]): string => JSON.stringify(Object.fromEntries(keys.map((k) => [k.replace(/^[a-z]+\./, ''), t(k)])));
 
@@ -66,6 +66,8 @@ ${course(h`<h2>${t('tie.start')}</h2>${stories.length ? h`<ul class="ways">${sto
 // ---- The pages about the museum (2.24) ----------------------------------------------------------------------------------------------
 
 const file = (name: string): Raw => h`<a href="${repositoryUrl()}/blob/main/${name}" rel="external">${name}</a>`;
+/** A copyright line in two pieces, years and holder: otherwise "2019 The Work Sans Project" reads like a count of works. */
+const creditLine = (line: string): Raw => { const m = /^(Copyright (?:\(c\) |© )?[\d-]+),? (.+)$/i.exec(line); return m ? h`<span>${m[1]!}</span> <span>${m[2]!}</span>` : h`${line}`; };
 const ABOUT = ['method', 'sources', 'data', 'cite', 'access', 'privacy', 'colophon'] as const;
 
 export function aboutPages(ctx: Ctx): void {
@@ -108,8 +110,7 @@ ${told(h`<h2>What is known not to work</h2><p>The museum speaks English only. An
   page('privacy', 'The museum sets no cookies, has no accounts and counts no visitors.', h`${told(h`<h2>What stays with you</h2><p>The search runs in the browser. What you type is not sent to the museum: in the address of a search the words stand behind the sign #, and a browser keeps that part to itself. The page asks the host for small files of names, and each is named after the first letters of a word.</p><p>The page “A pair” is different in one point: it sends the names of the two records to the connections service of the museum, because that service finds the way between them.</p>`, h`<p>On your device, and nowhere else: the theme, and the choice of Tell, Show or Both.</p>`)}
 ${told(h`<h2>What the host adds</h2><p>The host of the site, Cloudflare, adds one script to each page, which lets a program that a visitor uses ask for the tools of the page.</p>`, h`<p><code>/.webmcp/bridge.js</code></p>`)}`);
 
-  const faces = [...new Map(fonts.faces.map((f) => [f.family, f.licence])).entries()];
-  page('colophon', 'What the museum is made with, and who made it.', h`${told(h`<h2>The typefaces</h2><p>Cardo sets the running text and every name. Work Sans sets the words of the museum itself. Arabic stands in IBM Plex Sans Arabic, and the Arabic names in a dark course in Aref Ruqaa. Noto Sans Palmyrene sets the letters of Palmyra.</p>`, h`<dl class="facts">${faces.map(([f, l]) => h`<div><dt>${f}</dt><dd><a href="${repositoryUrl()}/blob/main/site/fonts/src/${l}" rel="external">SIL Open Font License 1.1</a></dd></div>`)}</dl>`)}
+  page('colophon', 'What the museum is made with, and who made it.', h`${told(h`<h2>The typefaces</h2><p>Cardo sets the running text and every name. Work Sans sets the words of the museum itself. Arabic stands in IBM Plex Sans Arabic, and the Arabic names in a dark course in Aref Ruqaa. Noto Sans Palmyrene sets the letters of Palmyra. The museum serves each typeface cut to the letters that it needs. The licence of IBM Plex Sans Arabic reserves its name, so the cut files have a name of the museum's own.</p>`, h`<dl class="facts">${typefaceCredits().map((c) => h`<div><dt>${c.cutFrom}${c.family === c.cutFrom ? '' : `, served as “${c.family}”`}</dt><dd>${creditLine(c.copyright)}${c.licence ? h` <a href="${repositoryUrl()}/blob/main/site/fonts/text/${c.licence.split('/').at(-1)!}" rel="external">SIL Open Font License 1.1</a>` : ''}</dd></div>`)}</dl>`)}
 ${told(h`<h2>The makers</h2><p>AI agents built this museum: Claude models of Anthropic wrote its programs, its design and its texts, under the direction of the founder of ${parent.name}.</p>`, h`<p><a href="${repositoryUrl()}" rel="external">The source code of the museum</a></p><p><a href="https://github.com/amado2k5/museum-engine" rel="external">The source code of the engine</a></p>`)}
 ${told(h`<h2>The map</h2><p>The coast and the rivers are drawn from Natural Earth, which is in the public domain.</p>`, h`<p><a href="https://www.naturalearthdata.com/" rel="external">Natural Earth</a></p>`)}`);
 }

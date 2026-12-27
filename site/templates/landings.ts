@@ -49,7 +49,7 @@ ${course(h`${placeField('home-find')}<p>${t('sw.what')}</p>`, { cls: 'entrance' 
 ${course(h`<h2>${t('home.pairs')}</h2>`, { cls: 'over-rows' })}
 ${pairs.map(({ r, place }, i) => pair({
     told: h`<h3 class="plate-name">${linkTo(store, place)}</h3><p>${r.desc ?? place.desc ?? ''}</p>`,
-    fig: pictureOf(store, picturesOf(r)[0], r, i === 0), shown: h`<p class="from">${linkTo(store, r)}</p>`,
+    fig: pictureOf(store, picturesOf(store, r)[0], r, i === 0), shown: h`<p class="from">${linkTo(store, r)}</p>`,
   }))}
 ${course(h`<ul class="ways"><li><a href="/gate/">${t('home.gates')}</a></li><li><a href="/map/">${t('home.map')}</a></li></ul>`)}
 ${course(h`<h2>${t('home.holds')}</h2><ul class="counts"><li><span class="big-n" data-claim="records">${num(total(store))}</span> records</li>${many(store, 'place', 'place', 'places')}${many(store, 'object', 'object', 'objects')}</ul>`, { dark: true })}
@@ -77,7 +77,7 @@ ${course(h`<p>${t('wall.more')}</p>`)}${lastPair(store, { age: { href: addressOf
 
 /** The first picture among the records of a list that may stand on a page of another record. */
 function leadOf(store: Store, list: readonly R[], used: Set<string>): { r: R; id: string } | undefined {
-  for (const r of list) { const id = picturesOf(r)[0]; if (id && hasThumb(store, r) && !used.has(id)) { used.add(id); return { r, id }; } }
+  for (const r of list) { const id = picturesOf(store, r)[0]; if (id && hasThumb(store, r) && !used.has(id)) { used.add(id); return { r, id }; } }
   return undefined;
 }
 
@@ -197,7 +197,7 @@ export function craftsPage(ctx: Ctx): void {
   const list = (store.byClass.get('topic') ?? []).filter((r) => CRAFTS.includes(r.kind)).sort(byName);
   const made = (r: R): R | undefined => r.inb.filter((e) => e[0] === 'example_of').map((e) => store.byId.get(e[1])).find((x): x is R => Boolean(x && hasThumb(store, x)));
   ctx.page('/topic/', frame(store, { url: '/topic/', title: t('crafts.title'), desc: t('crafts.desc') }, h`${titleBlock({ title: t('crafts.title'), lede: list.length ? t('crafts.desc') : t('crafts.none') })}
-${list.map((r) => { const x = made(r); return pair({ told: h`<h2 class="plate-name">${linkTo(store, r)}</h2><p>${r.desc ?? ''}</p>`, fig: x ? pictureOf(store, picturesOf(x)[0], x) : '' }); })}
+${list.map((r) => { const x = made(r); return pair({ told: h`<h2 class="plate-name">${linkTo(store, r)}</h2><p>${r.desc ?? ''}</p>`, fig: x ? pictureOf(store, picturesOf(store, x)[0], x) : '' }); })}
 ${course(h`<h2>${t('crafts.other')}</h2><p><a href="/az/topic/">${t('crafts.other.link')}</a></p>`, { dark: true })}${lastPair(store)}`), { family: 'crafts' });
 }
 

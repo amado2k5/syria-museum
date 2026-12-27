@@ -5,7 +5,15 @@
   "Academic debate",
   "Official position of Syria",
   "Official position of Turkey",
-  "Ismaili's own account"
+  "The Ismaili community's own account",
+  "The Kurdish community's own account",
+  "Finding of the UN Commission of Inquiry on Syria",
+  "Finding of the UN human rights office",
+  "Finding of the Organisation for the Prohibition of Chemical Weapons",
+  "Official position of Russia",
+  "Official position of the United States",
+  "The Greek Orthodox and Melkite communities' own account",
+  "The Syriac community's own account"
  ],
  "frames": {
   "topic/the-finds-of-dura-europos": {
@@ -26,7 +34,7 @@
    "frame": "community-ismailis",
    "kind": "D",
    "labels": [
-    "Ismaili's own account",
+    "The Ismaili community's own account",
     "Academic debate"
    ],
    "left_to_others": [
@@ -34,6 +42,45 @@
     "heretics"
    ],
    "way_out": "place/masyaf"
+  },
+  "event/the-census-of-1962-in-al-hasakah": {
+   "frame": "census-of-1962",
+   "kind": "A",
+   "order": "modern",
+   "labels": [
+    "Academic debate",
+    "Official position of Syria",
+    "The Kurdish community's own account"
+   ],
+   "left_to_others": [
+    "infiltrators",
+    "Arab belt"
+   ],
+   "way_out": "area/east"
+  },
+  "event/the-war-in-syria-since-2011": {
+   "frame": "war-since-2011",
+   "kind": "C",
+   "labels": [
+    "Finding of the UN Commission of Inquiry on Syria",
+    "Finding of the UN human rights office",
+    "Finding of the Organisation for the Prohibition of Chemical Weapons",
+    "Academic debate",
+    "Official position of Syria",
+    "Official position of Russia",
+    "Official position of Turkey",
+    "Official position of the United States",
+    "The Greek Orthodox and Melkite communities' own account",
+    "The Syriac community's own account",
+    "The Kurdish community's own account"
+   ],
+   "left_to_others": [
+    "crisis",
+    "conspiracy",
+    "civil war",
+    "liberated"
+   ],
+   "way_out": "place/palmyra"
   }
  }
 }

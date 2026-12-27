@@ -4,343 +4,238 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/cardo-regular-latin-83a3fa2069.woff2",
-  "bytes": 14084,
-  "range": "U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+  "file": "text/cardo-regular-latin-46bfacc5fc.woff2",
+  "bytes": 9892,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "bb1dff8be01977e3"
+  "source": "bb1dff8be01977e3",
+  "licence": "text/OFL-cardo.txt",
+  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
  },
  {
   "family": "Cardo",
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/cardo-regular-latin-ext-ffcf68c803.woff2",
-  "bytes": 12140,
-  "range": "U+0100-0130, U+0132-0151, U+0154-017F, U+02B0-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1E02-1E05, U+1E0A-1E0F, U+1E16-1E17, U+1E1E-1E1F, U+1E22-1E25, U+1E2A-1E2B, U+1E2E-1E33, U+1E36-1E39, U+1E3E-1E47, U+1E52-1E5D, U+1E60-1E63, U+1E6A-1E6F, U+1E7C-1E89, U+1E8E-1E8F, U+1E92-1E93, U+1E9C-1E9F, U+1EF2-1EFF",
+  "file": "text/cardo-regular-latin-ext-a153a52aff.woff2",
+  "bytes": 604,
+  "range": "U+02BD-02BE",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "bb1dff8be01977e3"
- },
- {
-  "family": "Cardo",
-  "weight": "400",
-  "style": "normal",
-  "subset": "latin-more",
-  "file": "text/cardo-regular-latin-more-76669750df.woff2",
-  "bytes": 24056,
-  "range": "U+0180, U+0186, U+0189, U+0192, U+0195, U+0197, U+0199-019A, U+019E, U+01A6, U+01B5-01B7, U+01BF-01C3, U+01D1-01D6, U+01DD, U+01E2-01E7, U+01EA-01ED, U+01F0, U+01F4-01F7, U+01FA-021D, U+0222-022B, U+022E-022F, U+0232-0233, U+0237, U+0248-0249, U+0250-02AF, U+1D00-1D01, U+1D04-1D07, U+1D0A-1D0D, U+1D0F, U+1D18, U+1D1B-1D1C, U+1D20-1D23, U+1D35, U+1D6B, U+1D79, U+2C75-2C76, U+A730-A787, U+A7FB-A7FF",
-  "scripts": [
-   "grek",
-   "latn"
-  ],
-  "source": "bb1dff8be01977e3"
- },
- {
-  "family": "Cardo",
-  "weight": "400",
-  "style": "normal",
-  "subset": "signs",
-  "file": "text/cardo-regular-signs-e721fafca3.woff2",
-  "bytes": 1696,
-  "range": "U+2002, U+2009, U+200B, U+20A3-20A4, U+20A7, U+20AA, U+20AF-20B0",
-  "scripts": [
-   "grek",
-   "latn"
-  ],
-  "source": "bb1dff8be01977e3"
+  "source": "bb1dff8be01977e3",
+  "licence": "text/OFL-cardo.txt",
+  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
  },
  {
   "family": "Cardo",
   "weight": "400",
   "style": "normal",
   "subset": "grek",
-  "file": "text/cardo-regular-grek-ff70142201.woff2",
-  "bytes": 11984,
-  "range": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03CE, U+03D0-03E1, U+03F0-03FF, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+  "file": "text/cardo-regular-grek-a54502a198.woff2",
+  "bytes": 1712,
+  "range": "U+0396, U+03A3, U+03AF, U+03B1-03B2, U+03B5, U+03B7, U+03B9, U+03BC-03BD, U+03BF-03C0, U+03C4",
   "script": "grek",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "bb1dff8be01977e3"
+  "source": "bb1dff8be01977e3",
+  "licence": "text/OFL-cardo.txt",
+  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
  },
  {
   "family": "Cardo",
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/cardo-bold-latin-43b6c7611a.woff2",
-  "bytes": 18248,
-  "range": "U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+  "file": "text/cardo-bold-latin-54550c3344.woff2",
+  "bytes": 13232,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "1224ea5ee6432ae0"
+  "source": "1224ea5ee6432ae0",
+  "licence": "text/OFL-cardo.txt",
+  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
  },
  {
   "family": "Cardo",
   "weight": "700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/cardo-bold-latin-ext-56d2058000.woff2",
-  "bytes": 13924,
-  "range": "U+0100-0130, U+0132-0151, U+0154-017F, U+02B0-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1E02-1E05, U+1E0A-1E0F, U+1E16-1E17, U+1E1E-1E1F, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E32-1E33, U+1E36-1E39, U+1E3E-1E47, U+1E52-1E57, U+1E5A-1E5D, U+1E60-1E63, U+1E6A-1E6F, U+1E7C-1E89, U+1E8E-1E8F, U+1E92-1E93, U+1EF2-1EF9",
+  "file": "text/cardo-bold-latin-ext-fafb8aa32e.woff2",
+  "bytes": 648,
+  "range": "U+02BD-02BE",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "1224ea5ee6432ae0"
- },
- {
-  "family": "Cardo",
-  "weight": "700",
-  "style": "normal",
-  "subset": "latin-more",
-  "file": "text/cardo-bold-latin-more-814e2b483f.woff2",
-  "bytes": 20452,
-  "range": "U+0180, U+0186, U+0189, U+0192, U+0195, U+0197, U+0199-019A, U+019E, U+01A6, U+01B5-01B7, U+01BF-01C3, U+01E2-01E7, U+01EA-01ED, U+01F0, U+01F6-01F7, U+01FA-021D, U+0222-0229, U+022E-022F, U+0232-0233, U+0237, U+0250-02AF, U+1D00-1D01, U+1D04-1D07, U+1D0A-1D0D, U+1D0F, U+1D18, U+1D1B-1D1C, U+1D20-1D23, U+1D6B, U+1D79",
-  "scripts": [
-   "grek",
-   "latn"
-  ],
-  "source": "1224ea5ee6432ae0"
- },
- {
-  "family": "Cardo",
-  "weight": "700",
-  "style": "normal",
-  "subset": "signs",
-  "file": "text/cardo-bold-signs-63042b86f6.woff2",
-  "bytes": 1860,
-  "range": "U+2002, U+2009, U+200B, U+20A3-20A4, U+20A7, U+20AA, U+20AF",
-  "scripts": [
-   "grek",
-   "latn"
-  ],
-  "source": "1224ea5ee6432ae0"
+  "source": "1224ea5ee6432ae0",
+  "licence": "text/OFL-cardo.txt",
+  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
  },
  {
   "family": "Cardo",
   "weight": "700",
   "style": "normal",
   "subset": "grek",
-  "file": "text/cardo-bold-grek-a40bab9929.woff2",
-  "bytes": 14744,
-  "range": "U+0370-0377, U+037A-037E, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03CE, U+03D0-03E1, U+03F0-03FF, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+  "file": "text/cardo-bold-grek-2651af7c50.woff2",
+  "bytes": 2136,
+  "range": "U+0396, U+03A3, U+03AF, U+03B1-03B2, U+03B5, U+03B7, U+03B9, U+03BC-03BD, U+03BF-03C0, U+03C4",
   "script": "grek",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "1224ea5ee6432ae0"
+  "source": "1224ea5ee6432ae0",
+  "licence": "text/OFL-cardo.txt",
+  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
  },
  {
   "family": "Cardo",
   "weight": "400",
   "style": "italic",
   "subset": "latin",
-  "file": "text/cardo-italic-latin-ebcf557f2e.woff2",
-  "bytes": 17776,
-  "range": "U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+  "file": "text/cardo-italic-latin-0ee31d2f91.woff2",
+  "bytes": 12996,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "a2a5eef38f9e2b77"
+  "source": "a2a5eef38f9e2b77",
+  "licence": "text/OFL-cardo.txt",
+  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
  },
  {
   "family": "Cardo",
   "weight": "400",
   "style": "italic",
   "subset": "latin-ext",
-  "file": "text/cardo-italic-latin-ext-18e1f8d514.woff2",
-  "bytes": 15424,
-  "range": "U+0100-0130, U+0132-0151, U+0154-017F, U+02B0-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1E02-1E05, U+1E0A-1E0F, U+1E16-1E17, U+1E1E-1E1F, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E33, U+1E36-1E37, U+1E3E-1E47, U+1E52-1E5B, U+1E60-1E63, U+1E6A-1E6F, U+1E7C-1E89, U+1E8E-1E8F, U+1E92-1E93, U+1E9C-1E9F, U+1EF2-1EFF",
+  "file": "text/cardo-italic-latin-ext-ab4f8b1a1b.woff2",
+  "bytes": 620,
+  "range": "U+02BD-02BE",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "a2a5eef38f9e2b77"
- },
- {
-  "family": "Cardo",
-  "weight": "400",
-  "style": "italic",
-  "subset": "latin-more",
-  "file": "text/cardo-italic-latin-more-2806ccc750.woff2",
-  "bytes": 27208,
-  "range": "U+0180, U+0186, U+0189, U+0192, U+0195, U+0197, U+0199-019A, U+019E, U+01A6, U+01B5-01B7, U+01BF-01C3, U+01D1-01D6, U+01DD, U+01E2-01E7, U+01EA-01ED, U+01F0, U+01F4-01F7, U+01FA-021D, U+0222-022B, U+022E-022F, U+0232-0233, U+0237, U+0248-0249, U+0250-02AF, U+1D00-1D01, U+1D04-1D07, U+1D0A-1D0D, U+1D0F, U+1D18, U+1D1B-1D1C, U+1D20-1D23, U+1D6B, U+2C75-2C76, U+A732-A779, U+A77B-A787",
-  "scripts": [
-   "grek",
-   "latn"
-  ],
-  "source": "a2a5eef38f9e2b77"
- },
- {
-  "family": "Cardo",
-  "weight": "400",
-  "style": "italic",
-  "subset": "signs",
-  "file": "text/cardo-italic-signs-016b001ed8.woff2",
-  "bytes": 1660,
-  "range": "U+2002, U+2009, U+200B, U+20A3-20A4, U+20A7, U+20AA, U+20AF",
-  "scripts": [
-   "grek",
-   "latn"
-  ],
-  "source": "a2a5eef38f9e2b77"
+  "source": "a2a5eef38f9e2b77",
+  "licence": "text/OFL-cardo.txt",
+  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
  },
  {
   "family": "Work Sans",
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/work-sans-regular-latin-12e6dfe6c4.woff2",
-  "bytes": 15288,
-  "range": "U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+  "file": "text/work-sans-regular-latin-e3801112bc.woff2",
+  "bytes": 10072,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
-  "source": "a887bc1eeeca9479"
+  "source": "a887bc1eeeca9479",
+  "licence": "text/OFL-work-sans.txt",
+  "copyright": "Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)"
  },
  {
   "family": "Work Sans",
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/work-sans-regular-latin-ext-4820aea616.woff2",
-  "bytes": 7748,
-  "range": "U+0100-0130, U+0132-0148, U+014A-0151, U+0154-017F, U+02B9-02BC, U+02BE-02BF, U+02C7-02CC, U+02DD, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9",
+  "file": "text/work-sans-regular-latin-ext-bb3831b913.woff2",
+  "bytes": 544,
+  "range": "U+02BE",
   "scripts": [
    "latn"
   ],
-  "source": "a887bc1eeeca9479"
- },
- {
-  "family": "Work Sans",
-  "weight": "400",
-  "style": "normal",
-  "subset": "latin-more",
-  "file": "text/work-sans-regular-latin-more-ca75b2b14b.woff2",
-  "bytes": 4568,
-  "range": "U+018E-018F, U+0192, U+01A0-01A1, U+01AF-01B0, U+01C4-01CC, U+01DD, U+01E6-01E7, U+01EA-01EB, U+01F1-01F3, U+01FA-021B, U+022A-022D, U+0230-0233, U+0237, U+0241-0242, U+0259",
-  "scripts": [
-   "latn"
-  ],
-  "source": "a887bc1eeeca9479"
- },
- {
-  "family": "Work Sans",
-  "weight": "400",
-  "style": "normal",
-  "subset": "signs",
-  "file": "text/work-sans-regular-signs-6122a9c9fa.woff2",
-  "bytes": 1708,
-  "range": "U+2009, U+200B, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD, U+2113",
-  "scripts": [
-   "latn"
-  ],
-  "source": "a887bc1eeeca9479"
+  "source": "a887bc1eeeca9479",
+  "licence": "text/OFL-work-sans.txt",
+  "copyright": "Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)"
  },
  {
   "family": "Work Sans",
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/work-sans-bold-latin-95d4d73127.woff2",
-  "bytes": 15784,
-  "range": "U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+  "file": "text/work-sans-bold-latin-10124917e5.woff2",
+  "bytes": 10432,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
-  "source": "5692bf3308ea5ebe"
+  "source": "5692bf3308ea5ebe",
+  "licence": "text/OFL-work-sans.txt",
+  "copyright": "Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)"
  },
  {
   "family": "Work Sans",
   "weight": "700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/work-sans-bold-latin-ext-efa1c6b29f.woff2",
-  "bytes": 8084,
-  "range": "U+0100-0130, U+0132-0148, U+014A-0151, U+0154-017F, U+02B9-02BC, U+02BE-02BF, U+02C7-02CC, U+02DD, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9",
+  "file": "text/work-sans-bold-latin-ext-3c6491db83.woff2",
+  "bytes": 544,
+  "range": "U+02BE",
   "scripts": [
    "latn"
   ],
-  "source": "5692bf3308ea5ebe"
+  "source": "5692bf3308ea5ebe",
+  "licence": "text/OFL-work-sans.txt",
+  "copyright": "Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)"
  },
  {
-  "family": "Work Sans",
-  "weight": "700",
-  "style": "normal",
-  "subset": "latin-more",
-  "file": "text/work-sans-bold-latin-more-ffe12856e0.woff2",
-  "bytes": 4704,
-  "range": "U+018E-018F, U+0192, U+01A0-01A1, U+01AF-01B0, U+01C4-01CC, U+01DD, U+01E6-01E7, U+01EA-01EB, U+01F1-01F3, U+01FA-021B, U+022A-022D, U+0230-0233, U+0237, U+0241-0242, U+0259",
-  "scripts": [
-   "latn"
-  ],
-  "source": "5692bf3308ea5ebe"
- },
- {
-  "family": "Work Sans",
-  "weight": "700",
-  "style": "normal",
-  "subset": "signs",
-  "file": "text/work-sans-bold-signs-3614d5026f.woff2",
-  "bytes": 1724,
-  "range": "U+2009, U+200B, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD, U+2113",
-  "scripts": [
-   "latn"
-  ],
-  "source": "5692bf3308ea5ebe"
- },
- {
-  "family": "IBM Plex Sans Arabic",
+  "family": "Two Stones Arabic",
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/ibm-plex-sans-arabic-regular-arab-76a5a1ac8f.woff2",
-  "bytes": 38504,
-  "range": "U+0600-0604, U+0606-061B, U+061E-06A1, U+06A3-06FF, U+0750-077F, U+08A0, U+08A2-08AC, U+08B3, U+08E4-08FE, U+FB51, U+FB53-FB55, U+FB57-FB59, U+FB5B-FB5D, U+FB5F-FB61, U+FB63-FB65, U+FB67-FB69, U+FB6B-FB6D, U+FB6F-FB71, U+FB73-FB75, U+FB77-FB79, U+FB7B-FB7D, U+FB7F-FB81, U+FB83, U+FB85, U+FB87, U+FB89, U+FB8B, U+FB8D, U+FB8F-FB91, U+FB93-FB95, U+FB97-FB99, U+FB9B-FB9D, U+FB9F, U+FBA1, U+FBA5, U+FBA7-FBA9, U+FBAB-FBAD, U+FBAF, U+FBB1-FBC1, U+FBD4-FBD6, U+FBD8, U+FBDA, U+FBDC, U+FBDF, U+FBE1, U+FBE3, U+FBE5-FBE9, U+FBFD-FBFF, U+FC03-FC04, U+FC09-FC0A, U+FC0F-FC10, U+FC13-FC14, U+FC31-FC32, U+FC35-FC36, U+FC3D-FC3E, U+FC42-FC44, U+FC4F-FC50, U+FC59-FC5D, U+FC64-FC65, U+FC67-FC6B, U+FC6D-FC71, U+FC73-FC77, U+FC79-FC7B, U+FC83-FC84, U+FC8A-FC8B, U+FC8D-FC92, U+FC94-FC96, U+FCCC, U+FCD9, U+FCF2-FCF4, U+FCFB-FCFE, U+FD05-FD08, U+FD0D-FD10, U+FD17-FD1A, U+FD21-FD24, U+FD29-FD2C, U+FD3C-FD3F, U+FDF1-FDF2, U+FDF4, U+FDFA-FDFD, U+FE70-FE74, U+FE76-FEFC",
+  "file": "text/two-stones-arabic-regular-arab-c4a3ed3d5d.woff2",
+  "bytes": 7520,
+  "range": "U+0020, U+0623, U+0627-062A, U+062F-0633, U+0635, U+0641, U+0643-0648, U+064A",
   "script": "arab",
   "scripts": [
    "arab"
   ],
-  "source": "162a586ff673c43e"
+  "source": "ae6079925ca3c6ff",
+  "cutFrom": "IBM Plex Sans Arabic",
+  "licence": "text/OFL-ibm-plex-sans-arabic.txt",
+  "copyright": "Copyright © 2017 IBM Corp. with Reserved Font Name \"Plex\""
  },
  {
   "family": "Aref Ruqaa",
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/aref-ruqaa-regular-arab-535acea765.woff2",
-  "bytes": 37832,
-  "range": "U+060C, U+061B, U+061F, U+0621-063A, U+0640-0658, U+065A, U+0660-066A, U+066E-0671, U+0674, U+0679, U+067E, U+0686, U+0688, U+068E, U+0691, U+0695, U+0698, U+06A0-06A1, U+06A4, U+06A9, U+06AC, U+06AF, U+06B5, U+06BA-06BB, U+06BD-06BE, U+06C0-06C1, U+06C6, U+06CC, U+06CE-06CF, U+06D2-06D5, U+06E1, U+06F0-06F9, U+0762, U+08F1, U+FD3E-FD3F",
+  "file": "text/aref-ruqaa-regular-arab-ed37859f98.woff2",
+  "bytes": 18420,
+  "range": "U+0020, U+0623, U+0627-062A, U+062F-0633, U+0635, U+0641, U+0643-0648, U+064A",
   "script": "arab",
   "scripts": [
    "arab"
   ],
-  "source": "680f7c66225cf1a8"
+  "source": "680f7c66225cf1a8",
+  "licence": "text/OFL-aref-ruqaa.txt",
+  "copyright": "Copyright 2015-2020 The Aref Ruqaa Project Authors (https://github.com/alif-type/aref-ruqaa), with Reserved Font Name EURM10."
  },
  {
   "family": "Noto Sans Palmyrene",
   "weight": "400",
   "style": "normal",
   "subset": "palm",
-  "file": "text/noto-sans-palmyrene-regular-palm-e8a17358e7.woff2",
-  "bytes": 9648,
-  "range": "U+10860-1087F",
+  "file": "text/noto-sans-palmyrene-regular-palm-d8f2121064.woff2",
+  "bytes": 8600,
+  "range": "U+0020, U+10860-10876",
   "script": "palm",
   "scripts": [
    "palm"
   ],
-  "source": "dc1af10e1eb65b05"
+  "source": "dc1af10e1eb65b05",
+  "licence": "text/OFL-notosanspalmyrene.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/palmyrene)"
  }
 ]

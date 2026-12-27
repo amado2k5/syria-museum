@@ -1,5 +1,38 @@
 {
  "v": 1,
- "about": "The pictures that a person has looked at after islam.museum withheld them or the museum veiled them. None yet.",
- "reviewed": []
+ "about": "The pictures that a reader has looked at: what each shows, and the hash of the file that was seen.",
+ "reviewed": [
+  {
+   "id": "media/cleveland-117795",
+   "reader": "Claude Opus 5.6, picture reader",
+   "date": "2026-12-27",
+   "answer": "no-people",
+   "reason": "A piece of brown woven cloth with frayed edges and one hole, laid flat on a pale cloth; no person is in the photograph.",
+   "saw": "afab12a586d66807bb72eb9e5a7665f421832fba76e860403f9ce75c6c45446d"
+  },
+  {
+   "id": "media/met-322265",
+   "reader": "Claude Opus 5.6, picture reader",
+   "date": "2026-12-27",
+   "answer": "no-people",
+   "reason": "A small stone altar with a stepped top and nine lines of cut letters on a dark ground; no person is in the photograph.",
+   "saw": "776eec66b29a078372946a5a0de63847afe7f43d1913dd4e4ec6bce787026eb2"
+  },
+  {
+   "id": "media/met-322268",
+   "reader": "Claude Opus 5.6, picture reader",
+   "date": "2026-12-27",
+   "answer": "no-people",
+   "reason": "A carved stone bust of a man with curled hair and a cloak, and five short lines of letters beside the head; a sculpture, and no living person is in the photograph.",
+   "saw": "3742eea105f551df143260fb695b2c8eea1cbc4d69c437aa44391d16c9b9b920"
+  },
+  {
+   "id": "media/met-322372",
+   "reader": "Claude Opus 5.6, picture reader",
+   "date": "2026-12-27",
+   "answer": "no-people",
+   "reason": "A carved stone bust of a bearded man in a cloak, its lower edge broken away; a sculpture, and no living person is in the photograph.",
+   "saw": "9cdd9c144df238ba63e87c53feb1ece6f43bc25f18929330c3793982eb889aef"
+  }
+ ]
 }

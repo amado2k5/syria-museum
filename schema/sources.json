@@ -229,11 +229,21 @@
    "id": "source/douwes-ismailis-of-syria",
    "kind": "article",
    "label": "Dick Douwes: Modern History of the Nizari Ismailis of Syria, 2010",
-   "desc": "Chapter 2 of A Modern History of the Ismailis, edited by Farhad Daftary, London 2010, pages 19 to 43; read to page 40 on 26 December 2026",
+   "desc": "Chapter 2 of A Modern History of the Ismailis, edited by Farhad Daftary, London 2010, pages 19 to 43; read on 27 December 2026 in the open copy at https://www.bloomsburycollections.com/ (DOI 10.5040/9780755610259)",
    "lic": "link-only",
    "url": "https://library.oapen.org/handle/20.500.12657/101409",
    "publisher": "I.B. Tauris with the Institute of Ismaili Studies",
    "terms": "CC BY-NC-ND 4.0; read and cited only"
+  },
+  {
+   "id": "source/euaa-ismailis-2025",
+   "kind": "web-page",
+   "label": "European Union Agency for Asylum: Country Focus Syria, Ismailis, July 2025",
+   "desc": "Section 2.4.3 of a report on Syria, on the Ismailis; it takes its number from a news report; read on 27 December 2026",
+   "lic": "link-only",
+   "url": "https://euaa.europa.eu/coi/syria/2025/country-focus/24-ethno-religious-minorities/243-ismailis",
+   "publisher": "European Union Agency for Asylum",
+   "terms": "© European Union Agency for Asylum; read and cited only"
   },
   {
    "id": "source/chantin-nizaris-2018",
@@ -244,6 +254,286 @@
    "url": "https://books.openedition.org/pul/32718",
    "publisher": "Presses universitaires de Lyon",
    "terms": "Open to read at OpenEdition Books; read and cited only"
+  },
+  {
+   "id": "source/hrw-syria-1996",
+   "kind": "document",
+   "label": "Human Rights Watch: Syria, The Silenced Kurds, October 1996",
+   "desc": "A report on Kurds without citizenship; the summary and the first part of the chapter on nationality; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://www.hrw.org/legacy/reports/1996/Syria.htm",
+   "publisher": "Human Rights Watch",
+   "terms": "© Human Rights Watch; read and cited only"
+  },
+  {
+   "id": "source/benslama-dabdoub-2021",
+   "kind": "article",
+   "label": "Malak Benslama-Dabdoub: Colonial Legacies in Syrian Nationality Law, 2021",
+   "desc": "A study in the Statelessness and Citizenship Review 3(1), pages 6 to 32; pages 26 to 29; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://statelessnessandcitizenshipreview.com/index.php/journal/article/view/245",
+   "publisher": "The Statelessness and Citizenship Review",
+   "terms": "Open to read; read and cited only"
+  },
+  {
+   "id": "source/syria-crc-1997",
+   "kind": "document",
+   "label": "UN Committee on the Rights of the Child: record of 17 January 1997, CRC/C/SR.361",
+   "desc": "The summary record of a meeting with the delegation of Syria; paragraphs 26 to 45; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://digitallibrary.un.org/record/233164",
+   "publisher": "United Nations",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/un-food-syria-2010",
+   "kind": "document",
+   "label": "UN rapporteur on the right to food: mission to Syria in 2010, A/HRC/16/49/Add.2",
+   "desc": "A report to the Human Rights Council; paragraphs 47 to 50; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://digitallibrary.un.org/record/697652",
+   "publisher": "United Nations",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/un-health-syria-2010",
+   "kind": "document",
+   "label": "UN rapporteur on the right to health: mission to Syria in 2010, A/HRC/17/25/Add.3",
+   "desc": "A report to the Human Rights Council; paragraphs 58 to 63; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://digitallibrary.un.org/record/705118",
+   "publisher": "United Nations",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/kurdish-institute-2011",
+   "kind": "web-page",
+   "label": "Kurdish Institute of Paris: Bulletin 313, April 2011",
+   "desc": "The monthly bulletin of the institute; its first article, on the Kurdish towns of Syria and the decree on citizenship; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://www.institutkurde.org/en/publications/bulletins/313.html",
+   "publisher": "Fondation-Institut kurde de Paris",
+   "terms": "Read and cited only"
+  },
+  {
+   "id": "source/coi-36-55",
+   "kind": "document",
+   "label": "UN Commission of Inquiry on Syria: A/HRC/36/55, 2017",
+   "desc": "A report for the Human Rights Council; parts of pages 14 to 16, on the attack on Khan Shaykhun; read on 27 December 2026",
+   "lic": "link-only",
+   "url": "https://docs.un.org/en/A/HRC/36/55",
+   "publisher": "United Nations",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/coi-46-54",
+   "kind": "document",
+   "label": "UN Commission of Inquiry on Syria: A/HRC/46/54, 21 January 2021",
+   "desc": "A review of ten years of war for the Human Rights Council; pages 2 to 13 and 18; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://docs.un.org/en/A/HRC/46/54",
+   "publisher": "United Nations",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/coi-54-58",
+   "kind": "document",
+   "label": "UN Commission of Inquiry on Syria: A/HRC/54/58, 2023",
+   "desc": "A report on January to June 2023; pages 2 and 3; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://docs.un.org/en/A/HRC/54/58",
+   "publisher": "United Nations",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/coi-58-66",
+   "kind": "document",
+   "label": "UN Commission of Inquiry on Syria: A/HRC/58/66, 2025",
+   "desc": "A report on the weeks after 8 December 2024; pages 1 to 3; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://docs.un.org/en/A/HRC/58/66",
+   "publisher": "United Nations",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/coi-59-crp4",
+   "kind": "document",
+   "label": "UN Commission of Inquiry on Syria: A/HRC/59/CRP.4 (August 2025)",
+   "desc": "Violations against civilians in the coastal and western-central regions of Syria, January to March 2025; parts of pages 1 to 3, 10 to 16 and 18 to 22, read on 27 December 2026 in the copy that ecoi.net holds",
+   "lic": "link-only",
+   "url": "https://www.ecoi.net/en/document/2132228.html",
+   "publisher": "United Nations, Human Rights Council",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/coi-61-crp7",
+   "kind": "document",
+   "label": "UN Commission of Inquiry on Syria: A/HRC/61/CRP.7 (March 2026)",
+   "desc": "The violence in Suwayda in July 2025; parts of pages 1 to 3 and 11 to 16, read on 27 December 2026 in the copy that ecoi.net holds",
+   "lic": "link-only",
+   "url": "https://www.ecoi.net/en/document/2139064.html",
+   "publisher": "United Nations, Human Rights Council",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/ohchr-civilian-deaths",
+   "kind": "document",
+   "label": "UN human rights office: Civilian deaths in the Syrian Arab Republic, A/HRC/50/68",
+   "desc": "The count and the estimate of deaths from March 2011 to March 2021; pages 1 and 4 to 7; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://docs.un.org/en/A/HRC/50/68",
+   "publisher": "United Nations",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/un-ghouta-2013",
+   "kind": "document",
+   "label": "United Nations mission on chemical weapons: S/2013/553, 2013",
+   "desc": "The report on the Ghouta area of Damascus on 21 August 2013; page 3; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://docs.un.org/en/S/2013/553",
+   "publisher": "United Nations",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/syria-letter-2015",
+   "kind": "document",
+   "label": "Syria: letter of 14 October 2015, S/2015/789",
+   "desc": "A letter of the Syrian government to the United Nations; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://docs.un.org/en/S/2015/789",
+   "publisher": "United Nations",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/russia-letter-2015",
+   "kind": "document",
+   "label": "Russia: letter of 15 October 2015, S/2015/792",
+   "desc": "A letter of the Russian government to the Security Council; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://docs.un.org/en/S/2015/792",
+   "publisher": "United Nations",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/turkey-letter-2015",
+   "kind": "document",
+   "label": "Turkey: letter of 24 July 2015, S/2015/563",
+   "desc": "A letter of the Turkish government to the United Nations; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://docs.un.org/en/S/2015/563",
+   "publisher": "United Nations",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/us-letter-2014",
+   "kind": "document",
+   "label": "United States: letter of 23 September 2014, S/2014/695",
+   "desc": "A letter of the government of the United States to the United Nations; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://docs.un.org/en/S/2014/695",
+   "publisher": "United Nations",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/ohchr-release-2022",
+   "kind": "web-page",
+   "label": "UN human rights office: estimate of civilian deaths in Syria, 28 June 2022",
+   "desc": "A press release with the estimate and its range; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://www.ohchr.org/en/press-releases/2022/06/un-human-rights-office-estimates-more-306000-civilians-were-killed-over-10",
+   "publisher": "Office of the UN High Commissioner for Human Rights",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/unhcr-syria-data",
+   "kind": "dataset",
+   "label": "UN refugee agency: population data for Syria",
+   "desc": "The yearly totals of refugees from Syria and of people displaced inside it, added up from the file of end-year totals by origin, columns Refugees and Internally displaced persons; read on 27 December 2026",
+   "lic": "link-only",
+   "url": "https://data.humdata.org/dataset/unhcr-population-data-for-syr",
+   "publisher": "UNHCR, through the Humanitarian Data Exchange",
+   "terms": "CC BY-IGO; read and cited only"
+  },
+  {
+   "id": "source/opcw-douma-2023",
+   "kind": "web-page",
+   "label": "OPCW: third report of the Investigation and Identification Team, 27 January 2023",
+   "desc": "The news page of the organisation on its finding on Douma; the report itself was not read; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://www.opcw.org/media-centre/news/2023/01/opcw-releases-third-report-investigation-and-identification-team",
+   "publisher": "Organisation for the Prohibition of Chemical Weapons",
+   "terms": "© OPCW; read and cited only"
+  },
+  {
+   "id": "source/un-news-palmyra-2015",
+   "kind": "web-page",
+   "label": "UN News: the head of UNESCO on the temple of Baalshamin at Palmyra, 24 August 2015",
+   "desc": "A news page of the United Nations with the statement of UNESCO; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://news.un.org/en/story/2015/08/507122",
+   "publisher": "United Nations",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/picard-2025",
+   "kind": "article",
+   "label": "Élizabeth Picard: The Birth of a New Syria?, 2025",
+   "desc": "The afterword of a book of the Presses de l’Ifpo, Beirut, pages 339 to 368; read to paragraph 51; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://books.openedition.org/ifpo/27921",
+   "publisher": "Presses de l’Ifpo",
+   "terms": "Open to read at OpenEdition Books; read and cited only"
+  },
+  {
+   "id": "source/roussel-2025",
+   "kind": "article",
+   "label": "Cyril Roussel: Le piège de l’enclave, e-Migrinter 26, 2025",
+   "desc": "A geographer’s study, in French, of those who had to leave their homes; read to about paragraph 31; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://journals.openedition.org/e-migrinter/6082",
+   "publisher": "Migrinter",
+   "terms": "CC BY 4.0; read and cited only"
+  },
+  {
+   "id": "source/syria-declaration-2025",
+   "kind": "document",
+   "label": "Syria: Constitutional Declaration of 13 March 2025",
+   "desc": "The introduction, in an English translation that is not official and in Arabic; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://constitutionnet.org/sites/default/files/2025-03/2025.03.13%20-%20Constitutional%20declaration%20%28English%29.pdf",
+   "publisher": "ConstitutionNet, International IDEA",
+   "terms": "Read and cited only"
+  },
+  {
+   "id": "source/patriarchs-2024",
+   "kind": "web-page",
+   "label": "Patriarchs and heads of churches in Syria: joint statement, 29 December 2024",
+   "desc": "A statement signed in Damascus, on the site of the Syriac Orthodox patriarchate; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://syriacpatriarchate.org/2024/12/joint-statement-by-the-patriarchs-and-heads-of-churches-in-syria/",
+   "publisher": "Syriac Orthodox Patriarchate of Antioch",
+   "terms": "Read and cited only"
+  },
+  {
+   "id": "source/syriac-statement-2018",
+   "kind": "web-page",
+   "label": "Syriac Orthodox and Greek Orthodox patriarchs: common statement, 22 April 2018",
+   "desc": "A statement on two archbishops of Aleppo, five years after their abduction; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://syriacpatriarchate.org/2018/04/common-statement-the-five-year-anniversary-of-the-abducted-bishops-of-aleppo/",
+   "publisher": "Syriac Orthodox Patriarchate of Antioch",
+   "terms": "Read and cited only"
+  },
+  {
+   "id": "source/kurdish-institute-2018",
+   "kind": "web-page",
+   "label": "Kurdish Institute of Paris: Bulletin 396, March 2018",
+   "desc": "The monthly bulletin of the institute; its first article, on Afrin; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://www.institutkurde.org/en/publications/bulletins/396.html",
+   "publisher": "Fondation-Institut kurde de Paris",
+   "terms": "Read and cited only"
   }
  ]
 }
