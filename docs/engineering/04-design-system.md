@@ -133,6 +133,9 @@ characters that the records use. No page fetches a font from another host.
 | Ottoman Turkish | IBM Plex Sans Arabic if `check fonts` passes it; otherwise the thin slice names a face |
 | Kurdish in Latin letters | Cardo |
 
+The files that are cut from IBM Plex Sans Arabic are served, and named in the styles, as "Two Stones Arabic": its licence
+reserves the name for uncut files.
+
 These faces are chosen from measured coverage of their character maps; joining and shaping are tested in the thin
 slice's browser check. That check uses a real name from the records for each script, and the check `fonts` then
 holds the face for every built page. A script that Unicode does not hold is shown as a picture of the object, with

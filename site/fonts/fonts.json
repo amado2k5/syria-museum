@@ -4,246 +4,238 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/cardo-regular-latin-6b6b27d7e4.woff2",
-  "bytes": 9832,
+  "file": "text/cardo-regular-latin-46bfacc5fc.woff2",
+  "bytes": 9892,
   "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "bb1dff8be01977e3"
+  "source": "bb1dff8be01977e3",
+  "licence": "text/OFL-cardo.txt",
+  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
  },
  {
   "family": "Cardo",
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/cardo-regular-latin-ext-1bd72620ea.woff2",
-  "bytes": 528,
+  "file": "text/cardo-regular-latin-ext-a153a52aff.woff2",
+  "bytes": 604,
   "range": "U+02BD-02BE",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "bb1dff8be01977e3"
+  "source": "bb1dff8be01977e3",
+  "licence": "text/OFL-cardo.txt",
+  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
  },
  {
   "family": "Cardo",
   "weight": "400",
   "style": "normal",
   "subset": "grek",
-  "file": "text/cardo-regular-grek-68676c65af.woff2",
-  "bytes": 1628,
+  "file": "text/cardo-regular-grek-a54502a198.woff2",
+  "bytes": 1712,
   "range": "U+0396, U+03A3, U+03AF, U+03B1-03B2, U+03B5, U+03B7, U+03B9, U+03BC-03BD, U+03BF-03C0, U+03C4",
   "script": "grek",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "bb1dff8be01977e3"
+  "source": "bb1dff8be01977e3",
+  "licence": "text/OFL-cardo.txt",
+  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
  },
  {
   "family": "Cardo",
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/cardo-bold-latin-65a7e8a868.woff2",
-  "bytes": 13184,
+  "file": "text/cardo-bold-latin-54550c3344.woff2",
+  "bytes": 13232,
   "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "1224ea5ee6432ae0"
+  "source": "1224ea5ee6432ae0",
+  "licence": "text/OFL-cardo.txt",
+  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
  },
  {
   "family": "Cardo",
   "weight": "700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/cardo-bold-latin-ext-cb80c1fd8d.woff2",
-  "bytes": 560,
+  "file": "text/cardo-bold-latin-ext-fafb8aa32e.woff2",
+  "bytes": 648,
   "range": "U+02BD-02BE",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "1224ea5ee6432ae0"
+  "source": "1224ea5ee6432ae0",
+  "licence": "text/OFL-cardo.txt",
+  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
  },
  {
   "family": "Cardo",
   "weight": "700",
   "style": "normal",
   "subset": "grek",
-  "file": "text/cardo-bold-grek-08b34eefc9.woff2",
-  "bytes": 2052,
+  "file": "text/cardo-bold-grek-2651af7c50.woff2",
+  "bytes": 2136,
   "range": "U+0396, U+03A3, U+03AF, U+03B1-03B2, U+03B5, U+03B7, U+03B9, U+03BC-03BD, U+03BF-03C0, U+03C4",
   "script": "grek",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "1224ea5ee6432ae0"
+  "source": "1224ea5ee6432ae0",
+  "licence": "text/OFL-cardo.txt",
+  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
  },
  {
   "family": "Cardo",
   "weight": "400",
   "style": "italic",
   "subset": "latin",
-  "file": "text/cardo-italic-latin-2a81a18e50.woff2",
-  "bytes": 12924,
+  "file": "text/cardo-italic-latin-0ee31d2f91.woff2",
+  "bytes": 12996,
   "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "a2a5eef38f9e2b77"
+  "source": "a2a5eef38f9e2b77",
+  "licence": "text/OFL-cardo.txt",
+  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
  },
  {
   "family": "Cardo",
   "weight": "400",
   "style": "italic",
   "subset": "latin-ext",
-  "file": "text/cardo-italic-latin-ext-4307d5266a.woff2",
-  "bytes": 580,
+  "file": "text/cardo-italic-latin-ext-ab4f8b1a1b.woff2",
+  "bytes": 620,
   "range": "U+02BD-02BE",
   "scripts": [
    "grek",
    "latn"
   ],
-  "source": "a2a5eef38f9e2b77"
+  "source": "a2a5eef38f9e2b77",
+  "licence": "text/OFL-cardo.txt",
+  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
  },
  {
   "family": "Work Sans",
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/work-sans-regular-latin-075d391316.woff2",
-  "bytes": 10044,
+  "file": "text/work-sans-regular-latin-e3801112bc.woff2",
+  "bytes": 10072,
   "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
-  "source": "a887bc1eeeca9479"
+  "source": "a887bc1eeeca9479",
+  "licence": "text/OFL-work-sans.txt",
+  "copyright": "Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)"
  },
  {
   "family": "Work Sans",
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/work-sans-regular-latin-ext-87f97f094a.woff2",
-  "bytes": 440,
+  "file": "text/work-sans-regular-latin-ext-bb3831b913.woff2",
+  "bytes": 544,
   "range": "U+02BE",
   "scripts": [
    "latn"
   ],
-  "source": "a887bc1eeeca9479"
+  "source": "a887bc1eeeca9479",
+  "licence": "text/OFL-work-sans.txt",
+  "copyright": "Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)"
  },
  {
   "family": "Work Sans",
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/work-sans-bold-latin-28bf220a2c.woff2",
-  "bytes": 10264,
+  "file": "text/work-sans-bold-latin-10124917e5.woff2",
+  "bytes": 10432,
   "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+2019, U+201C-201D",
   "scripts": [
    "latn"
   ],
-  "source": "5692bf3308ea5ebe"
+  "source": "5692bf3308ea5ebe",
+  "licence": "text/OFL-work-sans.txt",
+  "copyright": "Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)"
  },
  {
   "family": "Work Sans",
   "weight": "700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/work-sans-bold-latin-ext-75d31321fb.woff2",
-  "bytes": 456,
+  "file": "text/work-sans-bold-latin-ext-3c6491db83.woff2",
+  "bytes": 544,
   "range": "U+02BE",
   "scripts": [
    "latn"
   ],
-  "source": "5692bf3308ea5ebe"
+  "source": "5692bf3308ea5ebe",
+  "licence": "text/OFL-work-sans.txt",
+  "copyright": "Copyright 2019 The Work Sans Project Authors (https://github.com/weiweihuanghuang/Work-Sans)"
  },
  {
-  "family": "IBM Plex Sans Arabic",
-  "weight": "400",
-  "style": "normal",
-  "subset": "latin",
-  "file": "text/ibm-plex-sans-arabic-regular-latin-ad50716610.woff2",
-  "bytes": 984,
-  "range": "U+0020",
-  "scripts": [
-   "arab"
-  ],
-  "source": "162a586ff673c43e"
- },
- {
-  "family": "IBM Plex Sans Arabic",
+  "family": "Two Stones Arabic",
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/ibm-plex-sans-arabic-regular-arab-605decb703.woff2",
-  "bytes": 7480,
-  "range": "U+0623, U+0627-062A, U+062F-0633, U+0635, U+0641, U+0643-0648, U+064A",
+  "file": "text/two-stones-arabic-regular-arab-c4a3ed3d5d.woff2",
+  "bytes": 7520,
+  "range": "U+0020, U+0623, U+0627-062A, U+062F-0633, U+0635, U+0641, U+0643-0648, U+064A",
   "script": "arab",
   "scripts": [
    "arab"
   ],
-  "source": "162a586ff673c43e"
- },
- {
-  "family": "Aref Ruqaa",
-  "weight": "400",
-  "style": "normal",
-  "subset": "latin",
-  "file": "text/aref-ruqaa-regular-latin-f520b92435.woff2",
-  "bytes": 464,
-  "range": "U+0020",
-  "scripts": [
-   "arab"
-  ],
-  "source": "680f7c66225cf1a8"
+  "source": "ae6079925ca3c6ff",
+  "cutFrom": "IBM Plex Sans Arabic",
+  "licence": "text/OFL-ibm-plex-sans-arabic.txt",
+  "copyright": "Copyright © 2017 IBM Corp. with Reserved Font Name \"Plex\""
  },
  {
   "family": "Aref Ruqaa",
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/aref-ruqaa-regular-arab-5d56be5deb.woff2",
-  "bytes": 18276,
-  "range": "U+0623, U+0627-062A, U+062F-0633, U+0635, U+0641, U+0643-0648, U+064A",
+  "file": "text/aref-ruqaa-regular-arab-ed37859f98.woff2",
+  "bytes": 18420,
+  "range": "U+0020, U+0623, U+0627-062A, U+062F-0633, U+0635, U+0641, U+0643-0648, U+064A",
   "script": "arab",
   "scripts": [
    "arab"
   ],
-  "source": "680f7c66225cf1a8"
- },
- {
-  "family": "Noto Sans Palmyrene",
-  "weight": "400",
-  "style": "normal",
-  "subset": "latin",
-  "file": "text/noto-sans-palmyrene-regular-latin-d133d9bcb2.woff2",
-  "bytes": 2400,
-  "range": "U+0020",
-  "scripts": [
-   "palm"
-  ],
-  "source": "dc1af10e1eb65b05"
+  "source": "680f7c66225cf1a8",
+  "licence": "text/OFL-aref-ruqaa.txt",
+  "copyright": "Copyright 2015-2020 The Aref Ruqaa Project Authors (https://github.com/alif-type/aref-ruqaa), with Reserved Font Name EURM10."
  },
  {
   "family": "Noto Sans Palmyrene",
   "weight": "400",
   "style": "normal",
   "subset": "palm",
-  "file": "text/noto-sans-palmyrene-regular-palm-bf6d64a502.woff2",
-  "bytes": 8472,
-  "range": "U+10860-10876",
+  "file": "text/noto-sans-palmyrene-regular-palm-d8f2121064.woff2",
+  "bytes": 8600,
+  "range": "U+0020, U+10860-10876",
   "script": "palm",
   "scripts": [
    "palm"
   ],
-  "source": "dc1af10e1eb65b05"
+  "source": "dc1af10e1eb65b05",
+  "licence": "text/OFL-notosanspalmyrene.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/palmyrene)"
  }
 ]

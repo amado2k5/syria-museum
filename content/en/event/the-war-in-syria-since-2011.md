@@ -76,7 +76,7 @@ On 23 September 2014 the United States wrote to the United Nations that Iraq had
 
 States must be able to defend themselves, the letter says, when the government of the land from which the threat comes is unwilling or unable to prevent it. It holds that the Syrian "regime" can not and will not confront these havens. On this ground, and under Article 51 of the Charter, the United States began "necessary and proportionate military actions in Syria" {cite:us-letter-2014}. The letter does not say that Syria had agreed. It is older than the taking of Raqqa, and the museum has read no American answer to the finding above on it. The sources of this account that the museum has read say no more.
 
-:: view Greek Orthodox and Melkite's own account
+:: view The Greek Orthodox and Melkite communities' own account
 
 On 29 December 2024 the patriarchs and heads of churches in Syria gave out a joint statement in Damascus. The Greek Orthodox and the Melkite patriarch signed it, and the Syriac Orthodox patriarch too {cite:patriarchs-2024}.
 

@@ -2,8 +2,8 @@
    A block of basalt carries the class "dark"; it gives each colour its value for that ground, and everything inside follows. */
 :root {
   --fg: var(--ink); --fg2: var(--ink2); --bg: var(--ground); --to: var(--link); --seen: var(--visited); --ring: var(--focus); --gold: var(--accent);
-  --reading: "Cardo", "Cardo Fallback", "IBM Plex Sans Arabic", "Noto Sans Palmyrene", Georgia, serif;
-  --face: "Work Sans", "Work Sans Fallback", "IBM Plex Sans Arabic", "Noto Sans Palmyrene", Arial, sans-serif;
+  --reading: "Cardo", "Cardo Fallback", "Two Stones Arabic", "Noto Sans Palmyrene", Georgia, serif;
+  --face: "Work Sans", "Work Sans Fallback", "Two Stones Arabic", "Noto Sans Palmyrene", Arial, sans-serif;
   --pad: 16px; --broad: 88rem;
 }
 .dark { --fg: var(--ink-on-ground2); --fg2: var(--ink2-on-ground2); --bg: var(--ground2); --to: var(--link-on-ground2); --seen: var(--visited-on-ground2); --ring: var(--focus-on-ground2); --gold: var(--accent-on-ground2); background: var(--ground2); color: var(--ink-on-ground2); font-family: var(--face); font-size: var(--sm); }
@@ -40,8 +40,8 @@ img { height: auto; }
 .m-cite { font-family: var(--face); font-size: var(--sm); line-height: 0; vertical-align: 0.35em; padding-inline-start: 0.12em; }
 mark { background: none; color: inherit; font-weight: 700; }
 code { font-size: var(--sm); }
-:lang(ar) { font-family: "IBM Plex Sans Arabic", sans-serif; }
-.dark :lang(ar) { font-family: "Aref Ruqaa", "IBM Plex Sans Arabic", serif; font-size: 1.2em; }
+:lang(ar) { font-family: "Two Stones Arabic", sans-serif; }
+.dark :lang(ar) { font-family: "Aref Ruqaa", "Two Stones Arabic", serif; font-size: 1.2em; }
 :lang(grc) { font-family: "Cardo", "Cardo Fallback", Georgia, serif; }
 :lang(arc) { font-family: "Noto Sans Palmyrene", sans-serif; }
 
