@@ -32,7 +32,8 @@
    "x": {
     "frame": "census-of-1962",
     "s": {
-     "desc": 0
+     "desc": 0,
+     "tie": 0
     }
    },
    "src": [
@@ -45,7 +46,8 @@
      "loc": "the lands and the courses of the museum",
      "note": "The five lands are a choice of the museum: the governorate of al-Hasakah belongs to the east."
     }
-   ]
+   ],
+   "tie": "The census counted the people of al-Hasakah, a governorate in the north-east of Syria."
   }
  ]
 }

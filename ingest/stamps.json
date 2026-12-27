@@ -19,13 +19,13 @@
   },
   {
    "name": "the-census-of-1962-and-hama-1982",
-   "inputs": "716e8bdf62f3c7fcff037c458763a4e000ac34a9028b99948ef6a29859e528bd",
+   "inputs": "02198e0c97e2856d068e1de10e61e4acd0597980a8bb906b0aa937a01433109d",
    "after": "0c4f3e783d70071a9a8126c30f90acd58c3fc3474fc299eb1173bfcc87e9702f"
   },
   {
    "name": "the-war-since-2011",
-   "inputs": "67d666ac035e4c7352da5952cac73af23477ae48a5f8b49fe722d4d18844dce4",
-   "after": "3225729bd90cd121f4f9d374a5882d4409b90396614ab0383b550f36ef003499"
+   "inputs": "8c82d287ee99a2bfc583b19438802fae4ed05218a89d3a51d63e4cbc969b6de1",
+   "after": "07065ae8a3099a3c467c92b30d8d6b19a757f7a447a8418108fcc960eef6cafc"
   }
  ]
 }

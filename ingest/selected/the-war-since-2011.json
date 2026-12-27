@@ -21,7 +21,8 @@
    "x": {
     "frame": "war-since-2011",
     "s": {
-     "desc": 0
+     "desc": 0,
+     "tie": 0
     }
    },
    "src": [
@@ -29,7 +30,8 @@
      "id": "source/coi-46-54",
      "loc": "pages 2 and 3"
     }
-   ]
+   ],
+   "tie": "Protests began in Dar'a in March 2011 and spread to other cities of Syria, and by 2012 the country was at war."
   }
  ]
 }
