@@ -109,7 +109,8 @@ travelled.
   holds a figure, a quotation or a list of sources. Figures and name plates stand in one fine line,
   as a strip of inlay. No shadows. Controls have a 4-pixel corner.
 - **Colour.** Limestone and basalt are both grounds in both themes: in the light theme the telling is on limestone and
-  the evidence on basalt; in the dark theme the page is basalt and the evidence is on a paler basalt. Links are the
+  the evidence on basalt; in the dark theme it is the same wall by lamplight: the telling on warm limestone in shade, the
+  evidence on basalt that is nearly black. Links are the
   green of the mosaics of the Umayyad Mosque. Gold is used only for the fine line of a name plate.
 - **Type.** One reading face for the telling and one face of a different build for the evidence, so that a visitor
   sees at once which is which. Arabic in a face for running text, and a *ruq'a* face for short names, since that is

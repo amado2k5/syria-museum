@@ -13,6 +13,9 @@ evidence.
 
 - Limestone (`ground`) and basalt (`ground2`) are both grounds in both themes. Each has its own text, link,
   visited and focus colours (the keys that end in `_on_ground2`).
+- The two grounds stay clearly apart in both themes: 10.22 to 1 in the light theme, 2.12 to 1 in the dark one. In both the
+  telling is the lighter stone, so the sentence "A light course tells" is true at night too. The dark theme is the wall by
+  lamplight: limestone in shade, dark enough to rest the eyes, and basalt nearly black.
 - Links are the green of the mosaics. On basalt the green is the lighter value.
 - Gold (`accent`) is used only for the line under the name on a name plate. On basalt it is the lighter value.
 
@@ -21,23 +24,23 @@ choice is kept on the visitor's device and sent nowhere.
 
 | Token | Light | Dark |
 |---|---|---|
-| `ground` | `#DFDCD4` | `#212325` |
-| `ground2` | `#2A2C2F` | `#303336` |
-| `ink` | `#23201C` | `#EAE5DA` |
-| `ink2` | `#57514A` | `#B5AFA3` |
-| `ink_on_ground2` | `#EDE8DC` | `#F1ECE1` |
-| `ink2_on_ground2` | `#BDB7AB` | `#C6C0B4` |
-| `rule` | `#857C6D` | `#827D73` |
+| `ground` | `#DFDCD4` | `#574A3F` |
+| `ground2` | `#2A2C2F` | `#141618` |
+| `ink` | `#23201C` | `#F3EEE3` |
+| `ink2` | `#57514A` | `#CBC4B7` |
+| `ink_on_ground2` | `#EDE8DC` | `#DDD7CA` |
+| `ink2_on_ground2` | `#BDB7AB` | `#B0AA9D` |
+| `rule` | `#857C6D` | `#A69E90` |
 | `link` | `#1D6746` | `#74CFA4` |
-| `link_on_ground2` | `#7FD3AA` | `#8EDDB6` |
+| `link_on_ground2` | `#7FD3AA` | `#7FD3AA` |
 | `visited` | `#4F5A2E` | `#C2CC8F` |
 | `accent` | `#8F6F1F` | `#D9B45A` |
 | `onAccent` | `#FFFFFF` | `#1B1D1F` |
 | `focus` | `#1D6746` | `#74CFA4` |
-| `focus_on_ground2` | `#7FD3AA` | `#8EDDB6` |
-| `visited_on_ground2` | `#C9D39A` | `#D3DCA6` |
-| `accent_on_ground2` | `#C9A227` | `#D4AF37` |
-| `focus_on_accent` | `#DFDCD4` | `#212325` |
+| `focus_on_ground2` | `#7FD3AA` | `#7FD3AA` |
+| `visited_on_ground2` | `#C9D39A` | `#C9D39A` |
+| `accent_on_ground2` | `#C9A227` | `#C9A227` |
+| `focus_on_accent` | `#DFDCD4` | `#574A3F` |
 
 ### 1.1 Contrast
 
@@ -63,22 +66,22 @@ in a style sheet that no surface lists.
 | light | ground2 | accent | `#C9A227` | `#2A2C2F` | 5.79 | 3 |
 | light | accent | onAccent | `#FFFFFF` | `#8F6F1F` | 4.71 | 4.5 |
 | light | accent | focus | `#DFDCD4` | `#8F6F1F` | 3.44 | 3 |
-| dark | ground | ink | `#EAE5DA` | `#212325` | 12.55 | 4.5 |
-| dark | ground | ink2 | `#B5AFA3` | `#212325` | 7.23 | 4.5 |
-| dark | ground | link | `#74CFA4` | `#212325` | 8.41 | 4.5 |
-| dark | ground | visited | `#C2CC8F` | `#212325` | 9.26 | 4.5 |
-| dark | ground | rule | `#827D73` | `#212325` | 3.85 | 3 |
-| dark | ground | focus | `#74CFA4` | `#212325` | 8.41 | 3 |
-| dark | ground | accent | `#D9B45A` | `#212325` | 7.98 | 3 |
-| dark | ground2 | ink | `#F1ECE1` | `#303336` | 10.79 | 4.5 |
-| dark | ground2 | ink2 | `#C6C0B4` | `#303336` | 7.02 | 4.5 |
-| dark | ground2 | link | `#8EDDB6` | `#303336` | 7.97 | 4.5 |
-| dark | ground2 | visited | `#D3DCA6` | `#303336` | 8.81 | 4.5 |
-| dark | ground2 | focus | `#8EDDB6` | `#303336` | 7.97 | 3 |
-| dark | ground2 | mortar | `#827D73` | `#303336` | 3.10 | 3 |
-| dark | ground2 | accent | `#D4AF37` | `#303336` | 6.04 | 3 |
+| dark | ground | ink | `#F3EEE3` | `#574A3F` | 7.39 | 4.5 |
+| dark | ground | ink2 | `#CBC4B7` | `#574A3F` | 4.93 | 4.5 |
+| dark | ground | link | `#74CFA4` | `#574A3F` | 4.56 | 4.5 |
+| dark | ground | visited | `#C2CC8F` | `#574A3F` | 5.02 | 4.5 |
+| dark | ground | rule | `#A69E90` | `#574A3F` | 3.22 | 3 |
+| dark | ground | focus | `#74CFA4` | `#574A3F` | 4.56 | 3 |
+| dark | ground | accent | `#D9B45A` | `#574A3F` | 4.33 | 3 |
+| dark | ground2 | ink | `#DDD7CA` | `#141618` | 12.65 | 4.5 |
+| dark | ground2 | ink2 | `#B0AA9D` | `#141618` | 7.85 | 4.5 |
+| dark | ground2 | link | `#7FD3AA` | `#141618` | 10.19 | 4.5 |
+| dark | ground2 | visited | `#C9D39A` | `#141618` | 11.46 | 4.5 |
+| dark | ground2 | focus | `#7FD3AA` | `#141618` | 10.19 | 3 |
+| dark | ground2 | mortar | `#A69E90` | `#141618` | 6.84 | 3 |
+| dark | ground2 | accent | `#C9A227` | `#141618` | 7.50 | 3 |
 | dark | accent | onAccent | `#1B1D1F` | `#D9B45A` | 8.56 | 4.5 |
-| dark | accent | focus | `#212325` | `#D9B45A` | 7.98 | 3 |
+| dark | accent | focus | `#574A3F` | `#D9B45A` | 4.33 | 3 |
 
 ## 2. Type
 
@@ -313,3 +316,4 @@ The file `site/map-styles.json` holds these colours for both themes. The engine 
 
 - A place has at least 3 to 1 against every layer of the land, the shadows included.
 - The picture of the land holds no border and no name.
+- The dark `background` still has the ground of the page before decision D14. The lead changes it with the file.
