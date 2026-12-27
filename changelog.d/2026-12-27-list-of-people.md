@@ -1,0 +1,1 @@
+- One entry that does not belong in the museum was taken out of the list of people.
