@@ -4,9 +4,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/cardo-regular-latin-f13c0e69ff.woff2",
-  "bytes": 9776,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E2, U+00E9, U+00EE, U+2013, U+201C-201D",
+  "file": "text/cardo-regular-latin-407bb50659.woff2",
+  "bytes": 9784,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+201C-201D",
   "scripts": [
    "grek",
    "latn"
@@ -47,9 +47,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/cardo-bold-latin-159ba14bbb.woff2",
+  "file": "text/cardo-bold-latin-1741477022.woff2",
   "bytes": 13132,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E2, U+00E9, U+00EE, U+2013, U+201C-201D",
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+201C-201D",
   "scripts": [
    "grek",
    "latn"
@@ -90,9 +90,9 @@
   "weight": "400",
   "style": "italic",
   "subset": "latin",
-  "file": "text/cardo-italic-latin-f62a42d73d.woff2",
-  "bytes": 12904,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E2, U+00E9, U+00EE, U+2013, U+201C-201D",
+  "file": "text/cardo-italic-latin-3954207693.woff2",
+  "bytes": 12920,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+201C-201D",
   "scripts": [
    "grek",
    "latn"
@@ -118,9 +118,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/work-sans-regular-latin-506c4d5a01.woff2",
-  "bytes": 9976,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E2, U+00E9, U+00EE, U+2013, U+201C-201D",
+  "file": "text/work-sans-regular-latin-dc697d29be.woff2",
+  "bytes": 10004,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+201C-201D",
   "scripts": [
    "latn"
   ],
@@ -144,9 +144,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/work-sans-bold-latin-9ae6bd998a.woff2",
-  "bytes": 10188,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E2, U+00E9, U+00EE, U+2013, U+201C-201D",
+  "file": "text/work-sans-bold-latin-d712809c53.woff2",
+  "bytes": 10224,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+2013, U+201C-201D",
   "scripts": [
    "latn"
   ],

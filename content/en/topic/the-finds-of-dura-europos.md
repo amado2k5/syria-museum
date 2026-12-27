@@ -1,7 +1,8 @@
 ---
 by: Claude Fable 5.2
 written: 2026-12-26
-revised: Claude Sonnet 5.6, 2026-12-26
+revised: Claude Opus 5.6, 2026-12-26
+revised: Claude Sonnet 5.6, 2026-12-27
 ---
 The first planned digs at [Dura-Europos](/place/dura-europos/) took place in 1922 and 1923 under Franz Cumont, for the French Académie des Inscriptions et Belles-Lettres {cite:idea-dura-europos A Brief History}. The Louvre in Paris has a marble statue of Aphrodite found then {cite:dura-europos-crossroads Brody, page 21}. Its record says, as of December 2026, that it came by "partage après fouilles", a division after the excavation, and names no date or law {cite:louvre-ao-20126 AO 20126}.
 
@@ -13,11 +14,11 @@ Among the buildings was a synagogue, found in 1932 {cite:dura-europos-crossroads
 
 An Ottoman law of 1884 had ended the sharing of finds with excavators unless the Sultan allowed it {cite:griswold-antiquities-norms paragraphs 1 and 8}. In 1926 the French High Commission's Order No. 207 allowed a division again, if it did not harm the collections of the mandate {cite:griswold-antiquities-norms paragraph 20 and note 7}. No source that this museum has read says under which law the finds of Dura-Europos were divided.
 
-The site was looted before the war that began in 2011, and during it. A satellite picture of August 2011 shows decades of looting outside one town gate. Pictures of April 2015 show a new phase of heavy looting, with hundreds of new holes {cite:casana-laugier-2017 figure 3}. J. A. Baird notes that many holes read as old looting are in fact old excavations {cite:baird-ruination-2020 Conclusions}.
+The site was looted before the war that began in 2011, and during it. A satellite picture of August 2011 shows decades of looting outside one town gate. Pictures of April 2015 show a new phase of heavy looting, with hundreds of new holes {cite:casana-laugier-2017 figure 3}. J. A. Baird notes that many holes read as old looting are in fact old excavations {cite:baird-ruination-2020 Conclusions}. This page does not tell who looted.
 
 :: view Academic debate
 
-**J. A. Baird** writes that archaeology was a motive and a tool for the imperial powers, not easily separated from the colonial project. Local people were made to dig and to send the finds away, and some were killed when a tower collapsed on them. To take the paintings of the synagogue to Damascus, and others to Connecticut, the excavators took the buildings apart {cite:baird-ruination-2020 Archaeological ruination}. They also bought objects in Syria {cite:baird-ruination-2020 The ruination of the Syrian conflict}.
+**J. A. Baird** writes that archaeology was a motive and a tool for the imperial powers, not easily separated from the colonial project. Local people were made to dig and to send the finds away, and some were killed when a tower collapsed on them. To take the paintings of the synagogue to Damascus, and those of the Christian building and the mithraeum to Connecticut, the excavators took the buildings apart {cite:baird-ruination-2020 Archaeological ruination}. They also bought objects in Syria {cite:baird-ruination-2020 The ruination of the Syrian conflict}.
 
 **Sarah Griswold** calls it quite accurate that the laws on antiquities served foreign institutions and the mandatory powers, but adds that this view has tended to hide the debates among archaeologists {cite:griswold-antiquities-norms paragraph 4}. Joseph Chamonard, who wrote the first drafts for Syria and Lebanon, objected in 1920 to taking part of the country's ancient riches from it. The Louvre's curators, supported by the Académie and the Société asiatique, pushed for division and prevailed {cite:griswold-antiquities-norms paragraphs 15 and 19 to 21}. The dispute was largely a European affair. Neither side gave local people a leading part, and officials held that there were as yet no local experts to bring into the talks {cite:griswold-antiquities-norms paragraphs 6 and 14}.
 
