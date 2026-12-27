@@ -1,8 +1,10 @@
 // The search, the map, the page that ties two records, the pages about the museum, and the page for a wrong address
 // (docs/engineering/03-information-architecture.md, 2.21 to 2.25).
+import { apiPage } from '#engine/site/kit/api-page.ts';
 import type { Ctx } from '#engine/site/kit/museum.ts';
 import { repositoryUrl } from '#engine/site/kit/views.ts';
 import { addressOf } from '#engine/site/lib/address.ts';
+import { API, GRAPH, MCP, OPENAPI } from '#engine/site/lib/api-address.ts';
 import { typefaceCredits } from '#engine/site/lib/assets.ts';
 import { hasPage } from '#engine/site/lib/floor.ts';
 import { h, num, raw, type Raw } from '#engine/site/lib/html.ts';
@@ -69,7 +71,7 @@ ${course(h`<h2>${t('tie.start')}</h2>${stories.length ? h`<ul class="ways">${sto
 const file = (name: string): Raw => h`<a href="${repositoryUrl()}/blob/main/${name}" rel="external">${name}</a>`;
 /** A copyright line in two pieces, years and holder: otherwise "2019 The Work Sans Project" reads like a count of works. */
 const creditLine = (line: string): Raw => { const m = /^(Copyright (?:\(c\) |© )?[\d-]+),? (.+)$/i.exec(line); return m ? h`<span>${m[1]!}</span> <span>${m[2]!}</span>` : h`${line}`; };
-const ABOUT = ['method', 'sources', 'data', 'cite', 'access', 'privacy', 'colophon'] as const;
+const ABOUT = ['method', 'sources', 'data', 'api', 'cite', 'access', 'privacy', 'colophon'] as const;
 
 export function aboutPages(ctx: Ctx): void {
   const { store } = ctx;
@@ -100,6 +102,14 @@ ${told(h`<h2>The licences of this museum</h2><p>The texts are under ${textLicenc
   const files = dataFiles(store);
   page('data', 'The records of the museum as files that anyone can take and use.', h`${told(h`<h2>The files</h2><p>One file holds the records of one class, one record on each line, as JSON packed with gzip. The list of the files with their sizes and terms is a file too.</p>`, h`<p><a href="/data/index.json">/data/index.json</a></p><dl class="facts">${files.map((f) => h`<div><dt><a href="/data/${f.name}">${f.name}</a></dt><dd>${num(f.ids.size)} lines, ${f.licence}</dd></div>`)}</dl>`)}
 ${files.some((f) => f.credit.length) ? told(h`<h2>Whom to name</h2><p>These sources ask for credit when their data is used again.</p>`, h`<ul class="plain">${[...new Map(files.flatMap((f) => f.credit.map((c) => [c.source.id, c.source] as const))).values()].map((s: R) => h`<li>${linkTo(store, s)}: ${licenceOf(store, s)?.label ?? ''}</li>`)}</ul>`) : ''}`);
+
+  // The engine writes the words of this page. Each heading keeps the id of the engine: the footer leads to #mcp. Beside a telling stands the address it is about.
+  // The engine links a page of the licences; here the licences stand on the page of the sources.
+  const ownTerms = (body: Raw): Raw => raw(body.s.replace(/<a href="\/about\/licences\/">[^<]*<\/a>/, h`<a href="/about/sources/">${t('about.sources.title')}</a>`.s));
+  const api = apiPage(store);
+  const place = (path: string): Raw => h`<p><a href="${path}"><code>${path.split(/(?<=[/.-])/).map((x, i) => h`${i ? raw('<wbr>') : ''}${x}`)}</code></a></p>`;
+  const beside: Record<string, Raw> = { files: place(`${API}index.json`), mcp: h`<p><code>${MCP}</code></p>`, graph: place(GRAPH), description: place(OPENAPI) };
+  page('api', api.line, h`${told(api.intro)}${api.sections.map((s) => told(h`<h2 id="${s.id}">${s.title}</h2>${ownTerms(s.body)}`, beside[s.id] ?? ''))}`);
 
   const one = (store.byClass.get('place') ?? []).slice().sort(byImportance)[0];
   page('cite', 'Each page gives its own citation under the list of its sources.', h`${told(h`<h2>The form</h2><p>Give the title of the page, the name of the museum and the address. Name a source of the page as well when your sentence rests on it.</p>`, one ? h`<p class="cite-line">“${one.label}.” <cite>${title}</cite>. ${origin()}${one.url}</p>` : '')}
