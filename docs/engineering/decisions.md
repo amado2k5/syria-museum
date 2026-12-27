@@ -149,5 +149,5 @@ eight museums and of Egypt and Morocco with one measure (CIEDE2000), and no two 
 than 3.5. The values that stood nearer were moved, each inside its own material. Every colour on them still meets
 AA.
 
-**To reverse.** Change `ground2` in `site/design.json`, run the contrast check, and run the fingerprint check in the
+**To reverse.** Change `ground` in `site/design.json`, run the contrast check, and run the fingerprint check in the
 engine against the other seven.

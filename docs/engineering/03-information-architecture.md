@@ -134,11 +134,11 @@ They are written once here and not repeated below.
 
 **The frame of a page.** In order: the skip link, the header, `<main>`, the footer. `head()` writes the head.
 
-**The switch.** The switch is three radio buttons in the header. "Both" is chosen when a page opens. The styles act
-on the checked button. In **Tell**, the dark courses are folded away, but one picture, with its caption and credit,
-stays between each two light courses. In **Show**, the light courses are folded
-away. These parts are never folded, in any state: the joint line, the title block, the source list, the line "How to
-cite this page" and the last pair. So a note number always leads to a row that can be seen.
+**The switch.** The switch is three radio buttons in the header. "Both" is chosen when a page opens, unless the
+visitor's device has kept another choice. The styles act on the checked button. In **Tell**, the dark courses are
+folded away, but one picture, with its caption and credit, stays between each two light courses. In **Show**, the
+light courses are folded away. These parts are never folded, in any state: the joint line, the title block, the source
+list, the line "How to cite this page" and the last pair. So a note number always leads to a row that can be seen.
 
 **The rule for making pairs.** An account is cut at its headings. Each part of it is one light course. The dark
 course under it holds, in this order: the next picture of the record that has not been used; then a line "This
@@ -198,7 +198,8 @@ The sentences are given below.
 - **Blocks:**
   1. The title "Two Stones" and the line "The history of Syria, told and shown."
   2. Two gates side by side. **By place** leads to `/place/`. **By age** leads to `/course/`. Each has one sentence.
-  3. The field **Name a place**, a form that sends `q` and `in=place` to `/search/`, with the button "Find".
+  3. The field **Name a place**, a form that opens `/search/`, with the button "Find". The script puts
+     `#q=<words>&in=place` behind the address.
   4. One sentence on the switch: "A light course tells. The dark course under it shows what the telling stands on."
   5. Three pairs. Each is one object with its figure, and beside it the place it comes from with one sentence.
   6. Two lines of links: to the gates, `/gate/`, and to the map, `/map/`.
@@ -325,12 +326,12 @@ The sentences are given below.
   8. **Kept elsewhere.** The objects found here whose holder lies outside Syria, grouped by holder, each with its
      holder line (2.14) and the holder's number.
   9. **Who and what else.** Persons, peoples of this place, events, works and roads.
-  10. **Its land in each course.** One row for each age, the oldest first, with a link to `/course/<age>/<land>/`.
+  10. **This land in each course.** One row for each age, the oldest first, with a link to `/course/<age>/<land>/`.
   11. **Where it is.** The locator drawing, the position with its doubt, the units it holds, and "Near here".
   12. **In open books,** the pages that print its name; then its identifiers and credit lines.
   13. The source list and the last pair.
-- **Data:** `recordView` with `near`; `connections` for blocks 6 to 9; `nearOf`; `figure`; `name`. The museum's own
-  `derive` marks each holder as in Syria, outside Syria or not known.
+- **Data:** `recordView` with `near`; `connections` for blocks 6 to 9; `nearOf`; `figure`; `name`. The template reads
+  from the fact `country` of each holder whether it is in Syria, outside Syria or not known.
 - **Fields needed:** `names`, `desc`, `geo`, `geop`, `within`, `found_at`, `held_by`, `located_in`, `kind`, `src`.
 - **A unit of government** has its units in place of block 7, all of them, as `connections` gives them.
 - **Empty:** block 4, "This museum has no account of this place yet."; block 7, "This museum knows of no object
@@ -374,7 +375,7 @@ The sentences are given below.
 - **A writing system that is not an alphabet,** cuneiform for example (Ebla, Mari, the Akkadian tablets of Ugarit),
   has block 4 only as far as a source lists its signs. Its home is a sister, so the page is short and carries the
   home notice.
-- **Empty:** block 5, "This museum holds no text in this script yet."
+- **Empty:** block 5, "This museum prints no text in these letters yet."
 - **Title:** the name of the alphabet. **Card:** the record's, when it has one.
 
 ### 2.11 Crafts, and a craft or subject
@@ -508,7 +509,7 @@ Persons, states, monuments, events, works, groups and roads share one page. **Ad
 - **Data:** `recordView`; the group `i-held_by-object` of `connections`; the full list at
   `/holder/<slug>/i-held-by-object/` through `listView`, with `from` set, so that each row gives only the holder's
   number.
-- **Fields needed:** `label`, `located_in`, the fact `website`, `held_by` and `found_at` of the objects.
+- **Fields needed:** `label`, the facts `city` and `country`, `page`, `held_by` and `found_at` of the objects.
 - **Empty:** "This museum has no record of an object from Syria kept here."
 - **Title:** `fullTitle`. **Card:** the record's, when it has one.
 - **Words:** "excavated", "divided", "exported", "looted", "returned", as the sources state. The words "gift",
@@ -532,15 +533,15 @@ Persons, states, monuments, events, works, groups and roads share one page. **Ad
 - **Address:** that of the record. Most are at `/event/<slug>/`; the Golan is at `/place/<slug>/`. **For:** a page of
   painful history, which is a subject under a frame of kind A, B or C. A subject of two kinds is quiet when one of
   them is A, B or C. The page of a community is never a quiet page.
-- **Mark:** `data-tone="quiet"` on `<html>`. The list of framed records is `schema/frames.json`: the record, its
-  kind of frame and the labels in their order.
+- **Mark:** `data-tone="quiet"` on `<html>`. The list of framed records is `frames` in `schema/perspectives.json`: the
+  record, its kind of frame and the labels in their order.
 - **Blocks:**
   1. The header, with one sentence in the place of the switch: "On this page, telling and evidence stand together."
   2. The joint line, the title, the date, the place.
   3. The agreed core, in short numbered paragraphs. Every figure has who counted it, when, and the range.
   4. The sentence: "The order of these accounts is fixed and says nothing about their weight."
-  5. The labelled perspectives, in equal blocks of the same width and type, one above the other at every width, in
-     the order of the frame.
+  5. The labelled perspectives, in equal blocks of the same width and type, one above the other at every width, in the
+     order of the frame. Each is followed by its dark course of sources.
   6. The tension card or cards.
   7. What can be shown: a map, a document, a memorial, a building.
   8. The source list and "How to cite this page". Here stands "A second reader read this page", with the words that
@@ -562,15 +563,16 @@ accounts, under the sentence of block 4.
 
 | Kind | What its accounts are |
 |---|---|
-| D, a community | The community's own account stands first and "Academic consensus" beside it. Then its places. |
+| D, a community | The community's own account stands first and "Academic consensus" below it. Then its places. |
 | E, belief and history | Each account under its label. No picture of a prophet. |
 | F, difference inside Islam | Sunni sources first, then the academic view, then the others. |
-| G, collections and remains | Holder's statement first. Remains only in words. |
+| G, collections and remains | What the holder states stands in the agreed core; then the academic view, the official position, the communities. Remains only in words. |
 
 - **Data:** `recordView` for the title, dates and sources; `figure`, `cites`, `sourceLine`. The agreed core and the
   perspectives are parts of the account, `content/en/<class>/<slug>.md`, each under a label of
   `schema/perspectives.json`. The tension card is `content/tensions/<slug>.json`.
-- **Fields needed:** those of the record; `content/reviews/<page>.json`, without which the page is not published.
+- **Fields needed:** those of the record; its line in `content/reviews/pages.json`, without which the page is not
+  published.
 - **A framed page that no second reader has read,** of any kind from A to G, is not published. Its address shows
   nothing at all until then: no title, no date and no sentence in its place. No link leads to it. Its name in a list
   or in a sentence is plain text.
@@ -621,14 +623,14 @@ accounts, under the sentence of block 4.
 |---|---|
 | An answer | "<First> and <second> are tied like this:" and then the chain, each step a link and a word |
 | An empty answer | "These two are not tied in this museum's records." |
-| The service away | "The connections service is resting. Everything on this page is complete without it." |
+| The service away | "The connections service is resting. Every record page lists what it is tied to." |
 
 - **Title:** "A pair". **Description:** the sentence above. **Card:** the museum's own.
 - **A framed record** can be named here. The answer gives its plain title and no picture.
 
 ### 2.22 Search
 
-- **Address:** `/search/`, with `q` for the words and `in=place` for places only.
+- **Address:** `/search/`, with `#q=<words>` and, for places only, `&in=place`.
 - **Blocks:** the title "Search"; the field and the button "Find"; the line for the state; the answers, in groups:
   names, similar spellings, texts; then "Lists A to Z" with every list; the last pair.
 - **Data:** the names index, the text index and the guides that the build writes; `search-keys.js` and
@@ -705,9 +707,10 @@ number.
 
 - **Data:** `store.byClass` for sources; `holdings` for keepers; `licenceName`, `textLicence`, `dataTermsLine`;
   `repositoryUrl`; `derived/graph-plan.json` for the graph.
-- **The method page** also gives sentence 7 of the frames: "This museum does not name armed groups of the modern
-  period that an official list holds. It tells what was done, where, when and to whom." The way to report an error
-  stands here.
+- **The method page** also gives sentence 7 of the frames: "This museum names an armed group of the modern period only
+  if it became a government, an army or a legal party, or signed a published agreement with a state, and no official
+  list of terrorist organisations holds it. For every other group it tells what was done, where, when and to whom."
+  The way to report an error stands here.
 - **Title:** as in the table. **Description:** the first sentence of the page. **Card:** the museum's own.
 - **Without scripts:** the same. No part is filled by a script.
 
@@ -856,7 +859,7 @@ No number is typed. Each stands in an element with `data-claim`, where the engin
 | "<n> places", "<n> objects", "<n> persons" | the records of the class | `records:<class>` |
 | "<n> gates" | the stories | `stories` |
 | "<n> collections of data" | sources of the kinds `dataset` and `museum-collection` | `data-sources` |
-| "<n> objects kept outside Syria" | `held_by`, and `located_in` of the holder | new: `objects-abroad` |
+| "<n> objects kept outside Syria" | `held_by`, and the fact `country` of the holder | new: `objects-abroad` |
 | "<n> objects whose keeper no source names" | `holdings()` | new: `objects-unnamed` |
 | "<n>" beside a land in an age | `count` of `chapterView` and `areaView` | none: it counts the list it leads to |
 | "<n> from this land" at a holder | the group `i-held_by-object` | none: the same |
@@ -873,8 +876,9 @@ country no source gives is counted in neither group, and the page says how many 
 - **Which crafts get a page at the start.** Decided from the objects of the first import. It changes Crafts (2.11)
   and the page of a craft.
 
-Two questions of the frames also wait, for the founder: the naming in the page on Hama in February 1982, and how the
-head of state since 2025 is referred to. Both change only quiet pages (2.18).
+The two questions of the frames on names no longer wait. The founder decided them on 26 December 2026
+(`05-editorial-frames.md`, section 4): the page on Hama in February 1982 says "an Islamist movement" and names no
+organisation, and the head of state since 2025 is referred to by office only. Both concern only quiet pages (2.18).
 
 ## 8. Choices made in this document
 
@@ -900,8 +904,8 @@ head of state since 2025 is referred to. Both change only quiet pages (2.18).
 17. The words on the phone stand in "Parts". The theme switch stands in the footer.
 18. The footer words beyond the concept's three, the title "No stone here" and the line of the home page.
 19. The perspectives stand in the order of the museum's frames, as the method says.
-20. `schema/frames.json`, `schema/alphabet-rail.json`, `schema/alphabets/`, `content/home-pairs.json` and the text
-    fields of an object are the museum's own data.
+20. `schema/perspectives.json`, `schema/alphabet-rail.json`, `schema/alphabets/`, `content/home-pairs.json` and the
+    text fields of an object are the museum's own data.
 21. Two columns begin at 768 px wide. A screen less than 480 px high keeps one column, because it is a phone held
     sideways.
 22. A card with a picture is also refused to a record with the flag `contested`. The engine does not refuse it by
@@ -909,7 +913,5 @@ head of state since 2025 is referred to. Both change only quiet pages (2.18).
 23. A story of this museum has the kind `exhibit` only, because every gate is a pair. The other kinds of the engine
     are not used.
 
-**What this document needs from the engine and did not find in it:** permanent redirects from a class address to a
-museum's own address, with the records' links, the search and `llms.txt` naming the own address; `tensionView`, the
-list of labels and the check of quiet pages; the locator drawing; the three new names of section 6; and the map
+**What this document needs from the engine and did not find in it:** the three new names of section 6; and the map
 among the services that the browser check knows.

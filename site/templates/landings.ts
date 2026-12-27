@@ -16,6 +16,7 @@ import type { Part, Story } from '#engine/site/lib/story.ts';
 import { t } from '#engine/site/lib/strings.ts';
 import { ROOT } from '#engine/tools/lib/paths.ts';
 import { config } from '#engine/tools/lib/config.mjs';
+import { directionOf } from './direction.ts';
 import { country } from './drawing.ts';
 import { classIndex, rowsCourse, writePages } from './lists.ts';
 import { cutAccount, factList, view } from './record.ts';
@@ -182,7 +183,8 @@ export function scriptsPage(ctx: Ctx): void {
     const file = path(ROOT, 'schema', 'alphabets', `${r.slug}.json`);
     if (!existsSync(file)) return '';
     const s = JSON.parse(readFileSync(file, 'utf8')) as { lang: string; signs: { t: string; group: string }[] };
-    return h`<p class="glyphs" lang="${s.lang}" dir="rtl">${raw(s.signs.filter((x) => x.group === 'letter').map((x) => x.t).join(' '))}</p>`;
+    const letters = s.signs.filter((x) => x.group === 'letter').map((x) => x.t).join(' ');
+    return h`<p class="glyphs" lang="${s.lang}" dir="${directionOf(letters)}">${raw(letters)}</p>`;
   };
   ctx.page('/script/', frame(store, { url: '/script/', title: t('scripts.title'), desc: t('scripts.desc') }, h`${titleBlock({ title: t('scripts.title'), lede: t('scripts.lede') })}
 ${list.map((r) => pair({ told: h`<h2 class="plate-name">${linkTo(store, r)}</h2><p>${r.desc ?? ''}</p>`, shown: h`${sign(r)}<p>${line(store, r)}</p>` }))}

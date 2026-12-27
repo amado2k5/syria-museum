@@ -119,10 +119,10 @@ travelled.
 
 ## 8. The signature interactions, exactly
 
-1. **Tell / Show / Both.** Three radio buttons in the header. They work without scripts (CSS on the checked state)
-   and the choice is kept for the visit when scripts run. "Tell" is never left without its sources: each light course
-   keeps its note numbers, and the numbers lead to the dark course. In "Tell" one picture stays between each two
-   light courses.
+1. **Tell / Show / Both.** Three radio buttons in the header. They work without scripts (CSS on the checked state) and
+   the choice is kept on the visitor's device when scripts run. "Tell" is never left without its sources: each light
+   course keeps its note numbers, and the numbers lead to the dark course. In "Tell" one picture stays between each
+   two light courses.
 2. **Two gates.** Home, every age and every gate page are pairs. From 768 px the halves stand side by side; below that,
    and on a phone held sideways, they alternate in one column. On a contested page the accounts stand one above the
    other at every width, in the order that the frame fixes and the page states.
