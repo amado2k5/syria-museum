@@ -185,6 +185,12 @@ Running text (step 0) grows with the width of the screen, and every other size g
 - Layout: courses. Text column 44 rem at most. Margin: none; a pair stands in two columns on a screen at least 768
   px wide and 480 px high, and in one column on every other screen, a phone held sideways included.
 
+- The emblem is `site/static/emblem.svg`. It stands on its own tile, so one drawing serves both themes, and it is never
+  drawn again in another colour. It has 32 px before the name in the header and in the menu, 48 px in the footer, and on
+  About, Volunteer and Donate 6 rem on a phone and 9 rem on a wider screen. `tools/static.mjs` makes the icons and the
+  preview card from it.
+- The lintel, one dark course on top of the header, holds Volunteer, Shop and Donate, 44 px high.
+
 ### 3.1 Addresses and words that are this museum's own
 
 - The museum's own structures: `/course/<slug>/`, `/gate/<slug>/`, `/script/<slug>/`.
@@ -265,7 +271,7 @@ A page about painful history carries `data-tone="quiet"`. On it:
 
 ## 9. The preview card
 
-`/share.jpg`, a JPEG of 1200 by 630 px: Two courses: limestone above with the name in Cardo, basalt below with one
+`/share.jpg`, a JPEG of 1200 by 630 px: Two courses: limestone above with the name in Cardo and the emblem, basalt below with one
 gold line. A record with a picture that may be shown uses that picture, cut by the engine. A record under a frame,
 or with a caution flag, uses `/share.jpg`.
 

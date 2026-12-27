@@ -3,6 +3,7 @@
 import type { Museum } from '#engine/site/kit/museum.ts';
 import { azPages, classIndex } from './templates/lists.ts';
 import { agePages, craftsPage, gatesPages, homePage, landPages, peoplePage, placesPage, scriptsPage, wallPage } from './templates/landings.ts';
+import { donatePage, volunteerPage } from './templates/give.ts';
 import { recordPages } from './templates/record.ts';
 import { LOOK } from './templates/shell.ts';
 import { aboutPages, mapPage, notFound, searchPage, tiePage } from './templates/tools.ts';
@@ -33,6 +34,8 @@ export default {
     mapPage(ctx);
     tiePage(ctx);
     aboutPages(ctx);
+    volunteerPage(ctx);
+    donatePage(ctx);
     notFound(ctx);
   },
 } satisfies Museum;

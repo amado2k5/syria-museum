@@ -180,3 +180,21 @@ before the land is drawn.
 
 **To reverse.** Change the values in `site/design.json`, run `node tools/tokens.mjs`, and let the contrast check and the
 comparison with the sisters pass again.
+
+## D15 · An emblem, a letter-box, and two ways to take part
+
+**Decided.** On 27 December 2026 the founder asked for an emblem of the museum's own, an address for letters, a page
+for volunteers and a page of the ways to give. The emblem stands in the header, the menu, the footer, the browser tab,
+the preview card, and large on About, Volunteer and Donate. Volunteer, Shop and Donate stand in a dark course on top of
+the header, in the menu "Parts" on a phone, and in the footer. The address is `syria@islam.museum`. `/about/` now has a
+link in the footer.
+
+**Why.** The five header words name parts of the museum, and these three ways do not. A course of their own keeps
+the two apart, and the header words that the museums are compared by stay as they are. The Volunteer page is laid in
+pairs: what is wanted is told, and the count that proves it is shown. It sends nobody to a place, because a visit or a
+photograph can be dangerous in Syria. The ways to give and the address stand outside the pairs, because "Tell" would
+fold them away.
+
+**To reverse.** Take `HELP` and the emblem out of `site/templates/shell.ts`, and the calls of `volunteerPage` and
+`donatePage` out of `site/museum.ts`. The two addresses were published, so give each a row in the redirect table that
+leads to `/about/`, and write `site/addresses.lock` anew. The former sign and icons are in git, at the commit before.

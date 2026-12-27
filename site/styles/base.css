@@ -59,9 +59,16 @@ input[type="search"] { min-width: 0; padding: 0 12px; color: var(--fg); -webkit-
 
 /* ---- The header ---- */
 .site-head { font-family: var(--face); font-size: var(--sm); }
+/* The dark course on top of the header holds what a visitor can do for the museum. On a phone these ways stand under "Parts". */
+.lintel { display: none; }
+.lintel ul { list-style: none; margin: 0 auto; max-width: calc(var(--broad) + 2 * var(--pad)); padding: 0 var(--pad); display: flex; justify-content: flex-end; gap: 0 24px; }
+.lintel a, .lintel a:visited { color: var(--fg); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
+.lintel a:hover { text-decoration: underline; }
+.lintel a[aria-current] { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.4em; }
+.emblem { display: block; flex: none; }
 .bar { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 0 16px; padding: 4px var(--pad) 12px; }
 .bar ul { list-style: none; margin: 0; }
-.mark { font-family: var(--reading); font-weight: 700; font-size: var(--s1); color: var(--ink); text-decoration: none; min-height: 44px; display: flex; align-items: center; justify-self: start; }
+.mark { font-family: var(--reading); font-weight: 700; font-size: var(--s1); color: var(--ink); text-decoration: none; min-height: 44px; display: flex; align-items: center; gap: 10px; justify-self: start; }
 .mark:visited { color: var(--ink); }
 .mark:hover { text-decoration: underline; }
 .bar li a, .to-search, .parts summary { color: var(--ink); text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; }
@@ -75,8 +82,12 @@ input[type="search"] { min-width: 0; padding: 0 12px; color: var(--fg); -webkit-
 .parts summary { list-style: none; }
 .parts summary::after { content: ""; width: 8px; height: 8px; margin-inline-start: 8px; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-2px) rotate(45deg); }
 .parts[open] summary::after { transform: translateY(2px) rotate(225deg); }
-.parts nav { position: absolute; inset-inline-end: 0; top: 100%; min-width: 12rem; background: var(--ground); border: 2px solid var(--rule); padding: 4px 16px; }
-.parts nav li a { display: flex; }
+.panel { position: absolute; inset-inline-end: 0; top: 100%; min-width: 12rem; background: var(--ground); border: 2px solid var(--rule); padding: 4px 16px; }
+.panel li a, .panel p a { display: flex; }
+.panel nav + nav, .panel p { border-top: 2px solid var(--rule); }
+.panel p { margin: 0; }
+.panel p a { align-items: center; gap: 10px; min-height: 52px; color: var(--ink); text-decoration: none; }
+.panel p a:hover { text-decoration: underline; }
 .switch { grid-column: 1 / -1; display: flex; margin: 0; padding: 0; border: 1px solid var(--rule); border-radius: var(--radius); min-width: 0; }
 .choice { position: relative; flex: 1; display: flex; border-inline-start: 1px solid var(--rule); }
 .switch label { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; }
@@ -86,7 +97,7 @@ input[type="search"] { min-width: 0; padding: 0 12px; color: var(--fg); -webkit-
 /* What has the focus lies on top of its neighbours, so that its ring is whole. */
 .choice:focus-within { z-index: 1; }
 .mark:focus-visible, .to-search:focus-visible { position: relative; z-index: 2; }
-.parts:focus-within, .parts nav { z-index: 2; }
+.parts:focus-within, .panel { z-index: 2; }
 .choice:hover label { text-decoration: underline; }
 .switch-quiet { display: none; grid-column: 1 / -1; margin: 0; }
 [data-tone="quiet"] .switch { display: none; }
@@ -98,10 +109,13 @@ input[type="search"] { min-width: 0; padding: 0 12px; color: var(--fg); -webkit-
 .find { margin: 0 0 16px; }
 .bar .find { margin: 0; }
 
+/* The name, Search and Parts keep one line on the smallest phone. */
+@media (max-width: 359px) { .bar { column-gap: 8px; } .mark { gap: 6px; } .mark .emblem { width: 26px; height: 26px; } }
 @media (min-width: 768px) { :root { --pad: 32px; } }
 @media (max-height: 479px) { .bar { grid-template-columns: 1fr auto auto auto; padding-block: 2px; } .switch, .switch-quiet { grid-column: auto; } .switch label { padding: 0 12px; } }
 @media (min-width: 768px) and (min-height: 480px) {
   .bar { grid-template-columns: auto 1fr auto; padding-block: 8px; }
+  .lintel { display: block; }
   .parts-wide { display: block; grid-column: 2 / -1; justify-self: end; }
   .parts-wide ul { display: flex; gap: 0 24px; }
   .parts, .to-search { display: none; }
@@ -128,4 +142,7 @@ input[type="search"] { min-width: 0; padding: 0 12px; color: var(--fg); -webkit-
 .foot-in { max-width: calc(var(--broad) + 2 * var(--pad)); margin-inline: auto; padding: 24px var(--pad) 48px; }
 .site-foot ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 24px; }
 .site-foot li a { display: inline-flex; align-items: center; min-height: 44px; }
+.foot-mark { display: flex; align-items: center; gap: 12px; max-width: none; }
+.foot-mark a { display: inline-flex; align-items: center; min-height: 44px; }
+.foot-help { font-weight: 700; }
 @media print { .site-head, .site-foot, .gates { display: none; } }
