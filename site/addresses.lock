@@ -28,13 +28,18 @@
 /az/person/z/
 /az/place/
 /az/place/d/
+/az/place/kind/ancient-city/
+/az/place/kind/town/
+/az/place/m/
 /az/place/p/
+/az/place/s/
 /az/route/
 /az/source/
 /az/source/a/
 /az/source/c/
 /az/source/d/
 /az/source/e/
+/az/source/f/
 /az/source/i/
 /az/source/j/
 /az/source/kind/article/
@@ -74,4 +79,5 @@
 /script/
 /script/palmyrene-script/
 /search/
+/source/syria-museum/rests-on-it/
 /topic/
