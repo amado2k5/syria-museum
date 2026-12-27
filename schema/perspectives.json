@@ -6,7 +6,14 @@
   "Official position of Syria",
   "Official position of Turkey",
   "Ismaili's own account",
-  "Kurdish's own account"
+  "Kurdish's own account",
+  "Finding of the UN Commission of Inquiry on Syria",
+  "Finding of the UN human rights office",
+  "Finding of the Organisation for the Prohibition of Chemical Weapons",
+  "Official position of Russia",
+  "Official position of the United States",
+  "Greek Orthodox and Melkite's own account",
+  "Syriac's own account"
  ],
  "frames": {
   "topic/the-finds-of-dura-europos": {
@@ -50,6 +57,30 @@
     "Arab belt"
    ],
    "way_out": "area/east"
+  },
+  "event/the-war-in-syria-since-2011": {
+   "frame": "war-since-2011",
+   "kind": "C",
+   "labels": [
+    "Finding of the UN Commission of Inquiry on Syria",
+    "Finding of the UN human rights office",
+    "Finding of the Organisation for the Prohibition of Chemical Weapons",
+    "Academic debate",
+    "Official position of Syria",
+    "Official position of Russia",
+    "Official position of Turkey",
+    "Official position of the United States",
+    "Greek Orthodox and Melkite's own account",
+    "Syriac's own account",
+    "Kurdish's own account"
+   ],
+   "left_to_others": [
+    "crisis",
+    "conspiracy",
+    "civil war",
+    "liberated"
+   ],
+   "way_out": "place/palmyra"
   }
  }
 }
