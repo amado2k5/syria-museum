@@ -40,9 +40,9 @@ By this finding a helicopter dropped two yellow cylinders on two buildings where
 
 :: view Academic debate
 
-**Élizabeth Picard**, a political scientist, writes in 2025 that she prefers "revolutionary moment" to "revolt" or "uprising" {cite:picard-2025 paragraph 4}. For her the main danger was not that the country would break apart. It was that the bond between rulers and people, state and society, tore. The ruined economy and the flight of so many destroyed the "social contract" {cite:picard-2025 paragraphs 39 and 40}. She also points to the inertia of the international community {cite:picard-2025 paragraph 37}.
+**Élizabeth Picard**, a political scientist, prefers in 2025 the words "revolutionary moment" to "revolt" or "uprising" {cite:picard-2025 paragraph 4}. In that article the main danger was not that the country would break apart. It was that the bond between rulers and people, state and society, tore. The ruined economy and the flight of so many destroyed the "social contract" {cite:picard-2025 paragraphs 39 and 40}. It also points to the inertia of the international community {cite:picard-2025 paragraph 37}.
 
-**Cyril Roussel**, a geographer, uses another name: "guerre civile", civil war, from 2011 to 2024 {cite:roussel-2025 paragraph 4}. He worked from interviews, those in Syria from 2014 to 2024. He describes how people first gather in an enclave, are then shut in, and at last are driven out. His case is Afrin. In 2018 the Turkish army and its Syrian allies took it, and about 137,000 people were then displaced in and around Tell Rifaat. In December 2024 nearly 80,000 had to leave there too {cite:roussel-2025 paragraphs 20 to 24}.
+**Cyril Roussel**, a geographer, uses another name: "guerre civile", civil war, from 2011 to 2024 {cite:roussel-2025 paragraph 4}. The study rests on interviews, those in Syria from 2014 to 2024. It describes how people first gather in an enclave, are then shut in, and at last are driven out. Its case is Afrin. In 2018 the Turkish army and its Syrian allies took it, and about 137,000 people were then displaced in and around Tell Rifaat. In December 2024 nearly 80,000 had to leave there too {cite:roussel-2025 paragraphs 20 to 24}.
 
 :: view Official position of Syria
 
