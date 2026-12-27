@@ -10,7 +10,7 @@ In the 19th century Salamiyah lay in ruins. An Ottoman order of July 1849 seems 
 
 The order of these accounts is fixed and says nothing about their weight.
 
-:: view Ismaili's own account
+:: view The Ismaili community's own account
 
 **The Institute of Ismaili Studies** in London, a body of the community, carries the article "Salamiyya" by Farhad Daftary and J. H. Kramers. The Ismailis of Syria, it says, keep a tomb in the town as that of the imam 'Abdallah, who came there early in the 9th century. Since 1887 the Ismailis of Salamiyah have followed the imams who bear the title Aga Khan {cite:iis-salamiyya Salamiyya}.
 

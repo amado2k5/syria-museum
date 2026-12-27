@@ -34,7 +34,7 @@ In its view the way that French rule sorted the communities of Syria left its ma
 
 The museum has read no statement on the census by the authorities since December 2024.
 
-:: view Kurdish's own account
+:: view The Kurdish community's own account
 
 **A Kurd from a village of the governorate**, whose father was born there too, told Human Rights Watch: "They registered the names of everyone in each house". The list went to Damascus. "When the list came back, most of us became foreigners." The father lost Syrian nationality {cite:hrw-syria-1996 Denial of a nationality}. By many accounts, the report says, Kurds who had served in the army lost it, while families who paid bribes kept it {cite:hrw-syria-1996 Summary}. A Kurdish engineer said that the state gave the Arab settlers homes, weapons and seeds, in forty-one villages built from 1973 to 1975 {cite:hrw-syria-1996 Denial of a nationality}.
 
