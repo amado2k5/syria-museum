@@ -5,7 +5,7 @@ The last column holds the numbers of “Hand back” in one line.
 
 | ID | State | Pull request | Numbers |
 |---|---|---|---|
-| S-01 | open | | |
+| S-01 | taken (helper of phase B, since 2026-12-27) | | waits: manifest of own files and the import need the drives |
 | S-02 | open | | |
 | S-03 | open | | |
 | S-04 | open | | |

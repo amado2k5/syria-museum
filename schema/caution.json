@@ -1,7 +1,7 @@
 {
- "about": "Words in a description that ask for a second look before a record of a person or an event is printed. The thin slice has no record of the modern period.",
+ "about": "This museum leaves no person and no event out by the words of a description. “(?!)” matches nothing.",
  "keep": [],
- "person_desc": "\\b(?:convicted|accused|suspect)\\b",
- "person_occupation": "\\b(?:criminal)\\b",
- "event_desc": "\\b(?:attack|bombing)\\b"
+ "person_desc": "(?!)",
+ "person_occupation": "(?!)",
+ "event_desc": "(?!)"
 }

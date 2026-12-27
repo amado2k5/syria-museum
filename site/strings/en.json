@@ -220,5 +220,6 @@
  "notfound.search": "Search the museum",
  "story.views.note": "The museum shows each of these accounts with its own sources. It gives no verdict.",
  "story.written": "This gate was written by an AI model ({0}) on {1}, from the sources that the numbers name.",
- "places.count.none": "This museum has no place of it yet."
+ "places.count.none": "This museum has no place of it yet.",
+ "page.unwritten": "Its page is not written yet."
 }
