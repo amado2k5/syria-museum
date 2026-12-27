@@ -125,3 +125,9 @@
 /* A picture that stands beside the name of its place, and does not have the page to itself. */
 .pair:has(> .shown .from) .m-fig img { max-height: min(60vh, 26rem); }
 .lands .at-coast { margin-inline-start: max(3%, 1.4rem); }
+.mail { font-size: var(--s1); overflow-wrap: anywhere; }
+.give { list-style: none; border-bottom: 2px solid var(--rule); margin: 0; }
+.give li { max-width: none; display: flex; flex-wrap: wrap; align-items: center; gap: 0 24px; border-top: 2px solid var(--rule); padding-block: 4px; }
+.give a { font-size: 1rem; font-weight: 700; min-height: 44px; display: inline-flex; align-items: center; }
+.lands-count { grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr)); }
+.facts .big-n { font-size: var(--s1); font-weight: 700; }

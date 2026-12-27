@@ -67,6 +67,8 @@ Every other class keeps its page at `/<class>/<slug>/`. A topic of any other kin
 /pair/                              how two records are tied (the graph)
 
 /about/                             This museum
+/about/volunteer/                   Volunteer
+/about/donate/                      Donate
 /about/method/                      How this museum knows
 /about/sources/                     Sources and licences
 /about/data/                        Open data
@@ -705,7 +707,10 @@ number.
 
 | Address | Title | What it says |
 |---|---|---|
-| `/about/` | This museum | What it is, how many records, the way to the seven pages below |
+| `/about/` | This museum | What it is, how many records, the address for letters, |
+| | | the emblem, and the way to the nine pages below |
+| `/about/volunteer/` | Volunteer | What the museum lacks, each telling beside its count; safety; the address for letters |
+| `/about/donate/` | Donate | Where the money goes, what a gift does not buy, the seven ways to give |
 | `/about/method/` | How this museum knows | How this museum was made: AI agents built it under the direction of the |
 | | | founder of islam.museum, and the second reader of a page is an AI model. |
 | | | How a record is made, what a note number is, the labels and |
@@ -714,7 +719,8 @@ number.
 | `/about/data/` | Open data | The files, their terms and sizes, read from `/data/index.json` |
 | `/about/cite/` | Naming a page as a source | The form of a citation, with one page as the example |
 | `/about/access/` | Ways to read | The switch, the keyboard, the screen reader, what is known not to work |
-| `/about/privacy/` | Nothing is collected | No cookies, no accounts; the script `/.webmcp/bridge.js` of the host |
+| `/about/privacy/` | Nothing is collected | No cookies, no accounts; the script `/.webmcp/bridge.js` of the host; |
+| | | what happens with a letter, and with a gift |
 | `/about/colophon/` | Colophon | The typefaces with their licences, the engine, who built it, the source code |
 
 - **Data:** `store.byClass` for sources; `holdings` for keepers; `licenceName`, `textLicence`, `dataTermsLine`;
@@ -725,6 +731,15 @@ number.
   The way to report an error stands here.
 - **Title:** as in the table. **Description:** the first sentence of the page. **Card:** the museum's own.
 - **Without scripts:** the same. No part is filled by a script.
+- **The address for letters** is `syria@islam.museum`, for questions, comments, concerns, outreach and volunteering.
+  It stands on `/about/`, on both new pages, where an error can be reported, on the privacy page, and in the footer.
+- **Volunteer.** Each light course tells what is wanted: a missing town, a craft, a reader of an old script, a
+  community's own sources, a historian. The dark course shows the count that the build reads. The page asks nobody to
+  travel, to enter a dangerous or closed place, or to take a photograph where it is unsafe or forbidden. It takes no
+  side in the war.
+- **Donate.** The seven ways to give are those of islam.museum (`https://islam.museum/en/support/`), and the money goes
+  to the whole family. They stand in a dark course of their own, not in a pair, so that no state of the switch folds
+  them away. The same holds for the address for letters. `tests/give.test.ts` holds each address.
 
 ### 2.25 A wrong address
 
@@ -750,7 +765,12 @@ number.
 | 7 | Tell / Show / Both | the switch | stays, second line, full width |
 | 8 | the search field | `/search/` | a link "Search", first line |
 
-- **"Parts"** is a `<details>` element that opens the five words in a list. It works without a script.
+- **"Parts"** is a `<details>` element that opens the five words in a list. It works without a script. Under them stand
+  Volunteer, Shop and Donate, and then the emblem with the way to "This museum".
+- **The lintel** is a dark course on top of the header, from 768 px of width on a screen at least 480 px high. It holds
+  Volunteer (`/about/volunteer/`), Shop (`https://shop.islam.museum/`) and Donate (`/about/donate/`). These three are
+  no parts of the museum, so they do not stand among the five words. On a smaller screen they are inside "Parts".
+- **The emblem** stands before the name. It is decoration there: the name is the text of the link.
 - The word of the part where the visitor is carries `aria-current`: "page" on the landing page, "true" on a page
   below it. An object, a gate, a holder and a source belong to no header word, and none is marked.
 - The header is not fixed. It scrolls away with the page on every screen.
@@ -779,6 +799,10 @@ age of this page". It begins with neither the home page nor the class.
 
 | Word | Address |
 |---|---|
+| Volunteer | `/about/volunteer/` |
+| Shop | `https://shop.islam.museum/` |
+| Donate | `/about/donate/` |
+| This museum | `/about/` |
 | How this museum knows | `/about/method/` |
 | Sources and licences | `/about/sources/` |
 | Open data | `/about/data/` |
@@ -791,7 +815,8 @@ age of this page". It begins with neither the home page nor the class.
 | A pair | `/pair/` |
 | Lists A to Z | `/az/` |
 
-After these stand the line of the licences, the theme switch, and the links to islam.museum and to the sister
+The footer begins with the emblem, the name of the museum and the address for letters.
+After these words stand the line of the licences, the theme switch, and the links to islam.museum and to the sister
 museums that are live. The list of sisters comes from `family()`; no name is typed.
 
 ### Small things with a fixed place
@@ -873,6 +898,7 @@ No number is typed. Each stands in an element with `data-claim`, where the engin
 | "<n> collections of data" | sources of the kinds `dataset` and `museum-collection` | `data-sources` |
 | "<n> objects kept outside Syria" | `held_by`, and the fact `country` of the holder | new: `objects-abroad` |
 | "<n> objects whose keeper no source names" | `holdings()` | new: `objects-unnamed` |
+| the counts on `/about/volunteer/` | places by land, crafts, alphabets, groups | `records:<class>:…` |
 | "<n>" beside a land in an age | `count` of `chapterView` and `areaView` | none: it counts the list it leads to |
 | "<n> from this land" at a holder | the group `i-held_by-object` | none: the same |
 | "<n>" beside a letter | `count` of `azView` | none: the same |

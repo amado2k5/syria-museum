@@ -4,7 +4,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { drawingSvg, signSvg } from '../tools/static.mjs';
+import { drawingSvg, emblemSvg } from '../tools/static.mjs';
 import { stepSize, tokensCss } from '../tools/tokens.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -21,8 +21,15 @@ test('a size stands on the half pixel, and on the whole pixel on a television', 
 });
 
 test('the drawings of site/static/ are made from the data of the museum', () => {
-  assert.equal(text('site/static/favicon.svg'), signSvg());
+  assert.equal(text('site/static/favicon.svg'), emblemSvg());
   assert.equal(text('site/static/drawing.svg'), drawingSvg());
+});
+
+test('the icon for a telephone is a picture of 180 by 180 px without a transparent corner', () => {
+  const png = readFileSync(join(ROOT, 'site/static/apple-touch-icon.png'));
+  assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [180, 180]);
+  // The colour type of a PNG: 2 is colour without transparency.
+  assert.equal(png[25], 2);
 });
 
 test('no colour is typed in a stylesheet: each is a token', () => {
