@@ -5,7 +5,7 @@
    "id": "event/the-census-of-1962-in-al-hasakah",
    "reader": "Claude Opus 5.6, reader A",
    "date": "2026-12-27",
-   "saw": "87010c10e1b2ba09fdabe9b1480724b6daedfaf1d062075633eb2d08b7616d40",
+   "saw": "439313fb8b9f2c8960d4327d6043136d57948cfbba91fe0b1a88b424313e6daf",
    "answers": {
     "left_out": "gap-stated",
     "labels": "right-and-in-order",
@@ -13,7 +13,7 @@
     "hard_block": "no-organisation",
     "pictures": "no-picture"
    },
-   "note": "Opened for this reading: Human Rights Watch 1996 (Summary, Introduction, Denial of a nationality) and A/HRC/16/49/Add.2 paragraphs 45 to 50. Opened in the first reading and compared by notes: Benslama-Dabdoub pages 26 to 29, CRC/C/SR.361, A/HRC/17/25/Add.3, Kurdish Institute bulletin 313. All old faults that held the page are gone.",
+   "note": "The page text is unchanged; the record's new line on Syria was checked in Benslama-Dabdoub 2021 pages 26 and 27, opened again for it. Earlier readings: Opened for this reading: Human Rights Watch 1996 (Summary, Introduction, Denial of a nationality) and A/HRC/16/49/Add.2 paragraphs 45 to 50. Opened in the first reading and compared by notes: Benslama-Dabdoub pages 26 to 29, CRC/C/SR.361, A/HRC/17/25/Add.3, Kurdish Institute bulletin 313. All old faults that held the page are gone.",
    "second": {
     "reader": "Claude Opus 5.6, reader B",
     "date": "2026-12-27"
@@ -23,7 +23,7 @@
    "id": "event/the-war-in-syria-since-2011",
    "reader": "Claude Opus 5.6, reader A",
    "date": "2026-12-27",
-   "saw": "3e4cd6eaea2e545aa61fd0dccaaee6af35b546c186da9c869c3384f427653c43",
+   "saw": "d3b165452fd425fd5b8de412aa807b6e5279363566d137fc8782e1174e274503",
    "answers": {
     "left_out": "gap-stated",
     "labels": "right-and-in-order",
@@ -31,7 +31,7 @@
     "hard_block": "described-not-named",
     "pictures": "no-picture"
    },
-   "note": "Last look by diff from 62e77e7; the three points of the third reading are mended. Opened for it: A/HRC/36/55 pages 8 to 10. Opened in earlier readings today: A/HRC/36/55 pages 14 to 16; A/HRC/59/CRP.4 pages 1 to 3, 10 to 12, 14 to 16; A/HRC/61/CRP.7 pages 1, 2, 11 to 16; A/HRC/46/54 pages 2, 4 to 9, 11, 12; A/HRC/58/66 pages 2 and 3; Roussel in saved text.",
+   "note": "The page text is as in my last look; the record's new line on Syria was checked in A/HRC/46/54 pages 2 and 3, opened for it. Last look by diff from 62e77e7; the three points of the third reading are mended. Opened for it: A/HRC/36/55 pages 8 to 10. Opened in earlier readings today: A/HRC/36/55 pages 14 to 16; A/HRC/59/CRP.4 pages 1 to 3, 10 to 12, 14 to 16; A/HRC/61/CRP.7 pages 1, 2, 11 to 16; A/HRC/46/54 pages 2, 4 to 9, 11, 12; A/HRC/58/66 pages 2 and 3; Roussel in saved text.",
    "second": {
     "reader": "Claude Opus 5.6, reader B",
     "date": "2026-12-27"
