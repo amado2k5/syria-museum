@@ -83,19 +83,6 @@
   ]
  },
  {
-  "id": "Q55502",
-  "en": "Kingdom of Jerusalem",
-  "ar": "مملكة بيت المقدس",
-  "fr": "Royaume de Jérusalem",
-  "desc": "medieval Christian kingdom in the Middle East",
-  "sitelinks": 78,
-  "wiki_en": "Kingdom of Jerusalem",
-  "kind": [
-   "Crusader states",
-   "Q3024240"
-  ]
- },
- {
   "id": "Q134900605",
   "en": "Twelve-Day War",
   "ar": "حرب الاثني عشر يوما",
@@ -146,24 +133,6 @@
   "kind": [
    "Q198"
   ]
- },
- {
-  "id": "Q191369",
-  "en": "Ugarit",
-  "ar": "أوغاريت",
-  "fr": "Ougarit",
-  "desc": "ancient port city in northern Syria",
-  "sitelinks": 66,
-  "wiki_en": "Ugarit",
-  "kind": [
-   "Q133442",
-   "Q3024240",
-   "Q3241965"
-  ],
-  "coord": {
-   "lat": 35.601944,
-   "lon": 35.785556
-  }
  },
  {
   "id": "Q6286",
@@ -314,38 +283,6 @@
   ]
  },
  {
-  "id": "Q877875",
-  "en": "Palmyrene Empire",
-  "ar": "مملكة تدمر",
-  "fr": "Empire palmyrénien",
-  "desc": "breakaway state from the Roman Empire (270–273)",
-  "sitelinks": 46,
-  "wiki_en": "Palmyrene Empire",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 34.555,
-   "lon": 38.2675
-  }
- },
- {
-  "id": "Q146600",
-  "en": "Arab Kingdom of Syria",
-  "ar": "المملكة العربية السورية",
-  "fr": "royaume arabe de Syrie",
-  "desc": "former country",
-  "sitelinks": 45,
-  "wiki_en": "Arab Kingdom of Syria",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 33.51305555555555,
-   "lon": 36.29194444444445
-  }
- },
- {
   "id": "Q646322",
   "en": "Franco-Dutch War",
   "ar": "الحرب الفرنسية الهولندية",
@@ -356,23 +293,6 @@
   "kind": [
    "Q198"
   ]
- },
- {
-  "id": "Q283680",
-  "en": "Carchemish",
-  "ar": "كركميش",
-  "fr": "Karkemish",
-  "desc": "ancient city in Turkey / Syria",
-  "sitelinks": 44,
-  "wiki_en": "Carchemish",
-  "kind": [
-   "Q3024240",
-   "Q839954"
-  ],
-  "coord": {
-   "lat": 36.829722222222,
-   "lon": 38.015
-  }
  },
  {
   "id": "Q504172",
@@ -420,23 +340,6 @@
   "coord": {
    "lat": 31.0333,
    "lon": 35.6972
-  }
- },
- {
-  "id": "Q139708",
-  "en": "French Mandate for Syria and the Lebanon",
-  "ar": "الانتداب الفرنسي على سوريا ولبنان",
-  "fr": "mandat français en Syrie et au Liban",
-  "desc": "League of Nations mandate of France in the Middle East (1923–1946)",
-  "sitelinks": 43,
-  "wiki_en": "Mandate for Syria and the Lebanon",
-  "kind": [
-   "Q3024240",
-   "Q426759"
-  ],
-  "coord": {
-   "lat": 36.2,
-   "lon": 37.15
   }
  },
  {
@@ -543,23 +446,6 @@
   }
  },
  {
-  "id": "Q146885",
-  "en": "Second Syrian Republic",
-  "ar": "الجمهورية السورية الثانية",
-  "fr": "République syrienne",
-  "desc": "Republic between 1950 and 1963",
-  "sitelinks": 35,
-  "wiki_en": "Second Syrian Republic",
-  "kind": [
-   "Q7275",
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 35,
-   "lon": 38
-  }
- },
- {
   "id": "Q468293",
   "en": "First Barbary War",
   "ar": "حرب طرابلس",
@@ -617,22 +503,6 @@
   ]
  },
  {
-  "id": "Q625649",
-  "en": "Aram-Damascus",
-  "ar": "آرام دمشق",
-  "fr": "Aram-Damas",
-  "desc": "Aramaean state around Damascus in Syria, from the late 12th century BCE to 734 BCE",
-  "sitelinks": 32,
-  "wiki_en": "Aram-Damascus",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 33.513,
-   "lon": 36.292
-  }
- },
- {
   "id": "Q1842866",
   "en": "Battle of Aleppo",
   "ar": "معركة حلب",
@@ -646,23 +516,6 @@
   "coord": {
    "lat": 36.21666667,
    "lon": 37.16666667
-  }
- },
- {
-  "id": "Q130802",
-  "en": "Alawite State",
-  "ar": "دولة جبل العلويين",
-  "fr": "Territoire des Alaouites",
-  "desc": "former state in the French Mandate of Syria",
-  "sitelinks": 31,
-  "wiki_en": "Alawite State",
-  "kind": [
-   "Q3024240",
-   "Q107390"
-  ],
-  "coord": {
-   "lat": 35.52361111111111,
-   "lon": 35.791666666666664
   }
  },
  {
@@ -694,22 +547,6 @@
   "coord": {
    "lat": 36.889722222222,
    "lon": 38.355555555556
-  }
- },
- {
-  "id": "Q617218",
-  "en": "Yamhad",
-  "ar": "يمحاض",
-  "fr": "Yamhad",
-  "desc": "ancient Semitic kingdom centered on Ḥalab (Aleppo), Syria",
-  "sitelinks": 30,
-  "wiki_en": "Yamhad",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 36.2,
-   "lon": 37.15
   }
  },
  {
@@ -787,23 +624,6 @@
   "coord": {
    "lat": 35.991111111111,
    "lon": 43.343611111111
-  }
- },
- {
-  "id": "Q146872",
-  "en": "State of Aleppo",
-  "ar": "دولة حلب",
-  "fr": "État d'Alep",
-  "desc": "former country",
-  "sitelinks": 28,
-  "wiki_en": "State of Aleppo",
-  "kind": [
-   "Q3024240",
-   "Q107390"
-  ],
-  "coord": {
-   "lat": 36.2167,
-   "lon": 37.1667
   }
  },
  {
@@ -913,38 +733,6 @@
   ]
  },
  {
-  "id": "Q146880",
-  "en": "State of Syria",
-  "ar": "الدولة السورية",
-  "fr": "État de Syrie",
-  "desc": "former country (1925–1930)",
-  "sitelinks": 26,
-  "wiki_en": "State of Syria",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 33.513056,
-   "lon": 36.291944
-  }
- },
- {
-  "id": "Q481766",
-  "en": "Amurru kingdom",
-  "ar": "مملكة أمورو",
-  "fr": "Amurru",
-  "desc": "former country",
-  "sitelinks": 26,
-  "wiki_en": "Amurru kingdom",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 34.56972222,
-   "lon": 36.23194444
-  }
- },
- {
   "id": "Q849474",
   "en": "Battle of Qarqar",
   "ar": "معركة قرقور",
@@ -975,33 +763,6 @@
   "coord": {
    "lat": 33.512222222222,
    "lon": 36.298333333333
-  }
- },
- {
-  "id": "Q2096441",
-  "en": "Subartu",
-  "ar": "سوبارتو",
-  "fr": "Subartu",
-  "desc": "Bronze age city-state mentioned in the Armana Letters",
-  "sitelinks": 25,
-  "wiki_en": "Subartu",
-  "kind": [
-   "Q3024240"
-  ]
- },
- {
-  "id": "Q131355384",
-  "en": "Battle of Aleppo (2024)",
-  "ar": "معركة حلب",
-  "fr": "bataille d'Alep",
-  "sitelinks": 25,
-  "wiki_en": "Battle of Aleppo (2024)",
-  "kind": [
-   "Q178561"
-  ],
-  "coord": {
-   "lat": 36.21666666666667,
-   "lon": 37.166666666666664
   }
  },
  {
@@ -1050,23 +811,6 @@
   ]
  },
  {
-  "id": "Q146562",
-  "en": "State of Damascus",
-  "ar": "دولة دمشق",
-  "fr": "État de Damas",
-  "desc": "former country",
-  "sitelinks": 24,
-  "wiki_en": "State of Damascus",
-  "kind": [
-   "Q3024240",
-   "Q107390"
-  ],
-  "coord": {
-   "lat": 33.513,
-   "lon": 36.292
-  }
- },
- {
   "id": "Q233505",
   "en": "Second Barbary War",
   "ar": "حرب البربر الثانية",
@@ -1077,23 +821,6 @@
   "kind": [
    "Q198"
   ]
- },
- {
-  "id": "Q612952",
-  "en": "Bashan",
-  "ar": "باشان",
-  "fr": "Bachân",
-  "desc": "Biblical region in the Levant",
-  "sitelinks": 24,
-  "wiki_en": "Bashan",
-  "kind": [
-   "Q1620908",
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 33.017777777778,
-   "lon": 35.835833333333
-  }
  },
  {
   "id": "Q2503775",
@@ -1313,24 +1040,6 @@
   ]
  },
  {
-  "id": "Q12183911",
-  "en": "Syrian Federation",
-  "ar": "الاتحاد السوري",
-  "fr": "Fédération syrienne",
-  "desc": "former country",
-  "sitelinks": 21,
-  "wiki_en": "Syrian Federation",
-  "kind": [
-   "Q3024240",
-   "Q895526",
-   "Q43702"
-  ],
-  "coord": {
-   "lat": 36.2,
-   "lon": 37.15
-  }
- },
- {
   "id": "Q129124",
   "en": "Umayyad invasion of Gaul",
   "ar": "الفتح الإسلامي للغال",
@@ -1537,20 +1246,6 @@
    "lat": 36.566667,
    "lon": 37
   }
- },
- {
-  "id": "Q3175929",
-  "en": "Mirdasid dynasty",
-  "ar": "مرداسيون",
-  "fr": "Mirdassides",
-  "desc": "Arab dynasty",
-  "sitelinks": 17,
-  "wiki_en": "Mirdasid dynasty",
-  "kind": [
-   "Q164950",
-   "Q189898",
-   "Q3024240"
-  ]
  },
  {
   "id": "Q15884770",
@@ -1868,22 +1563,6 @@
   "kind": [
    "Q178561"
   ]
- },
- {
-  "id": "Q878717",
-  "en": "Bit Adini",
-  "ar": "بيت عديني",
-  "fr": "Bit Adini",
-  "desc": "former country",
-  "sitelinks": 14,
-  "wiki_en": "Bit Adini",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 36.7,
-   "lon": 38.083333333333336
-  }
  },
  {
   "id": "Q2603955",
@@ -2533,21 +2212,6 @@
   }
  },
  {
-  "id": "Q11909456",
-  "en": "Bit Agusi",
-  "ar": "بيت أغوسي",
-  "desc": "aramean kingdom in ancient near east (Syria, Arpad town)",
-  "sitelinks": 11,
-  "wiki_en": "Bit Agusi",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 36.4725,
-   "lon": 37.094722222222224
-  }
- },
- {
   "id": "Q20054768",
   "en": "Battle of Apamea",
   "ar": "معركة أفامية",
@@ -2972,23 +2636,6 @@
   ]
  },
  {
-  "id": "Q21075369",
-  "en": "Abarsal",
-  "ar": "أبرسال",
-  "fr": "Abarsal",
-  "sitelinks": 10,
-  "wiki_en": "Abarsal",
-  "kind": [
-   "Q15661340",
-   "Q3024240",
-   "Q133442"
-  ],
-  "coord": {
-   "lat": 36.113054,
-   "lon": 38.000883
-  }
- },
- {
   "id": "Q978261",
   "en": "Battle of Idlib",
   "ar": "معركة إدلب الأولى",
@@ -3120,21 +2767,6 @@
   "coord": {
    "lat": 36.75,
    "lon": 41.4
-  }
- },
- {
-  "id": "Q20241081",
-  "en": "Battle of Hasakah",
-  "ar": "معركة الحسكة",
-  "fr": "deuxième bataille de Hassaké",
-  "sitelinks": 9,
-  "wiki_en": "Battle of Hasakah (2015)",
-  "kind": [
-   "Q178561"
-  ],
-  "coord": {
-   "lat": 36.4833,
-   "lon": 40.75
   }
  },
  {
@@ -4427,22 +4059,6 @@
   ]
  },
  {
-  "id": "Q9713085",
-  "en": "Lordship of Gibelet",
-  "fr": "seigneurie du Gibelet",
-  "desc": "crusader territory in present-day Lebanon",
-  "sitelinks": 6,
-  "wiki_en": "Lordship of Gibeletto",
-  "kind": [
-   "Q3024240",
-   "Q196068"
-  ],
-  "coord": {
-   "lat": 34.12,
-   "lon": 35.6464
-  }
- },
- {
   "id": "Q16931475",
   "en": "Siege of Wasit",
   "ar": "حصار واسط 749-750",
@@ -4700,17 +4316,6 @@
    "lat": 36.07805556,
    "lon": -5.39916667
   }
- },
- {
-  "id": "Q5740166",
-  "en": "Abbasid Caliphate of Cairo",
-  "ar": "الخلافة العباسية في مصر",
-  "sitelinks": 5,
-  "kind": [
-   "Q3024240",
-   "caliphate",
-   "Q48349"
-  ]
  },
  {
   "id": "Q7097090",
@@ -5614,30 +5219,6 @@
   ]
  },
  {
-  "id": "Q25432445",
-  "en": "Alawite Territory",
-  "ar": "إقليم العلويين",
-  "fr": "territoire des Alaouites",
-  "sitelinks": 4,
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 35.52361111111111,
-   "lon": 35.791666666666664
-  }
- },
- {
-  "id": "Q27628590",
-  "en": "October 2016 Idlib Governorate clashes",
-  "ar": "اشتباكات محافظة إدلب أكتوبر 2016",
-  "sitelinks": 4,
-  "wiki_en": "October 2016 Idlib Governorate clashes",
-  "kind": [
-   "Q350604"
-  ]
- },
- {
   "id": "Q28073274",
   "en": "Siege of Wadi Barada",
   "ar": "حصار وادي بردى",
@@ -5746,21 +5327,6 @@
   "kind": [
    "Q178561"
   ]
- },
- {
-  "id": "Q108868568",
-  "en": "Syrian Republic under French mandate",
-  "ar": "الجمهورية السورية المنتدبة",
-  "fr": "République syrienne sous mandat français",
-  "sitelinks": 4,
-  "wiki_en": "Mandatory Syrian Republic",
-  "kind": [
-   "Q3024240"
-  ],
-  "coord": {
-   "lat": 33.516666666666666,
-   "lon": 36.3
-  }
  },
  {
   "id": "Q113549056",

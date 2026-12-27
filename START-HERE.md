@@ -44,7 +44,7 @@ them, and always set `MUSEUM_RAW=/Volumes/LaCie/syria-museum-raw` when you run a
   running), AIC (183), Cleveland (63), the Walters (45), the Gertrude Bell Archive (65 photographs); the rest of chain B
   and Wikimedia Commons (219 sets) queued; the ANS refused (decision 10).
 - Wikidata: 36,888 items in `index/wikidata/compact.jsonl.gz`; must-not-miss lists in `index/must-not-miss/` (70
-  states and dynasties, 1,110 ruler rows, and the top people, places, sites, events and works of the land).
+  states and dynasties, 1,175 ruler rows, and the top people, places, sites, events and works of the land).
 - Gazetteer: 5,554 places in `index/gazetteer/`, 4,781 with a point after the OCHA and OpenStreetMap join.
 - Modern: 31 FRUS volumes, the constitutions, the copyright law, UN links, the 2023 earthquake.
 - Catalogue: 278 web sources in `catalogue/web-sources.jsonl`, each resolved in
