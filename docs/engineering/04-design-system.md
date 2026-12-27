@@ -291,29 +291,29 @@ or with a caution flag, uses `/share.jpg`.
 
 ## 12. The land map
 
-Limestone and basalt: the stone is neutral, the relief is soft, the farmland is olive, and the water is a grey-green.
+Limestone: the stone is neutral by day and warm in the dark theme, the relief is soft, the farmland is olive, and the water is a grey-green.
 
 The file `site/map-styles.json` holds these colours for both themes. The engine draws the land with them
 (order E-09, `tools/maps/build-basemap.py`), and the moving map takes the colour of its places from it
-(`03-information-architecture.md`, section 2.23). The file is final, by decision E30 of the engine; no order changes it.
+(`03-information-architecture.md`, section 2.23). The file is final, by decision E30 of the engine; no order changes it. The dark colours are those of decision D17.
 
 | What it is | Name in the file | Light | Dark |
 |---|---|---|---|
-| The ground of the page | `background` | `#DFDCD4` | `#212325` |
-| Bare land, in shadow | `land.shadow` | `#BDB8AC` | `#141618` |
-| Bare land, flat | `land.flat` | `#D9D5CB` | `#2A2C2F` |
-| Bare land, in the light | `land.light` | `#F0EEE8` | `#45484C` |
-| Farmland, in shadow | `cultivated.shadow` | `#C3C6AC` | `#2A2F22` |
-| Farmland, flat | `cultivated.flat` | `#D0D3BA` | `#363C2B` |
-| Farmland, in the light | `cultivated.light` | `#DDE0CA` | `#454C37` |
-| Scrub | `scrub` | `#CDCDB9` | `#30332C` |
-| Built land | `built` | `#B9AFA0` | `#46423B` |
-| Wetland | `wetland` | `#B7CBBD` | `#2A403A` |
+| The ground of the page | `background` | `#DFDCD4` | `#574A3F` |
+| Bare land, in shadow | `land.shadow` | `#BDB8AC` | `#362F29` |
+| Bare land, flat | `land.flat` | `#D9D5CB` | `#4F453B` |
+| Bare land, in the light | `land.light` | `#F0EEE8` | `#6A5D50` |
+| Farmland, in shadow | `cultivated.shadow` | `#C3C6AC` | `#363A25` |
+| Farmland, flat | `cultivated.flat` | `#D0D3BA` | `#484D31` |
+| Farmland, in the light | `cultivated.light` | `#DDE0CA` | `#5B6143` |
+| Scrub | `scrub` | `#CDCDB9` | `#4B4937` |
+| Built land | `built` | `#B9AFA0` | `#706358` |
+| Wetland | `wetland` | `#B7CBBD` | `#38534B` |
 | Shallow water | `water_shallow` | `#9DB2B0` | `#2F5552` |
-| Deep water | `water_deep` | `#B3C6C5` | `#143534` |
-| Rivers | `river_line` | `#7E9793` | `#4B6B65` |
-| Canals | `canal_line` | `#A3B4B1` | `#35504C` |
-| The coast | `coast_line` | `#57514A` | `#827D73` |
+| Deep water | `water_deep` | `#B3C6C5` | `#173B3A` |
+| Rivers | `river_line` | `#7E9793` | `#7FA29A` |
+| Canals | `canal_line` | `#A3B4B1` | `#66847D` |
+| The coast | `coast_line` | `#57514A` | `#A69E90` |
 | A place on the map | `point` | `#1D6746` | `#74CFA4` |
 | Strength of scrub, a share of 1 | `scrub_strength` | 0.4 | 0.4 |
 | Strength of built land, a share of 1 | `built_strength` | 0.8 | 0.8 |
@@ -322,4 +322,5 @@ The file `site/map-styles.json` holds these colours for both themes. The engine 
 
 - A place has at least 3 to 1 against every layer of the land, the shadows included.
 - The picture of the land holds no border and no name.
-- The dark `background` still has the ground of the page before decision D14. The lead changes it with the file.
+- A name on the map, in `ink`, has at least 5.0 to 1 against every layer of the dark land.
+- In the dark theme the land is limestone in shade, near the ground of the page, and the water is darker than the land. Rivers, canals and the coast are lighter than both.

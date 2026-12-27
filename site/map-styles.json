@@ -27,27 +27,27 @@
     "point": "#1D6746"
   },
   "dark": {
-    "background": "#212325",
+    "background": "#574A3F",
     "land": {
-      "shadow": "#141618",
-      "flat": "#2A2C2F",
-      "light": "#45484C"
+      "shadow": "#362F29",
+      "flat": "#4F453B",
+      "light": "#6A5D50"
     },
     "cultivated": {
-      "shadow": "#2A2F22",
-      "flat": "#363C2B",
-      "light": "#454C37"
+      "shadow": "#363A25",
+      "flat": "#484D31",
+      "light": "#5B6143"
     },
-    "scrub": "#30332C",
+    "scrub": "#4B4937",
     "scrub_strength": 0.4,
-    "built": "#46423B",
+    "built": "#706358",
     "built_strength": 0.8,
-    "wetland": "#2A403A",
+    "wetland": "#38534B",
     "water_shallow": "#2F5552",
-    "water_deep": "#143534",
-    "river_line": "#4B6B65",
-    "canal_line": "#35504C",
-    "coast_line": "#827D73",
+    "water_deep": "#173B3A",
+    "river_line": "#7FA29A",
+    "canal_line": "#66847D",
+    "coast_line": "#A69E90",
     "coast_strength": 0.6,
     "relief_on_cultivated": 0.6,
     "point": "#74CFA4"
