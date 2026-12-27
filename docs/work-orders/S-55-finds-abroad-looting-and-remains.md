@@ -1,0 +1,112 @@
+# S-55 · Finds abroad, looting, and human remains
+
+| | |
+|---|---|
+| Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
+| Needs | S-09 |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/templates/record.ts` (`CARDS` alone), `schema/record-fixes.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| Model | Opus; both readers Opus |
+| Size | 7 pages and 1 card; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the row; the page on Dura-Europos is done and counts as the example |
+| Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
+
+## Goal
+
+Whoever sees a bust of Palmyra in another country can read here how it left, by the words of the museum that keeps it, the law of its day, and what is not known.
+
+## Read
+
+- “A framed page”, “A text and its citations” and “The proof of a content order” of this folder's README.
+- `docs/engineering/05-editorial-frames.md`, whole; the engine's `docs/engineering/08-editorial-method.md`, sections 2 to 7 and 9.
+- `docs/engineering/03-information-architecture.md`, section 2.18; `docs/engineering/02-journeys.md`, section 4.
+
+## Inputs
+
+- **The frame of this order:**
+
+1. **The row “The paintings of the synagogue of Dura-Europos; the finds of Palmyra, Ugarit, Mari and Tell Halaf abroad; looting since 2011; human remains from the tombs”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+   - Kind: G.
+   - The agreed core is taken from: each holder's own statement; the antiquities laws of the Mandate; UNESCO and police records.
+   - Perspectives, in this order: Holder's statement, in the agreed core; Academic consensus or debate; Official position of Syria.
+   - The museum's own words: excavated, divided under the law of <year>, exported, looted, returned.
+   - Left to those who use them: "gift"; "rescued"; "saved".
+
+- **Sources, by whose account they carry:** **Holders:** the Louvre (Q19675), whose collection pages give the way of entry of each object, for Ugarit, Mari and Palmyra; the Ny Carlsberg Glyptotek (Q1140507) and the open archive and diaries of Ingholt (`figshare`) for Palmyra; the Hermitage in Saint Petersburg for the stone with the tariff (look up its Q number), and the Istanbul Archaeology Museums (Q636978); the Vorderasiatisches Museum (Q542084), the British Museum (Q6373, refuses us: a link) and the Met for Tell Halaf; the records of S-05 with their numbers. Each holder is read on its own page, after its robots.txt, with the day. **Laws:** the Ottoman law of 1884; the High Commissioner's orders 207 of 1926 and 166 of 1933 (their texts are missing; Griswold tells of the first); Syria's decree 222 of 1963. **Scholars:** Griswold, Baird 2020, Casana and Laugier 2017, all sources of the slice; Oppenheim 1931 on his own division, `dertellhalafundd0010oppe`; the study by satellite, `articles/pmc/PMC5708659/`. **Police and return:** the statement of the court or office that seized or returned a thing, dated; the return of 23 objects from France in July 2026 is a source of the slice. **Syria:** the National Museums of Damascus (Q617254) and Aleppo (Q1164599) in their own words, dated (missing). A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
+- **Example, for the form and not for the lengths:** `content/en/topic/the-finds-of-dura-europos.md` is **the finished page of this kind:** read it whole, with its `.cites.json`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-finds-of-dura-europos-abroad.json` and its lines in `content/reviews/pages.json`. Two readers have passed it. Its two accounts have 226 and 53 words, so `proof.py views` refuses it.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards and their lines in `CARDS`; `content/reviews/pages.json`; `schema/record-fixes.json`; `site/addresses.lock`. A page without a record gets it by “Records by hand”, in `ingest/selected/finds-abroad-looting-and-remains.json` with the step `{ "name": "finds-abroad-looting-and-remains", "run": "selected", "stage": "library", "list": "finds-abroad-looting-and-remains" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
+
+## Steps
+
+1. Branch `wo/S-55-finds-abroad-looting-and-remains` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. Before you open a page of a holder, a state, a body, a community or a scholar on its own host, read the host's `robots.txt` in one command, look at the answer, and fetch the page in a later command: “A text and its citations” of this folder's README says which host is only linked.
+2. **Write these pages,** each as “A framed page” says:
+
+   | Record | Kind, `order` | Labels, in this order | Way out |
+   |---|---|---|---|
+   | `monument/dura-europos-synagogue`, “The paintings of the synagogue of Dura-Europos” (Q1577089) | G | `Academic consensus` or `Academic debate`; `Official position of Syria` | `place/dura-europos` |
+   | `topic/the-finds-of-palmyra-abroad`, “The finds of Palmyra in museums abroad” | G | the same | `place/palmyra` |
+   | `topic/the-finds-of-ugarit-abroad`, “The finds of Ugarit in museums abroad” | G | the same | `place/ugarit` |
+   | `topic/the-finds-of-mari-abroad`, “The finds of Mari in museums abroad” | G | the same | `place/mari` |
+   | `topic/the-finds-of-tell-halaf-abroad`, “The finds of Tell Halaf in museums abroad” | G | the same | `place/tell-halaf` |
+   | `topic/the-looting-of-sites-since-2011`, “The looting of sites since 2011” | G | the same | `period/the-republic` |
+   | `topic/human-remains-from-the-tombs-of-palmyra`, “Human remains from the tombs of Palmyra” | G | the same | `place/palmyra` |
+
+   Where S-04 or S-02 made the record under another id, that id stands, and the title above goes into `label` through `schema/record-fixes.json`: the label of the data is not the museum's.
+3. **Write these cards** in `content/tensions/`, each with `by`, `written`, `question`, `agreed`, `open` and `readings`, as “The readings of a tension card” says, and place each by a line of `CARDS` in `site/templates/record.ts` (record id to card; a record carries one card):
+
+   | Card | Readings, by the row of section 5 | Stands on |
+   |---|---|---|
+   | `the-division-of-finds-under-the-mandate.json`, “The division of finds under the Mandate: law or loss” | the laws of the time and the holders' statements, in `agreed`; `Academic debate`, two scholars by name; `Official position of Syria` | `topic/the-finds-of-ugarit-abroad`, because the page of Dura-Europos has a card already |
+4. **What binds each record to this land.** A record without `tie`, an age, an area or an edge to a place gets no page, and no check says so. Look at the record that an import made; where it is missing, write it by hand; where it has none of these, write the row:
+
+   | Record | Carries |
+   |---|---|
+   | `monument/dura-europos-synagogue` | `["located_in","place/dura-europos"]` |
+   | `topic/the-finds-of-palmyra-abroad` | `tie`: “They were found at Palmyra.” |
+   | `topic/the-finds-of-ugarit-abroad` | `tie`: “They were found at Ras Shamra.” |
+   | `topic/the-finds-of-mari-abroad` | `tie`: “They were found at Tell Hariri.” |
+   | `topic/the-finds-of-tell-halaf-abroad` | `tie`: “They were found at Tell Halaf.” |
+   | `topic/the-looting-of-sites-since-2011` | `tie`: “The sites that this page names lie in Syria.” |
+   | `topic/human-remains-from-the-tombs-of-palmyra` | `tie`: “They come from tombs of Palmyra.” |
+
+   A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
+5. Give each museum abroad that a page names a record of the class `holder`, by hand, with its Q number and its country, where S-01 and S-05 made none; an object that is only linked has no record.
+6. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
+7. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+
+## Rules of this order
+
+The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
+
+- The words of the row are the museum's words. No synonym is chosen for them.
+- No organisation that the hard block covers is named, quoted or pointed to, not in a note, a citation, a file name or a commit message. A source whose title or address names one is not cited.
+- “excavated, divided under the law of <year>, exported, looted, returned”: each only when a document says it. “gift”, “rescued” and “saved” belong to those who use them, or stand in a quoted number of a holder.
+- **“Holder's statement”** is no label. It stands in the agreed core, attributed and dated: “The record of the Louvre, read in <month and year>, says …”.
+- **The paintings of the synagogue show prophets: the text is full, and no picture of them is shown, linked or described face by face.** The page says that the museum shows none, and why.
+- The Tell Halaf statues that burned in Berlin in 1943 and were put together again: by the holder's words, with the count and who counted.
+- Looting: by satellite studies and court papers, by period and by who held the area, as the study says. No price, no route, no dealer who may be living, no place that a looter could use.
+- Human remains: words, no photograph, no link to a picture of them. The page says who keeps them and who has asked for them.
+
+**Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
+
+- a holder's page has changed since the harvest: cite the page as read, with its day;
+- an object of S-05 has a gap in its provenance after 1970: name the gap in the holder's words, and ask before calling it anything;
+- a study of looting names a blocked organisation in its title.
+- the two readers give different answers to one of the five questions, twice in a row.
+
+## Done when
+
+| Command | Result |
+|---|---|
+| `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
+| `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
+| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 7 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/monument/dura-europos-synagogue.md content/en/topic/the-finds-of-palmyra-abroad.md content/en/topic/the-finds-of-ugarit-abroad.md content/en/topic/the-finds-of-mari-abroad.md content/en/topic/the-finds-of-tell-halaf-abroad.md content/en/topic/the-looting-of-sites-since-2011.md content/en/topic/human-remains-from-the-tombs-of-palmyra.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-55-five.md 35` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 2: Order 207 of 1926 is tied to a division only by a source that ties them. Test 5: that order is known through Griswold, and the page says so. |
+| `for p in monument/dura-europos-synagogue topic/the-finds-of-palmyra-abroad topic/the-finds-of-ugarit-abroad topic/the-finds-of-mari-abroad topic/the-finds-of-tell-halaf-abroad topic/the-looting-of-sites-since-2011 topic/human-remains-from-the-tombs-of-palmyra; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines. Where an import made the record, use its id |
+| `npm run check:built` | passes; it holds the pages of the kinds A, B and C to the quiet page, without a card with a picture and without a picture as decoration |
+| `node .engine/bin/museum.ts check depiction` | passes: no picture stands on the page of the synagogue |
+| “The proof of a content order” of this folder's README | all rows |
+
+## Hand back
+
+“Hand back, in every order” of this folder's README. Also: for each page: its accounts, each with its source; the accounts that are missing and why; the answers of both readers; the last page read of each source that ends in a judgment or a count.

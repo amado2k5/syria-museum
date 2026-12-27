@@ -1,0 +1,539 @@
+# The work orders of Two Stones, the museum of Syria
+
+This folder holds 59 work orders that turn the thin slice into the whole museum: 9 for its foundation (A), 45 for its content (B)
+and 5 for the opening and after it (C). Whoever takes an order needs that order, this file, and the documents that the order names, and nothing else.
+
+The rules of `docs/work-orders/README.md` of the engine apply to every order. `docs/engineering/05-editorial-frames.md` stands above every order:
+its words are used to the letter. An order that begins writes its line in `STATE.md`; a question goes into `QUESTIONS.md`.
+
+## All orders, in the order of work
+
+“Needs” names orders of this folder (S), orders of the engine (E), engine commands that are still on their way, and answers. The full
+wording stands in the head of each order.
+
+| ID | Title | Needs | May run beside | Model | Second reader | Size |
+|---|---|---|---|---|---|---|
+| S-01 | [The base lists](S-01-base-lists.md) | the thin slice (merged as `75986ed`) | nothing: every other order of this folder waits for it | Sonnet | no | 16 ages, 5 lands, 14 governorates, 21 holders, 42 sources; 71 files of the slice (counted with … |
+| S-02 | [Places: the gazetteer](S-02-places.md) | S-01; E-01 | S-08; both write `ingest/order.json` (“Files that several orders write”) | Sonnet | no | Measured on 26 December 2026 in `index/wikidata/compact.jsonl.gz` (36,888 items): 15,185 items … |
+| S-03 | [islam.museum's records of this land](S-03-islam-museum-records.md) | S-02; E-02; the engine command `museum private:check` (the engine's pull request “points of the slices”, not merged on 26 December 2026) | S-08; both write `ingest/order.json` (“Files that several orders write”) | Haiku | no | 709 records at the commit named below (`contracts/im.md`, section 8); 18 of them have a … |
+| S-04 | [States, rulers, persons, events and works](S-04-states-rulers-persons.md) | S-03; E-03; the engine command `museum private:check` (the engine's pull request “points of the slices”, not merged on 26 December 2026) | S-08; both write `ingest/order.json` (“Files that several orders write”) | Sonnet | yes | Measured on 26 December 2026 in `index/must-not-miss/summary.json`: 70 states and dynasties, … |
+| S-05 | [Objects from the open collections](S-05-objects.md) | S-04; E-13 | S-08; both write `ingest/order.json` (“Files that several orders write”) | Sonnet | yes | Measured on 26 December 2026, in records of holders: `met` 1,327, `rijksmuseum` 444 files, … |
+| S-06 | [Pictures](S-06-pictures.md) | S-05; E-14; the engine from `2bf1a25` on, with `museum flags:lock` and the rule of `tools/safety/pictures/rule.ts` | S-07 and S-08; all three write `ingest/order.json` (“Files that several orders write”) | Sonnet for the import; Opus for every look | yes | Measured on 26 December 2026: pictures in the harvest: `met` 1,326, `princeton` 239, … |
+| S-07 | [Roads, pilgrims and railways](S-07-routes.md) | S-02; E-12 | S-03 to S-06; all write `ingest/order.json` (“Files that several orders write”) | Sonnet | no | Measured on 26 December 2026: Itiner-e has 294 segments inside Syria; `contracts/routes.md` … |
+| S-08 | [The library: books, articles, inscriptions](S-08-library.md) | S-01; E-10; E-11 | S-02 to S-07; all write `ingest/order.json` (“Files that several orders write”) | Sonnet | no | Measured on 26 December 2026: 400 Arabic volumes (`aco`, 1,189 paths), 7,538 paths of … |
+| S-09 | [Flags, gaps, and the sharing out of the accounts](S-09-flags-and-gaps.md) | S-03; S-04; S-05; S-06; S-07; S-08; the engine from `2bf1a25` on, with `museum flags:lock` | nothing: it reads every record | Sonnet; the second reader Opus | yes | every record of `data/`, counted with `wc -l data/*/*.jsonl`; estimated 14,000 to 20,000 after … |
+| S-10 | [Age 1: The first villages](S-10-the-first-villages.md) | S-09 | every other order of group B; shared files in its head | Opus | no | estimated: 8 to 20 accounts, from 14 sites of the check lists; no person of this age has a … |
+| S-11 | [Age 2: The first cities](S-11-the-first-cities.md) | S-09 | every other order of group B; shared files in its head | Opus | no | estimated: 10 to 25 accounts, from 15 names of the check lists. |
+| S-12 | [Age 3: The Amorite kingdoms](S-12-the-amorite-kingdoms.md) | S-09 | every other order of group B; shared files in its head | Opus | no | estimated: 10 to 20 accounts, from 7 persons and 10 places of the check lists. |
+| S-13 | [Age 4: Ugarit and the great powers](S-13-ugarit-and-the-great-powers.md) | S-09 | every other order of group B; shared files in its head | Opus | yes | estimated: 12 to 25 accounts, from 5 persons, 14 places and 1 battle of the check lists, and … |
+| S-14 | [Age 5: Aramaean and Neo-Hittite kingdoms](S-14-aramaean-and-neo-hittite-kingdoms.md) | S-09 | every other order of group B; shared files in its head | Opus | no | estimated: 10 to 20 accounts, from 3 persons and 12 places of the check lists. |
+| S-15 | [Age 6: Assyrian, Babylonian and Persian rule](S-15-assyrian-babylonian-and-persian-rule.md) | S-09 | every other order of group B; shared files in its head | Opus | no | estimated: 6 to 14 accounts; the check lists name no person who died in this age, so most … |
+| S-16 | [Age 7: The Seleucid kingdom](S-16-the-seleucid-kingdom.md) | S-09 | every other order of group B; shared files in its head | Opus | no | estimated: 20 to 35 accounts, from 17 persons and 9 places of the check lists. |
+| S-17 | [Age 8: Roman, and Palmyra](S-17-roman-and-palmyra.md) | S-09 | every other order of group B; shared files in its head | Opus | yes | estimated: 45 to 70 accounts, from 50 persons of the check list, 16 places, 9 buildings and … |
+| S-18 | [Age 9: Late Roman and Byzantine](S-18-late-roman-and-byzantine.md) | S-09 | every other order of group B; shared files in its head | Opus | yes | estimated: 30 to 50 accounts, from 38 persons, 17 places and buildings and 2 battles of the … |
+| S-19 | [Age 10: The coming of Muslim rule and the Umayyad caliphate at Damascus](S-19-the-umayyad-caliphate-at-damascus.md) | S-09; S-54b for the links, which wait until those pages are read | every other order of group B; shared files in its head | Opus | yes | estimated: 60 to 110 accounts: the check list has 225 persons who died in these years, most of … |
+| S-19a | [Age 11: Abbasids, Hamdanids, Fatimids and Seljuks](S-19a-abbasids-hamdanids-fatimids-and-seljuks.md) | S-09 | every other order of group B; shared files in its head | Opus | yes | estimated: 35 to 60 accounts, from 97 persons of the check list, 5 dynasties and 3 battles. |
+| S-19b | [Age 12: Crusaders, Zengids and Ayyubids](S-19b-crusaders-zengids-and-ayyubids.md) | S-09 | every other order of group B; shared files in its head | Opus | yes | estimated: 45 to 75 accounts, from 92 persons of the check list, 16 castles and mosques and 9 … |
+| S-19c | [Age 13: Mamluk](S-19c-mamluk.md) | S-09 | every other order of group B; shared files in its head | Opus | yes | estimated: 35 to 55 accounts, from 57 persons of the check list, 8 buildings and 8 battles. |
+| S-19d | [Age 14: Ottoman](S-19d-ottoman.md) | S-09; S-50a for the links, which wait until its pages are read | every other order of group B; shared files in its head | Opus | yes | estimated: 50 to 85 accounts, from 81 persons of the check list, 14 buildings and the objects … |
+| S-19e | [Age 15: Faisal's kingdom and the French Mandate](S-19e-faisals-kingdom-and-the-french-mandate.md) | S-09; S-50a and S-51 for the links, which wait until those pages are read | every other order of group B; shared files in its head | Opus | yes | estimated: 45 to 80 accounts, from 89 persons of the check list who died from 1918 to 1945 or … |
+| S-19f | [Age 16: The Republic](S-19f-the-republic.md) | S-09; S-50b, S-50c, S-51 and S-52 for the links, which wait until those pages are read | every other order of group B; shared files in its head | Opus | yes | estimated: 60 to 120 accounts. The check list has 676 persons who died in 1946 or later or may … |
+| S-20 | [The land “The north”](S-20-the-north.md) | S-09 | every other order of group B; shared files in its head | Opus | no | estimated: 70 to 100 accounts of places. |
+| S-21 | [The land “The south”](S-21-the-south.md) | S-09 | every other order of group B; shared files in its head | Opus | yes | estimated: 70 to 100 accounts of places. |
+| S-22 | [The land “The coast”](S-22-the-coast.md) | S-09 | every other order of group B; shared files in its head | Opus | no | estimated: 35 to 55 accounts of places. |
+| S-23 | [The land “The Orontes”](S-23-the-orontes.md) | S-09 | every other order of group B; shared files in its head | Opus | no | estimated: 45 to 65 accounts of places. |
+| S-24 | [The land “The east”](S-24-the-east.md) | S-09 | every other order of group B; shared files in its head | Opus | no | estimated: 50 to 75 accounts of places. |
+| S-30a | [Communities 1: Ismaili, Druze, Alawite, Twelver Shi'i, Sunni](S-30a-ismaili-druze-alawite-shii-sunni.md) | S-09 | every other order of group B but S-30a to S-30c: one after the other | Opus; both readers Opus | yes | 5 pages of 400 to 700 words |
+| S-30b | [Communities 2: Greek Orthodox and Melkite, Syriac, Armenian, Maronite, Jewish](S-30b-orthodox-melkite-syriac-armenian-maronite-jewish.md) | S-09; S-30a, because all three write `ingest/selected/communities.json` | every other order of group B but S-30a to S-30c: one after the other | Opus; both readers Opus | yes | 5 pages of 400 to 700 words |
+| S-30c | [Communities 3: Kurdish, Yazidi, Turkmen, Circassian, Palestinian, the Druze of the Golan](S-30c-kurdish-yazidi-turkmen-circassian-palestinian-golan.md) | S-09; S-30b, because all three write `ingest/selected/communities.json` | every other order of group B but S-30a to S-30c: one after the other | Opus; both readers Opus | yes | 6 pages of 400 to 700 words |
+| S-31 | [Alphabets, scripts and the rail](S-31-alphabets.md) | S-08; S-09 | every other order of group B | Opus for the texts; Sonnet for the records and the letter tables | yes | 12 pages of scripts, the rail, 1 card |
+| S-32 | [Crafts](S-32-crafts.md) | S-05; S-06; S-09 | every other order of group B | Opus | no | 8 to 12 pages of crafts, by a count |
+| S-40 | [Gates: the first gate, and the choice of the next nineteen](S-40-stories.md) | S-09; S-07 for the roads | every other order of group B | Opus | no | 30 candidates, 19 chosen by a rule |
+| S-40a | [Gates 1 to 6](S-40a-gates-1-to-6.md) | S-40 | every other order of group B | Opus | no | Six gates of 600 to 1,200 words |
+| S-40b | [Gates 7 to 12](S-40b-gates-7-to-12.md) | S-40 | every other order of group B | Opus | no | Six gates of 600 to 1,200 words |
+| S-40c | [Gates 13 to 19](S-40c-gates-13-to-19.md) | S-40 | every other order of group B | Opus | no | Seven gates of 600 to 1,200 words |
+| S-50a | [The states of the Mandate, the revolt and the shelling; 1860, the famine and 1915](S-50a-the-mandate-1860-and-1915.md) | S-09 | every other order of group B | Opus; both readers Opus | yes | 6 framed pages |
+| S-50b | [The census of 1962, and Hama in February 1982](S-50b-the-census-of-1962-and-hama-1982.md) | S-09 | every other order of group B | Opus; both readers Opus | yes | 2 framed pages, 1 card |
+| S-50c | [What was destroyed: Palmyra, Aleppo, Bosra, the limestone villages and the Crac](S-50c-what-was-destroyed.md) | S-09 | every other order of group B | Opus; both readers Opus | yes | 3 framed pages |
+| S-51 | [The Golan, and the Sanjak of Alexandretta](S-51-the-golan-and-alexandretta.md) | S-09 | every other order of group B | Opus; both readers Opus | yes | 2 framed pages, 1 card |
+| S-52 | [The war since 2011, December 2024, and the killings of 2025](S-52-the-war-since-2011.md) | S-09 | every other order of group B | Opus; both readers Opus | yes | 4 framed pages, 1 card |
+| S-53 | [Peoples for whom the museum has no label yet](S-53-peoples-without-a-label.md) | S-30a; S-30b; S-30c | every other order of group B | Opus; both readers Opus | yes | 6 to 12 records; pages by their sources |
+| S-54a | [Places of belief: John the Baptist, Paul, Abel, the cave on Qasiyun, Abraham](S-54a-places-of-belief.md) | S-09 | every other order of group B | Opus; both readers Opus | yes | 5 framed pages |
+| S-54b | [Siffin, Mu'awiya, the house of 'Ali, Sayyida Zaynab, and the castles of the Ismailis](S-54b-siffin-the-umayyads-and-the-castles.md) | S-09 | every other order of group B | Opus; both readers Opus | yes | 5 framed pages, 1 card |
+| S-55 | [Finds abroad, looting, and human remains](S-55-finds-abroad-looting-and-remains.md) | S-09 | every other order of group B | Opus; both readers Opus | yes | 7 framed pages, 1 card |
+| S-60 | [The maps](S-60-maps.md) | S-02; E-09; OpenStreetMap extract | every order of groups A and B after S-02; it changes no record | Sonnet | no | frame `[33.5, 30.7, 44.5, 38.9]`, the edge of `contracts/maps.md`, zooms 4 to 12; the number … |
+| S-61 | [Search](S-61-search.md) | S-09; S-31 for the letters | every other order of group B | Sonnet | no | 50 guides, 12 typed queries and 40 known people (the floors that S-71 sets), and a list of 200 … |
+| S-62 | [The graph and the pair](S-62-graph.md) | S-09 | every other order of group B | Haiku | no | the number of records after S-09; limits 170,000 nodes and 340,000 relations (85% is 144,500 … |
+| S-63 | [The home page, the wall and the landing pages](S-63-landing-pages-and-home.md) | S-10 to S-19f; S-20 to S-24 | S-50a to S-55, S-61, S-62 | Opus for the words; Sonnet for the templates | no | 9 landing pages (`/`, `/course/`, `/place/`, `/script/`, `/topic/`, `/person/`, `/gate/`, … |
+| S-64 | [The pages about the museum](S-64-pages-about-the-museum.md) | S-06; S-08; S-09; S-60 for the credits of the maps | every other order of group B | Opus; the reader Opus | yes | 8 pages, counted from section 2.24 of the information architecture: `/about/` and seven below … |
+| S-65 | [The lines of the fourteen governorates](S-65-the-lines-of-the-governorates.md) | S-02; S-05; S-09; engine command `museum unit-lines` | every other order of group B | Opus; the reader Sonnet | yes | 224 entries: 14 governorates by 16 ages |
+| S-70 | [Every screen and every reader](S-70-every-screen-and-every-reader.md) | all of group B | nothing: it reads and repairs the whole site | Sonnet; Opus for what a screen reader hears | no | 378 looks: 27 pages, 7 screens, 2 themes |
+| S-71 | [Ready to open](S-71-ready-to-open.md) | S-70 | nothing | Sonnet; the reader Opus | yes | 8 journeys, 7 workflows, the launch checks |
+| S-72 | [After the founder's first deploy](S-72-after-the-first-deploy.md) | S-71; the founder's first deploy to production | S-81 | Sonnet | no | one deploy; a second one of at most 50 changed files |
+| S-80 | [The final import](S-80-final-import.md) | S-09; S-65; `HARVEST-STATUS.md` gives Syria as FINAL | S-70 to S-72 wait for it when it starts first; else nothing | Sonnet; Opus for the looks and the reader | yes | the difference between the count of that day and the counts in the pull requests of S-02 to … |
+| S-81 | [A second language, proved on ten pages](S-81-second-language.md) | S-63; question 1 of the README | S-72; S-80 | Opus; the reader Opus, and a person who speaks the language if the founder names one | yes | 10 pages and the strings of `site/strings/en.json` (counted with `grep -c '": "' … |
+
+## What can run at the same time
+
+- **First S-01, alone.** Then **S-02**; beside it **S-08**, as soon as E-10 and E-11 are merged. **S-07** follows S-02 and may run beside S-03 to S-06.
+- **S-03, S-04, S-05 and S-06 run one after the other,** because each reads the records of the one before. They and S-02, S-07 and S-08 all write
+  `ingest/order.json`, `ingest/stamps.json` and `ingest/state.json`: whoever merges second runs the import again on the new `main`.
+- **S-09 stands alone.** Nobody writes an account before it is merged.
+- **After S-09 the orders of ages, lands, communities, scripts, crafts and frames may run beside each other.** Each touches only its own texts.
+  Some files are shared: “Files that several orders write” names them and says who waits. Merge `main` before the pull request.
+- **S-30a, S-30b and S-30c run one after the other:** all three write `ingest/selected/communities.json`. S-53 follows them.
+- **Good first orders of group B:** S-17 (the slice is its base), S-20 and S-21 (the most records), S-30a (the Ismaili page is the example of kind D), S-51 (its words
+  stand on the south and on every map), S-31.
+- **Best after others:** S-19 after S-54b; S-19d after S-50a; S-19e after S-50a and S-51; S-19f after S-50b, S-50c, S-51 and S-52; the page on the Druze of the Golan in S-30c after S-51;
+  S-40a to S-40c after S-40; S-63 after all ages and lands; S-64 after S-60; S-65 as late as it can, because every record that comes after it can turn a “none” into a line.
+- **S-70, S-71 and S-72 stand at the end, one after the other.** S-80 runs when the harvest is FINAL and S-65 is merged, but not while S-70 or S-71 is open; its
+  last step, `check:launch`, waits for every order that fills a floor (the table in S-71).
+- **The machine is shared:** one full build or one import at a time on it. Writing and reading can go on beside.
+
+## Open for the founder
+
+Three questions. The founder's decisions of 26 December 2026 (E25 in the engine) are not asked again; the seven sentences of section 4 of the frames, the head of state
+by office only, and the words for Hama in 1982 are among them. Until an answer is there, the stricter reading holds, as each row says.
+
+| No. | Question | Answers to choose from | Waits | Until the answer |
+|---|---|---|---|---|
+| 1 | Which language comes first after English? The concept names none. | (a) Arabic: the lead's advice. (b) Kurdish (Kurmanji) or Armenian. (c) None before the museum has been open for some months. | S-81 | English alone; every name in its own tongues. |
+| 2 | May somebody write to institutions in the founder's name? The ground work names these cases: Yale, the Syrian Heritage Archive Project, Manar al-Athar, Ifpo, the Directorate-General of Antiquities and Museums, Harvard Dataverse and UNOSAT, for permission; two resolutions of the UN Security Council that the harvest holds back until their terms are clear; two files of the Ingholt archive above 2 GB. | (a) The founder writes to those that they choose. (b) A letter is drafted for each, and the founder sends it. (c) Nobody writes. | nothing | Links only. Nobody writes to anybody. |
+| 3 | From which source are two lines drawn: the lines at the Golan (the armistice line of 1949, the line of 1967, the area of separation of 1974), and the boundary of the Sanjak of Alexandretta before 1939? The harvest has no UN geodata with clear terms, and no measured boundary of the Sanjak. | (a) From the UN's own geodata, after its terms are cleared in writing, and from a scanned map of the Mandate that is free. (b) From the public-domain data of the United States Department of State, compared with the UN's map. (c) No line, for good: the note alone. | S-60 and S-51, for the lines only | No line is drawn. “The note on the Golan” stands on every map. |
+
+**Settled on 26 December 2026 by the lead, and written into the orders:** the order of the accounts for the kinds D, E, F and G, as the rows of the frames now have it (decision E28);
+“The war in Syria since 2011” is the example page of kind C (S-52), the Ismailis are that of kind D (S-30a); the gates are chosen by count (S-40); a people with a published source of
+its own gets a label (S-53); this museum leaves nobody out by a word of a description (S-01); no page has notes in its margin and no age has a seal.
+
+## Passages that several orders share
+
+An order points to a passage by its heading. The passage then belongs to the order, word for word.
+
+### The engine
+
+`museum.json` names the engine by a commit, `6d8aa989bb41d7e078ba88130f44178679a56392`. `npm run engine` accepts only a version such as `v1.2.3`, and on 26 December
+2026 the engine had no version: the command stops with “engine.ref must be a version like v1.2.3.” So, until the engine has one:
+
+```sh
+git clone https://github.com/amado2k5/museum-engine.git ../engine
+git -C ../engine checkout 2bf1a25   # or a later commit of main that holds the engine orders which your order needs
+ln -s ../engine .engine
+```
+
+`.engine` is ignored by git. The pin in `museum.json` (`engine.ref`, `engine.sha`) is moved by the lead for all museums together: no order changes it. Once it names a
+version, `npm run engine` is used. `museum <command>` in an order means `node .engine/bin/museum.ts <command>`.
+
+`flags:lock` came with `2bf1a25`. These were not in the engine's `main` on 26 December 2026; they stand in the pull request “points of the slices” (decision E29): the commands `private:check`,
+`unit-lines` and `publish:plan`, the files `ingest/alt.json` and `ingest/unit-lines.json`, the key `record` of a unit, `contested` for persons and events, and data files under share-alike
+licences. An order whose head names one of them waits for it. The engine's `docs/runbook.md` says there, under “When a museum takes a new version of the engine”, what the museum does first.
+An order after S-09 that imports runs `private:check` and `flags:lock`.
+
+### Work folders
+
+Every command that imports needs these. `<id>` is the order's id in small letters, for example `s-02`.
+
+```sh
+export MUSEUM_WORK=/Volumes/country-build/work/<id>/syria
+export MUSEUM_RAW=/Volumes/LaCie/syria-museum-raw
+export MUSEUM_OWN_RAW=/Volumes/country-build/work/syria/own
+export MUSEUM_PRIVATE=/Volumes/LaCie/country-museums/private
+export PLAYWRIGHT_SKIP_BROWSER_GC=1
+mkdir -p "$MUSEUM_WORK"
+```
+
+- `MUSEUM_RAW` is read only. Nothing is ever written, moved or deleted there.
+- `MUSEUM_OWN_RAW` holds the 71 files that the slice opened. The museum has no `ingest/own-manifest.jsonl` yet: S-01 writes it.
+- `MUSEUM_PRIVATE` is read by the engine's tools alone. Never open, print or copy a file of it.
+
+### Count the harvest
+
+The later line of a path wins. The command prints number, source, kind and licence class, and then the sum.
+
+```sh
+timeout 110 python3 -I -c '
+import json,glob,os,collections,sys
+last={}
+for f in sorted(glob.glob(sys.argv[1]+"/manifests/harvest_manifest*.jsonl")):
+    if os.path.basename(f).startswith("._"): continue
+    for l in open(f,encoding="utf-8"):
+        if l.strip():
+            d=json.loads(l); last[d.get("local_path")]=d
+c=collections.Counter((d.get("source"),d.get("kind"),d.get("license_class")) for d in last.values())
+for k,n in sorted(c.items(),key=lambda x:str(x[0])): print(n,*k,sep="\t")
+print(len(last),"paths")' /Volumes/LaCie/syria-museum-raw
+```
+
+Counted on 27 December 2026 at 00:58 UTC, in 55 manifest files, while the harvest was growing: **18,572 paths.** It is a snapshot: count again.
+
+| `source` | Paths | What |
+|---|---|---|
+| `openarabicpe` | 7,538 | `dataset-file`, `cc-by-sa`: Arabic journals of the late Ottoman time |
+| `met` | 2,653 | 1,326 `image`, 1,327 `metadata`, all `cc0` |
+| `aco` (Arabic Collections Online) | 1,189 | 400 `book-pdf`, 389 `marcxml`, 400 `metadata`, all `pd` |
+| `wikisource`, `wikisource-ar` | 1,032 | 510 `html` and 510 `wikitext`, `cc-by-sa`; 12 `file`, `official` |
+| `frus`, `historyatstate` | 778 | documents of the United States Department of State, `cc0` |
+| `syriaca` | 679 | `dataset-file`, `cc-by` |
+| `iiif` | 629 | 628 `page-image`, 1 `metadata`, all `pd` |
+| `princeton` | 489 | 239 `image`, 239 `metadata`, `pd`; 11 `read-only` |
+| `rijksmuseum` | 444 | `metadata`, `cc0` |
+| `usgs` | 389 | 387 `pd`, 2 `us-gov` |
+| `berlin-muenzkabinett` | 316 | 158 `image`, `pdm`; 158 `metadata`, `cc-by-sa` |
+| `edh` (Heidelberg's inscriptions) | 300 | 294 `epidoc-xml`, 5 `dataset-file`, 1 `metadata`, all `cc-by-sa` |
+| `cleveland` | 275 | 135 `image`, 140 `metadata`, all `cc0` |
+| `nasa` | 203 | 41 `image`, 80 `caption`, 82 `image-metadata`, all `us-gov` |
+| `aic` (Chicago) | 183 | `metadata`, `cc0` |
+| `wellcome` | 167 | 47 `image` `pdm`, 35 `image` `cc-by`, 85 `metadata` `cc0` |
+| `zenodo` | 147 | 145 `cc-by`, 2 `cc-by-sa`: read the line of each file |
+| `gertrude-bell` | 131 | 65 `image`, 66 `metadata`, all `cc-by-sa` |
+| `mia` (Minneapolis) | 117 | `metadata`, `cc0` |
+| `pcl-maps` | 101 | 22 `pd`, 79 `us-gov` |
+| `hdx` | 99 | 85 under open terms (`cc-by`, `cc-by-sa`, `cc0`), 12 `odbl`, and 2 `withdrawn`, which are not used |
+| `sefaria` | 78 | 39 `text`, `cc-by-sa`; 39 `metadata`, `cc0` |
+| `wikidata` | 77 | 68 `entities`, 7 `entities-extra`, 2 `labels`, all `cc0` |
+| articles: `pmc`, `mdpi`, `plos`, `acl-anthology`, `periodica-polytechnica` | 86 | `pmc` has 25 articles in three forms; all `cc-by` |
+| `copernicus-dem`, `copernicus-dem-glo30` | 79 | heights, `copernicus` |
+| `ads`, `figshare`, `mendeley`, `opencontext`, `penn-museum` | 82 | `cc-by`; 2 files of `figshare` are `read-only` |
+| `cldf-wals`, `cldf-grambank`, `cldf-phoible`, `cldf-glottolog`, `cldf-asjp` | 48 | languages: `cc-by`, and `cc-by-sa` for `phoible` |
+| `walters`, `nga`, `smithsonian` | 71 | `cc0`; 9 `image` of `nga` |
+| `github`, `google-fonts`, `unicode` | 76 | `cc-by-sa`; `ofl`; `unicode` |
+| `oracc`, `cdli` | 16 | cuneiform texts: `oracc` `cc0`; 3 of the 4 files of `cdli` are `read-only` |
+| `pleiades`, `periodo`, `awmc`, `itiner-e`, `al-thurayya`, `geoboundaries`, `natural-earth` | 20 | places, periods, roads, boundaries; `awmc` and one of `geoboundaries` are `odbl` |
+| `esa`, `esa-worldcover`, `noaa-ghcn`, `open-syria` | 50 | pictures from space `cc-by-sa`, land cover `cc-by`, weather `us-gov`, lists `cc0` |
+| `ground-work-index` | 16 | 15 `cc0`, 1 `odbl` |
+| `un-digital-library`, `un-treaties`, `unstats`, `constitutionnet`, `constituteproject`, `wipo-lex`, `world-bank`, `openfootball` | 14 | read each line: 6 are `read-only`, 1 is `nc-nd` |
+
+No line yet for the extract of OpenStreetMap, for Wikimedia Commons, or for any scanned book of archive.org.
+
+### Read the state first
+
+```sh
+grep -n -i syria /Volumes/LaCie/country-museums/HARVEST-STATUS.md
+```
+
+On 26 December 2026 the row said **GROWING**. An order of group A runs when the row says GROWING, FINAL or HANDED OVER.
+Write the state, the day and the count of paths at the head of the pull request. When a source that the order names has
+no line yet, import what is there, list the source under "Not here yet" in the pull request, and send the request of the
+order to `ground-work`. The rest comes with S-80.
+
+### A book that is queued
+
+`scripts/countries/syria-books.json` lists 260 books of archive.org, and `sources-raw/syria-books-curation-notes.md` says what each gives. On 26 December 2026
+none of them was in the harvest; the 400 volumes of `aco` were. A number such as `b22017355` or `syriecentralearc01vogu` is the item's name at archive.org. A number with `_aco` in it
+is a volume of `aco` and is in the harvest. So:
+
+1. Look first whether the book has come: `grep -l <number> "$MUSEUM_RAW"/manifests/*.jsonl`.
+2. If not, **read the single pages that the text needs** at `https://archive.org/details/<number>`, after `https://archive.org/robots.txt`, and cite
+   them by their printed page. The page that was opened gets its line in `ingest/own-manifest.jsonl` and its file in `MUSEUM_OWN_RAW`, as
+   “Records by hand” says. Never fetch a whole book.
+3. A **whole** book, for a table, an index or many pages, is asked of `ground-work` (“Ask the ground work”).
+4. **No order waits for one book alone.** A sentence that only that book carries is left out, and the pull request names it.
+
+The order in which S-01 asks for them, the books that most orders open first:
+
+| Order | Books, by their number |
+|---|---|
+| 1. Travellers and measured buildings | `b22017355` (Burckhardt), `fiveyearsindamas01port`, `fiveyearsindamas02port`, `syriadesertsownw00belluoft`, `naturalhistoryof01russ`, `naturalhistoryof02russ`, `syriecentralearc01vogu`, `syriecentralearc02vogu`, `publicationsdivi01prinuoft`, `voyagearchologi00maclgoog`, `archaologischere01sarr` |
+| 2. The east and its digs | `palmyrenatopogra00musi`, `middleeuphratest00musi_0`, `dertellhalafundd0010oppe`, `excavationsatdur01yale`, `textbookofnorths00cookuoft`, `semiticinscripti00littuoft` |
+| 3. Chronicles and lives | `in.ernet.dli.2015.323690` (Ibn al-Qalanisi), `arabsyriangentle00usma`, `voyagestextearab01ibnb`, `recueildeshistor01acad`, `chroniquedemiche01mich`, `travelsmacarius01pauluoft`, `sefernamehrelati01nasiuoft`, `lasyrielpoquedes0000gaud`, `dasarabischerei00wellgoog` |
+| 4. The Mandate | `rapportsurlasitu01fran`, `rapportsurlasitu02fran`, `levolutionpoliti00rabb`, `lemandatfranai00catr` |
+| 5. The others | in the order of `syria-books.json` |
+
+### What the orders need and the harvest lacks
+
+On 27 December 2026 none of these was in the harvest. S-01 sends the list to `ground-work` as one request. An order looks first whether its row has come. Until then
+its sentences rest on what is there, and an account without a source of its holder stays away.
+
+| What | Orders |
+|---|---|
+| The extract of OpenStreetMap, `osm/extracts/syria.osm.pbf` | S-02, S-60 |
+| Pictures of Wikimedia Commons, by `schema/commons-places.json` | S-06 |
+| The 260 scanned books, in the order of “A book that is queued” | all of group B |
+| Reports of the UN Commission of Inquiry on Syria: A/HRC/20/CRP.1, A/HRC/21/50, A/HRC/34/64, A/HRC/58/66; on the coast in 2025 A/HRC/59/CRP.4; on Suwayda in 2025 A/HRC/61/CRP.7; and A/HRC/61/62 | S-52, S-50c |
+| The UN human rights office on civilian deaths, A/HRC/50/68; the refugee agency's counts, with the day; the findings of the Organisation for the Prohibition of Chemical Weapons, by document | S-52, S-19f |
+| League of Nations: the decisions and the statute on the Sanjak of Alexandretta, 1937, and the registration of 1938; the minutes of the Permanent Mandates Commission on the revolt and the shelling of 1925 | S-51, S-50a |
+| Decree 93 of 1962 and Decree 49 of 2011, in the official text; open studies on the census of 1962 | S-50b |
+| Hama in 1982: open academic studies, and the reports of human rights bodies of 1983 and 2006 | S-50b |
+| An open study on the famine of 1915 to 1918; the consular reports of 1860 | S-50a |
+| S/11302/Add.1 with its map; reports of the UN force on the Golan; resolutions of the General Assembly on the Golan | S-51, S-60 |
+| UNESCO's damage reports and the decisions of the World Heritage Committee (its host refuses our programs: a person has to save them) | S-50c |
+| Published sources of the communities' own: Alawite, Druze, Ismaili (papers of the Institute of Ismaili Studies), Twelver Shi'i, Syriac, Armenian, Maronite, Jewish, Kurdish, Yazidi, Turkmen, Circassian, Palestinian, the Druze of the Golan; also Bedouin, Chechen, Dom, and the Greek-speakers of al-Hamidiyah | S-30a to S-30c, S-53, S-50a to S-52 |
+| Al-Baladhuri in Hitti's English of 1916; Nasr ibn Muzahim on Siffin; Ibn 'Asakir on the merits of Damascus; al-Harawi's guide to places of pilgrimage; the memoir of Mikhail Mishaqa in a free text | S-19, S-54a, S-54b, S-50a |
+| An open study on the building that became the Umayyad Mosque, and on the relics shown there | S-54a, S-19 |
+| The Mandate's orders on antiquities, No. 207 of 1926 and No. 166 of 1933, and Decree 222 of 1963, in the official texts; statements of the National Museums of Damascus and Aleppo and of the Directorate-General on finds abroad | S-55 |
+| A measured boundary of the Sanjak of Alexandretta before 1939 | S-51, S-60 (question 3) |
+
+### Ask the ground work
+
+One message for one order, with everything that it lacks, by the script of the mailbox:
+
+```sh
+python3 /Volumes/LaCie/country-museums/messages/mail.py send eight-countries ground-work "Syria, <id>: <what>" < request.md
+```
+
+The message names the exact file, set or item, why the museum needs it, and the order that waits. Nobody waits for the
+answer: finish the order without the material, or take the next one. Never start, stop or edit a job of the ground work.
+
+### Run an import
+
+1. `node .engine/bin/museum.ts private:check`. If a list is missing, stop: an import without the lists does not run.
+2. Write the settings file of the order, and add its step to `ingest/order.json` at the place that the order names.
+3. `node .engine/bin/museum.ts ingest --plan --blocked-report "$MUSEUM_WORK/blocked.json"`. Compare the plan with the
+   numbers of the order. A plan writes no record.
+4. The same command without `--plan`, with `--on <today, as 2027-01-05>`.
+5. Read every new file in `ingest/reports/`. No report in the repository holds a caught name; `blocked.json` stays in the
+   work folder and is never copied, quoted or committed.
+6. Run the same import again. It must change no file (`git status --short` prints the same list).
+7. `node .engine/bin/museum.ts flags:lock`, and commit `schema/flags.lock.json`.
+8. `npm run check`, then `node .engine/bin/museum.ts private:check` once more; commit `ingest/reports/private-lists.json`.
+   The report gives **one number** for all private lists together, and never an id or a name.
+
+S-01 runs before `private:check` exists: it leaves out steps 1 and 7 and the second half of step 8, when its engine does not have them.
+
+### A repair of a record
+
+A record under `data/` is never changed by hand. A wrong land, age, name or date is repaired where its importer reads it:
+
+| The record comes from | The row stands in |
+|---|---|
+| `ingest/places` | `keep`, `leave_out` or `contested` of `ingest/places.json` |
+| `ingest/wikidata` | `keep`, `leave_out` or `contested` of `ingest/wikidata.json` |
+| an importer of objects | `places`, `home` or `elsewhere` of `ingest/objects.json` |
+| a list by hand (`ingest/selected-…`) | that list in `ingest/selected/` |
+| any of them, for one label, name, date or relation that a book or a page proves | `schema/record-fixes.json`, with its evidence (the keys stand in the engine's `tools/ingest/lib/fixes.ts`) |
+
+`prov.by` of the record names its importer. Then run the import as “Run an import” says, and commit the settings and the changed records together: these are the
+only lines of `data/` that an order of group B changes. More than ten repairs of one kind are one fault of a setting: write it as one row for `museum` into
+`docs/work-orders/QUESTIONS.md` instead.
+
+### Files that several orders write
+
+The engine's `docs/work-orders/README.md` gets a part with this name; it binds. In this museum these files are shared:
+
+| File | Orders | Rule |
+|---|---|---|
+| `ingest/order.json`, `ingest/stamps.json`, `ingest/state.json`, `schema/flags.lock.json` | S-02 to S-09, S-30a to S-32, S-50a to S-55, S-65, S-80, and an order that repairs a record | the later one merges `main`, keeps every step, and runs the import and `flags:lock` again; the last three files are never merged by hand |
+| `ingest/own-manifest.jsonl` | S-01, and every order that opens a page outside the harvest | add your lines at the end, one for each file; change no other line. Two orders that opened the same page keep one line: the first that was merged |
+| `schema/former.json` | S-01, S-05, S-08, S-80 | add rows; no row is ever taken out |
+| `ingest/selected/communities.json`, `data/group/` | S-30a, S-30b, S-30c | one after the other, in this order |
+| `ingest/places.json`, `ingest/wikidata.json`, `schema/record-fixes.json` | S-02, S-04, S-05, S-09, then any repair | add rows, change no other row |
+| `schema/first-rank.json`, `schema/picture-links.json` | S-01, S-04, S-06 | one after the other |
+| `ingest/objects.json` | S-05, S-32 | one after the other |
+| `schema/perspectives.json`, `content/reviews/pages.json` | S-17, S-30a to S-31, S-50a to S-55 | add rows, change no other row |
+| `schema/admin.json` | S-02 alone writes `record`; S-01, S-09 and S-65 read it | S-65 waits for it |
+| `site/templates/record.ts` | S-17, S-31, S-50b, S-51, S-52, S-54b, S-55 | `CARDS`: add your own lines, one for each record; a record carries one card. S-31 changes the page of a script and nothing in `CARDS` |
+| `site/templates/lists.ts`, `site/templates/landings.ts`, `site/templates/tools.ts` | S-01, S-31, S-60, S-63, S-64 | the later one merges `main` and looks at the pages of the earlier one again |
+| `site/addresses.lock` | every order that makes a page | never merged by hand: merge `main`, build, `addresses:lock` |
+| `site/strings/en.json` | S-01, S-60, S-63, S-64, S-70 | add lines |
+| `ingest/alt.json`, `schema/closed-sites.json` | S-06, S-40a to S-40c; an order that finds a closed host | add rows, change no other row |
+| `docs/work-orders/STATE.md`, `docs/work-orders/QUESTIONS.md` | every order | its own line or row |
+
+### The proofs that no command of the engine gives
+
+`docs/work-orders/proof.py` stands beside this file, and `waiting.mjs`, which lists the pictures that wait for a look. Both read and change nothing. `proof.py` ends with 1 when something is
+missing or outside its limits. Run them from the root of the museum:
+
+```sh
+python3 -I docs/work-orders/proof.py            # prints the list of its commands
+python3 -I docs/work-orders/proof.py words 120-300 content/en/place/palmyra.md
+node docs/work-orders/waiting.mjs met            # the pictures of one source
+```
+
+- **Every length in these orders is counted by `proof.py words`:** without the head, the headings, the lines that begin with `::`, and the
+  citations. `wc -w` counts all of these and is not used.
+- **A source** in `proof.py cited` is one record of `data/source/`: ten articles of one encyclopedia are one source.
+- **A table that “Done when” names** stands in `docs/work-orders/proof/`, in the file that the row names, not in the pull request. Its last column holds the answer, and
+  an empty last cell is an open row. Such a table names records by id. It holds no name of a private list and no name that the hard block catches.
+
+### The look at a picture
+
+- One rule decides for each picture: the engine's `tools/safety/pictures/rule.ts`. It passes a picture, refuses it or lets it wait.
+- A picture that waits is not shown. It gets a look by a reader **who did not import it**, and by two readers where the
+  rule asks for two.
+- The look is written into `content/reviews/media.json`: the picture's id, `reader`, `date`, the answer (one of the
+  rule's closed list, for example `no-people`, `people-alive-and-free`, `remains-before-1900`, `refuse`), `saw` (the hash
+  of the file that was looked at), and in at least 30 letters and five words what the picture shows; then `second`.
+- After the looks: import again, `node .engine/tools/media/derive.ts`, `node .engine/tools/media/pack.ts`, `flags:lock`.
+- Refused in this museum, always: a figure of a prophet or a Companion in the art of any tradition, the paintings of the synagogue and of the Christian building of Dura-Europos included; a
+  photograph of the dead, the wounded or the detained; a picture that comes from a place of detention; a ruined building as decoration; weapons, parades and flags of a side in the war as
+  decoration; a photograph of human remains, a mummy or an opened grave until a reviewer has marked it.
+
+### Records by hand
+
+A record that no importer makes is written into a list `ingest/selected/<list>.json` and made by the step
+`{ "name": "<list>", "run": "selected", "stage": "<stage>", "list": "<list>" }`. The shape is in the engine's
+`contracts/selected.md`; the slice's own list is `ingest/selected/palmyra.json`. Every row of `src` names a manifest line or a
+place in a source that the museum has. **Each record says what binds it to this land:** a `tie` with its source in `x.s.tie`, or a year that gives its age, or an
+area, or an edge to a place. A person, an object, a monument, an event, a work, a group, a topic or a route that has none of these gets no page, whatever
+text is written for it, and no check says so (the engine's `site/lib/floor.ts`). A stop of a route and an edge to a person do not count. So every order looks that
+the page of each text that it writes is there in `dist/`: an age at `dist/course/<slug>/`, a gate at `dist/gate/<slug>/`, a script at `dist/script/<slug>/`, any other record at
+`dist/<class>/<slug>/`. A page that was opened alone gets its line in `ingest/own-manifest.jsonl` and its
+file in `MUSEUM_OWN_RAW`; its host's `robots.txt` is read first. The hosts of `schema/closed-sites.json` are closed to us: `whc.unesco.org`, `artgallery.yale.edu`,
+`beinecke.library.yale.edu`, `harvardartmuseums.org` and `pleiades.stoa.org` are cited by link only. No identifier is typed: it is read from the file that stands beside it.
+
+### A text and its citations
+
+- A text stands in `content/en/<class>/<slug>.md` with the head `by`, `written` and, after a correction, `revised`.
+  Pattern: `content/en/place/palmyra.md` and `content/en/person/zenobia.md`.
+- Every statement has `{cite:<source> <place>}`: a printed page, an item number, or an article with its revision.
+  `uv run python .engine/tools/cite/verify.py <the text>` writes `<slug>.cites.json` beside it. A sentence without a source is
+  not written.
+- **Which source comes first:** an inscription, a tablet or a document of the time, in a published edition; a study with an open licence that was read; then a scanned book, by its
+  printed page; then the holder's record; then Wikidata; then Wikipedia, at its `/wiki/` address with the revision that was
+  read. Two of them where a date or a number differs, each named.
+- **A page on a holder's, a state's, a community's or a scholar's own host** is read only after the host's `robots.txt`. That file is read in one command and its answer is looked at; the page is
+  fetched in a later command, never in the same one. A host that disallows ClaudeBot by name, or every agent but named search engines, is cited by link only, and no statement is taken from it,
+  unless an open API of the holder on a host of its own allows it. Such a host gets its row in `schema/closed-sites.json`, with the reason and the day.
+- A traveller, a consul or an officer of the Mandate gives facts, measures and dates. Their judgments of peoples are not repeated.
+- This museum has no notes in the margin: a word that needs an explanation gets it in the sentence.
+- The museum's own voice uses none of the words of the engine's `docs/engineering/08-editorial-method.md`, section 5, and no
+  adjective of feeling. Short sentences. A child of ten can follow the first paragraph.
+- Dates: BCE and CE; from 622 CE the engine sets the Hijri year. No year is taken from the working table of the concept.
+- No quotation over 25 words from a work that is not free, and none over 40 words from any work. No page is translated by machine and printed as a quotation.
+- **No sentence, citation, title of a source or file name holds the name of an organisation of the hard block.** A source whose title or address holds one is not cited.
+
+### How the accounts are shared out
+
+`docs/work-orders/accounts.md` is made by S-09. It has one row for each record of importance 1 and for the half of the
+records of importance 2 with the most language editions of Wikipedia (`floors.cornerstone_accounts` 1 and
+`floors.major_accounts` 0.5 of `museum.json`), with the one order that writes its account:
+
+| Record | Order |
+|---|---|
+| a subject of `docs/engineering/05-editorial-frames.md`, section 2 | the frame's order, S-50a to S-55 |
+| `group` of the kinds people, community and faith | S-30a to S-30c; S-53 for a people that these three do not name |
+| `topic` of the kind script | S-31 |
+| `topic` of the kinds craft, art form and technology | S-32 |
+| `area`, `place`, `route` | the order of its land, S-20 to S-24 |
+| every other record | the order of its age, S-10 to S-19f |
+
+The table has seven columns, and nothing else in its last one:
+
+| Record | Label | Class | Age | Land | Importance | Order |
+|---|---|---|---|---|---|---|
+| `place/aleppo` | Aleppo | place | 3 | the north | 1 | S-20 |
+
+An **account** is a text of 120 to 300 words with at least three citations from at least two sources. `proof.py accounts <order>` holds each to this, and to its page in `dist/`.
+
+### An age
+
+Every order S-10 to S-19f makes these, for one age. The page is that of `docs/engineering/03-information-architecture.md`,
+section 2.4. The voice is that of `content/en/period/roman-and-palmyra.md`.
+
+1. **The years.** Read the row of the age in `schema/periods.json`, as S-01 wrote it. If the records of the first import
+   contradict a limit, change the row with its source, and say so in the pull request.
+2. **The text of the age,** 600 to 900 words by `proof.py words`, at least 10 citations from at least 4 sources. First an **opening** without a heading: what changed at the
+   beginning, who ruled and where, how people lived. Then **five parts under these headings, in this order:** `## The north`, `## The south`, `## The coast`, `## The Orontes`, `## The east`.
+   Each says what stood, happened or was made there in this age, with its source. A land of which the museum knows little keeps its heading and gets one plain sentence, with the words of the headings:
+   “This museum knows little of the coast in this age.” After the east a sixth part, `## Beyond the border`, only when a source names a place outside today's Syria that the
+   age cannot be told without. The last sentence says what came next.
+3. **The accounts** of this order in `docs/work-orders/accounts.md`, all of them.
+4. **The names that the page must hold.** Each name of the order has a page, or a row in `docs/work-orders/QUESTIONS.md` with its Q number and the reason, and stands in the
+   pull request under "Not in the import". Nobody adds one from memory.
+5. **The tension cards** that the order names, in `content/tensions/<slug>.json`, and their lines in `CARDS` of
+   `site/templates/record.ts`. A card waits until its line stands in `content/reviews/pages.json`.
+6. **The lead picture,** at most one: a picture that passed its look, of a place or an object, never under a frame, never
+   a person who is never shown. Without one the page is complete.
+
+### A land
+
+Every order S-20 to S-24 makes these, for one land. The pages are at `/area/<slug>/` and `/course/<age>/<slug>/` (`docs/engineering/03-information-architecture.md`, sections 2.4 to 2.6).
+Pattern: `data/area/schema-00.jsonl` and `content/en/place/palmyra.md`.
+
+1. **The text of the land,** 500 to 800 words, at least 8 citations from at least 2 sources: its rivers, hills and plains; its towns; its languages;
+   its ages in order; its crafts. The five lands are equals: no land is a centre, an edge, a frontier or a "remote" land.
+2. **"In its own tongue":** the name in each language of the land, each with its source.
+3. **The languages of the land,** each from a source that counts or names them, with its year. No count of a faith in today's Syria is official: an estimate has its counter.
+4. **The accounts** of this order in `docs/work-orders/accounts.md`, all of them. A town's account goes age by age.
+5. **The page of each age in the land,** `/course/<age>/<slug>/`: data only. All 80 pages stand, sixteen ages by five lands, also the one that says that little is known. Read each one of
+   your land. A record with a wrong age or land is repaired as “A repair of a record” says.
+6. **The roads** that cross the land: the sentence of each, when S-07 left it empty.
+
+### A framed page
+
+The orders S-30a to S-30c and S-50a to S-55 make pages with accounts (`docs/engineering/03-information-architecture.md`, section
+2.18). The pattern, for its form and not for its lengths, is `content/en/topic/the-finds-of-dura-europos.md`, its frame in `schema/perspectives.json`, its card
+`content/tensions/the-finds-of-dura-europos-abroad.json` and its lines in `content/reviews/pages.json`. Two readers have passed it.
+
+1. **Write the frame** into `frames` of `schema/perspectives.json`: `frame`; `kind`; `order` only for the kinds A (`modern`)
+   and E (`ancient`); `labels`: only the accounts that the page has, because the check
+   asks for each label of the frame, in the order of the row; `left_to_others`, `way_out`. Add each label that is new to `labels`; only labels of
+   `docs/engineering/05-editorial-frames.md`, section 1.
+2. **The agreed core:** 300 to 600 words of dated facts and counted figures, each figure with who counted it and when,
+   and the range where counts differ. Its last paragraph says how the subject is remembered.
+3. **The accounts,** each under `:: view <label>`, 100 to 200 words each, the longest at most one and a half times the
+   shortest. Each has its own `{cite:…}`, from a source **of its holder**: a published statement of that state with its
+   date, or a publication of that community. They stand one above the other at every width, never side by side.
+4. After `:: end`: **every account of the row that is missing, by its label, and why:** “This museum has read no source of
+   its own for the … account yet.” A missing account is never filled from another's words. A page with fewer than two
+   accounts is not published; it stays a branch, and the question goes to `docs/work-orders/QUESTIONS.md`.
+5. **The words that people use:** each word that the row leaves to others, with who uses it and a source. A name of the hard block is no such word: it is not given, not even as a quotation.
+6. **A doubt that a cited source states** about the page's central fact is told in the core and attributed.
+7. **A source is read to its outcome.** A judgment is cited with its appeal, a claim with its answer, a count with its
+   correction. The writer notes the last page that was read.
+8. "This museum has read", never "the page has read". Wikipedia is cited at its `/wiki/` address with the revision.
+9. **The way out:** one line to a calmer page, the one that the order names.
+10. **Two fresh readers,** neither the writer nor the corrector, read the text that
+    `node .engine/tools/check/second-reader.ts <id>` prints, and open its sources. They answer the five questions of the
+    engine's `docs/engineering/08-editorial-method.md`, section 9. When both give the same answers, the line goes into
+    `content/reviews/pages.json`. A change of one word makes the line stale: read again.
+11. **The build makes the page only when the line stands** and holds for the present words. Before that `dist/` has no page, and that is right. After the line: `npm run build`, then `node .engine/bin/museum.ts addresses:lock`, and commit `site/addresses.lock`.
+12. A page of the kinds A, B or C is quiet: the text card, no colour of a side, no movement, no picture as decoration. A page of
+    the kinds D to G has the same blocks in the museum's usual frame.
+13. **The five tests.** The first framed pages of four museums were stopped at their first reading, each time by one of these. The reader answers all five for each page, one row each in
+    `docs/work-orders/proof/<id>-five.md`; the order gives an example of its own.
+    - **Test 1:** a scholar is told to the end of the argument, the main reason first and then the others, never only the part that suits the page.
+    - **Test 2:** a law, a treaty or a date is tied to the event only by a source that ties them.
+    - **Test 3:** every holder and every party that the cited sources name stands on the page or in its list of gaps. A party that the hard block covers is “an armed group” in both.
+    - **Test 4:** a card, and a sentence, gives the weight that its source gives. Two names against two is a claim about weight.
+    - **Test 5:** a scholar or a speaker who is known only through another book is given as such.
+14. **From the readers of other framed pages:**
+    - What a historian reports of a chronicle stands under the academic label. The account of a community stands only on that community's own published words.
+    - One historian is no consensus: with one, the label is `Academic debate`, or the sentence names the historian in the core.
+    - The person who gave an order, the deed itself, and those who survived are named when a source names them and no rule of the frames forbids the name.
+    - A day that only a statement of Wikidata without a reference gives is no fact.
+    - A card needs a source that shows the disagreement.
+15. The slice's page shows the form. Its accounts have 226 and 53 words, so it is no measure of length: `proof.py views` is,
+    and it refuses the slice's page.
+
+### The readings of a tension card
+
+The check of a card wants each reading under a label of the closed list, and asks for no order. What section 5 of the frames
+calls “the inscriptions”, “Roman writers”, “the Arabic tradition”, “the early chronicles” or “Holder's statement” is no label: it stands in `agreed`, attributed and dated.
+A count stands under the label of who counted. A card with fewer than two readings waits.
+
+### The note on the Golan
+
+Every page of Quneitra and of a place on the Golan, and every map, carries this note, to the letter:
+
+> The Golan, which Israel has held since June 1967. The UN's term is “the occupied Syrian Golan”.
+
+The map shows the Golan inside the governorate of Quneitra, as the United Nations drew it. No other word for the status stands in the museum's voice.
+
+### Stop and ask, in every order
+
+Stop the order, write one row into `docs/work-orders/QUESTIONS.md`, and take the next order that does not depend on it, when:
+
+- a subject of the frames fits no kind of `docs/engineering/05-editorial-frames.md`, or a page needs a label that section 1 lacks;
+- a class of record, a kind or a predicate is needed that the schema does not have;
+- a check fails and seems wrong: write the file, the line and the check's own words, and for the hard block the number of
+  the entry, never the name;
+- the licence of a source is unclear: "CC BY-IGO" without a version, "public domain" without a reason, or an uploader's mark
+  on a book that is not old.
+
+### The proof of a content order
+
+| Command | Result |
+|---|---|
+| `npm run check` | passes |
+| `npm run build`, then `npm run check:built` | both pass |
+| `npm run check:browser` | passes |
+| `node .engine/bin/museum.ts check:launch --list` | names no page, card or account of this order |
+| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `uv run python .engine/tools/cite/verify.py --check` | exit code 0 |
+
+### Hand back, in every order
+
+The pull request in `amado2k5/syria-museum` from the branch `wo/<id>-<short-name>`: the state of the harvest and the day;
+the numbers of "Done when", each copied from a command; what the second reader found and what was repaired; what is "Not in
+the import"; the request that was sent to `ground-work`. In the same pull request, the order's line in
+`docs/work-orders/STATE.md`: state, pull request, and the numbers in one line. The text of the pull request follows the frames like a page: no name of the hard block, not even to say that it is blocked.

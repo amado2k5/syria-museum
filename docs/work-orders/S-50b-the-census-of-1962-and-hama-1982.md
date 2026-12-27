@@ -1,0 +1,109 @@
+# S-50b · The census of 1962, and Hama in February 1982
+
+| | |
+|---|---|
+| Museum | Two Stones, the museum of Syria (`amado2k5/syria-museum`) |
+| Needs | S-09 |
+| May run beside | every other order of group B; it shares `schema/perspectives.json`, `content/reviews/pages.json`, `site/templates/record.ts` (`CARDS` alone), `schema/record-fixes.json`, `ingest/order.json`, `ingest/own-manifest.jsonl` and `site/addresses.lock` (“Files that several orders write”) |
+| Model | Opus; both readers Opus |
+| Size | 2 pages and 1 card; the core of each 300 to 600 words, each account 100 to 200 words. Counted from the two rows, section 5 and section 7 of the frames |
+| Second reader | yes, two fresh readers for every page and every card, with the sources open: neither the writer nor the corrector |
+
+## Goal
+
+Two subjects that many families carry are told with dates, documents and counts, each count with who counted and how, and without a verdict of the museum.
+
+## Read
+
+- “A framed page”, “A text and its citations” and “The proof of a content order” of this folder's README.
+- `docs/engineering/05-editorial-frames.md`, whole; the engine's `docs/engineering/08-editorial-method.md`, sections 2 to 7 and 9.
+- `docs/engineering/03-information-architecture.md`, section 2.18; `docs/engineering/02-journeys.md`, section 4.
+
+## Inputs
+
+- **The frames of this order:**
+
+1. **The row “The census of 1962 in al-Hasakah”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+   - Kind: A.
+   - The agreed core is taken from: The decree; counts of those who lost citizenship; the decree of 2011.
+   - Perspectives, in this order: Academic consensus; Official position of Syria; Kurdish account.
+   - The museum's own words: lost citizenship, were registered as foreigners.
+   - Left to those who use them: "infiltrators"; "Arab belt" as a judgment.
+
+2. **The row “Hama, February 1982”, copied to the letter** from `docs/engineering/05-editorial-frames.md`, section 2.
+   - Kind: A.
+   - The agreed core is taken from: Academic studies; reports of human rights bodies; counts, which differ widely, each with who counted.
+   - Perspectives, in this order: Academic consensus or debate; Official position of Syria at the time and today; Sunni account; accounts of other communities of the city.
+   - The museum's own words: "the army's assault on Hama in February 1982, after armed men took parts of the city".
+   - Left to those who use them: "massacre"; "events"; "terrorists"; the name of any armed organisation.
+
+- **Sources, by whose account they carry:** **The census:** decree 93 of 23 August 1962 and decree 49 of 7 April 2011, each with number and day to be read in a text (both missing: the README's list); the state's own words to the UN, `un/crc-c-sr-361-1997-syria.pdf`, `un/a-42-202-s-18771-letter-1987.pdf`, and the reports of the UN's rapporteurs of 2010, `un/a-hrc-17-25-add3-right-to-health-syria-2010-fr.pdf` and `un/a-hrc-16-49-add2-right-to-food-syria-2010-fr.pdf`, all below `$MUSEUM_RAW/read-only/` and read and cited only; the count of a Syrian group that documents rights, `https://stj-sy.org/en/745/`, after its robots.txt; a Kurdish author or body with a published account (missing). Numbers heard of so far: about 120,000 people who lost citizenship in 1962, and more than half a million who were at some time without it until 2011. They come from summaries: read who counted, and print none that you have not read in its source. **Hama:** reports of human rights bodies of 1983 and 2006 and academic studies (all missing); Foreign Relations and other published papers of states by document number; the state's statements of February 1982 as newspapers of those days printed them; statements of the authorities since December 2024, dated. The Sunni account is a published book or testimony of people of the city. A source that is named by its number at archive.org was queued and not in the harvest on 26 December 2026: “A book that is queued” of this folder's README says how its pages are read.
+- **Example, for the form and not for the lengths:** `content/en/topic/the-finds-of-dura-europos.md` with its `.cites.json`, its entry in `frames` of `schema/perspectives.json`, its card `content/tensions/the-finds-of-dura-europos-abroad.json`, its lines in `content/reviews/pages.json`. Two readers have passed it. Its two accounts have 226 and 53 words, so `proof.py views` refuses it.
+- **Files that this order writes:** the texts in `content/en/` with their `.cites.json`; `labels` and `frames` of `schema/perspectives.json`; the cards and their lines in `CARDS`; `content/reviews/pages.json`; `schema/record-fixes.json`; `site/addresses.lock`. A page without a record gets it by “Records by hand”, in `ingest/selected/the-census-of-1962-and-hama-1982.json` with the step `{ "name": "the-census-of-1962-and-hama-1982", "run": "selected", "stage": "library", "list": "the-census-of-1962-and-hama-1982" }` at the end of `ingest/order.json`; `ingest/own-manifest.jsonl`, one line for each page that was opened outside the harvest.
+
+## Steps
+
+1. Branch `wo/S-50b-the-census-of-1962-and-hama-1982` from `main`. Open every source of “Inputs” and note, for each, whose account it can carry, and the last page that was read. Before you open a page of a holder, a state, a body, a community or a scholar on its own host, read the host's `robots.txt` in one command, look at the answer, and fetch the page in a later command: “A text and its citations” of this folder's README says which host is only linked.
+2. **Write these pages,** each as “A framed page” says:
+
+   | Record | Kind, `order` | Labels, in this order | Way out |
+   |---|---|---|---|
+   | `event/the-census-of-1962-in-al-hasakah`, “The census of 1962 in al-Hasakah”: the example page of kind A | A, `modern` | `Academic consensus`; `Official position of Syria`, dated; Kurdish | `area/east` |
+   | `event/hama-february-1982`, “Hama, February 1982” (Q730878) | A, `modern` | `Academic consensus` or `Academic debate`; `Official position of Syria` of 1982 and of today, each dated; Sunni; the own accounts of other communities of the city | `place/hama` |
+
+   Where S-04 or S-02 made the record under another id, that id stands, and the title above goes into `label` through `schema/record-fixes.json`: the label of the data is not the museum's.
+
+   Write the census first, and let both readers finish it before Hama begins.
+3. **Write these cards** in `content/tensions/`, each with `by`, `written`, `question`, `agreed`, `open` and `readings`, as “The readings of a tension card” says, and place each by a line of `CARDS` in `site/templates/record.ts` (record id to card; a record carries one card):
+
+   | Card | Readings, by the row of section 5 | Stands on |
+   |---|---|---|
+   | `how-many-died-at-hama-in-1982.json`, “How many died at Hama in 1982” | each count with who counted and how, in `agreed`; the readings under `Academic debate` and `Official position of Syria`, as far as each has a source | `event/hama-february-1982` |
+4. **What binds each record to this land.** A record without `tie`, an age, an area or an edge to a place gets no page, and no check says so. Look at the record that an import made; where it is missing, write it by hand; where it has none of these, write the row:
+
+   | Record | Carries |
+   |---|---|
+   | `event/the-census-of-1962-in-al-hasakah` | `start` 5 October 1962, once a source gives the day; `["occurred_at","place/al-hasakah-governorate"]`, with the id that S-02 gave |
+   | `event/hama-february-1982` | `start` February 1982, and `["occurred_at","place/hama"]` |
+
+   A `tie` is a sentence that a source says; `x.s.tie` names the source. If the source says it otherwise, write what the source says.
+5. For every account of a row that has no source of its holder, write the sentence of “A framed page”, step 4, on the page. Ask `ground-work` once for the sources that are missing; a page does not wait for the answer when it has two accounts.
+6. Two fresh readers for each page and each card, one after the other. Repair, read again, and write the lines into `content/reviews/pages.json`. Then build and `addresses:lock`.
+
+## Rules of this order
+
+The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
+
+- The words of the row are the museum's words. No synonym is chosen for them.
+- No organisation that the hard block covers is named, quoted or pointed to, not in a note, a citation, a file name or a commit message. A source whose title or address names one is not cited.
+- “lost citizenship, were registered as foreigners”. “Arab belt” and “infiltrators” stand with those who use them; the resettlement of the 1970s has its own dates and its own source.
+- The words for Hama are those of the row, to the letter: “the army's assault on Hama in February 1982, after armed men took parts of the city”. The movement is “an Islamist movement” and is not named: the founder decided it. Nothing on the page, the card, the citations or the commit message names it.
+- The years before, 1976 to 1982, with the killings at Aleppo in 1979 and Hama in 1981 and the prison at Tadmur in 1980, are told in the core in dated sentences with who killed whom as the source states it, and no organisation.
+- No commander is named unless a source of the state or a court names that person's part; the president in office is named, with the office.
+- No picture on either page.
+
+**Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
+
+- every count of Hama that you can read goes back to one report: say so, and ask before the card is written;
+- a witness is alive and the book gives the name: use “a woman of the city”, and ask;
+- an account of the city comes from the movement itself.
+- the two readers give different answers to one of the five questions, twice in a row.
+
+## Done when
+
+| Command | Result |
+|---|---|
+| `node .engine/bin/museum.ts check second-reader` | passes, and names no page or card of this order as unread |
+| `node .engine/bin/museum.ts check frames` and `check own-voice` | both pass |
+| `node .engine/bin/museum.ts check hard-block` | no hit |
+| `grep -c '"saw"' content/reviews/pages.json`, before and after | more by 2 pages and 1 card, or fewer with the reason for each in `docs/work-orders/QUESTIONS.md` |
+| `python3 -I docs/work-orders/proof.py views core=300-600 account=100-200 content/en/event/the-census-of-1962-in-al-hasakah.md content/en/event/hama-february-1982.md` | core 300 to 600 words; two accounts or more, each 100 to 200 words with a citation; the longest at most 1.5 times the shortest |
+| `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/S-50b-five.md 10` | 0 open: one row for each page and each of the five tests of “A framed page”, step 13: page, test, the sentence that was looked at, and last the reader's answer. Test 3: every body that counted is named with its number, and the page lists the counts that it knows only through another book. |
+| `for p in event/the-census-of-1962-in-al-hasakah event/hama-february-1982; do if ! test -f dist/$p/index.html; then echo $p; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md`. The build makes a framed page only when both readers' line for its present words stands in `content/reviews/pages.json`: run this after the lines. Where an import made the record, use its id |
+| `npm run check:built` | passes; it holds the pages of the kinds A, B and C to the quiet page, without a card with a picture and without a picture as decoration |
+| `grep -c "an Islamist movement" dist/event/hama-february-1982/index.html` | 1 or more, when the page is published |
+| “The proof of a content order” of this folder's README | all rows |
+
+## Hand back
+
+“Hand back, in every order” of this folder's README. Also: for each page: its accounts, each with its source; the accounts that are missing and why; the answers of both readers; the last page read of each source that ends in a judgment or a count.
