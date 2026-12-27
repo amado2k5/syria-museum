@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "syria",
- "rev": "7935846351a59e1d",
+ "rev": "e165d46d62264089",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,15 +11,17 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 78,
- "nodes": 23,
- "relationships": 22,
+ "records": 81,
+ "nodes": 26,
+ "relationships": 24,
  "used_percent": {
   "nodes": 0.01,
   "relationships": 0.01
  },
  "labels": {
   "Area": 5,
+  "Event": 2,
+  "Group": 1,
   "Holder": 2,
   "Object": 5,
   "Period": 1,
@@ -36,6 +38,7 @@
   "DEDICATED_TO": 1,
   "FOUND_AT": 4,
   "HELD_BY": 4,
+  "LIVED_IN": 2,
   "LOCATED_IN": 1,
   "RELATED_TO": 1,
   "RULER_OF": 2,
@@ -44,8 +47,8 @@
  "steps": [
   {
    "name": "first rank",
-   "records": 19,
-   "loaded": 19,
+   "records": 22,
+   "loaded": 22,
    "left_out": 0
   },
   {
@@ -90,7 +93,7 @@
   "relationships": 0
  },
  "properties": {
-  "in_area": 4,
+  "in_area": 5,
   "in_period": 4
  }
 }
