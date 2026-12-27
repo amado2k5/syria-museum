@@ -1,8 +1,6 @@
 // Fetches the engine that museum.json names into .engine/, checks its commit, and installs what it needs.
 //   node tools/engine.mjs
-// The engine's own copy (museum-template/tools/engine.mjs) takes a version tag alone. This museum is pinned to a
-// commit, because the engine has no tag yet: so this copy takes either. When .engine is a symbolic link, somebody
-// works on both at once: it is left alone.
+// The same file in every museum. When .engine is a symbolic link, somebody works on both at once: it is left alone.
 import { execFileSync } from 'node:child_process';
 import { existsSync, lstatSync, mkdirSync, readFileSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -32,8 +30,11 @@ if (!present || git('-C', DIR, 'rev-parse', 'HEAD') !== sha) {
   mkdirSync(DIR);
   git('-C', DIR, 'init', '--quiet');
   git('-C', DIR, 'remote', 'add', 'origin', FROM);
-  // A tag and a commit are fetched in the same way; the commit that arrives must be the one that museum.json names.
-  git('-C', DIR, 'fetch', '--quiet', '--depth', '1', 'origin', ref);
+  // A version is a tag, and never a branch of the same name.
+  try { git('-C', DIR, 'fetch', '--quiet', '--no-tags', '--depth', '1', 'origin', commit.test(ref) ? ref : `refs/tags/${ref}`); } catch {
+    rmSync(DIR, { recursive: true });
+    stop(`The engine has no ${commit.test(ref) ? 'commit' : 'version'} ${ref}, or it cannot be reached (${FROM}). Nothing was installed.`);
+  }
   git('-C', DIR, '-c', 'advice.detachedHead=false', 'checkout', '--quiet', 'FETCH_HEAD');
   const got = git('-C', DIR, 'rev-parse', 'HEAD');
   if (got !== sha) {
@@ -43,4 +44,4 @@ if (!present || git('-C', DIR, 'rev-parse', 'HEAD') !== sha) {
 }
 if (process.argv.includes('--no-install')) process.exit(0);
 execFileSync('npm', ['ci', '--no-audit', '--no-fund'], { cwd: DIR, stdio: 'inherit' });
-console.log(`.engine is ${ref} (${sha.slice(0, 7)}).`);
+console.log(commit.test(ref) ? `.engine is the commit ${ref.slice(0, 7)}.` : `.engine is ${ref} (${sha.slice(0, 7)}).`);
