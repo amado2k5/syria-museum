@@ -148,7 +148,7 @@ words of doubt stand beside the connection.
 **Arrives** at `/`, or at `/place/<slug>/` from a map search.
 
 1. On `/`, the traveller types a name in **Name a place** and presses "Find".
-2. On `/search/?in=place&q=<name>`, the traveller chooses the right place. Places of the same name are told apart by
+2. On `/search/#q=<name>&in=place`, the traveller chooses the right place. Places of the same name are told apart by
    their district.
 3. On `/place/<slug>/`, the traveller reads the first gate, "What is told".
 4. The traveller goes to the part "What stands, and what is lost".
@@ -174,7 +174,7 @@ opening hours or tickets: the museum gives none, and the page does not pretend t
 4. The visitor reads "What is told", then the list of the town's ages.
 5. In "Peoples of this place", the visitor opens their community, `/group/<slug>/`.
 6. On `/group/<slug>/`, a page in the full look of the museum, the visitor reads the community's own account first,
-   under its label, with the academic account beside it.
+   under its label, with the academic account below it.
 7. The visitor finds the town in the line "Back to" above the last pair, and returns to it.
 8. The visitor opens "Kept elsewhere" and sees which museum, perhaps in their own city, holds something from the
    town.
@@ -196,7 +196,7 @@ by others: the community stands under the name it uses for itself.
    list is in the order of the alphabet, and the page says so.
 3. On `/group/<slug>/`, the visitor reads the first account. Its label is the community's own account. The page has
    the green, the switch and the pairs of every other page.
-4. Beside it, or under it on a phone, stands "Academic consensus". The two have the same width and the same type.
+4. Below it, on every screen, stands "Academic consensus". The two have the same width and the same type.
 5. The visitor presses a note number and sees that the account comes from the community's own published sources.
 6. The visitor opens a place from "Places of this community", for example `/place/<slug>/` of Masyaf.
 7. The visitor returns by the line "Back to", goes on by the last pair, or opens the same people in a sister museum
@@ -219,15 +219,15 @@ the page says why in one sentence.
    then a district, down to the list of villages. This second way needs no script.
 3. On `/place/<slug>/`, two gates stand at the top: "What is told" and "What was found". The visitor opens one.
 4. The visitor reads which units hold the village: its district, its governorate and its land.
-5. The visitor reads "Its land in each course", which lists every age and leads to `/course/<age>/<land>/`.
+5. The visitor reads "This land in each course", which lists every age and leads to `/course/<age>/<land>/`.
 6. The visitor opens the nearest ancient place from "Near here".
 7. In the last pair, the visitor opens **By age** and sees what else stood in the land at that time.
 
 **Leaves with** proof that the village is in the museum, and one thing about its land that they did not know.
 
-**What could stop them.** An empty page: a village with no account still has its names, its units, its land's ages
-and what is near. The museum writes, "This museum has no account of <a village> yet." Two villages with one name:
-the title adds the district.
+**What could stop them.** An empty page: a village with no account still has its names, its units, its land's ages and
+what is near. The museum writes, "This museum has no account of this place yet." Two villages with one name: the title
+adds the district.
 
 ## 3. The same journey under hard conditions
 
@@ -239,8 +239,8 @@ The journey used here is 2.8: from the home page to a village, with the switch, 
 alone. The two gates. The alphabet rail, which is text. The way Places, land, governorate, district, village. The
 lists A to Z. The locator drawing. The notice before a picture of human remains, which opens and closes.
 
-**Absent.** The search answers. The field still sends its word to `/search/`, and that page says: "The search needs
-a script, and the script is off in this browser, so the word you typed was not looked up. The lists from A to Z
+**Absent.** The search answers. The field still opens `/search/`, without its word, and that page says: "The search
+needs a script, and the script is off in this browser, so the word you typed was not looked up. The lists from A to Z
 below hold every record." The moving map: `/map/` shows its drawing and the list of lands. The path between two
 records on `/pair/`. The theme switch: the page follows the device. The memory of the switch: each new page opens in
 "Both".
@@ -281,11 +281,11 @@ Typing with a remote control is slow, so **Places** and the lists A to Z lead to
 
 ### With a screen reader
 
-**Stays.** One title, then headings in order. Each course is a section named "Told: <subject>" or "Shown:
-<subject>". The switch is read as one group, "Read this page as", with three choices. A text in another script is
-marked with its language, so the voice changes. Its reading in Latin letters follows it. A letter on the rail is
-read as "A, <n> places" and then "from alep". The accounts of a contested page are read one after the other, each
-with its label as its heading.
+**Stays.** One title, then headings in order. Each course is a section named "Told: <subject>" or "Shown: <subject>".
+The switch is read as one group, "What this page shows", with three choices. A text in another script is marked with
+its language, so the voice changes. Its reading in Latin letters follows it. A letter on the rail is read as "A, <n>
+places" and then "from alep". The accounts of a contested page are read one after the other, each with its label as
+its heading.
 
 **Absent.** Folded courses are not read: what the switch folds away is hidden from the voice as well. Ornament has
 no name and is not read.
@@ -355,19 +355,20 @@ Nothing asks the visitor to share the page or to react to it.
 - **A contested land,** the Golan: the status comes first, as the UN and each side state it. Every map carries the
   same note.
 - **The war in Syria since 2011:** dated facts and UN figures, then the perspectives. The page says: "This museum
-  does not name armed groups of the modern period that an official list holds. It tells what was done, where, when and
-  to whom."
+  names an armed group of the modern period only if it became a government, an army or a legal party, or signed a
+  published agreement with a state, and no official list of terrorist organisations holds it. For every other group it
+  tells what was done, where, when and to whom."
 
 ### Framed pages that are not quiet
 
 These pages have labelled accounts too, in the full look of the museum, with the switch and the last pair.
 
-- **A community's own strand:** the community's own account stands first, and the academic account beside it.
+- **A community's own strand:** the community's own account stands first, and the academic account below it.
 - **Belief and history,** such as the head of John the Baptist: each account stands under its label. No picture of a
   prophet is shown.
 - **Difference inside Islam,** such as Siffin: Sunni sources first, then the academic view, then each other account.
-- **Collections and remains,** such as the finds of Dura-Europos: the holder's statement, the position of Syria, the
-  academic view. Human remains are told in words.
+- **Collections and remains,** such as the finds of Dura-Europos: what each holder states stands in the agreed core;
+  then the academic view, then the official position of Syria. Human remains are told in words.
 
 ## 5. Journeys between museums
 
@@ -407,10 +408,11 @@ shared subjects.
 
 - **No account.** There is nothing to sign in to.
 - **No cookie banner,** because the museum sets no cookies.
-- **No tracking.** What a visitor types in the search is not sent to the museum when scripts run. The chosen theme
-  and the choice of the switch stay on the visitor's device.
+- **No tracking.** What a visitor types in the search is not sent to the museum: the words stand behind the sign # of
+  the address, and a browser keeps that part. The chosen theme and the choice of the switch stay on the visitor's
+  device.
 - **One honest exception, said on the page** `/about/privacy/`: the host of the site adds one script to each page,
-  `/.webmcp/bridge.js`. Without scripts, a typed word is part of the address of the search page.
+  `/.webmcp/bridge.js`. Without scripts, a typed word is not sent at all.
 - **No AI at run time.** The texts were written before, from named sources, and each says by whom and when. Nothing
   a visitor does starts a model.
 - **No dead end.** Every page ends with the last pair, By place and By age. A quiet page ends with the way back to

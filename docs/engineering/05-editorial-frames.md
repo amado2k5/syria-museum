@@ -19,8 +19,8 @@ The closed list for `schema/perspectives.json`:
 
 - `Academic consensus`, `Academic debate`
 - `Official position of Syria`, with its date, because the government changed in December 2024
-- `Official position of <another state>`: France, Israel, Turkey, Lebanon, Russia, Iran, the United States, where
-  that state has published one on the subject
+- `Official position of <another state>`: France, Israel, Turkey, Lebanon, Russia, Iran, the United States, where that
+  state has published one on the subject; for 1840, the states of the time, each named and dated
 - `Finding of <body>`: the UN Security Council and General Assembly, the UN Commission of Inquiry on Syria, the UN
   human rights office, the Organisation for the Prohibition of Chemical Weapons, the League of Nations, UNESCO
 - `<Community>'s own account`: Sunni, Alawite, Druze, Ismaili, Twelver Shi'i, Greek Orthodox and Melkite, Syriac,
@@ -28,6 +28,8 @@ The closed list for `schema/perspectives.json`:
 - `As <tradition> tells it`: Sunni, Shi'i, Alawite, Druze, Ismaili, Christian, Jewish tradition
 
 ## 2. The frames
+Where a row has two kinds, the first letter is the kind that the record carries, and the accounts follow its order
+(decision E28 of the engine); the second letter says only which further accounts are collected.
 
 | Subject | Kind | The agreed core is taken from | Perspectives, in this order | The museum's own words | Left to those who use them |
 |---|---|---|---|---|---|
@@ -35,17 +37,19 @@ The closed list for `schema/perspectives.json`:
 | The Sanjak of Alexandretta, 1936 to 1939 | B | League of Nations decisions; the vote of 1938 | Finding of the League; Academic consensus; Official positions of Syria and Turkey; accounts of the communities of the province | "the Sanjak of Alexandretta, today's Hatay in Turkey": the same words as Turkey's museum | "annexation"; "return"; "stolen province" |
 | The Golan | B | UN Security Council resolutions 242 and 497; the armistice and disengagement lines; counts of the displaced | Findings of the Security Council and General Assembly; Academic consensus; Official positions of Israel and Syria; account of the Druze of the Golan | "the Golan, which Israel has held since June 1967"; the page gives the UN's term, "the occupied Syrian Golan", as the UN's; every map carries the same note | "liberated"; "annexed" as a settled fact; "disputed" |
 | The events of 1860 in Damascus; the famine of 1915 to 1918; the deportees of 1915 at Deir ez-Zor | A | Consular and Ottoman records; counts with who counted | Academic consensus; accounts of the communities concerned | killed, burned, starved; for 1915, the same words as Turkey's museum: "the deportations and killings of 1915" | "massacre" and "genocide" stand under the label of who uses them |
+| The Damascus affair of 1840 | A | Consular reports of 1840; the studies of it; the community's own publications | Academic consensus; Official positions of the states of the time (dated); the Jewish community's own account | accused, arrested, tortured, died in prison, released; "the accusation was false" | "ritual murder" outside the words "the false accusation of"; "affair" as if both sides had a case |
 | The census of 1962 in al-Hasakah | A | The decree; counts of those who lost citizenship; the decree of 2011 | Academic consensus; Official position of Syria; Kurdish account | lost citizenship, were registered as foreigners | "infiltrators"; "Arab belt" as a judgment |
 | Hama, February 1982 | A | Academic studies; reports of human rights bodies; counts, which differ widely, each with who counted | Academic consensus or debate; Official position of Syria at the time and today; Sunni account; accounts of other communities of the city | "the army's assault on Hama in February 1982, after armed men took parts of the city" | "massacre"; "events"; "terrorists"; the name of any armed organisation |
 | The war since 2011 | C | Reports of the UN Commission of Inquiry; counts of the UN human rights office; findings on chemical weapons; UN refugee counts | Findings of UN bodies; Academic consensus or debate; Official positions of Syria (dated) and of the states that took part; the accounts of each community | "the war in Syria since 2011"; "the government of Bashar al-Assad"; "armed opposition groups"; "an armed group"; "Kurdish-led forces in the north-east"; "the forces of <state>" | "regime"; "revolution"; "crisis"; "conspiracy"; "civil war" as the museum's own term; "terrorist"; "martyr"; "liberated" |
 | December 2024 and after | C | UN documents; official statements, dated | Findings of UN bodies; Academic debate; Official position of Syria, dated; the accounts of each community | "the fall of the government of Bashar al-Assad on 8 December 2024"; "the transitional authorities in Damascus" | the name of the group that led the offensive; the name of its leader, in any office |
-| The killings on the coast in March 2025 and in Suwayda in July 2025 | A and C | UN reports; the findings of the official inquiry; counts with who counted | Findings of UN bodies; Official position of Syria; Alawite and Druze accounts; Academic debate | killed, by whom as the UN report states it without a group's name | "remnants"; "outlaws"; "cleansing" unless a UN body uses the word |
+| The killings on the coast in March 2025 and in Suwayda in July 2025 | A and C | UN reports; the findings of the official inquiry; counts with who counted | Findings of UN bodies; Academic debate; Official position of Syria; Alawite and Druze accounts | killed, by whom as the UN report states it without a group's name | "remnants"; "outlaws"; "cleansing" unless a UN body uses the word |
 | The destruction at Palmyra, Aleppo, Bosra, the limestone villages and the Crac des Chevaliers | A and G | UNESCO reports; academic damage surveys | Finding of UNESCO; Academic consensus; Official position of Syria | destroyed, blew up, shelled, looted, by "an armed group", by "the army", by "an air strike of <state>", as the report states | a group's stated reasons, which are not repeated |
-| Each community of the land | D | each community's own published sources | The community's own account first; Academic consensus beside it | the name the community uses for itself: Alawite, Ismaili, Druze (*Muwahhidun*) | names given by others ("Nusayri", "Assassins") |
+| Each community of the land | D | each community's own published sources | The community's own account first; Academic consensus below it | the name the community uses for itself: Alawite, Ismaili, Druze (*Muwahhidun*) | names given by others ("Nusayri", "Assassins") |
 | The head of John the Baptist; Paul on the road to Damascus; Abel's grave; the cave on Mount Qasiyun; Abraham at Aleppo | E | what stands at the place, and since when it is attested | Academic consensus on the site; As each tradition tells it | "is told", "is shown", "pilgrims visit" | "myth", "really", "proved" |
-| Siffin and the rule of Mu'awiya; the Umayyads and the house of 'Ali; the shrine of Sayyida Zaynab; the castles of the Ismailis | F | dated events from the early sources | Sunni sources first; Academic consensus; Shi'i, Alawite and Ismaili accounts | fought, ruled, was buried, is visited | words of praise or blame for either side |
+| Siffin and the rule of Mu'awiya; the Umayyads and the house of 'Ali; the shrine of Sayyida Zaynab; the castles of the Ismailis | F | dated events from the early sources | Sunni sources first; Academic consensus or debate; Shi'i, Alawite and Ismaili accounts | fought, ruled, was buried, is visited | words of praise or blame for either side |
 | The paintings of the synagogue of Dura-Europos; the finds of Palmyra, Ugarit, Mari and Tell Halaf abroad; looting since 2011; human remains from the tombs | G | each holder's own statement; the antiquities laws of the Mandate; UNESCO and police records | Holder's statement, in the agreed core; Academic consensus or debate; Official position of Syria | excavated, divided under the law of <year>, exported, looted, returned | "gift"; "rescued"; "saved" |
 
+The page on the Damascus affair of 1840 is read by two readers before it is published, as every framed page is.
 The wall paintings of Dura-Europos show prophets. Their record keeps its full text, and the pictures are never shown.
 
 ## 3. The hard block in this museum
@@ -99,7 +103,7 @@ islam.museum's list holds the group that led the offensive of 2024.
 | Whose is the Golan | Findings of the Security Council; Official positions of Israel and Syria; account of the Druze of the Golan |
 | Zenobia: rebel, queen, empress | the Roman writers; the Arabic tradition; the inscriptions; Academic consensus |
 | Who invented the alphabet | the tablets of Ugarit; the Phoenician inscriptions; the earlier signs of Sinai; Academic debate |
-| The Umayyads, praised and blamed | Sunni sources; Academic consensus; Shi'i account |
+| The Umayyads, praised and blamed | Sunni sources; Academic consensus or debate; Shi'i account |
 | The division of finds under the Mandate: law or loss | the laws of the time; Official position of Syria; holders' statements |
 
 ## 6. What the check says, and what the writer does
@@ -122,7 +126,7 @@ One finished page for each kind, each read by a second reader before it is merge
 |---|---|
 | A | The census of 1962 in al-Hasakah |
 | B | The Golan |
-| C | A page about the war since 2011: told in the sentences of section 4; phase A chooses the page |
+| C | The war since 2011, in the sentences of section 4 (work order S-52) |
 | D | The Ismailis of Masyaf and Salamiyya |
 | E | The head of John the Baptist in the Umayyad Mosque |
 | F | Siffin |
