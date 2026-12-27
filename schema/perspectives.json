@@ -5,7 +5,8 @@
   "Academic debate",
   "Official position of Syria",
   "Official position of Turkey",
-  "Ismaili's own account"
+  "Ismaili's own account",
+  "Kurdish's own account"
  ],
  "frames": {
   "topic/the-finds-of-dura-europos": {
@@ -34,6 +35,21 @@
     "heretics"
    ],
    "way_out": "place/masyaf"
+  },
+  "event/the-census-of-1962-in-al-hasakah": {
+   "frame": "census-of-1962",
+   "kind": "A",
+   "order": "modern",
+   "labels": [
+    "Academic debate",
+    "Official position of Syria",
+    "Kurdish's own account"
+   ],
+   "left_to_others": [
+    "infiltrators",
+    "Arab belt"
+   ],
+   "way_out": "area/east"
   }
  }
 }

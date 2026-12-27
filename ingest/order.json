@@ -17,6 +17,12 @@
    "run": "selected",
    "stage": "library",
    "list": "communities"
+  },
+  {
+   "name": "the-census-of-1962-and-hama-1982",
+   "run": "selected",
+   "stage": "library",
+   "list": "the-census-of-1962-and-hama-1982"
   }
  ]
 }

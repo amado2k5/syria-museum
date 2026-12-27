@@ -244,6 +244,66 @@
    "url": "https://books.openedition.org/pul/32718",
    "publisher": "Presses universitaires de Lyon",
    "terms": "Open to read at OpenEdition Books; read and cited only"
+  },
+  {
+   "id": "source/hrw-syria-1996",
+   "kind": "document",
+   "label": "Human Rights Watch: Syria, The Silenced Kurds, October 1996",
+   "desc": "A report on Kurds without citizenship; the summary and the first part of the chapter on nationality; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://www.hrw.org/legacy/reports/1996/Syria.htm",
+   "publisher": "Human Rights Watch",
+   "terms": "© Human Rights Watch; read and cited only"
+  },
+  {
+   "id": "source/benslama-dabdoub-2021",
+   "kind": "article",
+   "label": "Malak Benslama-Dabdoub: Colonial Legacies in Syrian Nationality Law, 2021",
+   "desc": "A study in the Statelessness and Citizenship Review 3(1), pages 6 to 32; pages 26 to 29; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://statelessnessandcitizenshipreview.com/index.php/journal/article/view/245",
+   "publisher": "The Statelessness and Citizenship Review",
+   "terms": "Open to read; read and cited only"
+  },
+  {
+   "id": "source/syria-crc-1997",
+   "kind": "document",
+   "label": "UN Committee on the Rights of the Child: record of 17 January 1997, CRC/C/SR.361",
+   "desc": "The summary record of a meeting with the delegation of Syria; paragraphs 26 to 45; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://digitallibrary.un.org/record/233164",
+   "publisher": "United Nations",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/un-food-syria-2010",
+   "kind": "document",
+   "label": "UN rapporteur on the right to food: mission to Syria in 2010, A/HRC/16/49/Add.2",
+   "desc": "A report to the Human Rights Council; paragraphs 47 to 50; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://digitallibrary.un.org/record/697652",
+   "publisher": "United Nations",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/un-health-syria-2010",
+   "kind": "document",
+   "label": "UN rapporteur on the right to health: mission to Syria in 2010, A/HRC/17/25/Add.3",
+   "desc": "A report to the Human Rights Council; paragraphs 58 to 63; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://digitallibrary.un.org/record/705118",
+   "publisher": "United Nations",
+   "terms": "© United Nations; read and cited only"
+  },
+  {
+   "id": "source/kurdish-institute-2011",
+   "kind": "web-page",
+   "label": "Kurdish Institute of Paris: Bulletin 313, April 2011",
+   "desc": "The monthly bulletin of the institute; its first article, on the Kurdish towns of Syria and the decree on citizenship; read on 26 December 2026",
+   "lic": "link-only",
+   "url": "https://www.institutkurde.org/en/publications/bulletins/313.html",
+   "publisher": "Fondation-Institut kurde de Paris",
+   "terms": "Read and cited only"
   }
  ]
 }

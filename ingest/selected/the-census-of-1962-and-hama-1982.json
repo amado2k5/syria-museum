@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "about": "The census of 1962 in al-Hasakah, the example page of kind A. The day is the one that its sources name.",
+ "by": "Claude, for the example page of kind A",
+ "model": "Claude Opus 5.6",
+ "records": [
+  {
+   "id": "event/the-census-of-1962-in-al-hasakah",
+   "kind": "census",
+   "label": "The census of 1962 in al-Hasakah",
+   "desc": "The count of the people of al-Hasakah in one day of 1962, after which many lost their citizenship.",
+   "imp": 2,
+   "flags": [
+    "contested"
+   ],
+   "start": {
+    "y": 1962,
+    "m": 10,
+    "d": 5,
+    "p": "day",
+    "s": 0
+   },
+   "rel": [
+    [
+     "in_area",
+     "area/east",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "frame": "census-of-1962",
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/benslama-dabdoub-2021",
+     "loc": "pages 26 and 27"
+    },
+    {
+     "id": "source/syria-museum",
+     "loc": "the lands and the courses of the museum",
+     "note": "The five lands are a choice of the museum: the governorate of al-Hasakah belongs to the east."
+    }
+   ]
+  }
+ ]
+}

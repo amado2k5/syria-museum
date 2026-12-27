@@ -4,7 +4,8 @@
  "shards": {
   "schema": "base",
   "selected-communities": "communities",
-  "selected-palmyra": "palmyra"
+  "selected-palmyra": "palmyra",
+  "selected-the-census-of-1962-and-hama-1982": "the-census-of-1962-and-hama-1982"
  },
  "heirs": {},
  "open": {}
