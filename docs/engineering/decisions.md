@@ -4,7 +4,7 @@ The decisions of the museum of Syria, each with what was decided, why, and how t
 decisions (E1 and following) are in `docs/decisions.md` of `amado2k5/museum-engine`. Phase B adds its own decisions
 below these, with the next number.
 
-All decisions below are of 26 December 2026.
+The decisions below are of 26 December 2026, unless one names another day.
 
 ## D1 · The idea: Two Stones
 
@@ -151,3 +151,14 @@ AA.
 
 **To reverse.** Change `ground` in `site/design.json`, run the contrast check, and run the fingerprint check in the
 engine against the other seven.
+
+## D13 · The label of an own account names the community
+
+**Decided.** The label is "The Kurdish community's own account", and so for every community. Two communities in one
+label take the plural: "The Greek Orthodox and Melkite communities' own account". It was "The Kurdish community's own account".
+
+**Why.** "Kurdish's" is no good English, as two readers wrote on 27 December 2026. Turkey, Iraq and Indonesia already
+write it this way, and the form of the engine, `{0}'s own account`, allows it.
+
+**To reverse.** Change the labels in `schema/perspectives.json`, in the texts, in `05-editorial-frames.md` and in the
+work orders, all at once.

@@ -5,15 +5,15 @@
   "Academic debate",
   "Official position of Syria",
   "Official position of Turkey",
-  "Ismaili's own account",
-  "Kurdish's own account",
+  "The Ismaili community's own account",
+  "The Kurdish community's own account",
   "Finding of the UN Commission of Inquiry on Syria",
   "Finding of the UN human rights office",
   "Finding of the Organisation for the Prohibition of Chemical Weapons",
   "Official position of Russia",
   "Official position of the United States",
-  "Greek Orthodox and Melkite's own account",
-  "Syriac's own account"
+  "The Greek Orthodox and Melkite communities' own account",
+  "The Syriac community's own account"
  ],
  "frames": {
   "topic/the-finds-of-dura-europos": {
@@ -34,7 +34,7 @@
    "frame": "community-ismailis",
    "kind": "D",
    "labels": [
-    "Ismaili's own account",
+    "The Ismaili community's own account",
     "Academic debate"
    ],
    "left_to_others": [
@@ -50,7 +50,7 @@
    "labels": [
     "Academic debate",
     "Official position of Syria",
-    "Kurdish's own account"
+    "The Kurdish community's own account"
    ],
    "left_to_others": [
     "infiltrators",
@@ -70,9 +70,9 @@
     "Official position of Russia",
     "Official position of Turkey",
     "Official position of the United States",
-    "Greek Orthodox and Melkite's own account",
-    "Syriac's own account",
-    "Kurdish's own account"
+    "The Greek Orthodox and Melkite communities' own account",
+    "The Syriac community's own account",
+    "The Kurdish community's own account"
    ],
    "left_to_others": [
     "crisis",

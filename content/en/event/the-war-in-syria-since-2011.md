@@ -82,13 +82,13 @@ On 29 December 2024 the patriarchs and heads of churches in Syria gave out a joi
 
 They ask for a national dialogue that goes to the roots of the conflict, and for reconciliation. They want a constitution that leaves nobody out, a state that is neutral between the religions, and a united Syria. They ask other states to lift the sanctions. They call on Christians not to draw back in fear, and to take part in building the country {cite:patriarchs-2024}. The statement says nothing of what the churches had said while the old government ruled. The sources of this account that the museum has read say no more.
 
-:: view Syriac's own account
+:: view The Syriac community's own account
 
 On 22 April 2018 the Syriac Orthodox patriarch spoke of the war in a statement with the Greek Orthodox patriarch. It was five years since two archbishops of Aleppo, one from each church, had been abducted {cite:syriac-statement-2018}.
 
 "Seven years ago, the crisis broke out in Syria", it says. The name Arab Spring does not fit it. The two churches speak of terrorism and of people shedding their blood "in defense of the land". They reject the words minority and majority, and count Christians among the pillars of the homeland and its army. The events, they write, did not spare "a church or a mosque" {cite:syriac-statement-2018}. They say that all their efforts to learn of the two men had failed, and that they are ashamed of the indifference they see {cite:syriac-statement-2018}.
 
-:: view Kurdish's own account
+:: view The Kurdish community's own account
 
 The Kurdish Institute of Paris, a foundation, wrote in its bulletin of March 2018 on the taking of Afrin. It speaks from abroad, and with anger. It calls the Turkish operation an "invasion", and says that its aim was to drive out the inhabitants, who were mostly Kurds, and to put others in their place {cite:kurdish-institute-2018}.
 

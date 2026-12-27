@@ -23,7 +23,7 @@ The closed list for `schema/perspectives.json`:
   state has published one on the subject; for 1840, the states of the time, each named and dated
 - `Finding of <body>`: the UN Security Council and General Assembly, the UN Commission of Inquiry on Syria, the UN
   human rights office, the Organisation for the Prohibition of Chemical Weapons, the League of Nations, UNESCO
-- `<Community>'s own account`: Sunni, Alawite, Druze, Ismaili, Twelver Shi'i, Greek Orthodox and Melkite, Syriac,
+- `The <name> community's own account`: Sunni, Alawite, Druze, Ismaili, Twelver Shi'i, Greek Orthodox and Melkite, Syriac,
   Armenian, Maronite, Kurdish, Yazidi, Turkmen, Circassian, Jewish, Palestinian, and the Druze of the Golan
 - `As <tradition> tells it`: Sunni, Shi'i, Alawite, Druze, Ismaili, Christian, Jewish tradition
 
