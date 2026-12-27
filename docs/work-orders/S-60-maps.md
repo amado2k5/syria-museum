@@ -47,8 +47,23 @@ Every page of a place shows where it lies, and the map shows the land in limesto
    - `osm`: `{"path":"/Volumes/country-build/work/maps/osm/syria.osm.pbf","sha256":"<the hash of step 2>","planet":"2026-12-21"}`;
    - `notes`: one sentence, the first and only one: “The Golan, which Israel has held since June 1967. The UN's term is “the occupied Syrian Golan”.”;
    - `no_points`: `["kind:arsenal","kind:prison","kind:cemetery","kind:necropolis","kind:tomb","kind:tumulus","kind:cave-site","kind:archaeological-site","kind:settlement-site","flag:human-remains"]`. An unguarded site is shown by the town or the ancient city that it belongs to; its own page and the lists keep it;
-   - `overlays`, one row with seven keys: `name` `governorates-2017`, the name of its file; `label` “Governorates of Syria, 2017, United Nations”, the words for the visitor; `from` the file of the level 1; `date` 2017; `frame` “05-editorial-frames.md, the Golan”; `asked_in` “2.23”; `note` the sentence above.
+   - `overlays`, one row with seven keys: `name` `governorates-2017`, the name of its file; `label` “Governorates of Syria, 2017, United Nations”, the words for the visitor; `from` the file of the level 1; `date` 2017; `frame` “05-editorial-frames.md, section 2, The Golan”, in exactly this form, because the tools read the section and the row and stop when one is not there; `asked_in` “2.23”; `note` the sentence above.
 4. **Borders.** The land has none, and the page opens without any: the overlay is off until a visitor turns it on, with its source and its year in its name. Its lines come from the file of the United Nations, which shows the Golan inside Quneitra. **No line comes from OpenStreetMap,** which draws who controls the ground; the tools stop at such an overlay. The file of the level 0 of geoBoundaries is never used: it cuts the Golan off without a word. **No line of the Golan (1949, 1967, 1974) and no line of the Sanjak of Alexandretta before 1939 is drawn until question 3 of the README is answered.** Then, and on every map without exception, the note stands beside it as text, linked to the page of the Golan once that is read, and is seen without a click at every size.
+
+4a. **The notes on printed maps,** `schema/map-notes.json` (contract, section 7b). A scan of a printed map that shows land with a disputed border, or whose date is doubtful, waits in the import until this file has a note for it. The note then stands before the credit of the map on every page. An engine without `schema/disputed-borders.json` does not know the file: stop and tell. The file is `{ "notes": [ … ] }`, and its rows are:
+
+   - **a disputed land,** `{ "land": "<id>", "note": "…" }`: one or two sentences in the words of its row in section 2 of `docs/engineering/05-editorial-frames.md`, without a verdict and without a word that the row does not carry:
+
+     | `land` | The row of the frames | Scans that show it |
+     |---|---|---|
+     | `golan` | “The Golan” | 37 |
+     | `hatay` | “The Sanjak of Alexandretta, 1936 to 1939” | 40 |
+
+   - `cyprus` (2 scans) and `palestine` (2 scans) have no row in these frames, so they get no note and their maps wait. Name them in the hand-back;
+   - **a doubtful date,** `{ "map": "<local_path of its line>", "note": "…" }`, for each such map that a page or a list of the museum uses: the date that is printed on the map itself, or the one in the record of its holder, and the note says which of the two. Open the map or the record; nobody guesses a year. When both are silent, the note says that. A row for a map takes the place of the notes on lands: when the map also shows a land of the table, the note says both.
+
+   Counted on 27 December 2026: 75 scans pass the rule of the maker; 41 of them wait for a land and 10 for their date (`syria-jog-250k` 6, `tpc-500k` 4). A map without its note stays out, and the hand-back says how many. The import reads the file by itself.
+
 5. **One known pair for each land.** Before a tile is built, prove that no source has its columns exchanged:
 
    | Land | The pair |
@@ -136,6 +151,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `git diff --stat origin/main -- site/map-styles.json`, and `node .engine/bin/museum.ts check map-styles` | the first prints nothing; the second passes |
 | `git status --short site/static/drawing.svg` | prints nothing: the still map is that of the slice |
 | `python3 -I docs/work-orders/proof.py lies S-60` | five pairs, all right |
+| `node -e 'import("./.engine/tools/ingest/lib/map-notes.ts").then((m) => console.log(m.mapRules().notes.length))'` | 2 or more: the notes on printed maps are read, and no row has a fault |
 | `python3 -I -c "import json;d=json.load(open('ingest/maps.json'));print(sorted(d),len(d['pairs']),len(d['overlays']),len(d['notes']),d['osm']['planet'])"` | the nine keys of the contract, section 9, and then 14, 1, 1 and 2026-12-21 |
 | `git ls-files derived/tiles schema/geo derived/geo` | `derived/tiles/tiles.json`, `derived/geo/overlays/governorates-2017.json`, `schema/geo/units-1.json` and `schema/geo/water.json`, and no `.pmtiles` |
 | `node .engine/tools/maps/release-tiles.mjs --from /Volumes/country-build/work/maps/syria/tiles` | both archives have the bytes and the hash of the list; it prints the founder's commands |
