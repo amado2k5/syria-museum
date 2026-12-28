@@ -47,3 +47,94 @@
 - `place/thaheriya`: 3 name(s) dropped by the name guard
 - `place/zabid`: 1 name(s) dropped by the name guard
 - `place/zahraa`: 1 name(s) dropped by the name guard
+
+## im
+
+- `event/al-zamakhshari-mecca-second-526`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `event/ashraf-damascus-626`: its description is refused: it begins with a small letter, as a description of Wikidata does. The museum writes its own sentence
+- `event/death-al-adil-615`: its description is refused: it begins with a small letter, as a description of Wikidata does. The museum writes its own sentence
+- `event/death-muazzam-624`: its description is refused: it begins with a small letter, as a description of Wikidata does. The museum writes its own sentence
+- `event/ibn-rajab-hears-ibn-qayyim-750`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `event/ibn-taymiyya-first-lesson-683`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `event/kamil-hama-626`: its description is refused: it begins with a small letter, as a description of Wikidata does. The museum writes its own sentence
+- `event/muazzam-ashraf-sulh-623`: its description is refused: it begins with a small letter, as a description of Wikidata does. The museum writes its own sentence
+- `person/abd-al-barr-ibn-al-shihna`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/abd-al-ghafur-al-kardari`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/abd-al-wahhab-ibn-arabshah`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/abd-allah-ibn-muhammad-cordova`: 1 name(s) dropped by the name guard
+- `person/abdallah-al-irmawi`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/abdallah-ibn-amir-al-yahsibi`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/abu-bakr-al-khwarazmi`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/abu-bakr-ibn-qawam`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/adonis`: 1 name(s) dropped by the name guard
+- `person/ahmad-ibn-ubba`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/aisha-al-bauniyya`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/al-dakhwar`: its description is refused: it begins with a small letter, as a description of Wikidata does. The museum writes its own sentence
+- `person/al-hujja-atabakiyya`: its description is refused: it begins with a small letter, as a description of Wikidata does. The museum writes its own sentence
+- `person/al-husayn-ibn-said-al-hamdani`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/al-khasruwshahi`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/al-khuyi-ahmad`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/al-kughiri`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/al-malik-al-mansur-nasir-al-din-muhammad`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/al-malik-al-mughith-umar`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/al-muazzam-turanshah-al-kabir`: its description is refused: it begins with a small letter, as a description of Wikidata does. The museum writes its own sentence
+- `person/al-mundhiri-nabulsi`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/al-raffaqi-al-husayn-ibn-muhammad`: its description is refused: it begins with a small letter, as a description of Wikidata does. The museum writes its own sentence
+- `person/al-rafii-jili`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/al-safawi-sayyid`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/al-salah-ibn-uthman`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/al-shams-al-bukhari-maqdisi`: its description is refused: it begins with a small letter, as a description of Wikidata does. The museum writes its own sentence
+- `person/al-wahrani`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/al-yildani`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/al-zaki-al-barzali`: its description is refused: it begins with a small letter, as a description of Wikidata does. The museum writes its own sentence
+- `person/al-zaki-ibn-rawaha`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/asiya-al-maqdisiyya`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/fatima-umm-al-hasan`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/fatkin-al-turki`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/hashim-al-atassi`: 1 name(s) dropped by the name guard
+- `person/ibn-al-jinbali`: its description is refused: it begins with a small letter, as a description of Wikidata does. The museum writes its own sentence
+- `person/ibn-al-lahham`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/ibn-al-nahhas-al-asamm`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/ibn-al-shihna`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/ibn-al-ustadh-aleppo`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/ibn-awn-hanafi`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/ibn-batish`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/ibn-hijja-al-hamawi`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/ibn-khalawayh`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/ibn-nima`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/ibn-qadi-shuhba`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/ibn-shakir-al-kutubi`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/ibn-shuayb-al-siqilli`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/ibrahim-al-halabi`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/ibrahim-khatib-al-jabal`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/ilm-al-din-bulqini`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/imad-al-din-al-katib-al-isfahani`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/izz-al-din-al-maqdisi`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/izz-al-din-aybak-sarkhad`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/jamal-ibn-ruslan-al-buwaydi`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/kamal-al-din-ibn-talha`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/mahmoud-abbas`: 1 name(s) dropped by the name guard
+- `person/mankubars-al-falaqi`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/muhammad-ibn-adam-al-kawthari`: 1 name(s) dropped by the name guard
+- `person/mujahid-al-din-ibn-adnba`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/mustafa-sadiq-al-rafii`: 2 name(s) dropped by the name guard
+- `person/rabia-khatun-bint-ayyub`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/sabri-mudallal`: 1 name(s) dropped by the name guard
+- `person/sanjar-al-jawli`: its description is refused: it speaks of Wikimedia. The museum writes its own sentence
+- `person/sayf-al-din-al-qaymari`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/sayf-al-din-ibn-qudama`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/shams-al-din-ibn-abi-umar`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/sharaf-al-din-al-maqdisi`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/shihab-ahmad-ibn-mughli`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/shihab-turki-tarabulsi`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/sitt-al-sham`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `person/taqi-ibn-zurayq`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+- `place/nawa-im`: its description is refused: it has the short form "d.1257" of a description of Wikidata. The museum writes its own sentence
+
+## What waits for a record
+
+- 568 edge(s) lead to a Wikidata number that no record of the museum has yet; they are written when a step makes the record
+
+## The private lists
+
+- 1 record(s) are held back, in all steps and all lists together (docs/engineering/03-data-and-ingest.md, section 6a)

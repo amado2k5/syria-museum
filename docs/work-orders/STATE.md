@@ -7,7 +7,7 @@ The last column holds the numbers of “Hand back” in one line.
 |---|---|---|---|
 | S-01 | merged | 29, 27 December | 16 ages, 5 lands, 14 governorates, 21 holders, 75 sources, 12 own files; the page on Dura-Europos signed again in PR 30 |
 | S-02 | taken by ChatGPT, 28 December 2026 | | 2,021 places, 14 units, 100 comparisons. The area test is open. |
-| S-03 | open | | |
+| S-03 | taken by ChatGPT, 28 December 2026 | | 664 subjects, 433 sources, 16 protected, 7 contested. Two teaching links need review. |
 | S-04 | open | | |
 | S-05 | open | | |
 | S-06 | open | | |
