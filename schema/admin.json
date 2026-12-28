@@ -19,78 +19,110 @@
    "words": [
     "District"
    ]
+  },
+  {
+   "kind": "subdistrict",
+   "rank": 2
   }
  ],
  "units": [
   {
    "unit": "aleppo",
    "kind": "governorate",
-   "name": "Aleppo"
+   "name": "Aleppo",
+   "item": "Q214064",
+   "record": "place/aleppo-governorate"
   },
   {
    "unit": "idlib",
    "kind": "governorate",
-   "name": "Idlib"
+   "name": "Idlib",
+   "item": "Q233218",
+   "record": "place/idlib-governorate"
   },
   {
    "unit": "latakia",
    "kind": "governorate",
-   "name": "Latakia"
+   "name": "Latakia",
+   "item": "Q233236",
+   "record": "place/latakia-governorate"
   },
   {
    "unit": "tartus",
    "kind": "governorate",
-   "name": "Tartus"
+   "name": "Tartus",
+   "item": "Q232382",
+   "record": "place/tartus-governorate"
   },
   {
    "unit": "hama",
    "kind": "governorate",
-   "name": "Hama"
+   "name": "Hama",
+   "item": "Q232355",
+   "record": "place/hama-governorate"
   },
   {
    "unit": "homs",
    "kind": "governorate",
-   "name": "Homs"
+   "name": "Homs",
+   "item": "Q214094",
+   "record": "place/homs-governorate"
   },
   {
    "unit": "damascus",
    "kind": "governorate",
-   "name": "Damascus"
+   "name": "Damascus",
+   "item": "Q2007044",
+   "record": "place/damascus-governorate"
   },
   {
    "unit": "rif-dimashq",
    "kind": "governorate",
-   "name": "Rif Dimashq"
+   "name": "Rif Dimashq",
+   "item": "Q232399",
+   "record": "place/rif-dimashq-governorate"
   },
   {
    "unit": "daraa",
    "kind": "governorate",
-   "name": "Daraa"
+   "name": "Daraa",
+   "item": "Q1689560",
+   "record": "place/daraa-governorate"
   },
   {
    "unit": "as-suwayda",
    "kind": "governorate",
-   "name": "As-Suwayda"
+   "name": "As-Suwayda",
+   "item": "Q236797",
+   "record": "place/suwayda-governorate"
   },
   {
    "unit": "quneitra",
    "kind": "governorate",
-   "name": "Quneitra"
+   "name": "Quneitra",
+   "item": "Q219690",
+   "record": "place/quneitra-governorate"
   },
   {
    "unit": "raqqa",
    "kind": "governorate",
-   "name": "Raqqa"
+   "name": "Raqqa",
+   "item": "Q235563",
+   "record": "place/raqqa-governorate"
   },
   {
    "unit": "deir-ez-zor",
    "kind": "governorate",
-   "name": "Deir ez-Zor"
+   "name": "Deir ez-Zor",
+   "item": "Q232387",
+   "record": "place/deir-ez-zor-governorate"
   },
   {
    "unit": "al-hasakah",
    "kind": "governorate",
-   "name": "Al-Hasakah"
+   "name": "Al-Hasakah",
+   "item": "Q233914",
+   "record": "place/hasakah-governorate"
   }
  ]
 }

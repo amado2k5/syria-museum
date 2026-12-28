@@ -167,6 +167,33 @@ const factOf = (r: R | undefined, k: string): string | undefined => { const v = 
 /** "At <holder>, <city>": the words where the holder does not say whether the thing is on display. */
 export const holderLine = (store: Store, holder: R): Raw => { const city = factOf(holder, 'city'); return h`At ${linkTo(store, holder)}${city ? `, ${city}` : ''}`; };
 
+const golanPlaces = new Set([
+  'place/al-ahmadiyah',
+  'place/banias',
+  'place/banyas',
+  'place/buqata',
+  'place/caesarea-philippi',
+  'place/ein-qiniyye',
+  'place/ein-zivan',
+  'place/ghajar',
+  'place/golan-heights',
+  'place/har-bnei-rasan',
+  'place/har-senaim',
+  'place/hauran',
+  'place/hermonit-mountain',
+  'place/jubata-ez-zeit',
+  'place/kfar-haruv',
+  'place/kursi',
+  'place/majdal-shams',
+  'place/masade',
+  'place/mount-avital',
+  'place/mount-bental',
+  'place/mount-teon',
+  'place/mount-yosifon',
+  'place/quneitra',
+  'place/shayta'
+]);
+
 function placePage(ctx: Ctx, r: R): void {
   const { store } = ctx;
   const v = view(store, r);
@@ -187,7 +214,7 @@ function placePage(ctx: Ctx, r: R): void {
   write(ctx, v, {
     family: 'place',
     top: h`<nav class="inpage" aria-label="${t('place.gates')}"><a href="#h-account">${t('place.told')}</a> <a href="#h-found">${t('place.found')}</a></nav>`,
-    body: h`${accountPairs(store, v, { empty: t('place.none'), first: factList(v), pictures: [v.pictures.lead, ...v.pictures.more].filter((x): x is string => Boolean(x)) })}
+    body: h`${r.id === 'place/quneitra-governorate' || r.rel?.some(([, id]) => id === 'place/quneitra-governorate' || id === 'place/golan-heights') || golanPlaces.has(r.id) ? h`<p>${t('golan')}</p>` : ''}${accountPairs(store, v, { empty: t('place.none'), first: factList(v), pictures: [v.pictures.lead, ...v.pictures.more].filter((x): x is string => Boolean(x)) })}
 ${names}${stands.map((g) => groupCourse(store, v, g, t('place.stands')))}
 ${rowsCourse(store, { title: t('place.found'), id: 'h-found', lede: t('place.found.lede'), list: here.map(row), empty: abroad.size ? t('place.away.lede') : t('place.nothing') })}
 ${[...abroad].map(([keeper, list]) => rowsCourse(store, { title: `${t('place.away')}: ${keeper.label}`, lede: holderLine(store, keeper), list: list.map((x) => rowOf(store, x, { from: keeper.id })) }))}

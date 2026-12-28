@@ -27,7 +27,7 @@
     34.550381,
     38.269791
    ],
-   "geop": "approx",
+   "geop": "exact",
    "rel": [
     [
      "in_area",
@@ -119,7 +119,7 @@
     34.747,
     40.73
    ],
-   "geop": "approx",
+   "geop": "exact",
    "rel": [
     [
      "in_area",

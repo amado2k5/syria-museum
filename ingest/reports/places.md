@@ -1,0 +1,1383 @@
+# Places: what came in, and what a person must look at
+
+Written by the importer of places (contracts/places.md, section 9). A name in it is as the source writes it.
+
+## Records
+
+- in the country: 1453
+- abroad, named by a record: 282
+- from Pleiades alone: 285
+
+## Records in the country by rule of the floor (one place can pass several)
+
+- a: 363
+- b: 175
+- c: 93
+- d: 927
+- e: 418
+- f: 60
+
+## Records by kind
+
+- village: 799
+- ancient-place: 285
+- subdistrict: 282
+- city: 221
+- settlement: 77
+- town: 69
+- district: 67
+- ancient-city: 62
+- region: 37
+- mountain: 29
+- quarter: 24
+- river: 21
+- governorate: 14
+- lake: 6
+- former-settlement: 5
+- island: 4
+- sea: 3
+- valley: 3
+- desert: 2
+- pass: 2
+- peninsula: 2
+- hill: 1
+- oasis: 1
+- plain: 1
+- plateau: 1
+- protected-area: 1
+- wadi: 1
+
+## Items in the country that are left out, by kind and reason
+
+- mountain: below the floor: 4278
+- village: below the floor: 3880
+- spring: below the floor: 646
+- settlement: below the floor: 326
+- wadi: below the floor: 221
+- plain: below the floor: 186
+- quarter: below the floor: 107
+- pass: below the floor: 49
+- lake: below the floor: 42
+- island: below the floor: 16
+- region: below the floor: 12
+- protected-area: below the floor: 11
+- river: below the floor: 11
+- valley: below the floor: 11
+- village: no name in Latin letters: 8
+- cave: below the floor: 7
+- subdistrict: no name in Latin letters: 6
+- hill: below the floor: 5
+- bay: below the floor: 4
+- city: no name in Latin letters: 4
+- quarter: no name in Latin letters: 4
+- ancient-city: no name in Latin letters: 2
+- desert: below the floor: 2
+- peninsula: below the floor: 2
+- reef: below the floor: 2
+- district: no name in Latin letters: 1
+- mountain: no name in Latin letters: 1
+- plateau: below the floor: 1
+- quarter: named under "leave_out": 1
+- sea: below the floor: 1
+- settlement: no name in Latin letters: 1
+
+## The gazetteer of the ground work
+
+- items: 5554
+- with a record: 1021
+- left out: 4334
+
+## Types that are in no table, of items in the country
+
+- Q355304 "watercourse": 3005
+- Q1400565 "spur": 156
+- Q192611 "electoral unit": 137
+- Q267276 "Cabinet of Syria": 80
+- Q15217609 "titular see": 68
+- Q12284 "canal": 64
+- Q813672 "basin": 64
+- Q464780 "mint": 53
+- Q23413 "castle": 45
+- Q8072 "volcano": 45
+- Q755017 "tell": 42
+- Q3917681 "embassy": 36
+- Q74817647 "aspect in a geographic region": 36
+- Q180958 "faculty": 34
+- Q2001676 "offensive": 31
+- Q132510 "market": 30
+- Q1616075 "television station": 30
+- Q3914 "school": 29
+- Q17149090 "armed organization": 28
+- Q43229 "organization": 28
+- Q838159 "türbe": 27
+- Q176799 "military unit": 26
+- Q2042028 "ravine": 25
+- Q757292 "border checkpoint": 25
+- Q2380335 "airstrike": 24
+- Q4671277 "academic institution": 24
+- Q24718981 "Syrian parliamentary election": 22
+- Q24529780 "point": 20
+- Q510177 "souq": 20
+- Q16917 "hospital": 19
+- Q695850 "airbase": 18
+- Q959782 "archaeological excavation": 18
+- Q15642541 "human-geographic territorial entity": 17
+- Q26279994 "nation at the Mediterranean Games": 17
+- Q2065736 "cultural property": 16
+- Q163740 "nonprofit organization": 14
+- Q350604 "armed conflict": 14
+- Q79913 "non-governmental organization": 14
+- Q123349687 "geographically localized event": 13
+- Q2306612 "national road cycling championship": 13
+- Q256020 "inn": 13
+- Q34442 "road": 13
+- Q124571059 "Palestinian refugee camp": 12
+- Q153936 "militia": 12
+- Q391414 "architectural element": 12
+- Q62447 "aerodrome": 12
+- Q858439 "presidential election": 12
+- Q193622 "order": 11
+- Q13393265 "basketball team": 10
+- Q14752696 "ancient Roman structure": 10
+
+## Types without a label
+
+- Q23759293: 1
+- Q125744325: 1
+
+## Held types
+
+- Q582706: 84
+
+## Points withheld by the museum
+
+- Q35591: 34.9238, 43.7123 — The Pleiades point is in Iraq, outside the frame. The river crosses more than one country.
+- Q4118360: 36.3725, 37.51778 — The point is shared with al-Bab. The town keeps its point.
+- Q2278356: 35.58333, 36.03333 — The point is shared with Al-Haffah. The town keeps its point.
+- Q2369490: 34.71667, 35.93333 — The point is shared with Orthosia. The entries need separate positions.
+- Q111536915: 34.71667, 35.93333 — The point is shared with Al-Hamidiyah. The entries need separate positions.
+- Q4120567: 34.81667, 37.08333 — The point is shared with Al-Mukharram. The town keeps its point.
+- Q15178885: 35.0025, 40.51167 — The point is shared with Diban. The entries need separate positions.
+- Q5272210: 35.0025, 40.51167 — The point is shared with Al-Quriyah. The entries need separate positions.
+- Q4118370: 33.73333, 36.58333 — The point is shared with Al-Qutayfah. The town keeps its point.
+- Q4115828: 34.91667, 36.73333 — The point is shared with Al-Rastan. The town keeps its point.
+- Q4120579: 35.81667, 36.6 — The point is shared with Ariha. The town keeps its point.
+- Q4831511: 35.56389, 36.1 — The point is shared with Dweir Baabda. The entries need separate positions.
+- Q5318056: 35.56389, 36.1 — The point is shared with Ayn al-Tineh. The entries need separate positions.
+- Q4837177: 34.88498, 36.43882 — The point is shared with Maryamin. The entries need separate positions.
+- Q6781105: 34.88498, 36.43882 — The point is shared with Baarin. The entries need separate positions.
+- Q4120504: 35.18222, 35.94028 — The point is shared with Baniyas. The town keeps its point.
+- Q4996087: 36.77164, 36.81911 — The point is shared with Maabatli. The entries need separate positions.
+- Q12243773: 36.77164, 36.81911 — The point is shared with Bulbul. The entries need separate positions.
+- Q2007044: 33.513, 36.292 — The point is shared with Markaz Rif Dimashq. The entries need separate positions.
+- Q4118382: 33.513, 36.292 — The point is shared with Damascus Governorate. The entries need separate positions.
+- Q5252527: 33.11667, 36.11667 — The point is shared with Kafr Shams. The entries need separate positions.
+- Q4243751: 33.11667, 36.11667 — The point is shared with Deir al-Adas. The entries need separate positions.
+- Q152237: 35.33333, 40.15 — The point is shared with Deir ez-Zor. The town keeps its point.
+- Q12212226: 35.16861, 36.21778 — The point is shared with Junaynet Ruslan. The entries need separate positions.
+- Q12206293: 35.16861, 36.21778 — The point is shared with Dweir Ruslan. The entries need separate positions.
+- Q4118374: 32.76667, 35.7 — The point is shared with Fiq. The town keeps its point.
+- Q4118365: 35.93333, 36.63333 — The point is shared with Idlib. The town keeps its point.
+- Q65040944: 33.22556, 35.83167 — The point is shared with Jubata al-Khashab. The town keeps its point.
+- Q12235385: 36.17139, 36.66528 — The point is shared with Talaadah. The entries need separate positions.
+- Q15982279: 36.17139, 36.66528 — The point is shared with Kafr Dariyan. The entries need separate positions.
+- Q4120577: 36.53333, 37.95 — The point is shared with Manbij. The town keeps its point.
+- Q129497: 37.05, 41.21667 — The point is shared with Qamishli. The town keeps its point.
+- Q4120498: 33.43333, 36.08333 — The point is shared with Qatana. The town keeps its point.
+- Q12245696: 33.53333, 36.21667 — The point is shared with Qudsayya. The town keeps its point.
+- Q4118367: 33.12556, 35.82389 — The point is shared with Quneitra. The town keeps its point.
+- Q131589643: 35.25, 36.36667 — The point is shared with Salhab District. The entries need separate positions.
+- Q138680135: 35.25, 36.36667 — The point is shared with Salhab District. The entries need separate positions.
+- Q17070568: 33.62417, 36.10556 — The point is shared with Wadi Barada. The entries need separate positions.
+- Q12250549: 33.62417, 36.10556 — The point is shared with Souq Wadi Barada. The entries need separate positions.
+- Q3266216: 32.7, 36.56667 — The point is shared with Suwayda. The town keeps its point.
+- Q4120507: 34.88333, 35.88333 — The point is shared with Tartus. The town keeps its point.
+- Q3079261: 34.88306, 36.5 — The three entries for Kafr Laha, Taldou and its district share a point. The positions need separate sources.
+- Q7679097: 34.88306, 36.5 — The three entries for Kafr Laha, Taldou and its district share a point. The positions need separate sources.
+- Q16979348: 34.88306, 36.5 — The three entries for Kafr Laha, Taldou and its district share a point. The positions need separate sources.
+
+## Places without an area
+
+- place/aachen: abroad, named by another record
+- place/abdoun: abroad, named by another record
+- place/abey: abroad, named by another record
+- place/abu-dhabi: abroad, named by another record
+- place/abusir: abroad, named by another record
+- place/acadama: Pleiades alone, without a Wikidata unit chain
+- place/accra: abroad, named by another record
+- place/acre: abroad, named by another record
+- place/acton: abroad, named by another record
+- place/ad-a-mana: Pleiades alone, without a Wikidata unit chain
+- place/ad-ammontem: Pleiades alone, without a Wikidata unit chain
+- place/ad-medera: Pleiades alone, without a Wikidata unit chain
+- place/adada: Pleiades alone, without a Wikidata unit chain
+- place/adana: Pleiades alone, without a Wikidata unit chain
+- place/adarin: Pleiades alone, without a Wikidata unit chain
+- place/aere: Pleiades alone, without a Wikidata unit chain
+- place/afrin-river: the chain reaches no unit of an area
+- place/afrine: the chain leads to more than one area
+- place/agraina: Pleiades alone, without a Wikidata unit chain
+- place/ahvaz: abroad, named by another record
+- place/ain-al-qerd: Pleiades alone, without a Wikidata unit chain
+- place/ain-diwar-bridge: the chain reaches no unit of an area
+- place/ain-traz: abroad, named by another record
+- place/ain-zebdeh: abroad, named by another record
+- place/airita: Pleiades alone, without a Wikidata unit chain
+- place/ajaccio: abroad, named by another record
+- place/akraba: Pleiades alone, without a Wikidata unit chain
+- place/al-ahmadiyah: the chain reaches no unit of an area
+- place/al-ain: abroad, named by another record
+- place/al-amara: the chain leads to more than one area
+- place/al-badrusiyah: the chain reaches no unit of an area
+- place/al-basiri: Pleiades alone, without a Wikidata unit chain
+- place/al-ghab-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/al-hammad: the chain reaches no unit of an area
+- place/al-karak: abroad, named by another record
+- place/al-khuwayr: abroad, named by another record
+- place/al-sabaa-wa-arbain: Pleiades alone, without a Wikidata unit chain
+- place/al-tira-haifa: abroad, named by another record
+- place/alagma: Pleiades alone, without a Wikidata unit chain
+- place/alexandria: abroad, named by another record
+- place/algiers: abroad, named by another record
+- place/alimus: the chain reaches no unit of an area
+- place/alqosh: abroad, named by another record
+- place/amida: abroad, named by another record
+- place/amman: abroad, named by another record
+- place/ammattha: Pleiades alone, without a Wikidata unit chain
+- place/amol: abroad, named by another record
+- place/amsareddi: Pleiades alone, without a Wikidata unit chain
+- place/an-nusayriyah-mountains: the chain reaches no unit of an area
+- place/anasartha-theodoroupolis: Pleiades alone, without a Wikidata unit chain
+- place/anatolia: abroad, named by another record
+- place/antakya: abroad, named by another record
+- place/anti-lebanon-mountains: the chain reaches no unit of an area
+- place/antioch: abroad, named by another record
+- place/antiochia-in-mesopotamia: abroad, named by another record
+- place/apheka: Pleiades alone, without a Wikidata unit chain
+- place/aphetatha: Pleiades alone, without a Wikidata unit chain
+- place/arab-al-mulk: the chain leads to more than one area
+- place/arab-world: the chain reaches no unit of an area
+- place/arabian-peninsula: abroad, named by another record
+- place/aracha-anatha-harae: Pleiades alone, without a Wikidata unit chain
+- place/arade: Pleiades alone, without a Wikidata unit chain
+- place/armenia: abroad, named by another record
+- place/arra: Pleiades alone, without a Wikidata unit chain
+- place/arrana: Pleiades alone, without a Wikidata unit chain
+- place/asharne: Pleiades alone, without a Wikidata unit chain
+- place/ashkelon: abroad, named by another record
+- place/ashteroth-karnaim: the chain reaches no unit of an area
+- place/asicha: Pleiades alone, without a Wikidata unit chain
+- place/assur: abroad, named by another record
+- place/astamaku: Pleiades alone, without a Wikidata unit chain
+- place/athens: abroad, named by another record
+- place/aueria-euareia: Pleiades alone, without a Wikidata unit chain
+- place/avatha: Pleiades alone, without a Wikidata unit chain
+- place/awaj: the chain reaches no unit of an area
+- place/baalbek: abroad, named by another record
+- place/babylon: abroad, named by another record
+- place/baghdad: abroad, named by another record
+- place/baghuz: Pleiades alone, without a Wikidata unit chain
+- place/bahluniye: Pleiades alone, without a Wikidata unit chain
+- place/baitokaike: Pleiades alone, without a Wikidata unit chain
+- place/balad: abroad, named by another record
+- place/balanea-leukas: Pleiades alone, without a Wikidata unit chain
+- place/balkh: abroad, named by another record
+- place/balqa: abroad, named by another record
+- place/banias: abroad, named by another record
+- place/banyas: the chain reaches no unit of an area
+- place/barada: the chain reaches no unit of an area
+- place/barcelona: abroad, named by another record
+- place/bareq: abroad, named by another record
+- place/barkousa-iustinianoupolis: Pleiades alone, without a Wikidata unit chain
+- place/basra: abroad, named by another record
+- place/batnai: Pleiades alone, without a Wikidata unit chain
+- place/batroun: abroad, named by another record
+- place/bauda: Pleiades alone, without a Wikidata unit chain
+- place/beirut: abroad, named by another record
+- place/beit-shean: abroad, named by another record
+- place/bender: abroad, named by another record
+- place/bern: abroad, named by another record
+- place/berroka: Pleiades alone, without a Wikidata unit chain
+- place/besanduk: abroad, named by another record
+- place/beselatha: Pleiades alone, without a Wikidata unit chain
+- place/bethsaida: Pleiades alone, without a Wikidata unit chain
+- place/betproclis: Pleiades alone, without a Wikidata unit chain
+- place/bhamdoun: abroad, named by another record
+- place/bir-qesab: Pleiades alone, without a Wikidata unit chain
+- place/bir-weshel: Pleiades alone, without a Wikidata unit chain
+- place/bizika: Pleiades alone, without a Wikidata unit chain
+- place/bkheshtin: abroad, named by another record
+- place/bodrum: abroad, named by another record
+- place/bonn: abroad, named by another record
+- place/bosora: Pleiades alone, without a Wikidata unit chain
+- place/bostra: the chain reaches no unit of an area
+- place/bouqras-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/buqata: the chain reaches no unit of an area
+- place/bur-marina: Pleiades alone, without a Wikidata unit chain
+- place/burmarina: Pleiades alone, without a Wikidata unit chain
+- place/bursa: abroad, named by another record
+- place/bzoummar: abroad, named by another record
+- place/caesarea-philippi: the chain reaches no unit of an area
+- place/cag-cag-creek: the chain reaches no unit of an area
+- place/cairo: abroad, named by another record
+- place/callicome: Pleiades alone, without a Wikidata unit chain
+- place/callipolis: the chain reaches no unit of an area
+- place/cappadocia: abroad, named by another record
+- place/cara-cehere-chonacara: Pleiades alone, without a Wikidata unit chain
+- place/cardaqli: abroad, named by another record
+- place/carion: Pleiades alone, without a Wikidata unit chain
+- place/carrhae: abroad, named by another record
+- place/carthage: abroad, named by another record
+- place/casama: Pleiades alone, without a Wikidata unit chain
+- place/ceuta-under-muslim-rule: abroad, named by another record
+- place/ceuta: abroad, named by another record
+- place/chaghar-matti: abroad, named by another record
+- place/channunia: the chain reaches no unit of an area
+- place/chasa: Pleiades alone, without a Wikidata unit chain
+- place/chasp-h-o: Pleiades alone, without a Wikidata unit chain
+- place/china: abroad, named by another record
+- place/cholle: Pleiades alone, without a Wikidata unit chain
+- place/chordiraza-baisampse: Pleiades alone, without a Wikidata unit chain
+- place/chyah: abroad, named by another record
+- place/cizre: abroad, named by another record
+- place/compton-bassett: abroad, named by another record
+- place/constantinople: abroad, named by another record
+- place/ctesiphon: abroad, named by another record
+- place/cunna: Pleiades alone, without a Wikidata unit chain
+- place/cyrenaica: abroad, named by another record
+- place/dabana-tharrana-mannouorra: Pleiades alone, without a Wikidata unit chain
+- place/dabbura: Pleiades alone, without a Wikidata unit chain
+- place/dabigu: Pleiades alone, without a Wikidata unit chain
+- place/damatha: Pleiades alone, without a Wikidata unit chain
+- place/danaba: the chain reaches no unit of an area
+- place/danova: Pleiades alone, without a Wikidata unit chain
+- place/deir-al-asafir: the chain reaches no unit of an area
+- place/deir-el-meyas: Pleiades alone, without a Wikidata unit chain
+- place/deir-esh-shair: Pleiades alone, without a Wikidata unit chain
+- place/deir-jenube: Pleiades alone, without a Wikidata unit chain
+- place/deir-qeruh: Pleiades alone, without a Wikidata unit chain
+- place/deleda: Pleiades alone, without a Wikidata unit chain
+- place/dennaba: Pleiades alone, without a Wikidata unit chain
+- place/derik: abroad, named by another record
+- place/derkoush: Pleiades alone, without a Wikidata unit chain
+- place/deutsch-kaltenbrunn: abroad, named by another record
+- place/deyr-el-qamar: abroad, named by another record
+- place/dhahab-river: the chain reaches no unit of an area
+- place/dhamar: abroad, named by another record
+- place/dhour-el-choueir: abroad, named by another record
+- place/diyar-bakr: abroad, named by another record
+- place/diyarbakir: abroad, named by another record
+- place/dolikha: the chain reaches no unit of an area
+- place/donetsk: abroad, named by another record
+- place/doroa: Pleiades alone, without a Wikidata unit chain
+- place/dresden: abroad, named by another record
+- place/dubai: abroad, named by another record
+- place/duger: Pleiades alone, without a Wikidata unit chain
+- place/dumat-al-jandal: abroad, named by another record
+- place/dur-assur-ketti-lesir: Pleiades alone, without a Wikidata unit chain
+- place/dur-sharrukin: abroad, named by another record
+- place/east-jerusalem: abroad, named by another record
+- place/eastern-mediterranean: the chain reaches no unit of an area
+- place/eccles: abroad, named by another record
+- place/edessa: abroad, named by another record
+- place/egla: Pleiades alone, without a Wikidata unit chain
+- place/ein-qiniyye: the chain reaches no unit of an area
+- place/ein-zivan: the chain reaches no unit of an area
+- place/eitha-caesarea: Pleiades alone, without a Wikidata unit chain
+- place/ekallatum: abroad, named by another record
+- place/ekalte: Pleiades alone, without a Wikidata unit chain
+- place/el-fustat: abroad, named by another record
+- place/el-ghassule: Pleiades alone, without a Wikidata unit chain
+- place/el-hijan: Pleiades alone, without a Wikidata unit chain
+- place/el-mleke: Pleiades alone, without a Wikidata unit chain
+- place/el-qitar: Pleiades alone, without a Wikidata unit chain
+- place/eleutheropolis: abroad, named by another record
+- place/emmatha: Pleiades alone, without a Wikidata unit chain
+- place/er-ramthaniyye: Pleiades alone, without a Wikidata unit chain
+- place/eragiza: Pleiades alone, without a Wikidata unit chain
+- place/erbil: abroad, named by another record
+- place/euphrates: the chain reaches no unit of an area
+- place/exeter: abroad, named by another record
+- place/fars-land: abroad, named by another record
+- place/fertile-crescent: the chain reaches no unit of an area
+- place/florence: abroad, named by another record
+- place/foca-district: abroad, named by another record
+- place/freike: abroad, named by another record
+- place/gabala-ancient-city: the chain reaches no unit of an area
+- place/gabalein-nabagata: Pleiades alone, without a Wikidata unit chain
+- place/gabboula: Pleiades alone, without a Wikidata unit chain
+- place/gabitha: Pleiades alone, without a Wikidata unit chain
+- place/galilee: abroad, named by another record
+- place/gasima: Pleiades alone, without a Wikidata unit chain
+- place/gaul: abroad, named by another record
+- place/gaulane: Pleiades alone, without a Wikidata unit chain
+- place/gaza-city: abroad, named by another record
+- place/gaza-strip: abroad, named by another record
+- place/gaziantep: abroad, named by another record
+- place/gedera: abroad, named by another record
+- place/gelibolu: abroad, named by another record
+- place/geneva: abroad, named by another record
+- place/gennaes: Pleiades alone, without a Wikidata unit chain
+- place/geroda-korada: Pleiades alone, without a Wikidata unit chain
+- place/glendale: abroad, named by another record
+- place/goba: Pleiades alone, without a Wikidata unit chain
+- place/gorgan: abroad, named by another record
+- place/gorodki: abroad, named by another record
+- place/goynuk: abroad, named by another record
+- place/great-zab: abroad, named by another record
+- place/greater-iran: the chain reaches no unit of an area
+- place/guittena: abroad, named by another record
+- place/gurun: abroad, named by another record
+- place/gylling: abroad, named by another record
+- place/habiba: Pleiades alone, without a Wikidata unit chain
+- place/habuba-kabira-south: Pleiades alone, without a Wikidata unit chain
+- place/haifa: abroad, named by another record
+- place/hamadan: abroad, named by another record
+- place/hammam: Pleiades alone, without a Wikidata unit chain
+- place/har-bnei-rasan: the chain reaches no unit of an area
+- place/har-senaim: the chain reaches no unit of an area
+- place/harbaqa: Pleiades alone, without a Wikidata unit chain
+- place/harran: abroad, named by another record
+- place/harura: abroad, named by another record
+- place/hasbaya: abroad, named by another record
+- place/hauran: the chain reaches no unit of an area
+- place/haurina: Pleiades alone, without a Wikidata unit chain
+- place/hazazu: Pleiades alone, without a Wikidata unit chain
+- place/hazzi: the chain reaches no unit of an area
+- place/hebran: Pleiades alone, without a Wikidata unit chain
+- place/hejaz: abroad, named by another record
+- place/helbon: the chain reaches no unit of an area
+- place/helela: Pleiades alone, without a Wikidata unit chain
+- place/heliaramia: Pleiades alone, without a Wikidata unit chain
+- place/helta: abroad, named by another record
+- place/helwan: abroad, named by another record
+- place/hemerion: the chain reaches no unit of an area
+- place/heracleium: the chain reaches no unit of an area
+- place/hermonit-mountain: the chain reaches no unit of an area
+- place/hialeah: abroad, named by another record
+- place/hierapolis: abroad, named by another record
+- place/hillah: abroad, named by another record
+- place/hilversum: abroad, named by another record
+- place/hittin: abroad, named by another record
+- place/homs-gap: the chain reaches no unit of an area
+- place/horasan-district: abroad, named by another record
+- place/houad: Pleiades alone, without a Wikidata unit chain
+- place/huarte: Pleiades alone, without a Wikidata unit chain
+- place/iammura: Pleiades alone, without a Wikidata unit chain
+- place/indian-subcontinent: abroad, named by another record
+- place/irbid: abroad, named by another record
+- place/isfahan: abroad, named by another record
+- place/ishbiliya: abroad, named by another record
+- place/iskenderun: abroad, named by another record
+- place/israel: abroad, named by another record
+- place/istanbul: abroad, named by another record
+- place/jabal-al-akrad: the chain reaches no unit of an area
+- place/jabal-arudah: Pleiades alone, without a Wikidata unit chain
+- place/jammain: abroad, named by another record
+- place/jeddah: abroad, named by another record
+- place/jerusalem: abroad, named by another record
+- place/jiffa: Pleiades alone, without a Wikidata unit chain
+- place/jize: Pleiades alone, without a Wikidata unit chain
+- place/jordan-rift-valley: the chain reaches no unit of an area
+- place/jordan-river: the chain reaches no unit of an area
+- place/joun: abroad, named by another record
+- place/jouret-chiyah: the chain reaches no unit of an area
+- place/juwal: Pleiades alone, without a Wikidata unit chain
+- place/kabylia: abroad, named by another record
+- place/kafr-dabil: the chain reaches no unit of an area
+- place/kafr-nafakh: Pleiades alone, without a Wikidata unit chain
+- place/kahta: abroad, named by another record
+- place/kandahar: abroad, named by another record
+- place/kaperkoraon: Pleiades alone, without a Wikidata unit chain
+- place/kaperlatinou: Pleiades alone, without a Wikidata unit chain
+- place/kapernabou-kafr-nabo: Pleiades alone, without a Wikidata unit chain
+- place/kapernagatha: Pleiades alone, without a Wikidata unit chain
+- place/kaprobarada: Pleiades alone, without a Wikidata unit chain
+- place/kaprokera: Pleiades alone, without a Wikidata unit chain
+- place/kaprokeram-a: Pleiades alone, without a Wikidata unit chain
+- place/kaprokilla: Pleiades alone, without a Wikidata unit chain
+- place/kaproliaba: Pleiades alone, without a Wikidata unit chain
+- place/kar-assurnazirpal: Pleiades alone, without a Wikidata unit chain
+- place/kar-tukulti-ninurta: abroad, named by another record
+- place/kara-kozak: Pleiades alone, without a Wikidata unit chain
+- place/karbala: abroad, named by another record
+- place/kashkar: abroad, named by another record
+- place/kayis-dagi: abroad, named by another record
+- place/kayseri: abroad, named by another record
+- place/kefar-aqabia: Pleiades alone, without a Wikidata unit chain
+- place/kermanshah: abroad, named by another record
+- place/kfar-haruv: the chain reaches no unit of an area
+- place/kfarshima: abroad, named by another record
+- place/kfeir: abroad, named by another record
+- place/khan-aiyash: Pleiades alone, without a Wikidata unit chain
+- place/khan-el-abyad: Pleiades alone, without a Wikidata unit chain
+- place/khan-el-jennajil: Pleiades alone, without a Wikidata unit chain
+- place/khan-esh-shamat: Pleiades alone, without a Wikidata unit chain
+- place/kharab-sayyar: Pleiades alone, without a Wikidata unit chain
+- place/khazir-river: abroad, named by another record
+- place/kherbet-rouha: abroad, named by another record
+- place/khirbet-ed-dikke: Pleiades alone, without a Wikidata unit chain
+- place/khirbet-ed-douse: Pleiades alone, without a Wikidata unit chain
+- place/khirbet-el-beida: Pleiades alone, without a Wikidata unit chain
+- place/khirbet-el-umbashi: Pleiades alone, without a Wikidata unit chain
+- place/khirbet-et-tin: Pleiades alone, without a Wikidata unit chain
+- place/khorasan: abroad, named by another record
+- place/khuttal: abroad, named by another record
+- place/kiel: abroad, named by another record
+- place/kochaba-choba: Pleiades alone, without a Wikidata unit chain
+- place/konstantinovka: abroad, named by another record
+- place/kosikha: abroad, named by another record
+- place/kosonsoy: abroad, named by another record
+- place/kosovo: abroad, named by another record
+- place/kozan: abroad, named by another record
+- place/kufa: abroad, named by another record
+- place/kumasi: abroad, named by another record
+- place/kurdistan: the chain reaches no unit of an area
+- place/kursi: the chain reaches no unit of an area
+- place/kuwait-city: abroad, named by another record
+- place/kyiv: abroad, named by another record
+- place/lake-homs: the chain reaches no unit of an area
+- place/laodicea: the chain reaches no unit of an area
+- place/larisa-in-syria: the chain reaches no unit of an area
+- place/larmanaza: Pleiades alone, without a Wikidata unit chain
+- place/lausanne: abroad, named by another record
+- place/lebaba: Pleiades alone, without a Wikidata unit chain
+- place/levant: abroad, named by another record
+- place/levantine-sea: the chain reaches no unit of an area
+- place/lexington: abroad, named by another record
+- place/lido-di-venezia: abroad, named by another record
+- place/litarba-litargon: Pleiades alone, without a Wikidata unit chain
+- place/london-city: abroad, named by another record
+- place/london: abroad, named by another record
+- place/los-angeles: abroad, named by another record
+- place/lower-mesopotamia: abroad, named by another record
+- place/lubumbashi: abroad, named by another record
+- place/lubya: abroad, named by another record
+- place/lycia: abroad, named by another record
+- place/lyon: abroad, named by another record
+- place/lysias: Pleiades alone, without a Wikidata unit chain
+- place/magarataricha: Pleiades alone, without a Wikidata unit chain
+- place/magzartha: Pleiades alone, without a Wikidata unit chain
+- place/mainz: abroad, named by another record
+- place/maked: Pleiades alone, without a Wikidata unit chain
+- place/malaga: abroad, named by another record
+- place/mardin: abroad, named by another record
+- place/mardocha: Pleiades alone, without a Wikidata unit chain
+- place/mariamme: Pleiades alone, without a Wikidata unit chain
+- place/marj-al-saffar: the chain reaches no unit of an area
+- place/marsya: Pleiades alone, without a Wikidata unit chain
+- place/masade: the chain reaches no unit of an area
+- place/maysalun: the chain reaches no unit of an area
+- place/mecca: abroad, named by another record
+- place/medina: abroad, named by another record
+- place/mediterranean-sea: the chain reaches no unit of an area
+- place/merfiye-es-smeir: Pleiades alone, without a Wikidata unit chain
+- place/merv: abroad, named by another record
+- place/mesopotamia: abroad, named by another record
+- place/mexico-city: abroad, named by another record
+- place/middle-east: the chain reaches no unit of an area
+- place/minnica: Pleiades alone, without a Wikidata unit chain
+- place/mogadishu: abroad, named by another record
+- place/mogiza: Pleiades alone, without a Wikidata unit chain
+- place/molndal: abroad, named by another record
+- place/morocco: abroad, named by another record
+- place/moscow: abroad, named by another record
+- place/mosul: abroad, named by another record
+- place/motha-na-motho: Pleiades alone, without a Wikidata unit chain
+- place/mount-abdulaziz: the chain reaches no unit of an area
+- place/mount-avital: the chain reaches no unit of an area
+- place/mount-bental: the chain reaches no unit of an area
+- place/mount-hermon: abroad, named by another record
+- place/mount-lebanon: abroad, named by another record
+- place/mount-sinai: abroad, named by another record
+- place/mount-teon: the chain reaches no unit of an area
+- place/mount-yosifon: the chain reaches no unit of an area
+- place/munich: abroad, named by another record
+- place/mushayrifa: abroad, named by another record
+- place/muzdalifah: abroad, named by another record
+- place/mytilene: abroad, named by another record
+- place/naaran: Pleiades alone, without a Wikidata unit chain
+- place/nablus: abroad, named by another record
+- place/nahr-al-kabir-al-janoubi: the chain reaches no unit of an area
+- place/najaf: abroad, named by another record
+- place/najd: abroad, named by another record
+- place/namara: Pleiades alone, without a Wikidata unit chain
+- place/nasiriyah: abroad, named by another record
+- place/naxos-island: abroad, named by another record
+- place/nazala: Pleiades alone, without a Wikidata unit chain
+- place/naziba: the chain reaches no unit of an area
+- place/nazlet-zeid: abroad, named by another record
+- place/near-east: abroad, named by another record
+- place/nebarti-assur: the chain reaches no unit of an area
+- place/nejha: Pleiades alone, without a Wikidata unit chain
+- place/new-delhi: abroad, named by another record
+- place/new-york-city: abroad, named by another record
+- place/newton: abroad, named by another record
+- place/niara: Pleiades alone, without a Wikidata unit chain
+- place/nikephorion: the chain reaches no unit of an area
+- place/nikertai: Pleiades alone, without a Wikidata unit chain
+- place/nimrud: abroad, named by another record
+- place/nineveh: abroad, named by another record
+- place/norerathe: Pleiades alone, without a Wikidata unit chain
+- place/nusaybin: abroad, named by another record
+- place/occaraba: Pleiades alone, without a Wikidata unit chain
+- place/oklahoma-city: abroad, named by another record
+- place/old-city-of-jerusalem: abroad, named by another record
+- place/omeros: Pleiades alone, without a Wikidata unit chain
+- place/omra: Pleiades alone, without a Wikidata unit chain
+- place/orebro: abroad, named by another record
+- place/orela: Pleiades alone, without a Wikidata unit chain
+- place/oriza-oruba-oresa: Pleiades alone, without a Wikidata unit chain
+- place/orontes-river: the chain reaches no unit of an area
+- place/orthosia: the chain reaches no unit of an area
+- place/oslo: abroad, named by another record
+- place/otrar: abroad, named by another record
+- place/otthara: Pleiades alone, without a Wikidata unit chain
+- place/oumm-harteine-ancient-place: Pleiades alone, without a Wikidata unit chain
+- place/oumm-harteine: Pleiades alone, without a Wikidata unit chain
+- place/palace-g-at-ebla: Pleiades alone, without a Wikidata unit chain
+- place/palestine: abroad, named by another record
+- place/palmyra: the chain leads to more than one area
+- place/paltus: the chain reaches no unit of an area
+- place/paris: abroad, named by another record
+- place/patras: abroad, named by another record
+- place/peli: abroad, named by another record
+- place/petra: abroad, named by another record
+- place/phaine: Pleiades alone, without a Wikidata unit chain
+- place/pharpar: the chain reaches no unit of an area
+- place/poitiers: abroad, named by another record
+- place/qafr: Pleiades alone, without a Wikidata unit chain
+- place/qalaat-al-madiq: Pleiades alone, without a Wikidata unit chain
+- place/qalamoun-mountains: the chain reaches no unit of an area
+- place/qarqashandah: abroad, named by another record
+- place/qasr-al-hayr-al-sharqi-adada: Pleiades alone, without a Wikidata unit chain
+- place/qasr-el-abyad: Pleiades alone, without a Wikidata unit chain
+- place/qastal: Pleiades alone, without a Wikidata unit chain
+- place/qazrin: Pleiades alone, without a Wikidata unit chain
+- place/qift: abroad, named by another record
+- place/qreiye-ayyash: Pleiades alone, without a Wikidata unit chain
+- place/queiq-river: the chain reaches no unit of an area
+- place/qurtubah: abroad, named by another record
+- place/rable: Pleiades alone, without a Wikidata unit chain
+- place/rabona: Pleiades alone, without a Wikidata unit chain
+- place/rajinovci: abroad, named by another record
+- place/raphana: the chain reaches no unit of an area
+- place/ras-el-bar: abroad, named by another record
+- place/rasm-er-rbeit: Pleiades alone, without a Wikidata unit chain
+- place/rasm-es-shaar: Pleiades alone, without a Wikidata unit chain
+- place/ray: abroad, named by another record
+- place/rayan: Pleiades alone, without a Wikidata unit chain
+- place/reimea: Pleiades alone, without a Wikidata unit chain
+- place/reshmaya: abroad, named by another record
+- place/rhesaina: the chain reaches no unit of an area
+- place/riyadh: abroad, named by another record
+- place/rome: abroad, named by another record
+- place/rosetta: abroad, named by another record
+- place/ruqqad: the chain reaches no unit of an area
+- place/saba-biyar: Pleiades alone, without a Wikidata unit chain
+- place/sabboura: Pleiades alone, without a Wikidata unit chain
+- place/sachama: Pleiades alone, without a Wikidata unit chain
+- place/safed: abroad, named by another record
+- place/saggaratum: the chain reaches no unit of an area
+- place/saibakh: Pleiades alone, without a Wikidata unit chain
+- place/saint-john-of-acre: abroad, named by another record
+- place/saint-vincent: abroad, named by another record
+- place/saisaniye: Pleiades alone, without a Wikidata unit chain
+- place/salamanestha: Pleiades alone, without a Wikidata unit chain
+- place/salamias: Pleiades alone, without a Wikidata unit chain
+- place/salerno: abroad, named by another record
+- place/samarkand: abroad, named by another record
+- place/samosata: abroad, named by another record
+- place/samoulis: Pleiades alone, without a Wikidata unit chain
+- place/samsun: abroad, named by another record
+- place/san-diego: abroad, named by another record
+- place/san-martin-de-los-andes: abroad, named by another record
+- place/sanaa: abroad, named by another record
+- place/sanctuary-of-pan-at-paneas: Pleiades alone, without a Wikidata unit chain
+- place/sanliurfa: abroad, named by another record
+- place/santiago: abroad, named by another record
+- place/saoufar: abroad, named by another record
+- place/sari: abroad, named by another record
+- place/sauara: Pleiades alone, without a Wikidata unit chain
+- place/saura: Pleiades alone, without a Wikidata unit chain
+- place/sayur-brook: the chain reaches no unit of an area
+- place/seeia: the chain reaches no unit of an area
+- place/segeira: Pleiades alone, without a Wikidata unit chain
+- place/seia: Pleiades alone, without a Wikidata unit chain
+- place/sekla: Pleiades alone, without a Wikidata unit chain
+- place/selaima: Pleiades alone, without a Wikidata unit chain
+- place/seleucia-ctesiphon: abroad, named by another record
+- place/semaqiyat: Pleiades alone, without a Wikidata unit chain
+- place/semnan: abroad, named by another record
+- place/sepphoris: abroad, named by another record
+- place/serekunda: abroad, named by another record
+- place/seremyn: Pleiades alone, without a Wikidata unit chain
+- place/seriane: Pleiades alone, without a Wikidata unit chain
+- place/shahrazur: abroad, named by another record
+- place/shamakhi: abroad, named by another record
+- place/sheikh-miskin: Pleiades alone, without a Wikidata unit chain
+- place/shheem: abroad, named by another record
+- place/shkoder: abroad, named by another record
+- place/siannu: Pleiades alone, without a Wikidata unit chain
+- place/sicily: abroad, named by another record
+- place/sidon: abroad, named by another record
+- place/sigata: Pleiades alone, without a Wikidata unit chain
+- place/sigon: Pleiades alone, without a Wikidata unit chain
+- place/silifke: abroad, named by another record
+- place/silwan: abroad, named by another record
+- place/sin: Pleiades alone, without a Wikidata unit chain
+- place/sinkhar: Pleiades alone, without a Wikidata unit chain
+- place/sistan: abroad, named by another record
+- place/sogane: Pleiades alone, without a Wikidata unit chain
+- place/sounoua: Pleiades alone, without a Wikidata unit chain
+- place/srir: Pleiades alone, without a Wikidata unit chain
+- place/stabl-antar: Pleiades alone, without a Wikidata unit chain
+- place/stockholm: abroad, named by another record
+- place/stolac: abroad, named by another record
+- place/surman: Pleiades alone, without a Wikidata unit chain
+- place/syria: abroad, named by another record
+- place/syrian-desert: the chain reaches no unit of an area
+- place/tadef: the chain reaches no unit of an area
+- place/tafha: Pleiades alone, without a Wikidata unit chain
+- place/tahun-el-masek: Pleiades alone, without a Wikidata unit chain
+- place/taif: abroad, named by another record
+- place/taite: the chain reaches no unit of an area
+- place/tall-abu-danne: Pleiades alone, without a Wikidata unit chain
+- place/tall-al-asharnah: Pleiades alone, without a Wikidata unit chain
+- place/tall-al-hadi: Pleiades alone, without a Wikidata unit chain
+- place/tall-al-hadidi: Pleiades alone, without a Wikidata unit chain
+- place/tall-al-qitar: Pleiades alone, without a Wikidata unit chain
+- place/tall-atij: Pleiades alone, without a Wikidata unit chain
+- place/tall-faqus: Pleiades alone, without a Wikidata unit chain
+- place/tall-mahra: the chain reaches no unit of an area
+- place/tall-malabiya: Pleiades alone, without a Wikidata unit chain
+- place/tall-marwany: Pleiades alone, without a Wikidata unit chain
+- place/tall-qabr-abu-al-atiq: Pleiades alone, without a Wikidata unit chain
+- place/tall-sianu: Pleiades alone, without a Wikidata unit chain
+- place/tall-ziyada: Pleiades alone, without a Wikidata unit chain
+- place/taroudant: abroad, named by another record
+- place/taroutia-emporon: Pleiades alone, without a Wikidata unit chain
+- place/tbilisi: abroad, named by another record
+- place/teleda: Pleiades alone, without a Wikidata unit chain
+- place/tell-abu-hafur: Pleiades alone, without a Wikidata unit chain
+- place/tell-abu-hait-sangarite-sachare: Pleiades alone, without a Wikidata unit chain
+- place/tell-abu-said: Pleiades alone, without a Wikidata unit chain
+- place/tell-ahmar: Pleiades alone, without a Wikidata unit chain
+- place/tell-al-hara: the chain reaches no unit of an area
+- place/tell-al-sadde-ichnae: Pleiades alone, without a Wikidata unit chain
+- place/tell-amarna: Pleiades alone, without a Wikidata unit chain
+- place/tell-asfar: Pleiades alone, without a Wikidata unit chain
+- place/tell-ashamsani: Pleiades alone, without a Wikidata unit chain
+- place/tell-aswad-takhtani: Pleiades alone, without a Wikidata unit chain
+- place/tell-beidar: Pleiades alone, without a Wikidata unit chain
+- place/tell-bezari: Pleiades alone, without a Wikidata unit chain
+- place/tell-djassa: Pleiades alone, without a Wikidata unit chain
+- place/tell-el-abd: Pleiades alone, without a Wikidata unit chain
+- place/tell-fadjami-qatnu: Pleiades alone, without a Wikidata unit chain
+- place/tell-faqous: Pleiades alone, without a Wikidata unit chain
+- place/tell-farfara: Pleiades alone, without a Wikidata unit chain
+- place/tell-gubn: Pleiades alone, without a Wikidata unit chain
+- place/tell-habuba-kabira: Pleiades alone, without a Wikidata unit chain
+- place/tell-hamidi-taidu: Pleiades alone, without a Wikidata unit chain
+- place/tell-hassake: Pleiades alone, without a Wikidata unit chain
+- place/tell-hussain: Pleiades alone, without a Wikidata unit chain
+- place/tell-kannas: Pleiades alone, without a Wikidata unit chain
+- place/tell-katluma: Pleiades alone, without a Wikidata unit chain
+- place/tell-khan: Pleiades alone, without a Wikidata unit chain
+- place/tell-khariza: Pleiades alone, without a Wikidata unit chain
+- place/tell-majdal: Pleiades alone, without a Wikidata unit chain
+- place/tell-marqada: Pleiades alone, without a Wikidata unit chain
+- place/tell-mohammad-diyab: Pleiades alone, without a Wikidata unit chain
+- place/tell-muhammad-kabir: Pleiades alone, without a Wikidata unit chain
+- place/tell-qarasa: Pleiades alone, without a Wikidata unit chain
+- place/tell-qraya: Pleiades alone, without a Wikidata unit chain
+- place/tell-sabi-abyad: Pleiades alone, without a Wikidata unit chain
+- place/tell-sahlan-sahlala-commisimbela: Pleiades alone, without a Wikidata unit chain
+- place/tell-sarin: Pleiades alone, without a Wikidata unit chain
+- place/tell-selenkahiye: Pleiades alone, without a Wikidata unit chain
+- place/tell-shaddada: Pleiades alone, without a Wikidata unit chain
+- place/tell-sharisi: Pleiades alone, without a Wikidata unit chain
+- place/tell-sheikh-hassan: Pleiades alone, without a Wikidata unit chain
+- place/tell-suwwar: Pleiades alone, without a Wikidata unit chain
+- place/tell-taban-tabite-thebet-h-a: Pleiades alone, without a Wikidata unit chain
+- place/tell-talfis: Pleiades alone, without a Wikidata unit chain
+- place/tell-tawila: Pleiades alone, without a Wikidata unit chain
+- place/tell-zanatri: Pleiades alone, without a Wikidata unit chain
+- place/telmenissos-maratomyrton: Pleiades alone, without a Wikidata unit chain
+- place/tetrapyrgium: Pleiades alone, without a Wikidata unit chain
+- place/thannuris: Pleiades alone, without a Wikidata unit chain
+- place/tharba: Pleiades alone, without a Wikidata unit chain
+- place/tharsila: Pleiades alone, without a Wikidata unit chain
+- place/the-hague: abroad, named by another record
+- place/theleda: Pleiades alone, without a Wikidata unit chain
+- place/thelseai: Pleiades alone, without a Wikidata unit chain
+- place/thessaloniki: abroad, named by another record
+- place/tigris: the chain reaches no unit of an area
+- place/til-turi: Pleiades alone, without a Wikidata unit chain
+- place/tilokbarina: Pleiades alone, without a Wikidata unit chain
+- place/toronto: abroad, named by another record
+- place/toulouse: abroad, named by another record
+- place/tourin: Pleiades alone, without a Wikidata unit chain
+- place/tri-paradeisos: Pleiades alone, without a Wikidata unit chain
+- place/tripoli-city: abroad, named by another record
+- place/tripoli-q193409: abroad, named by another record
+- place/tripoli: abroad, named by another record
+- place/tripunithura: abroad, named by another record
+- place/tsuru: abroad, named by another record
+- place/tulkarm: abroad, named by another record
+- place/tunis: abroad, named by another record
+- place/turkish-croatia: abroad, named by another record
+- place/umm-ez-zeitun: Pleiades alone, without a Wikidata unit chain
+- place/umtaiyye: Pleiades alone, without a Wikidata unit chain
+- place/upper-mesopotamia: the chain reaches no unit of an area
+- place/urakka: Pleiades alone, without a Wikidata unit chain
+- place/uruk: abroad, named by another record
+- place/valle-diocletiana: Pleiades alone, without a Wikidata unit chain
+- place/vallis-alba: Pleiades alone, without a Wikidata unit chain
+- place/veriaraca: Pleiades alone, without a Wikidata unit chain
+- place/verona: abroad, named by another record
+- place/voronezh: abroad, named by another record
+- place/wadi-al-qura: abroad, named by another record
+- place/wadi-barada: the chain reaches no unit of an area
+- place/warsaw: abroad, named by another record
+- place/withdrawn-al-bara: Pleiades alone, without a Wikidata unit chain
+- place/yalova: abroad, named by another record
+- place/yarmuk: the chain reaches no unit of an area
+- place/yazur: abroad, named by another record
+- place/yemen-region: abroad, named by another record
+- place/yerevan: abroad, named by another record
+- place/yozgat: abroad, named by another record
+- place/zabid: abroad, named by another record
+- place/zabulistan: abroad, named by another record
+- place/zaerous: Pleiades alone, without a Wikidata unit chain
+- place/zahle: abroad, named by another record
+- place/zawiya-mountain: the chain reaches no unit of an area
+- place/zeus-madbachos-t: Pleiades alone, without a Wikidata unit chain
+- place/zitanu: Pleiades alone, without a Wikidata unit chain
+- place/zophea: Pleiades alone, without a Wikidata unit chain
+- place/zoraa-zerabene: Pleiades alone, without a Wikidata unit chain
+
+## What is missing
+
+- without a position: 108
+- without a name beside the label: 27
+- without a unit: 387
+- in the country without an area: 91
+- relations to a place without a record: 136
+- a population without a year, left out: 53
+
+## Heights
+
+- from Wikidata with a source: 71
+- from Wikidata without a source: 378
+- none: 1286
+- with a unit that the table does not have: 0
+
+## Places whose units lead to two areas
+
+- Q5747 "Palmyra": area/east, area/orontes
+- Q4702182 "Al-Amara": area/east, area/south
+- Q4783269 "Arab al-Mulk": area/coast, area/east
+- Q16122697 "Afrine": area/east, area/north
+
+## Places that say their own area (schema/record-fixes.json)
+
+- Q83210 "Golan Heights": area/south; the chain gives none
+- Q670612 "Majdal Shams": area/south; the chain gives none
+- Q938457 "Tadmur": area/east; the chain gives area/east, area/orontes
+- Q1092772 "Circesium": area/east; the chain gives none
+- Q1261045 "Ghajar": area/south; the chain gives none
+- Q1284954 "Thapsacus": area/east; the chain gives none
+- Q1400802 "Hierapolis Bambyke": area/north; the chain gives none
+- Q2053494 "Al-Sukhnah": area/east; the chain gives area/east, area/orontes
+- Q3398568 "Tell Kazel": area/coast; the chain gives none
+- Q7199033 "Pitru": area/north; the chain gives none
+- Q7491725 "Shayta": area/south; the chain gives none
+- Q12204609 "Jubata ez-Zeit": area/south; the chain gives none
+- Q15130851 "Sura": area/east; the chain gives none
+- Q18432478 "Mutkīnu": area/north; the chain gives none
+- Q21592990 "Nāḩiyat al Ghūţah al Gharbīyah": area/south; the chain gives none
+- Q21592991 "Nāḩiyat al Ghūţah ash Sharqīyah": area/south; the chain gives none
+- Q30974527 "Busan": area/south; the chain gives none
+- Q31207431 "Jebel Khalid": area/north; the chain gives none
+- Q55387337 "Marj Rahit": area/south; the chain gives none
+- Q69130677 "Rafniye": area/orontes; the chain gives none
+- Q69131305 "Shadikanni": area/east; the chain gives none
+- Q111536866 "Rhesaena": area/east; the chain gives none
+- Q114722873 "Orsoua": area/south; the chain gives none
+- Q126895074 "Oneuatha": area/orontes; the chain gives none
+- Q134713297 "Rumaylan Basha": area/east; the chain gives none
+- Q136386208 "Chalybon": area/south; the chain gives none
+- Q138338314 "Seleukobelos": area/north; the chain gives none
+
+## Tests with the outline of the country
+
+- points more than 5 km outside, left out: 10
+- Q34589 "Euphrates": 39.7283, 40.2569
+- Q35591 "Tigris": 38.5032, 39.5058
+- Q41470 "Kurdistan": 37.55851, 43.5498
+- Q143487 "Arab world": 10.5, 15.5
+- Q188871 "Orontes River": 36.04528, 35.96361
+- Q247552 "Raphana": 32.68306, 35.87
+- Q311819 "Upper Mesopotamia": 36.46667, 42.1
+- Q650271 "Alimus": 36.20267, 36.16039
+- Q1703682 "Jordan Rift Valley": 32.31722, 35.57
+- Q5289116 "Dolikha": 37.15355, 37.36738
+
+## Positions from OCHA
+
+- taken: 10
+- pairs that do not pass the three tests: 4
+- the licence is an IGO licence without a version: the numbers of the position and the link are taken, and no word
+
+## Joins
+
+- Pleiades: 149
+- al-Thurayya: 59
+- the list of units: 0
+
+## Joins that were refused
+
+- Pleiades 638965 and Q18927 "Lycia": the points lie 31 km apart
+- Pleiades 687995 and Q23792 "Palestine": the points lie 56 km apart
+- Pleiades 912809 and Q31945 "Arabian Peninsula": the item is joined to 29475 already
+- Pleiades 993 and Q38060 "Gaul": the points lie 95 km apart
+- Pleiades 658381 and Q80561 "Antakya": 2 items name it
+- Pleiades 678145 and Q83241 "Galilee": the points lie 28 km apart
+- Pleiades 658457 and Q133118 "Şanlıurfa": 2 items name it
+- Pleiades 628949 and Q217265 "Cappadocia": the points lie 88 km apart
+- Pleiades 894183 and Q756018 "Great Zab": the points lie 143 km apart
+- Pleiades 658457 and Q1190403 "Edessa": 2 items name it
+- Pleiades 874406 and Q20391041 "Khazir River": the points lie 25 km apart
+- Pleiades 874602 and Q11767 "Mesopotamia": the points lie 514 km apart
+- Pleiades 687932 and Q40059 "Jordan River": the points lie 92 km apart
+- Pleiades 658381 and Q200441 "Antioch": 2 items name it
+- Pleiades 874565 and Q685344 "Khabur River": the points lie 320 km apart
+- Pleiades 658473968 and Q815591 "Balikh River": the points lie 49 km apart
+- Pleiades 674270 and Q1284954 "Thapsacus": the points lie 555 km apart
+- Pleiades 678041 and Q1589883 "Hauran": the points lie 75 km apart
+- Pleiades 678227 and Q2915901 "Ashteroth Karnaim": 2 items name it
+- Pleiades 874730 and Q4120177 "Tell Arbid": the item is joined to 674712658 already
+- Pleiades 678227 and Q7697381 "Tell Ashtara": 2 items name it
+- Pleiades 633912597 and Q12194565 "Nayrab": the points lie 57 km apart
+- al-Thurayya MALIQA_044W367N_R_ANDA and Q8851 "Málaga": the item answers to a second place of the list
+- al-Thurayya MALIQA_044W367N_S_ANDA and Q8851 "Málaga": the item answers to a second place of the list
+- al-Thurayya ISHBILIYYA_059W374N_R_ANDA and Q116158888 "Ishbiliya": the item answers to a second place of the list
+- al-Thurayya ISHBILIYYA_059W374N_S_ANDA and Q116158888 "Ishbiliya": the item answers to a second place of the list
+- al-Thurayya MANBIJ_379E365N_S_AQUR and Q1146939 "Manbij", Q4120577 "Manbij", Q12247348 "Manbij Subdistrict": 3 places answer
+- al-Thurayya RAQQA_390E359N_S_AQUR and Q283368 "Raqqa", Q4703126 "Raqqa District", Q12247298 "Raqqa Subdistrict": 3 places answer
+- al-Thurayya RASAYN_400E368N_S_AQUR and Q129494 "Ras al-Ayn District", Q1023330 "Ras al-Ayn": 2 places answer
+- al-Thurayya HAMADHAN_485E347N_S_JIBA and Q28587 "Hamadan": the item answers to a second place of the list
+- al-Thurayya HAMADHAN_485E347N_R_JIBA and Q28587 "Hamadan": the item answers to a second place of the list
+- al-Thurayya ISBAHAN_516E326N_S_JIBA and Q42053 "Isfahan": the item answers to a second place of the list
+- al-Thurayya ISBAHAN_516E326N_R_JIBA and Q42053 "Isfahan": the item answers to a second place of the list
+- al-Thurayya MARW_621E376N_S_KHUR and Q193325 "Merv": the item answers to a second place of the list
+- al-Thurayya MARW_621E376N_R_KHUR and Q193325 "Merv": the item answers to a second place of the list
+- al-Thurayya BALKH_668E367N_S_KHUR and Q182159 "Balkh": the item answers to a second place of the list
+- al-Thurayya BALKH_668E367N_R_KHUR and Q182159 "Balkh": the item answers to a second place of the list
+- al-Thurayya AHWAZ_486E313N_S_KHUZ and Q170366 "Ahvaz": the item answers to a second place of the list
+- al-Thurayya AHWAZ_486E313N_R_KHUZ and Q170366 "Ahvaz": the item answers to a second place of the list
+- al-Thurayya GHAZZA_344E314N_S_SHAM and Q39760 "Gaza Strip", Q47492 "Gaza City": 2 places answer
+- al-Thurayya LADHIQIYYA_358E355N_S_SHAM and Q200030 "Latakia", Q2229628 "Latakia District", Q11931162 "Laodicea", Q12247311 "Lattakia Subdistrict": 4 places answer
+- al-Thurayya JABALA_359E353N_S_SHAM and Q175923 "Gabala", Q4115831 "Jableh District", Q12247323 "Jablah Subdistrict": 3 places answer
+- al-Thurayya NAWA_360E328N_S_SHAM and Q1758024 "Nawa", Q12247365 "Nawa Subdistrict": 2 places answer
+- al-Thurayya JASIM_360E329N_S_SHAM and Q4116040 "Jasim", Q12247151 "Jasim Subdistrict": 2 places answer
+- al-Thurayya ZABADANI_360E337N_S_SHAM and Q374768 "Al-Zabadani", Q4120510 "Al-Zabadani District", Q12247300 "Az-Zabdani Subdistrict": 3 places answer
+- al-Thurayya KUSWA_362E333N_S_SHAM and Q2915767 "Al-Kiswah", Q12247098 "Al-Kisweh Subdistrict": 2 places answer
+- al-Thurayya DARAYYA_362E334N_S_SHAM and Q1033066 "Darayya", Q4118372 "Darayya District", Q12247329 "Markaz Darayya Subdistrict": 3 places answer
+- al-Thurayya DIMASHQ_363E335N_S_SHAM and Q3766 "Damascus", Q2007044 "Damascus Governorate": 2 places answer
+- al-Thurayya SUWAYDA_365E326N_S_SHAM and Q311099 "Suwayda", Q3266216 "Suwayda District", Q12247302 "As-Sweida Subdistrict": 3 places answer
+- al-Thurayya QUTAYYIFA_366E337N_S_SHAM and Q2920217 "Al-Qutayfah", Q4118370 "Al-Qutayfah District", Q12247310 "Al-Qutayfah Subdistrict": 3 places answer
+- al-Thurayya MAARRANUMAN_366E356N_S_SHAM and Q728226 "Ma'arrat Nu'man", Q4118375 "Maarat al-Numan District", Q12247347 "Maarat al-Numan Subdistrict": 3 places answer
+- al-Thurayya SARMIN_367E358N_S_SHAM and Q1645039 "Sarmin", Q12247204 "Sarmin Subdistrict": 2 places answer
+- al-Thurayya HIMS_367E347N_S_SHAM and Q131301 "Homs", Q4115826 "Homs District", Q12247328 "Homs Subdistrict": 3 places answer
+- al-Thurayya NABK_367E340N_S_SHAM and Q2317068 "Al-Nabek", Q4118363 "Al-Nabk District", Q12247317 "An Nabk Subdistrict": 3 places answer
+- al-Thurayya SAWWARAN_367E352N_R_SHAM and Q7645373 "Suran", Q12247236 "Suran Subdistrict": 2 places answer
+- al-Thurayya HAMA_367E351N_S_SHAM and Q173545 "Hama", Q2856152 "Hama", Q12247327 "Hama Subdistrict": 3 places answer
+- al-Thurayya SADAD_369E343N_S_SHAM and Q3461076 "Sadad", Q12247230 "Sadad Subdistrict": 2 places answer
+- al-Thurayya SALAMIYYA_370E350N_S_SHAM and Q75621 "Salamiyah", Q4118483 "Salamieh District": 2 places answer
+- al-Thurayya TADMUR_382E345N_S_SHAM and Q5747 "Palmyra", Q938457 "Tadmur", Q4120562 "Tadmur District": 3 places answer
+- al-Thurayya QANDAHAR_656E316N_R_SIJI and Q45604 "Kandahar": the item answers to a second place of the list
+- al-Thurayya QANDAHAR_656E316N_S_SIJI and Q45604 "Kandahar": the item answers to a second place of the list
+
+## Places of Pleiades with the name of a place within 3 km: neither joined nor written
+
+- Pleiades 668262 "Ras Ibn Hani" and `place/ras-ibn-hani`
+- Pleiades 678002 "Adra(h)a" and `place/daraa`
+- Pleiades 678006 "Ahmadiya" and `place/al-ahmadiyah`
+- Pleiades 678077 "Buraq" and `place/burraq`
+- Pleiades 678093 "Chorsia" and `place/kursi`
+- Pleiades 678352 "Quneitra" and `place/quneitra`
+- Pleiades 874318 "Ammodios/Amouda" and `place/amoudah`
+- Pleiades 874688 "Shadikanni/Ar(a)ban/(H)Oraba?/*Castellum Arabum" and `place/shadikanni`
+- Pleiades 57847010 "Al-Sayāl" and `place/al-sayyal`
+- Pleiades 190803325 "Ašḫāni" and `place/khan-shaykhun`
+- Pleiades 334217804 "Tall Ḥamūkār" and `place/hamoukar`
+- Pleiades 771224407 "Pitru" and `place/pitru`
+- Pleiades 844711544 "Tell Chuera" and `place/tell-chuera`
+- Pleiades 858843277 "Dāna" and `place/al-dana`
+
+## Places abroad without the fact "country"
+
+- Q1218 "Jerusalem": its item names 2 countries
+- Q1231 "Kosovo": its item names 2 countries
+- Q5684 "Babylon": its item names 2 countries
+- Q23792 "Palestine": its item names 3 countries
+- Q28227 "Morocco": its item names no country
+- Q29520 "China": its item names no country
+- Q31945 "Arabian Peninsula": its item names 9 countries
+- Q38060 "Gaul": its item names 7 countries
+- Q39760 "Gaza Strip": its item names 2 countries
+- Q139125 "Zabulistan": its item names no country
+- Q213274 "Old City of Jerusalem": its item names 2 countries
+- Q756018 "Great Zab": its item names 2 countries
+- Q1194737 "Ekallatum": its item names no country
+- Q1530625 "Turkish Croatia": its item names no country
+- Q2352322 "Khorasan": its item names no country
+- Q4069598 "Armenia": its item names no country
+- Q4121865 "Fars (land)": its item names no country
+- Q28197137 "Saint John of Acre": its item names no country
+- Q105062625 "Balqa": its item names no country
+- Q48214 "Near East": its item names 5 countries
+- Q81483 "Levant": its item names no country
+- Q237614 "Nimrud": its item names 2 countries
+- Q1246960 "Hittin": its item names 3 countries
+- Q1378794 "Seleucia-Ctesiphon": its item names 7 countries
+- Q5285024 "Diyar Bakr": its item names no country
+- Q13415123 "Syria": its item names no country
+- Q25528561 "Qurṭubah": its item names no country
+
+## Places whose item names no country
+
+- Q28227 "Morocco"
+- Q29520 "China"
+- Q139125 "Zabulistan"
+- Q1194737 "Ekallatum"
+- Q1530625 "Turkish Croatia"
+- Q4069598 "Armenia"
+- Q4121865 "Fars (land)"
+- Q105062625 "Balqa"
+- Q81483 "Levant"
+- Q5285024 "Diyar Bakr"
+- Q13415123 "Syria"
+
+## Labels from a published spelling, because the item has none in Latin letters
+
+- Q12247354 "Nāḩiyat Mas‘adah": spelling as at Wikidata (sv)
+- Q18432478 "Mutkīnu": source/pleiades 539776277, by its number
+- Q21592990 "Nāḩiyat al Ghūţah al Gharbīyah": spelling as at Wikidata (sv)
+- Q21592991 "Nāḩiyat al Ghūţah ash Sharqīyah": spelling as at Wikidata (sv)
+- Q21596613 "Jabal Bisnādā": spelling as at Wikidata (nl)
+
+## Places without a published name in Latin letters
+
+- 27: they are listed in places-without-a-label.md
+
+## Aliases that are left out, for a person
+
+- 2257 in all; the first 200:
+- Q60 "New York City": the en alias "NYC" is not like a label
+- Q60 "New York City": the en alias "NY" is not like a label
+- Q60 "New York City": the en alias "N.Y." is no plain name
+- Q60 "New York City": the en alias "N.Y.C." is no plain name
+- Q60 "New York City": the en alias "N. Y. C." is no plain name
+- Q60 "New York City": the en alias "N. Y." is no plain name
+- Q60 "New York City": the en alias "Big Apple" is not like a label
+- Q60 "New York City": the en alias "New York, New York" is not like a label
+- Q60 "New York City": the en alias "the five boroughs" is not like a label
+- Q60 "New York City": the en alias "NY City" is not like a label
+- Q60 "New York City": the en alias "New York City, New York" is no plain name
+- Q60 "New York City": the en alias "New York, NY" is not like a label
+- Q60 "New York City": the en alias "New York City, NY" is not like a label
+- Q60 "New York City": the en alias "Capital of the World" is not like a label
+- Q60 "New York City": the en alias "New York City (NYC)" is not like a label
+- Q60 "New York City": the en alias "Center of the Universe" is not like a label
+- Q60 "New York City": the en alias "New York City, USA" is not like a label
+- Q60 "New York City": the en alias "New York City, United States of America" is no plain name
+- Q60 "New York City": the en alias "New York, New York, USA" is no plain name
+- Q60 "New York City": the en alias "New York (NY)" is not like a label
+- Q60 "New York City": the en alias "New York, N.Y." is no plain name
+- Q60 "New York City": the en alias "NY, NY" is not like a label
+- Q60 "New York City": the en alias "New York City, United States" is no plain name
+- Q60 "New York City": the en alias "N. Y., N. Y." is no plain name
+- Q60 "New York City": the en alias "New York City, New York, United States" is no plain name
+- Q60 "New York City": the en alias "Empire City" is not like a label
+- Q60 "New York City": the ku alias "Bajarê Nû York" is not like a label
+- Q60 "New York City": the ar alias "نيورك" is not like a label
+- Q60 "New York City": the he alias "התפוח הגדול" is not like a label
+- Q60 "New York City": the he alias "ניו יורק סיטי" is not like a label
+- Q65 "Los Angeles": the en alias "LA" is not like a label
+- Q65 "Los Angeles": the en alias "L.A." is no plain name
+- Q65 "Los Angeles": the en alias "Pink City" is not like a label
+- Q65 "Los Angeles": the en alias "The town of Our Lady the Queen of the Angels of the Little Portion" is no plain name
+- Q65 "Los Angeles": the en alias "La La Land" is not like a label
+- Q65 "Los Angeles": the en alias "Tinsel Town" is not like a label
+- Q65 "Los Angeles": the en alias "City of Angels" is not like a label
+- Q65 "Los Angeles": the en alias "LA, California" is not like a label
+- Q65 "Los Angeles": the en alias "Double Dubuque" is not like a label
+- Q65 "Los Angeles": the en alias "Los Angeles, CA" is not like a label
+- Q65 "Los Angeles": the ar alias "لوس انجيلوس" is not like a label
+- Q65 "Los Angeles": the ar alias "لوس أنجلس" is not like a label
+- Q65 "Los Angeles": the ar alias "إل آي" is not like a label
+- Q65 "Los Angeles": the hyw alias "Լոս Անճըլըս" is not like a label
+- Q70 "Bern": the en alias "city of Bern" is not like a label
+- Q70 "Bern": the ar alias "بيرن" is not like a label
+- Q71 "Geneva": the en alias "Geneva GE" is not like a label
+- Q71 "Geneva": the en alias "Genf" is not like a label
+- Q71 "Geneva": the ku alias "Cenevre" is not like a label
+- Q84 "London": the en alias "London, UK" is not like a label
+- Q84 "London": the en alias "London, United Kingdom" is not like a label
+- Q84 "London": the en alias "London, England" is not like a label
+- Q84 "London": the en alias "London UK" is not like a label
+- Q84 "London": the en alias "London U.K." is no plain name
+- Q84 "London": the en alias "Londinium" is not like a label
+- Q84 "London": the en alias "Loñ" is not like a label
+- Q84 "London": the en alias "Lundenwic" is not like a label
+- Q84 "London": the en alias "Londiniensium" is not like a label
+- Q84 "London": the en alias "Augusta" is not like a label
+- Q84 "London": the en alias "Trinovantum" is not like a label
+- Q84 "London": the en alias "Kaerlud" is not like a label
+- Q84 "London": the en alias "Karelundein" is not like a label
+- Q84 "London": the en alias "Big Smoke" is not like a label
+- Q84 "London": the en alias "the Big Smoke" is not like a label
+- Q84 "London": the en alias "Lundenburh" is not like a label
+- Q84 "London": the en alias "Lundenburgh" is not like a label
+- Q84 "London": the en alias "Loniniensi" is not like a label
+- Q84 "London": the en alias "Lon." is no plain name
+- Q84 "London": the en alias "Loñ." is no plain name
+- Q84 "London": the en alias "Lond." is no plain name
+- Q84 "London": the en alias "LDN" is not like a label
+- Q85 "Cairo": the en alias "Cairo, Egypt" is not like a label
+- Q85 "Cairo": the ar alias "قاهرة المعز" is not like a label
+- Q85 "Cairo": the ar alias "مدينة الالف مئذنة" is not like a label
+- Q87 "Alexandria": the en alias "Mediterranean's Bride" is not like a label
+- Q87 "Alexandria": the en alias "Pearl of the Mediterranean" is not like a label
+- Q87 "Alexandria": the en alias "Alexandria, Egypt" is not like a label
+- Q87 "Alexandria": the ar alias "عروس البحر الأبيض المتوسط" is not like a label
+- Q87 "Alexandria": the grc alias "Ἀλεξάνδρεια ἡ πρός Αἴγυπτον" is not like a label
+- Q87 "Alexandria": the hyw alias "Ալ–Իսքանդարիա" is not like a label
+- Q90 "Paris": the en alias "City of Light" is not like a label
+- Q90 "Paris": the en alias "City of Love" is not like a label
+- Q90 "Paris": the en alias "Lutetia" is not like a label
+- Q90 "Paris": the grc alias "Λουκοτοκία" is not like a label
+- Q90 "Paris": the grc alias "Λουκετία" is not like a label
+- Q90 "Paris": the grc alias "Λευκοτοκία" is not like a label
+- Q90 "Paris": the grc alias "Παρίσιοι" is not like a label
+- Q90 "Paris": the grc alias "Λευκετία Παρισίων" is not like a label
+- Q90 "Paris": the he alias "פריס" is not like a label
+- Q172 "Toronto": the en alias "The Six" is not like a label
+- Q172 "Toronto": the en alias "T-O" is not like a label
+- Q172 "Toronto": the en alias "The 416" is no plain name
+- Q172 "Toronto": the en alias "Hogtown" is not like a label
+- Q172 "Toronto": the en alias "Toronto, Ontario" is not like a label
+- Q172 "Toronto": the en alias "Toronto, ON" is not like a label
+- Q172 "Toronto": the en alias "Toronto, Canada" is not like a label
+- Q172 "Toronto": the ar alias "تورونتو" is not like a label
+- Q220 "Rome": the en alias "The Eternal City" is not like a label
+- Q220 "Rome": the en alias "Rome, Italy" is not like a label
+- Q220 "Rome": the en alias "City of Seven Hills" is not like a label
+- Q220 "Rome": the en alias "Eternal City" is not like a label
+- Q220 "Rome": the en alias "The City of Marble" is not like a label
+- Q220 "Rome": the en alias "City of Marble" is not like a label
+- Q220 "Rome": the en alias "The Capital of the World" is no plain name
+- Q220 "Rome": the en alias "Capital of the World" is not like a label
+- Q220 "Rome": the ar alias "رومية" is not like a label
+- Q220 "Rome": the ar alias "رومة" is not like a label
+- Q270 "Warsaw": the en alias "Warszawa" is not like a label
+- Q270 "Warsaw": the ar alias "فرصوفيا" is not like a label
+- Q270 "Warsaw": the ar alias "فرصوفية" is not like a label
+- Q270 "Warsaw": the he alias "ווארשא" is not like a label
+- Q270 "Warsaw": the he alias "וארשה" is not like a label
+- Q270 "Warsaw": the he alias "ורשא" is not like a label
+- Q406 "Istanbul": the ar alias "بيزنطة" is not like a label
+- Q406 "Istanbul": the ar alias "الأسِتانة" is not like a label
+- Q406 "Istanbul": the ar alias "إسلامبول" is not like a label
+- Q406 "Istanbul": the ar alias "إسطمبول" is not like a label
+- Q406 "Istanbul": the ar alias "اسطمبول" is not like a label
+- Q406 "Istanbul": the hyw alias "Իսթանպուլ" is not like a label
+- Q406 "Istanbul": the he alias "קושטא" is not like a label
+- Q456 "Lyon": the en alias "Lyons" is not like a label
+- Q456 "Lyon": the en alias "Lyon, Rhône" is not like a label
+- Q456 "Lyon": the en alias "Commune-Affranchie" is not like a label
+- Q456 "Lyon": the en alias "City of Lyon" is not like a label
+- Q585 "Oslo": the en alias "Christiania" is not like a label
+- Q585 "Oslo": the en alias "Kristiania" is not like a label
+- Q585 "Oslo": the en alias "NOOSL" is not like a label
+- Q585 "Oslo": the en alias "Oslo, Norway" is not like a label
+- Q585 "Oslo": the he alias "כריסטיאניה" is not like a label
+- Q586 "Bonn": the en alias "Bonn, Germany" is not like a label
+- Q586 "Bonn": the en alias "Bonn, West Germany" is not like a label
+- Q586 "Bonn": the en alias "Federal City of Bonn" is not like a label
+- Q612 "Dubai": the en alias "Dubai (city)" is not like a label
+- Q612 "Dubai": the en alias "Dubai city" is not like a label
+- Q612 "Dubai": the en alias "Dubai, Emirate of Dubai" is not like a label
+- Q612 "Dubai": the en alias "Dubai, United Arab Emirates" is not like a label
+- Q612 "Dubai": the ar alias "إمارة دبي" is not like a label
+- Q649 "Moscow": the en alias "Moskva" is not like a label
+- Q649 "Moscow": the en alias "Moscow, Russia" is not like a label
+- Q649 "Moscow": the en alias "Moskva Federal City, Russia" is not like a label
+- Q649 "Moscow": the en alias "Moscow, USSR" is not like a label
+- Q649 "Moscow": the en alias "Moskva, Russia" is not like a label
+- Q649 "Moscow": the en alias "City of Moscow" is not like a label
+- Q649 "Moscow": the en alias "Moscow, Russian Federation" is not like a label
+- Q649 "Moscow": the en alias "Moscow, Soviet Union" is not like a label
+- Q649 "Moscow": the en alias "Moscow, Russian SFSR" is not like a label
+- Q649 "Moscow": the en alias "Moskva, Rossiya" is not like a label
+- Q649 "Moscow": the en alias "Moskovĭ" is not like a label
+- Q649 "Moscow": the en alias "Moskvi" is not like a label
+- Q649 "Moscow": the en alias "Moskve" is not like a label
+- Q649 "Moscow": the en alias "Moskvë" is not like a label
+- Q649 "Moscow": the he alias "מוסקווה" is not like a label
+- Q801 "Israel": the en alias "IL" is not like a label
+- Q801 "Israel": the en alias "ISR" is not like a label
+- Q801 "Israel": the en alias "State of Israel" is not like a label
+- Q801 "Israel": the en alias "il" is not like a label
+- Q801 "Israel": the en alias "Yisrael" is not like a label
+- Q801 "Israel": the ar alias "الدولة العبرية" is not like a label
+- Q801 "Israel": the ar alias "الكيان الصهيوني" is not like a label
+- Q801 "Israel": the he alias "מדינת ישראל" is not like a label
+- Q807 "Lausanne": the en alias "Lausanne VD" is not like a label
+- Q807 "Lausanne": the en alias "Olympic Capital" is not like a label
+- Q807 "Lausanne": the en alias "City of Lausanne" is not like a label
+- Q987 "New Delhi": the en alias "Nayi Dilli" is not like a label
+- Q987 "New Delhi": the en alias "New Delhi Municipal Council Area" is no plain name
+- Q987 "New Delhi": the en alias "NDMC area" is not like a label
+- Q987 "New Delhi": the en alias "Nai Dilli" is not like a label
+- Q987 "New Delhi": the ar alias "دلهي الجديدة" is not like a label
+- Q987 "New Delhi": the he alias "המועצה המוניציפלית ניו דלהי" is not like a label
+- Q994 "Tbilisi": the en alias "Tbilisi, Georgia" is not like a label
+- Q994 "Tbilisi": the hy alias "Տփղիս" is not like a label
+- Q994 "Tbilisi": the he alias "תביליסי" is not like a label
+- Q994 "Tbilisi": the he alias "טיפליס" is not like a label
+- Q994 "Tbilisi": the he alias "טיפליסי" is not like a label
+- Q994 "Tbilisi": the he alias "תפליסי" is not like a label
+- Q1017 "Aachen": the en alias "Aix-la-Chapelle" is not like a label
+- Q1017 "Aachen": the en alias "Oche" is not like a label
+- Q1017 "Aachen": the en alias "Aix la Chapelle" is not like a label
+- Q1017 "Aachen": the hy alias "Ախեն" is not like a label
+- Q1083 "Salerno": the ar alias "ساليرنو" is not like a label
+- Q1218 "Jerusalem": the en alias "J'lem" is not like a label
+- Q1218 "Jerusalem": the en alias "Mint of Aelia Capitolina" is not like a label
+- Q1218 "Jerusalem": the ku alias "Orşelîm" is not like a label
+- Q1218 "Jerusalem": the ar alias "أولى القبلتين" is not like a label
+- Q1218 "Jerusalem": the ar alias "أورسالم" is not like a label
+- Q1218 "Jerusalem": the ar alias "أورشليم القدس" is not like a label
+- Q1218 "Jerusalem": the grc alias "Ἱερουσαλήμ" is not like a label
+- Q1218 "Jerusalem": the he alias "יְרוּשָׁלַיִם" is not like a label
+- Q1218 "Jerusalem": the he alias "ירושלם" is not like a label
+- Q1218 "Jerusalem": the he alias "הר המוריה" is not like a label
+- Q1218 "Jerusalem": the he alias "י-ם" is not like a label
+- Q1218 "Jerusalem": the he alias "ציון" is not like a label
+- Q1218 "Jerusalem": the he alias "אריאל" is not like a label
+- Q1218 "Jerusalem": the he alias "עיר הקודש" is not like a label
+- Q1231 "Kosovo": the en alias "region of Kosovo" is not like a label
+- Q1231 "Kosovo": the en alias "Kosovo region" is not like a label
+- Q1489 "Mexico City": the en alias "CDMX" is not like a label
+- Q1489 "Mexico City": the en alias "Ciudad de México" is not like a label
+- Q1489 "Mexico City": the en alias "Mexico D.F." is no plain name
+- Q1489 "Mexico City": the en alias "City of Mexico" is not like a label
+
+## Dates that are left out, for a person
+
+- Q1218 "Jerusalem": founded in -4000
+- Q1524 "Athens": founded in -7000
+- Q5684 "Babylon": founded in -2200
+- Q35484 "Medina": founded in -900
+- Q47492 "Gaza City": founded in -1500
+- Q60956 "Ashkelon": founded in -950
+- Q126084 "Acre": founded in -1500
+- Q152368 "Beit She'an": founded in -4000
+- Q168518 "Uruk": founded in -3200
+- Q194165 "Irbid": founded in -1400
+- Q200200 "Assur": founded in -2500
+- Q213274 "Old City of Jerusalem": founded in -1001
+- Q926426 "Kozan": founded in -3000
+- Q985531 "Tulkarm": founded in -3000
+- Q2608946 "Eleutheropolis": founded in -1000
+- Q2884439 "Bareq": founded in -2000
+- Q3766 "Damascus": founded in -2000
+- Q5743 "Ebla": founded in -3000
+- Q41183 "Aleppo": founded in -5000
+- Q75621 "Salamiyah": founded in -3500
+- Q131301 "Homs": founded in -2000
+- Q191369 "Ugarit": founded in -6000
+- Q237614 "Nimrud": founded in -1300
+- Q4120177 "Tell Arbid": founded in -2750
+- Q4950065 "Bouqras": founded in -7400
+
+## Must not miss: the items of the list without a place record
+
+- 66 of 1000
+- Q244762 "Mari": is a monument
+- Q497321 "Linosa": outside the country, and no record names it
+- Q393841 "Dead Cities": is a monument
+- Q277531 "Citadel of Salah Ed-Din": is a monument
+- Q283680 "Carchemish": is a monument
+- Q797481 "Temple of Bel": is a monument
+- Q630734 "Qatna": is a monument
+- Q906516 "Margat": is a monument
+- Q20871005 "Temple of Baalshamin": is a monument
+- Q2142541 "Tell Halaf": is a monument
+- Q2918779 "Shefa-Amr": named under "leave_out"
+- Q1149473 "Qasr al-Hayr al-Sharqi": is a monument
+- Q536924 "Cyrrhus": is a monument
+- Q1493165 "Gamla": is a monument
+- Q555201 "Roman Theatre at Palmyra": is a monument
+- Q698634 "Arpad": is a monument
+- Q3056297 "Roman Theatre at Bosra": is a monument
+- Q1149666 "Tell el Fakhariya": is a monument
+- Q1309624 "Limes Arabicus": is a monument
+- Q345253 "Al-Dumayr": is a monument
+- Q1807968 "Ain Dara": is a monument
+- Q21077991 "Arch of Palmyra": is a monument
+- Q2422562 "Strata Diocletiana": is a monument
+- Q2662617 "Qasr ibn Wardan": is a monument
+- Q4120161 "Chagar Bazar": is a monument
+- Q7698734 "Temple of Jupiter, Damascus": is a monument
+- Q653936 "Chastel Rouge": is a monument
+- Q826532 "Tell Aswad": is a monument
+- Q1132299 "Serjilla": is a monument
+- Q2401637 "Marjeh Square": is a monument
+- Q5598980 "Great Colonnade at Palmyra": is a monument
+- Q386756 "Qarqar": is a monument
+- Q1254502 "Arslan Tash": is a monument
+- Q1438447 "Ras Ibn Hani": is a monument
+- Q4178402 "Tell Qaramel": is a monument
+- Q20858492 "Monastery of St. Elian": is a monument
+- Q487614 "Dūr-Katlimmu": is a monument
+- Q928706 "Jerf al-Ahmar": is a monument
+- Q1147286 "Tell Sabi Abyad": is a monument
+- Q1309261 "Qalʿat ar-Rahba": is a monument
+- Q2896085 "Atlit Yam": outside the country, and no record names it
+- Q3106439 "Abila Lysaniou": is a monument
+- Q810671 "Basufan": is a monument
+- Q2909968 "Kanaf": its type is held
+- Q4702896 "Al-Maydan": no mapped type
+- Q4702972 "Al-Mushannaf": is a monument
+- Q7881221 "Umayyad Square": is a monument
+- Q55634900 "Temple of Al-Lat": is a monument
+- Q1567031 "Habuba Kabira": is a monument
+- Q1584888 "Harbaqa Dam": is a monument
+- Q3523239 "M'lefaat": is a monument
+- Q4703046 "Al Qaboun": no mapped type
+- Q5027713 "Camp of Diocletian": is a monument
+- Q144924 "Zalabiye": is a monument
+- Q3314947 "Minet el-Beida": is a monument
+- Q3822951 "Tell Barri": is a monument
+- Q4119291 "Ras al-Bassit": is a monument
+- Q7697534 "Tell Zeidan": is a monument
+- Q609197 "Hosn Suleiman": is a monument
+- Q1407210 "Ba'rin": is a monument
+- Q1513347 "Al-Rawda": is a monument
+- Q2903912 "no label": no name in Latin letters
+- Q3517541 "Temple of Bêl": is a monument
+- Q5313912 "Dummar": no mapped type
+- Q7697509 "Tell Ramad": is a monument
+- Q16128072 "Dederiyeh Cave": is a monument
+
+## Places already in a selected list
+
+- Q464266: place/dura-europos
+- Q5747: place/palmyra
+- Q75621: place/salamiyah
+- Q825818: place/masyaf

@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "syria",
- "rev": "bdc0c3886cd1f36a",
+ "rev": "288fdf1e47f8c76c",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,12 +11,12 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 139,
- "nodes": 60,
- "relationships": 39,
+ "records": 2157,
+ "nodes": 2077,
+ "relationships": 1410,
  "used_percent": {
-  "nodes": 0.03,
-  "relationships": 0.01
+  "nodes": 1.04,
+  "relationships": 0.35
  },
  "labels": {
   "Area": 5,
@@ -26,7 +26,7 @@
   "Object": 5,
   "Period": 16,
   "Person": 3,
-  "Place": 4,
+  "Place": 2021,
   "State": 1,
   "Topic": 2
  },
@@ -40,7 +40,8 @@
   "FOUND_AT": 4,
   "HELD_BY": 4,
   "LIVED_IN": 2,
-  "LOCATED_IN": 1,
+  "LOCATED_IN": 1346,
+  "PART_OF": 26,
   "RELATED_TO": 1,
   "RULER_OF": 2,
   "SPOUSE_OF": 2
@@ -48,8 +49,8 @@
  "steps": [
   {
    "name": "first rank",
-   "records": 56,
-   "loaded": 56,
+   "records": 787,
+   "loaded": 787,
    "left_out": 0
   },
   {
@@ -66,8 +67,8 @@
   },
   {
    "name": "places",
-   "records": 0,
-   "loaded": 0,
+   "records": 1286,
+   "loaded": 1286,
    "left_out": 0
   },
   {
@@ -86,7 +87,7 @@
  "left_out": {
   "never": {
    "media": 4,
-   "source": 75
+   "source": 76
   },
   "no_step": 0,
   "cut": 0,
@@ -94,7 +95,7 @@
   "relationships": 0
  },
  "properties": {
-  "in_area": 5,
+  "in_area": 1365,
   "in_period": 4
  }
 }

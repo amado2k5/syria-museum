@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "by": "ChatGPT",
+ "model": "ChatGPT",
+ "about": "The location of the archaeological site on the coast. Its remains belong to the monuments order.",
+ "records": [
+  {
+   "id": "place/ras-ibn-hani",
+   "label": "Ras Ibn Hani",
+   "kind": "site",
+   "imp": 2,
+   "names": [
+    {
+     "lang": "ar",
+     "t": "رأس ابن هاني",
+     "s": 0
+    }
+   ],
+   "geo": [
+    35.585,
+    35.746
+   ],
+   "geop": "exact",
+   "ext": {
+    "wikidata": {
+     "id": "Q1438447",
+     "line": "wikidata/entities/part-00002.jsonl.gz"
+    }
+   },
+   "rel": [
+    [
+     "in_area",
+     "area/coast",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "located_in",
+     "place/latakia-governorate",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/entities/part-00002.jsonl.gz",
+     "loc": "Q1438447",
+     "url": "https://www.wikidata.org/wiki/Q1438447"
+    },
+    {
+     "id": "source/pleiades",
+     "loc": "668262",
+     "url": "https://pleiades.stoa.org/places/668262"
+    }
+   ]
+  }
+ ]
+}

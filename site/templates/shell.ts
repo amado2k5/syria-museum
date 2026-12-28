@@ -13,7 +13,7 @@ import { t } from '#engine/site/lib/strings.ts';
 import { config, country, family } from '#engine/tools/lib/config.mjs';
 import design from '../design.json' with { type: 'json' };
 
-export const LOOK = { firstFonts: ['Cardo', 'Work Sans'], themeColour: { dark: design.themes.dark.tokens.ground, light: design.themes.light.tokens.ground } } as const;
+export const LOOK = { firstFonts: ['Two Stones Text', 'Work Sans'], themeColour: { dark: design.themes.dark.tokens.ground, light: design.themes.light.tokens.ground } } as const;
 
 const PARTS = [['/course/', 'nav.wall'], ['/place/', 'nav.places'], ['/script/', 'nav.scripts'], ['/topic/', 'nav.crafts'], ['/person/', 'nav.people']] as const;
 /** What a visitor can do for the museum. The shop is a site of the family. */

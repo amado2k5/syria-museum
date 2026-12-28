@@ -4,28 +4,38 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "2c53c72894c312ecd0a5fac56498c9a4910d881f1715a502088c1438657d6082",
+   "inputs": "06202df27cd99f8aceea27bb3b79df4135057633812f2dde8b72702ac3f54d96",
    "after": ""
   },
   {
+   "name": "ras-ibn-hani",
+   "inputs": "9ad74a0095d500d8248a214150bff13d5210b8e58bbd5214d938190f66a1bea0",
+   "after": "97e7baaf111713419d8ee5145c9b4f613bfdad3b902b57df96bfd13d89eb7553"
+  },
+  {
+   "name": "places",
+   "inputs": "3eb0408d1a10a42816ab3e9da2d123d8acce91c6e6514d14bf23bc94caec3dc0",
+   "after": "a22f45427e49e9af9e1c4ba54ceeffa64eb18f5f128d5eb3ac89b42b9944931f"
+  },
+  {
    "name": "palmyra",
-   "inputs": "c0acb4a674db250cf9dd2efa4246dcaa22c9c4c03a2b4848a63cccee0486d2dd",
-   "after": "725077c91b913ae4463c1a4f9fe60e89b1ca80eac1cec1feb0920b9a80a70ed8"
+   "inputs": "f0cc2786d3aed5c57eb027ebf95ebfb4886e7e65703eb7c8faac35d5692ab7fe",
+   "after": "1b442e967fbd3fb3f9c2764f1b399b71dace5f1324244413e4b83e93f974833a"
   },
   {
    "name": "communities",
-   "inputs": "ce34afaa917dead7d6478d43c86ac4b3b3a7c119be25aff4c73a92c621ba0e7e",
-   "after": "e80873c2a3e588953cf52c791aa2b1645bebe8194fa0eb95baa261a28d07f30f"
+   "inputs": "660aabc0af9244c11a46ea4a50842b352ddd95987c76294914dc03880f2ee29b",
+   "after": "32205aff76c429b120c803b09031b337f7c98c64a612c2562d1246c4e0084160"
   },
   {
    "name": "the-census-of-1962-and-hama-1982",
-   "inputs": "6de0b9522c301ef0b83780c21244f093cb9f086f941849759797c789404988be",
-   "after": "5cf328646739916d9b1acb4e32c8ea05f9bd0697c25501c88d6a992dbbec4b51"
+   "inputs": "8ddabf8a5e3d18c4f7812e4e8245b5c3a854c91f455cc8f9805fede942b3216d",
+   "after": "4fede4738eeab16c64832893ea7cdc872f4af391b4b89024a836db60cd649c61"
   },
   {
    "name": "the-war-since-2011",
-   "inputs": "4efba2e6d96a0b435ccd7306244b7bd4fce7491e6512b29ee9917f4c74acdddc",
-   "after": "eb746b3d1260e97b6f586943111c9718a1f4cb3bbdf1748002d2c47a4b745a8d"
+   "inputs": "8a2576e52fe83c576a23b461c0b17fa07d99299718137029f5e86fb7bcf455d4",
+   "after": "29cc394d896b0657f891fe06a09d87aee26d7ec7499b2e6691ddccd50b8db7ee"
   }
  ]
 }

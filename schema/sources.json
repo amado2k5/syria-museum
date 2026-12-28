@@ -774,6 +774,16 @@
    "url": "https://en.wikipedia.org/",
    "publisher": "Wikimedia Foundation",
    "terms": "CC BY-SA 4.0"
+  },
+  {
+   "id": "source/pleiades",
+   "kind": "gazetteer",
+   "label": "Pleiades",
+   "desc": "A gazetteer of ancient places",
+   "lic": "cc-by",
+   "url": "https://atlantides.org/downloads/pleiades/dumps/pleiades-places-latest.csv.gz",
+   "publisher": "Institute for the Study of the Ancient World, New York University, and the Ancient World Mapping Center",
+   "terms": "CC BY 3.0"
   }
  ]
 }

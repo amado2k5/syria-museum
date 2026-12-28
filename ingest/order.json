@@ -7,6 +7,17 @@
    "stage": "base"
   },
   {
+   "name": "ras-ibn-hani",
+   "run": "selected",
+   "stage": "places",
+   "list": "ras-ibn-hani"
+  },
+  {
+   "name": "places",
+   "run": "places",
+   "stage": "places"
+  },
+  {
    "name": "palmyra",
    "run": "selected",
    "stage": "objects",
