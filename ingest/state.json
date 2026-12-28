@@ -2,6 +2,7 @@
  "v": 1,
  "about": "What the import remembers between two runs: the step of each shard, the records that stand under another id, and the edges and pictures that wait for a record. Written by \"museum ingest\"; never by hand.",
  "shards": {
+  "im": "im",
   "places": "places",
   "schema": "base",
   "selected-communities": "communities",
@@ -11,5 +12,6461 @@
   "selected-the-war-since-2011": "the-war-since-2011"
  },
  "heirs": {},
- "open": {}
+ "open": {
+  "event/abu-dawud-egypt-harran-rihla-230": {
+   "rel": [
+    [
+     2,
+     [
+      "occurred_at",
+      "wikidata:Q79",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "had_participant",
+      "wikidata:Q336558",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "in_reign_of",
+      "wikidata:Q284585",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/abu-dawud-kufa-damascus-221": {
+   "rel": [
+    [
+     2,
+     [
+      "had_participant",
+      "wikidata:Q336558",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q284550",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/adil-aziz-shuffle-582": {
+   "rel": [
+    [
+     1,
+     [
+      "occurred_at",
+      "wikidata:Q79",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "had_participant",
+      "wikidata:Q249058",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "in_reign_of",
+      "wikidata:Q284750",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/al-dhahabi-begins-hadith-690": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284627",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/al-dhahabi-blindness-743": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q2402643",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/al-dhahabi-jami-session-700": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284627"
+     ]
+    ]
+   ]
+  },
+  "event/al-dhahabi-rihla-700": {
+   "rel": [
+    [
+     7,
+     [
+      "in_reign_of",
+      "wikidata:Q284627",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/al-dhahabi-tarikh-islam-730": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q285426"
+     ]
+    ]
+   ]
+  },
+  "event/al-dhahabi-umm-al-salih-710": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q285426"
+     ]
+    ]
+   ]
+  },
+  "event/al-maqrizi-damascus-810": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q293604",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q210445",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/al-nawawi-ashrafiyya-665": {
+   "rel": [
+    [
+     2,
+     [
+      "had_participant",
+      "wikidata:Q481455"
+     ]
+    ]
+   ]
+  },
+  "event/al-nawawi-baybars-expulsion-676": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q284627",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/al-nawawi-begins-writing-655": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q293454",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/al-nawawi-damascus-649": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q293454"
+     ]
+    ]
+   ]
+  },
+  "event/al-nawawi-minhaj-rawda-669": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284627",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/al-nawawi-tahrir-671": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284627",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/al-sakhawi-sham-rihla-873": {
+   "rel": [
+    [
+     3,
+     [
+      "had_participant",
+      "wikidata:Q4120128",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "in_reign_of",
+      "wikidata:Q210614",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/al-subki-ashrafiyya-740": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q285426"
+     ]
+    ]
+   ]
+  },
+  "event/al-subki-egypt-summons-743": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q2402643",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/al-subki-ibn-qayyim-sulh-750": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q2402643"
+     ]
+    ]
+   ]
+  },
+  "event/al-subki-leaves-damascus-756": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q198002"
+     ]
+    ]
+   ]
+  },
+  "event/al-subki-qadi-damascus-739": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q285426",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/al-subki-rihla-damascus-hajj-710": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q285426",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/al-subki-shamiyya-745": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q2402643"
+     ]
+    ]
+   ]
+  },
+  "event/al-zamakhshari-mecca-second-526": {
+   "rel": [
+    [
+     2,
+     [
+      "had_participant",
+      "wikidata:Q482451",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q293621",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ashraf-damascus-626": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q287826",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q293545",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/battle-of-buzaa-615": {
+   "rel": [
+    [
+     0,
+     [
+      "had_participant",
+      "wikidata:Q287826",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q767220",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "in_reign_of",
+      "wikidata:Q284750",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/battle-of-marj-rahit": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q12201493",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "event/battle-of-yarmuk": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q41852",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "had_participant",
+      "wikidata:Q2083483",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "had_participant",
+      "wikidata:Q1093767",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "had_participant",
+      "wikidata:Q12222356",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "had_participant",
+      "wikidata:Q124773809",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "had_participant",
+      "wikidata:Q6022379",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     7,
+     [
+      "had_participant",
+      "wikidata:Q747731",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "event/birth-al-dhahabi-673": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284627",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/birth-al-mizzi-654": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q293454"
+     ]
+    ]
+   ]
+  },
+  "event/birth-al-nawawi-631": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q293545",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/birth-ibn-al-nafis-607": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284750"
+     ]
+    ]
+   ]
+  },
+  "event/birth-ibn-fadl-allah-umari-700": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284627",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/birth-ibn-qayyim-691": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284627"
+     ]
+    ]
+   ]
+  },
+  "event/conquest-of-qarqisiya": {
+   "rel": [
+    [
+     0,
+     [
+      "in_reign_of",
+      "wikidata:Q8467",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/death-al-adil-615": {
+   "rel": [
+    [
+     0,
+     [
+      "occurred_at",
+      "wikidata:Q206246",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "had_participant",
+      "wikidata:Q286553",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "had_participant",
+      "wikidata:Q287826",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "in_reign_of",
+      "wikidata:Q284750",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/death-al-dhahabi-748": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q2402643",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/death-al-nawawi-676": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284627",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/death-al-safadi-764": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q198038",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/death-ibn-fadl-allah-umari-749": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q2402643",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/death-ibn-qayyim-751": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q2402643"
+     ]
+    ]
+   ]
+  },
+  "event/death-muazzam-624": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q286553",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q293545",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/death-taj-al-din-771": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q198038"
+     ]
+    ]
+   ]
+  },
+  "event/ghazan-syria-699": {
+   "rel": [
+    [
+     1,
+     [
+      "in_reign_of",
+      "wikidata:Q284627",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ghazan-syria-700": {
+   "rel": [
+    [
+     1,
+     [
+      "in_reign_of",
+      "wikidata:Q284627",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-al-mulaqqin-damascus-777": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q6534585"
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q198038"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-al-nafis-studies-dakhwar-628": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q293545"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-al-salah-ashrafiyya-630": {
+   "rel": [
+    [
+     2,
+     [
+      "had_participant",
+      "wikidata:Q287826"
+     ]
+    ],
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q293545"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-al-salah-death-643": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q293454"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-al-salah-khallikan-632": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q71394"
+     ]
+    ],
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q293545"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-al-salah-rawahiyya-619": {
+   "rel": [
+    [
+     3,
+     [
+      "had_participant",
+      "wikidata:Q286553"
+     ]
+    ],
+    [
+     4,
+     [
+      "in_reign_of",
+      "wikidata:Q284750"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-al-salah-sham-617": {
+   "rel": [
+    [
+     5,
+     [
+      "had_participant",
+      "wikidata:Q25452443"
+     ]
+    ],
+    [
+     6,
+     [
+      "in_reign_of",
+      "wikidata:Q284750"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-asakir-born-499": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q293632",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-asakir-dar-al-hadith-549": {
+   "rel": [
+    [
+     2,
+     [
+      "had_participant",
+      "wikidata:Q312973"
+     ]
+    ],
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q293617"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-asakir-death-571": {
+   "rel": [
+    [
+     3,
+     [
+      "had_participant",
+      "wikidata:Q25452537"
+     ]
+    ],
+    [
+     4,
+     [
+      "in_reign_of",
+      "wikidata:Q293646"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-asakir-fadl-askalan-548": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q293617"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-asakir-first-sama-505": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q293632"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-asakir-return-damascus-525": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q293621"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-asakir-return-damascus-533": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q293617"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-asakir-tarikh-562": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q293448"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-habib-birth-710": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q285426"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-habib-tarikh-atrak-777": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q198038",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-kathir-bidaya-738": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q285426"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-kathir-birth-701": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284627"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-kathir-blind-772": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q198038",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-kathir-damascus-709": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q285426",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-kathir-death-774": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q198038",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-kathir-ibn-taymiyya-727": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q285426"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-kathir-mizzi-735": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q285426"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-layun-aleppo-raids-604": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q287039",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284750",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-qadi-shuhba-dismissed-842": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q210713"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-qadi-shuhba-final-dismissal-844": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q210713"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-qadi-shuhba-khitaba-lost-843": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q210713"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-qadi-shuhba-khutba-aziz-842": {
+   "rel": [
+    [
+     2,
+     [
+      "had_participant",
+      "wikidata:Q647942"
+     ]
+    ],
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q210713"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-qadi-shuhba-qadi-842": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q210713",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-qadi-shuhba-reinstated-843": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q210713",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-qayyim-first-khutba-736": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q285426"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-qayyim-hajj-731": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q285426",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-qayyim-joins-ibn-taymiyya-712": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q285426"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-qayyim-musabaqa-746": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q2402643"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-qayyim-sadriyya-743": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q2402643"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-rajab-damascus-744": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q2402643",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-rajab-death-795": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q198038"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-rajab-hears-ibn-qayyim-750": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q2402643"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-rajab-teaching-775": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q198038"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-taymiyya-assaf-affair-693": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284627"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-taymiyya-final-imprisonment-726": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q285426"
+     ]
+    ]
+   ]
+  },
+  "event/ibn-taymiyya-first-lesson-683": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284627",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-taymiyya-hajj-691": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q284627",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-taymiyya-hamawiyya-698": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q284627",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-taymiyya-hanbaliyya-695": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284627",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-taymiyya-returns-damascus-712": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q285426",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-taymiyya-shaqhab-702": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q285426",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-taymiyya-talaq-imprisonment-720": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q285426",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-taymiyya-wasitiyya-trial-705": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q285426",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/ibn-tulun-occupies-syria-264": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q374374",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284721",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/kamil-hama-626": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q293545",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/khatib-exodus-sham-451": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q557961"
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q293626"
+     ]
+    ]
+   ]
+  },
+  "event/mizzi-ashrafiyya-718": {
+   "rel": [
+    [
+     0,
+     [
+      "occurred_at",
+      "wikidata:Q12211226"
+     ]
+    ],
+    [
+     4,
+     [
+      "in_reign_of",
+      "wikidata:Q285426"
+     ]
+    ]
+   ]
+  },
+  "event/mizzi-begins-hadith-675": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284627",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/mizzi-dhahabi-hears-694": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q284627",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/mizzi-imprisonment-705": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q285426"
+     ]
+    ]
+   ]
+  },
+  "event/mizzi-nuriyya-740": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q285426"
+     ]
+    ]
+   ]
+  },
+  "event/muazzam-ashraf-sulh-623": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q286553",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "had_participant",
+      "wikidata:Q287826",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "event/muazzam-qadi-zaki-al-din-616": {
+   "rel": [
+    [
+     0,
+     [
+      "had_participant",
+      "wikidata:Q286553"
+     ]
+    ],
+    [
+     4,
+     [
+      "in_reign_of",
+      "wikidata:Q284750"
+     ]
+    ]
+   ]
+  },
+  "event/muqaddasi-aleppo-journey": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q294116",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284730",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q284779",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/mutanabbi-aleppo-sayf-337": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q284542",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q284730",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/mutanabbi-badr-damascus-328": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q284542",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q293442",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/mutanabbi-flight-aleppo-346": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q284542",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q284730",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/mutanabbi-revolt-hims-322": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q284542",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284711",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/muwaffaq-forfeiture-269": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q374374"
+     ]
+    ],
+    [
+     3,
+     [
+      "had_participant",
+      "wikidata:Q20420218"
+     ]
+    ],
+    [
+     4,
+     [
+      "in_reign_of",
+      "wikidata:Q284721"
+     ]
+    ]
+   ]
+  },
+  "event/nasai-beating-damascus-303": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q293535"
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q201465"
+     ]
+    ]
+   ]
+  },
+  "event/nuwayri-damascus-701": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q288067"
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284627"
+     ]
+    ]
+   ]
+  },
+  "event/nuwayri-shaqhab-702": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q288067"
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q285426"
+     ]
+    ]
+   ]
+  },
+  "event/qifti-aleppo-598": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284750",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/qifti-dies-646": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q293454",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/qifti-diwan-zahir-606": {
+   "rel": [
+    [
+     2,
+     [
+      "had_participant",
+      "wikidata:Q287039"
+     ]
+    ],
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q284750"
+     ]
+    ]
+   ]
+  },
+  "event/qifti-reappointed-616": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q284750"
+     ]
+    ]
+   ]
+  },
+  "event/qifti-resigns-613": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284750",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/qifti-shelters-yaqut-625": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q293545",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/qifti-steps-down-628": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q293545"
+     ]
+    ]
+   ]
+  },
+  "event/qifti-vizier-633": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q293545",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/safadi-aleppo-lectures-759": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q198002",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/safadi-aleppo-service-723": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q285426"
+     ]
+    ]
+   ]
+  },
+  "event/safadi-ijaza-umayyad-756": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q198002"
+     ]
+    ]
+   ]
+  },
+  "event/safadi-meets-ibn-taymiyya-717": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q285426",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/samani-first-rihla-529": {
+   "rel": [
+    [
+     1,
+     [
+      "occurred_at",
+      "wikidata:Q171",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     7,
+     [
+      "occurred_at",
+      "wikidata:Q182647",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     9,
+     [
+      "occurred_at",
+      "wikidata:Q5764",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     11,
+     [
+      "had_participant",
+      "wikidata:Q12178019",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     12,
+     [
+      "in_reign_of",
+      "wikidata:Q293621",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     13,
+     [
+      "in_reign_of",
+      "wikidata:Q293509",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     14,
+     [
+      "in_reign_of",
+      "wikidata:Q293617",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/sibt-jihad-sermon-607": {
+   "rel": [
+    [
+     0,
+     [
+      "occurred_at",
+      "wikidata:Q183562"
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284750"
+     ]
+    ]
+   ]
+  },
+  "event/taj-al-din-arrives-damascus-739": {
+   "rel": [
+    [
+     4,
+     [
+      "in_reign_of",
+      "wikidata:Q285426",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/taj-al-din-dismissed-759": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q198002",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/taj-al-din-ijaza-ibn-al-naqib-745": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q2402643"
+     ]
+    ]
+   ]
+  },
+  "event/taj-al-din-ordeal-769": {
+   "rel": [
+    [
+     2,
+     [
+      "had_participant",
+      "wikidata:Q6798541",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q198038",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/taj-al-din-qadi-756": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q198002"
+     ]
+    ]
+   ]
+  },
+  "event/taj-al-din-restored-759": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q198002",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/taj-al-din-tawqi-dast-754": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q198002",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/umari-dismissal-damascus-743": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q2402643",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/umari-retirement-works-743": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q2402643",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "event/yaqut-damascus-incident-613": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284750"
+     ]
+    ]
+   ]
+  },
+  "event/yaqut-mujam-621": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284750"
+     ]
+    ]
+   ]
+  },
+  "event/yaqut-mujam-definitive-625": {
+   "rel": [
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q293545"
+     ]
+    ]
+   ]
+  },
+  "event/yaqut-qifti-meeting-609": {
+   "rel": [
+    [
+     3,
+     [
+      "in_reign_of",
+      "wikidata:Q284750"
+     ]
+    ]
+   ]
+  },
+  "event/zahir-manbij-597": {
+   "rel": [
+    [
+     1,
+     [
+      "had_participant",
+      "wikidata:Q287039",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "in_reign_of",
+      "wikidata:Q284750",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abd-al-ghani-al-maqdisi": {
+   "rel": [
+    [
+     0,
+     [
+      "died_in",
+      "wikidata:Q79",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "student_of",
+      "wikidata:Q307365",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "student_of",
+      "wikidata:Q12178070",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "author_of",
+      "wikidata:Q12228342",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "author_of",
+      "wikidata:Q4702662",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abd-al-malik-ibn-marwan": {
+   "rel": [
+    [
+     0,
+     [
+      "participated_in",
+      "wikidata:Q1478970",
+      {
+       "s": 11
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "ruler_of",
+      "wikidata:Q8575586",
+      {
+       "s": 10
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abd-al-qadir-al-arnaut": {
+   "rel": [
+    [
+     1,
+     [
+      "lived_in",
+      "wikidata:Q222",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abd-al-wahhab-ibn-arabshah": {
+   "rel": [
+    [
+     1,
+     [
+      "child_of",
+      "wikidata:Q400930",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abdallah-ibn-amir-al-yahsibi": {
+   "rel": [
+    [
+     0,
+     [
+      "student_of",
+      "wikidata:Q1112739",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abdullah-ibn-abd-al-malik": {
+   "rel": [
+    [
+     2,
+     [
+      "member_of",
+      "wikidata:Q110252280",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abu-bakr-ibn-qawam": {
+   "rel": [
+    [
+     3,
+     [
+      "born_in",
+      "wikidata:Q121157",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abu-hafs-al-bazzar": {
+   "rel": [
+    [
+     2,
+     [
+      "lived_in",
+      "wikidata:Q27349",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abu-sulayman-al-darani": {
+   "rel": [
+    [
+     1,
+     [
+      "student_of",
+      "wikidata:Q205788",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "student_of",
+      "wikidata:Q2820906",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abu-umama-al-bahili": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q79",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "member_of",
+      "wikidata:Q188711",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/adib-ishaq": {
+   "rel": [
+    [
+     2,
+     [
+      "student_of",
+      "wikidata:Q298434",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/afif-al-din-al-tilimsani": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q185134",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ahmad-ibn-abi-al-hawari": {
+   "rel": [
+    [
+     2,
+     [
+      "student_of",
+      "wikidata:Q31305113",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "student_of",
+      "wikidata:Q12251200",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-abbas-ibn-al-mamun": {
+   "rel": [
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q170047",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-amin": {
+   "rel": [
+    [
+     0,
+     [
+      "participated_in",
+      "wikidata:Q124661429",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "participated_in",
+      "wikidata:Q7509846",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "ruler_of",
+      "wikidata:Q12536",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "successor_of",
+      "wikidata:Q131002",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-ayki": {
+   "rel": [
+    [
+     0,
+     [
+      "travelled_to",
+      "wikidata:Q79",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-baghdadi-malik-al-nuhat-al-hasan-ibn-safi": {
+   "rel": [
+    [
+     2,
+     [
+      "lived_in",
+      "wikidata:Q1462261",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-buqai-ibrahim": {
+   "rel": [
+    [
+     2,
+     [
+      "lived_in",
+      "wikidata:Q79",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-hujja-atabakiyya": {
+   "rel": [
+    [
+     0,
+     [
+      "spouse_of",
+      "wikidata:Q287826",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "child_of",
+      "wikidata:Q1050784",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-husayn-ibn-said-al-hamdani": {
+   "rel": [
+    [
+     0,
+     [
+      "participated_in",
+      "wikidata:Q4870385",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-khasruwshahi": {
+   "rel": [
+    [
+     0,
+     [
+      "student_of",
+      "wikidata:Q333703",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-khuwayyi-abu-al-abbas-shams-al-din-ahmad": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q605105",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "died_in",
+      "wikidata:Q168225",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-malik-al-adil-ayyub": {
+   "rel": [
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q189383",
+      {
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-malik-al-kamil": {
+   "rel": [
+    [
+     0,
+     [
+      "participated_in",
+      "wikidata:Q742693",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-malik-al-mughith-umar": {
+   "rel": [
+    [
+     0,
+     [
+      "child_of",
+      "wikidata:Q293559",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "lived_in",
+      "wikidata:Q79",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-malik-al-said-hasan": {
+   "rel": [
+    [
+     1,
+     [
+      "child_of",
+      "wikidata:Q249058",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "participated_in",
+      "wikidata:Q244356",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-muhsin-ibn-salah-al-din": {
+   "rel": [
+    [
+     2,
+     [
+      "born_in",
+      "wikidata:Q79",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-muttaqi": {
+   "rel": [
+    [
+     0,
+     [
+      "ruler_of",
+      "wikidata:Q12536",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "successor_of",
+      "wikidata:Q293442",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-nawawi": {
+   "rel": [
+    [
+     0,
+     [
+      "author_of",
+      "wikidata:Q6806081",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "author_of",
+      "wikidata:Q12192379",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     12,
+     [
+      "author_of",
+      "wikidata:Q1806888",
+      {
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-raffaqi-al-husayn-ibn-muhammad": {
+   "rel": [
+    [
+     1,
+     [
+      "student_of",
+      "wikidata:Q12178297",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "student_of",
+      "wikidata:Q20384183",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-sadr-al-bakri": {
+   "rel": [
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q79",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-safadi": {
+   "rel": [
+    [
+     3,
+     [
+      "student_of",
+      "wikidata:Q1655892",
+      {
+       "s": 3
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "student_of",
+      "wikidata:Q1640082",
+      {
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-safawi-sayyid": {
+   "rel": [
+    [
+     1,
+     [
+      "travelled_to",
+      "wikidata:Q1353",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-sakhawi-alam": {
+   "rel": [
+    [
+     2,
+     [
+      "born_in",
+      "wikidata:Q1068140",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-shihab-al-qusi": {
+   "rel": [
+    [
+     2,
+     [
+      "born_in",
+      "wikidata:Q1816589",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-walid-ibn-abd-al-malik": {
+   "rel": [
+    [
+     0,
+     [
+      "participated_in",
+      "wikidata:Q815221",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "participated_in",
+      "wikidata:Q120496147",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "participated_in",
+      "wikidata:Q125627656",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "participated_in",
+      "wikidata:Q11949542",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "participated_in",
+      "wikidata:Q133799915",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "participated_in",
+      "wikidata:Q9088133",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "participated_in",
+      "wikidata:Q133799914",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     7,
+     [
+      "ruler_of",
+      "wikidata:Q8575586",
+      {
+       "s": 8
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-walid-ibn-uqba": {
+   "rel": [
+    [
+     2,
+     [
+      "sibling_of",
+      "wikidata:Q37731",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "sibling_of",
+      "wikidata:Q4166189",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "member_of",
+      "wikidata:Q110252280",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-walid-ibn-yazid": {
+   "rel": [
+    [
+     0,
+     [
+      "ruler_of",
+      "wikidata:Q8575586",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "lived_in",
+      "wikidata:Q3183526",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "child_of",
+      "wikidata:Q314791",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-zahir-qansuh": {
+   "rel": [
+    [
+     0,
+     [
+      "participated_in",
+      "wikidata:Q4872776",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "ruler_of",
+      "wikidata:Q282428",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ala-al-din-al-kasani": {
+   "rel": [
+    [
+     0,
+     [
+      "student_of",
+      "wikidata:Q31303123",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "author_of",
+      "wikidata:Q25549812",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "member_of",
+      "wikidata:Q228986",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ammar-ibn-yasir": {
+   "rel": [
+    [
+     0,
+     [
+      "child_of",
+      "wikidata:Q4116090",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "child_of",
+      "wikidata:Q2736992",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "member_of",
+      "wikidata:Q188711",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/aq-shams-al-din": {
+   "rel": [
+    [
+     0,
+     [
+      "participated_in",
+      "wikidata:Q160077",
+      {
+       "s": 7
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "student_of",
+      "wikidata:Q3777281",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "member_of",
+      "wikidata:Q3780308",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/asad-pasha-al-azm": {
+   "rel": [
+    [
+     2,
+     [
+      "commissioned",
+      "wikidata:Q793784",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/badr-al-din-al-ghazzi": {
+   "rel": [
+    [
+     2,
+     [
+      "buried_in",
+      "wikidata:Q104706527",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/bagher-khan": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q80053",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/baybars": {
+   "rel": [
+    [
+     0,
+     [
+      "participated_in",
+      "wikidata:Q939358",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "participated_in",
+      "wikidata:Q134238632",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "participated_in",
+      "wikidata:Q137739278",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "participated_in",
+      "wikidata:Q5432154",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "participated_in",
+      "wikidata:Q5432147",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "participated_in",
+      "wikidata:Q2571558",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "participated_in",
+      "wikidata:Q2528398",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     7,
+     [
+      "participated_in",
+      "wikidata:Q2628082",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     8,
+     [
+      "born_in",
+      "wikidata:Q24238356",
+      {
+       "cert": "medium",
+       "s": 7
+      }
+     ]
+    ],
+    [
+     9,
+     [
+      "born_in",
+      "wikidata:Q1122052",
+      {
+       "cert": "medium",
+       "s": 7
+      }
+     ]
+    ],
+    [
+     11,
+     [
+      "participated_in",
+      "wikidata:Q815112",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     12,
+     [
+      "participated_in",
+      "wikidata:Q264915",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     13,
+     [
+      "commissioned",
+      "wikidata:Q23975647",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/burhan-al-din-al-jabari": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q1857888",
+      {
+       "cert": "medium",
+       "s": 0
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q168225",
+      {
+       "cert": "medium",
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/diya-al-din-al-maqdisi": {
+   "rel": [
+    [
+     2,
+     [
+      "student_of",
+      "wikidata:Q731866",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     8,
+     [
+      "travelled_to",
+      "wikidata:Q131350",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/edulji-dinshaw": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q8660",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/fadala-ibn-ubayd": {
+   "rel": [
+    [
+     1,
+     [
+      "member_of",
+      "wikidata:Q425144",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "participated_in",
+      "wikidata:Q488278",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/fakhr-al-din-ibn-al-shaykh": {
+   "rel": [
+    [
+     0,
+     [
+      "participated_in",
+      "wikidata:Q125503841",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/fakhr-al-din-iraqi": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q2620904",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "student_of",
+      "wikidata:Q4842211",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/fares-al-khoury": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q1162983",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/fatima-al-samarqandi": {
+   "rel": [
+    [
+     1,
+     [
+      "student_of",
+      "wikidata:Q31303123",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "member_of",
+      "wikidata:Q228986",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ghannam-al-najdi": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q794958",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "lived_in",
+      "wikidata:Q277505",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "died_in",
+      "wikidata:Q277505",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "buried_in",
+      "wikidata:Q16128316",
+      {
+       "cert": "medium",
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/hafez-al-assad": {
+   "rel": [
+    [
+     1,
+     [
+      "buried_in",
+      "wikidata:Q131404909",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/hajjaj-ibn-amr-al-ansari": {
+   "rel": [
+    [
+     0,
+     [
+      "member_of",
+      "wikidata:Q188711",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "member_of",
+      "wikidata:Q425144",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "member_of",
+      "wikidata:Q581780",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/hamza-shakkur": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q4703046",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/hisham-ibn-abd-al-malik": {
+   "rel": [
+    [
+     0,
+     [
+      "participated_in",
+      "wikidata:Q18006531",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "participated_in",
+      "wikidata:Q398174",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "participated_in",
+      "wikidata:Q113840941",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "participated_in",
+      "wikidata:Q141601109",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "participated_in",
+      "wikidata:Q16364781",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "participated_in",
+      "wikidata:Q18613312",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "participated_in",
+      "wikidata:Q4870429",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     7,
+     [
+      "participated_in",
+      "wikidata:Q4870396",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     8,
+     [
+      "participated_in",
+      "wikidata:Q4870380",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     9,
+     [
+      "participated_in",
+      "wikidata:Q22690029",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     10,
+     [
+      "participated_in",
+      "wikidata:Q128996",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     11,
+     [
+      "ruler_of",
+      "wikidata:Q8575586",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     12,
+     [
+      "successor_of",
+      "wikidata:Q314791",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-abi-asrun": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q944368",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-abidin": {
+   "rel": [
+    [
+     1,
+     [
+      "author_of",
+      "wikidata:Q7280050",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "member_of",
+      "wikidata:Q228986",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-al-baddhukh-umar": {
+   "rel": [
+    [
+     2,
+     [
+      "lived_in",
+      "wikidata:Q1028",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-al-himsi-ahmad-ibn-muhammad": {
+   "rel": [
+    [
+     1,
+     [
+      "lived_in",
+      "wikidata:Q796",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-al-husayri": {
+   "rel": [
+    [
+     1,
+     [
+      "born_in",
+      "wikidata:Q5764",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-al-jazari": {
+   "rel": [
+    [
+     0,
+     [
+      "author_of",
+      "wikidata:Q12221979",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "author_of",
+      "wikidata:Q111264552",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "participated_in",
+      "wikidata:Q209387",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-al-jinbali": {
+   "rel": [
+    [
+     1,
+     [
+      "student_of",
+      "wikidata:Q731866",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-al-mallah-al-ramli": {
+   "rel": [
+    [
+     1,
+     [
+      "lived_in",
+      "wikidata:Q796",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-al-mutaqqina": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q796",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-al-nafis": {
+   "rel": [
+    [
+     0,
+     [
+      "buried_in",
+      "wikidata:Q7283492",
+      {
+       "cert": "medium",
+       "s": 0
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "author_of",
+      "wikidata:Q18205558",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "author_of",
+      "wikidata:Q7201012",
+      {
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-al-salah": {
+   "rel": [
+    [
+     1,
+     [
+      "buried_in",
+      "wikidata:Q104244392",
+      {
+       "cert": "medium",
+       "s": 8
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "author_of",
+      "wikidata:Q6058980",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "author_of",
+      "wikidata:Q20386458",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "author_of",
+      "wikidata:Q109260226",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     7,
+     [
+      "author_of",
+      "wikidata:Q19416354",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-asakir": {
+   "rel": [
+    [
+     2,
+     [
+      "author_of",
+      "wikidata:Q12201933",
+      {
+       "s": 3
+      }
+     ]
+    ],
+    [
+     11,
+     [
+      "buried_in",
+      "wikidata:Q96372940",
+      {
+       "s": 8
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-kannan": {
+   "rel": [
+    [
+     1,
+     [
+      "lived_in",
+      "wikidata:Q796",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-kathir": {
+   "rel": [
+    [
+     0,
+     [
+      "author_of",
+      "wikidata:Q7620056",
+      {
+       "s": 8
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "author_of",
+      "wikidata:Q4164713",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "author_of",
+      "wikidata:Q1088356",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-khalawayh": {
+   "rel": [
+    [
+     2,
+     [
+      "lived_in",
+      "wikidata:Q171",
+      {
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-malik-al-hamawi": {
+   "rel": [
+    [
+     2,
+     [
+      "lived_in",
+      "wikidata:Q796",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-nima": {
+   "rel": [
+    [
+     0,
+     [
+      "student_of",
+      "wikidata:Q22934453",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-qayyim-al-jawziyya": {
+   "rel": [
+    [
+     0,
+     [
+      "author_of",
+      "wikidata:Q20385402",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "buried_in",
+      "wikidata:Q96372940",
+      {
+       "cert": "medium",
+       "s": 9
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "student_of",
+      "wikidata:Q45108299",
+      {
+       "s": 4
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "author_of",
+      "wikidata:Q12182337",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     7,
+     [
+      "author_of",
+      "wikidata:Q19470629",
+      {
+       "s": 4
+      }
+     ]
+    ],
+    [
+     8,
+     [
+      "author_of",
+      "wikidata:Q12187908",
+      {
+       "s": 4
+      }
+     ]
+    ],
+    [
+     9,
+     [
+      "author_of",
+      "wikidata:Q12189511",
+      {
+       "s": 4
+      }
+     ]
+    ],
+    [
+     10,
+     [
+      "author_of",
+      "wikidata:Q12197630",
+      {
+       "s": 4
+      }
+     ]
+    ],
+    [
+     11,
+     [
+      "author_of",
+      "wikidata:Q19455100",
+      {
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-qudama-al-maqdisi": {
+   "rel": [
+    [
+     2,
+     [
+      "author_of",
+      "wikidata:Q12237429",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "author_of",
+      "wikidata:Q4118573",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "student_of",
+      "wikidata:Q307365",
+      {
+       "s": 3
+      }
+     ]
+    ],
+    [
+     9,
+     [
+      "author_of",
+      "wikidata:Q4702645",
+      {
+       "s": 3
+      }
+     ]
+    ],
+    [
+     10,
+     [
+      "author_of",
+      "wikidata:Q60515659",
+      {
+       "s": 3
+      }
+     ]
+    ],
+    [
+     11,
+     [
+      "author_of",
+      "wikidata:Q12213898",
+      {
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-rajab": {
+   "rel": [
+    [
+     0,
+     [
+      "buried_in",
+      "wikidata:Q96372940",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "author_of",
+      "wikidata:Q12212712",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "author_of",
+      "wikidata:Q12237227",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-shakir-al-kutubi": {
+   "rel": [
+    [
+     2,
+     [
+      "buried_in",
+      "wikidata:Q96372940",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-taymiyya": {
+   "rel": [
+    [
+     0,
+     [
+      "author_of",
+      "wikidata:Q6864903",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "author_of",
+      "wikidata:Q7719222",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "author_of",
+      "wikidata:Q12211525",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "author_of",
+      "wikidata:Q42342979",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "author_of",
+      "wikidata:Q35583929",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "buried_in",
+      "wikidata:Q104244392",
+      {
+       "cert": "medium",
+       "s": 11
+      }
+     ]
+    ],
+    [
+     9,
+     [
+      "lived_in",
+      "wikidata:Q1988240",
+      {
+       "cert": "medium",
+       "s": 11
+      }
+     ]
+    ],
+    [
+     10,
+     [
+      "author_of",
+      "wikidata:Q12190350",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     11,
+     [
+      "author_of",
+      "wikidata:Q12183197",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibrahim-ibn-hamdan-al-taghlibi": {
+   "rel": [
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q5285030",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/imad-al-din-al-isfahani": {
+   "rel": [
+    [
+     2,
+     [
+      "buried_in",
+      "wikidata:Q104244392",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ismail-ibn-abdallah-al-salihi": {
+   "rel": [
+    [
+     1,
+     [
+      "lived_in",
+      "wikidata:Q796",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ismail-ibn-ubayd-allah": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q622855",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ismat-al-din-khatun": {
+   "rel": [
+    [
+     1,
+     [
+      "spouse_of",
+      "wikidata:Q312973",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/izz-ad-din-al-qassam": {
+   "rel": [
+    [
+     2,
+     [
+      "buried_in",
+      "wikidata:Q107492045",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/jamal-al-din-al-mizzi": {
+   "rel": [
+    [
+     0,
+     [
+      "buried_in",
+      "wikidata:Q104244392",
+      {
+       "cert": "medium",
+       "s": 6
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "author_of",
+      "wikidata:Q12203362",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/kamal-al-din-al-ghazzi": {
+   "rel": [
+    [
+     2,
+     [
+      "buried_in",
+      "wikidata:Q16128316",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/khalid-ibn-al-walid": {
+   "rel": [
+    [
+     0,
+     [
+      "participated_in",
+      "wikidata:Q1348630",
+      {
+       "s": 10
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "participated_in",
+      "wikidata:Q815161",
+      {
+       "s": 10
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "participated_in",
+      "wikidata:Q3625476",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "participated_in",
+      "wikidata:Q3696172",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "participated_in",
+      "wikidata:Q1030249",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "participated_in",
+      "wikidata:Q3696202",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "participated_in",
+      "wikidata:Q3696185",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     7,
+     [
+      "born_in",
+      "wikidata:Q96246887",
+      {
+       "cert": "medium",
+       "s": 11
+      }
+     ]
+    ],
+    [
+     9,
+     [
+      "buried_in",
+      "wikidata:Q4022343",
+      {
+       "cert": "medium",
+       "s": 11
+      }
+     ]
+    ],
+    [
+     11,
+     [
+      "child_of",
+      "wikidata:Q2415791",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     12,
+     [
+      "member_of",
+      "wikidata:Q485732",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     13,
+     [
+      "participated_in",
+      "wikidata:Q488278",
+      {
+       "s": 3
+      }
+     ]
+    ],
+    [
+     14,
+     [
+      "participated_in",
+      "wikidata:Q1647162",
+      {
+       "s": 3
+      }
+     ]
+    ],
+    [
+     15,
+     [
+      "participated_in",
+      "wikidata:Q1639459",
+      {
+       "s": 3
+      }
+     ]
+    ],
+    [
+     16,
+     [
+      "participated_in",
+      "wikidata:Q2456292",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     18,
+     [
+      "member_of",
+      "wikidata:Q188711",
+      {
+       "s": 8
+      }
+     ]
+    ]
+   ]
+  },
+  "person/khalid-ibn-said-ibn-al-as": {
+   "rel": [
+    [
+     0,
+     [
+      "participated_in",
+      "wikidata:Q2732255",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "sibling_of",
+      "wikidata:Q22688930",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "sibling_of",
+      "wikidata:Q6541274",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "member_of",
+      "wikidata:Q188711",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "member_of",
+      "wikidata:Q485732",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/maher-arar": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q858",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/mahmoud-abbas": {
+   "rel": [
+    [
+     1,
+     [
+      "successor_of",
+      "wikidata:Q34211",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/makhul-al-dimashqi": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q5838",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/marwan-ibn-al-hakam": {
+   "rel": [
+    [
+     0,
+     [
+      "ruler_of",
+      "wikidata:Q8575586",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "successor_of",
+      "wikidata:Q264210",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "member_of",
+      "wikidata:Q110252280",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/marwan-ibn-muhammad": {
+   "rel": [
+    [
+     0,
+     [
+      "participated_in",
+      "wikidata:Q16931475",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "participated_in",
+      "wikidata:Q24913467",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "participated_in",
+      "wikidata:Q138573238",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "ruler_of",
+      "wikidata:Q8575586",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "successor_of",
+      "wikidata:Q128416",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "born_in",
+      "wikidata:Q3183526",
+      {
+       "cert": "medium",
+       "s": 8
+      }
+     ]
+    ]
+   ]
+  },
+  "person/mihjan-ibn-al-adra": {
+   "rel": [
+    [
+     1,
+     [
+      "member_of",
+      "wikidata:Q188711",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/muawiya-ibn-abi-sufyan": {
+   "rel": [
+    [
+     0,
+     [
+      "founder_of",
+      "wikidata:Q8575586",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "participated_in",
+      "wikidata:Q399482",
+      {
+       "s": 7
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "ruler_of",
+      "wikidata:Q8575586",
+      {
+       "s": 4
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "buried_in",
+      "wikidata:Q96372940",
+      {
+       "cert": "medium",
+       "s": 0
+      }
+     ]
+    ],
+    [
+     7,
+     [
+      "child_of",
+      "wikidata:Q335430",
+      {
+       "s": 8
+      }
+     ]
+    ],
+    [
+     8,
+     [
+      "child_of",
+      "wikidata:Q1093767",
+      {
+       "s": 8
+      }
+     ]
+    ],
+    [
+     9,
+     [
+      "sibling_of",
+      "wikidata:Q2138599",
+      {
+       "s": 8
+      }
+     ]
+    ],
+    [
+     15,
+     [
+      "member_of",
+      "wikidata:Q485732",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/muayyad-al-din-al-urdi": {
+   "rel": [
+    [
+     1,
+     [
+      "lived_in",
+      "wikidata:Q605021",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/muhammad-bin-shams-el-din": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q858",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/muhammad-ibn-ibrahim-al-imadi": {
+   "rel": [
+    [
+     2,
+     [
+      "buried_in",
+      "wikidata:Q96372940",
+      {
+       "cert": "medium",
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/muhammad-ibn-said-al-maslub": {
+   "rel": [
+    [
+     1,
+     [
+      "student_of",
+      "wikidata:Q3791575",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/muin-al-din-ibn-bundar": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q858",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "lived_in",
+      "wikidata:Q79",
+      {
+       "cert": "medium",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/mustafa-tlass": {
+   "rel": [
+    [
+     2,
+     [
+      "died_in",
+      "wikidata:Q154724",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/naielah-ackbarali": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q754",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/nur-al-din-itr": {
+   "rel": [
+    [
+     2,
+     [
+      "buried_in",
+      "wikidata:Q104706527",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/nur-muhammad-taraki": {
+   "rel": [
+    [
+     0,
+     [
+      "died_in",
+      "wikidata:Q5838",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/said-ibn-al-harith-sahmi": {
+   "rel": [
+    [
+     0,
+     [
+      "member_of",
+      "wikidata:Q188711",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "member_of",
+      "wikidata:Q485732",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/salah-al-din-yusuf-ibn-ayyub": {
+   "rel": [
+    [
+     0,
+     [
+      "founder_of",
+      "wikidata:Q180114",
+      {
+       "s": 10
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "participated_in",
+      "wikidata:Q2176345",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "participated_in",
+      "wikidata:Q121090822",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "participated_in",
+      "wikidata:Q98113747",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "participated_in",
+      "wikidata:Q815156",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "participated_in",
+      "wikidata:Q121237537",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "participated_in",
+      "wikidata:Q636520",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     7,
+     [
+      "participated_in",
+      "wikidata:Q1836863",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     8,
+     [
+      "participated_in",
+      "wikidata:Q2246708",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     9,
+     [
+      "patron_of",
+      "wikidata:Q12192625",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     10,
+     [
+      "born_in",
+      "wikidata:Q165444",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     12,
+     [
+      "participated_in",
+      "wikidata:Q847287",
+      {
+       "s": 5
+      }
+     ]
+    ],
+    [
+     13,
+     [
+      "participated_in",
+      "wikidata:Q2236782",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     14,
+     [
+      "participated_in",
+      "wikidata:Q233568",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     15,
+     [
+      "participated_in",
+      "wikidata:Q815116",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     16,
+     [
+      "participated_in",
+      "wikidata:Q940026",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     17,
+     [
+      "participated_in",
+      "wikidata:Q2008448",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     18,
+     [
+      "ruler_of",
+      "wikidata:Q180114",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/sanjar-al-jawli": {
+   "rel": [
+    [
+     0,
+     [
+      "patron_of",
+      "wikidata:Q7818638",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "built",
+      "wikidata:Q7818638",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/sayf-al-din-al-qaymari": {
+   "rel": [
+    [
+     0,
+     [
+      "participated_in",
+      "wikidata:Q1148862",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/sharaf-ibn-nima-khatib": {
+   "rel": [
+    [
+     0,
+     [
+      "student_of",
+      "wikidata:Q12190169",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/shihab-al-din-al-suhrawardi": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q2627731",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "lived_in",
+      "wikidata:Q83311",
+      {
+       "cert": "low",
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/shihab-al-din-ibn-taymiyya": {
+   "rel": [
+    [
+     0,
+     [
+      "child_of",
+      "wikidata:Q6534991",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/soraya-tarzi": {
+   "rel": [
+    [
+     0,
+     [
+      "spouse_of",
+      "wikidata:Q153620",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "buried_in",
+      "wikidata:Q889",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/sunqur-al-ashqar": {
+   "rel": [
+    [
+     1,
+     [
+      "travelled_to",
+      "wikidata:Q858",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/taj-al-din-al-firkah": {
+   "rel": [
+    [
+     1,
+     [
+      "student_of",
+      "wikidata:Q12190169",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/taj-al-din-al-subki": {
+   "rel": [
+    [
+     3,
+     [
+      "author_of",
+      "wikidata:Q6810913",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "author_of",
+      "wikidata:Q109257062",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/thawban-mawla-al-nabi": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q221447",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/umar-ibn-abd-al-aziz": {
+   "rel": [
+    [
+     0,
+     [
+      "participated_in",
+      "wikidata:Q16169254",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "ruler_of",
+      "wikidata:Q8575586",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "successor_of",
+      "wikidata:Q284233",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "died_in",
+      "wikidata:Q1112125",
+      {
+       "cert": "medium",
+       "s": 0
+      }
+     ]
+    ],
+    [
+     5,
+     [
+      "buried_in",
+      "wikidata:Q20396803",
+      {
+       "cert": "medium",
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/wahba-zuhayli": {
+   "rel": [
+    [
+     2,
+     [
+      "student_of",
+      "wikidata:Q718677",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/wathila-ibn-al-asqa": {
+   "rel": [
+    [
+     0,
+     [
+      "participated_in",
+      "wikidata:Q2088170",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/yacouba-sylla": {
+   "rel": [
+    [
+     0,
+     [
+      "student_of",
+      "wikidata:Q2962105",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/yaqub": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q858",
+      {
+       "cert": "medium",
+       "s": 0
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q79",
+      {
+       "cert": "medium",
+       "s": 0
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "buried_in",
+      "wikidata:Q168225",
+      {
+       "cert": "medium",
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/yazid-ibn-muawiya": {
+   "rel": [
+    [
+     0,
+     [
+      "ruler_of",
+      "wikidata:Q8575586",
+      {
+       "s": 0
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "member_of",
+      "wikidata:Q110252280",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "lived_in",
+      "wikidata:Q644636",
+      {
+       "cert": "low",
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/yuqanna-of-aleppo": {
+   "rel": [
+    [
+     1,
+     [
+      "participated_in",
+      "wikidata:Q2563208",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/zaki-al-arsuzi": {
+   "rel": [
+    [
+     3,
+     [
+      "buried_in",
+      "wikidata:Q16128316",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/zaynab-bint-al-kamal": {
+   "rel": [
+    [
+     1,
+     [
+      "teacher_of",
+      "wikidata:Q7331",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/zaynab-bint-ismail-ibn-al-khabbaz": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q858",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "place/adhriat": {
+   "rel": [
+    [
+     1,
+     [
+      "located_in",
+      "wikidata:Q858",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "work/ahmed-el-sayed-seerah-2026-ep19": {
+   "rel": [
+    [
+     0,
+     [
+      "about",
+      "wikidata:Q770033"
+     ]
+    ],
+    [
+     1,
+     [
+      "about",
+      "wikidata:Q9458"
+     ]
+    ],
+    [
+     2,
+     [
+      "about",
+      "wikidata:Q334995"
+     ]
+    ],
+    [
+     3,
+     [
+      "about",
+      "wikidata:Q662348"
+     ]
+    ],
+    [
+     4,
+     [
+      "about",
+      "wikidata:Q39619"
+     ]
+    ],
+    [
+     5,
+     [
+      "about",
+      "wikidata:Q3457432"
+     ]
+    ],
+    [
+     6,
+     [
+      "about",
+      "wikidata:Q2738852"
+     ]
+    ],
+    [
+     7,
+     [
+      "about",
+      "wikidata:Q2002479"
+     ]
+    ],
+    [
+     8,
+     [
+      "about",
+      "wikidata:Q8467"
+     ]
+    ],
+    [
+     9,
+     [
+      "about",
+      "wikidata:Q297913"
+     ]
+    ],
+    [
+     10,
+     [
+      "about",
+      "wikidata:Q486124"
+     ]
+    ],
+    [
+     11,
+     [
+      "about",
+      "wikidata:Q488278"
+     ]
+    ],
+    [
+     12,
+     [
+      "about",
+      "wikidata:Q334847"
+     ]
+    ],
+    [
+     13,
+     [
+      "about",
+      "wikidata:Q1147560"
+     ]
+    ],
+    [
+     14,
+     [
+      "about",
+      "wikidata:Q293663"
+     ]
+    ],
+    [
+     15,
+     [
+      "about",
+      "wikidata:Q676801"
+     ]
+    ],
+    [
+     16,
+     [
+      "about",
+      "wikidata:Q1147498"
+     ]
+    ],
+    [
+     17,
+     [
+      "about",
+      "wikidata:Q27125"
+     ]
+    ],
+    [
+     18,
+     [
+      "about",
+      "wikidata:Q826083"
+     ]
+    ],
+    [
+     19,
+     [
+      "about",
+      "wikidata:Q37731"
+     ]
+    ],
+    [
+     20,
+     [
+      "about",
+      "wikidata:Q1110826"
+     ]
+    ],
+    [
+     21,
+     [
+      "about",
+      "wikidata:Q2300129"
+     ]
+    ],
+    [
+     22,
+     [
+      "about",
+      "wikidata:Q1440361"
+     ]
+    ],
+    [
+     23,
+     [
+      "about",
+      "wikidata:Q293565"
+     ]
+    ],
+    [
+     24,
+     [
+      "about",
+      "wikidata:Q1110691"
+     ]
+    ],
+    [
+     25,
+     [
+      "about",
+      "wikidata:Q1647771"
+     ]
+    ],
+    [
+     26,
+     [
+      "about",
+      "wikidata:Q335355"
+     ]
+    ],
+    [
+     27,
+     [
+      "about",
+      "wikidata:Q42104"
+     ]
+    ],
+    [
+     28,
+     [
+      "about",
+      "wikidata:Q1607512"
+     ]
+    ],
+    [
+     29,
+     [
+      "about",
+      "wikidata:Q6812299"
+     ]
+    ],
+    [
+     30,
+     [
+      "about",
+      "wikidata:Q12217158"
+     ]
+    ],
+    [
+     31,
+     [
+      "about",
+      "wikidata:Q42034"
+     ]
+    ],
+    [
+     32,
+     [
+      "about",
+      "wikidata:Q461096"
+     ]
+    ],
+    [
+     33,
+     [
+      "about",
+      "wikidata:Q2551267"
+     ]
+    ],
+    [
+     34,
+     [
+      "about",
+      "wikidata:Q2739346"
+     ]
+    ],
+    [
+     35,
+     [
+      "about",
+      "wikidata:Q22688930"
+     ]
+    ],
+    [
+     37,
+     [
+      "about",
+      "wikidata:Q307630"
+     ]
+    ],
+    [
+     38,
+     [
+      "about",
+      "wikidata:Q2138599"
+     ]
+    ],
+    [
+     39,
+     [
+      "about",
+      "wikidata:Q12228523"
+     ]
+    ],
+    [
+     40,
+     [
+      "about",
+      "wikidata:Q5951105"
+     ]
+    ],
+    [
+     41,
+     [
+      "about",
+      "wikidata:Q334923"
+     ]
+    ],
+    [
+     42,
+     [
+      "about",
+      "wikidata:Q3299394"
+     ]
+    ],
+    [
+     44,
+     [
+      "about",
+      "wikidata:Q192124"
+     ]
+    ],
+    [
+     45,
+     [
+      "about",
+      "wikidata:Q2121486"
+     ]
+    ]
+   ]
+  },
+  "work/ahmed-el-sayed-seerah-lilmuslihin-ep02": {
+   "rel": [
+    [
+     0,
+     [
+      "about",
+      "wikidata:Q9458",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "about",
+      "wikidata:Q139553080",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "about",
+      "wikidata:Q335635",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     6,
+     [
+      "about",
+      "wikidata:Q257935",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     8,
+     [
+      "about",
+      "wikidata:Q4730963",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     9,
+     [
+      "about",
+      "wikidata:Q1110872",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     10,
+     [
+      "about",
+      "wikidata:Q194442",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     11,
+     [
+      "about",
+      "wikidata:Q423600",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     12,
+     [
+      "about",
+      "wikidata:Q3467762",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     13,
+     [
+      "about",
+      "wikidata:Q42034",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     14,
+     [
+      "about",
+      "wikidata:Q551599",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     15,
+     [
+      "about",
+      "wikidata:Q293578",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     17,
+     [
+      "about",
+      "wikidata:Q334923",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     18,
+     [
+      "about",
+      "wikidata:Q493136",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     19,
+     [
+      "about",
+      "wikidata:Q297913",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     20,
+     [
+      "about",
+      "wikidata:Q41852",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     21,
+     [
+      "about",
+      "wikidata:Q335430",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     22,
+     [
+      "about",
+      "wikidata:Q334847",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     23,
+     [
+      "about",
+      "wikidata:Q471116",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     24,
+     [
+      "about",
+      "wikidata:Q2829212",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     25,
+     [
+      "about",
+      "wikidata:Q241026",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     26,
+     [
+      "about",
+      "wikidata:Q122929227",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     27,
+     [
+      "about",
+      "wikidata:Q17032468",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  }
+ }
 }

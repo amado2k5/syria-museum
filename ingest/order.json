@@ -18,6 +18,11 @@
    "stage": "places"
   },
   {
+   "name": "im",
+   "run": "im",
+   "stage": "im"
+  },
+  {
    "name": "palmyra",
    "run": "selected",
    "stage": "objects",

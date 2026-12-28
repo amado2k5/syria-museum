@@ -5,12 +5,36 @@
   "contested": [
    "event/the-census-of-1962-in-al-hasakah",
    "event/the-war-in-syria-since-2011",
-   "place/golan-heights"
+   "person/ibn-jawsa",
+   "person/ibn-taymiyya",
+   "person/khalid-ibn-al-walid",
+   "person/muawiya-ibn-abi-sufyan",
+   "person/muhammad-ibn-said-al-maslub",
+   "place/golan-heights",
+   "work/ahmed-el-sayed-seerah-2026-ep19",
+   "work/ahmed-el-sayed-seerah-lilmuslihin-ep02"
   ],
   "human-remains": [],
   "image-withheld": [],
   "modern-dead": [],
-  "no-depiction": [],
+  "no-depiction": [
+   "person/abu-muslim-al-khawlani",
+   "person/abu-umama-al-bahili",
+   "person/al-miqdam-ibn-madikarib",
+   "person/al-walid-ibn-uqba",
+   "person/ammar-ibn-yasir",
+   "person/fadala-ibn-ubayd",
+   "person/hajjaj-ibn-amr-al-ansari",
+   "person/khalid-ibn-al-walid",
+   "person/khalid-ibn-said-ibn-al-as",
+   "person/mihjan-ibn-al-adra",
+   "person/muawiya-ibn-abi-sufyan",
+   "person/said-ibn-al-harith-sahmi",
+   "person/sulayman-ibn-surad",
+   "person/thawban-mawla-al-nabi",
+   "person/wathila-ibn-al-asqa",
+   "person/yaqub"
+  ],
   "prophet-depiction": []
  }
 }

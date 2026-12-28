@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "syria",
- "rev": "288fdf1e47f8c76c",
+ "rev": "fd29e1a25fc6f72d",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,52 +11,64 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 2157,
- "nodes": 2077,
- "relationships": 1410,
+ "records": 3254,
+ "nodes": 2741,
+ "relationships": 2638,
  "used_percent": {
-  "nodes": 1.04,
-  "relationships": 0.35
+  "nodes": 1.37,
+  "relationships": 0.66
  },
  "labels": {
   "Area": 5,
-  "Event": 2,
-  "Group": 1,
+  "Event": 153,
+  "Group": 2,
   "Holder": 21,
   "Object": 5,
   "Period": 16,
-  "Person": 3,
-  "Place": 2021,
+  "Person": 511,
+  "Place": 2023,
   "State": 1,
-  "Topic": 2
+  "Topic": 2,
+  "Work": 2
  },
  "types": {
-  "ABOUT": 1,
-  "BORN_IN": 3,
+  "ABOUT": 8,
+  "BORN_IN": 143,
+  "BURIED_IN": 41,
   "CAPITAL_OF": 1,
-  "CHILD_OF": 2,
+  "CHILD_OF": 14,
   "DEDICATED_TO": 1,
+  "DIED_IN": 225,
   "FOLLOWS": 15,
+  "FOUNDED_BY": 1,
   "FOUND_AT": 4,
+  "HAD_PARTICIPANT": 152,
   "HELD_BY": 4,
-  "LIVED_IN": 2,
-  "LOCATED_IN": 1346,
+  "IN_REIGN_OF": 2,
+  "LIVED_IN": 233,
+  "LOCATED_IN": 1348,
+  "OCCURRED_AT": 181,
+  "PARTICIPATED_IN": 132,
   "PART_OF": 26,
   "RELATED_TO": 1,
-  "RULER_OF": 2,
-  "SPOUSE_OF": 2
+  "RULER_OF": 31,
+  "SIBLING_OF": 5,
+  "SPOUSE_OF": 5,
+  "STUDENT_OF": 35,
+  "SUCCESSOR_OF": 4,
+  "TRAVELLED_TO": 26
  },
  "steps": [
   {
    "name": "first rank",
-   "records": 787,
-   "loaded": 787,
+   "records": 819,
+   "loaded": 819,
    "left_out": 0
   },
   {
    "name": "people, states, subjects",
-   "records": 0,
-   "loaded": 0,
+   "records": 630,
+   "loaded": 630,
    "left_out": 0
   },
   {
@@ -67,8 +79,8 @@
   },
   {
    "name": "places",
-   "records": 1286,
-   "loaded": 1286,
+   "records": 1288,
+   "loaded": 1288,
    "left_out": 0
   },
   {
@@ -87,7 +99,7 @@
  "left_out": {
   "never": {
    "media": 4,
-   "source": 76
+   "source": 509
   },
   "no_step": 0,
   "cut": 0,

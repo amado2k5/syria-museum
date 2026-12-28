@@ -36,9 +36,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/work-sans-regular-latin-e65b51f3aa.woff2",
-  "bytes": 11036,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C7, U+00C9-00CA, U+00CE, U+00D6-00D7, U+00E1-00E2, U+00E6-00EB, U+00ED-00EF, U+00F6, U+00F9, U+00FB-00FC, U+0131, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/work-sans-regular-latin-8a487a3906.woff2",
+  "bytes": 11356,
+  "range": "U+0020-007E, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00C2, U+00C7, U+00C9-00CA, U+00CE, U+00D6-00D7, U+00DB-00DC, U+00E1-00E2, U+00E4, U+00E6-00EB, U+00ED-00EF, U+00F6, U+00F9, U+00FB-00FC, U+0131, U+2013-2014, U+2018-2019, U+201C-201D, U+2026",
   "scripts": [
    "latn"
   ],
@@ -51,9 +51,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/work-sans-regular-latin-ext-04538877a0.woff2",
-  "bytes": 2172,
-  "range": "U+0100-0101, U+011F-0120, U+012B, U+0130, U+015E-015F, U+0161, U+0163, U+016B, U+02BB-02BC, U+02BE-02BF, U+1E24-1E25, U+1E2A, U+1E62-1E63, U+1E6D",
+  "file": "text/work-sans-regular-latin-ext-d58496cb9b.woff2",
+  "bytes": 2396,
+  "range": "U+0100-0101, U+011F-0120, U+012A-012B, U+0130, U+015E-0161, U+0163, U+016A-016B, U+02BB-02BC, U+02BE-02BF, U+1E24-1E25, U+1E2A, U+1E62-1E63, U+1E6D-1E6E",
   "scripts": [
    "latn"
   ],
@@ -66,9 +66,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/work-sans-bold-latin-11fec8b38a.woff2",
-  "bytes": 11304,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C7, U+00C9-00CA, U+00CE, U+00D6-00D7, U+00E1-00E2, U+00E6-00EB, U+00ED-00EF, U+00F6, U+00F9, U+00FB-00FC, U+0131, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/work-sans-bold-latin-064955015f.woff2",
+  "bytes": 11608,
+  "range": "U+0020-007E, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00C2, U+00C7, U+00C9-00CA, U+00CE, U+00D6-00D7, U+00DB-00DC, U+00E1-00E2, U+00E4, U+00E6-00EB, U+00ED-00EF, U+00F6, U+00F9, U+00FB-00FC, U+0131, U+2013-2014, U+2018-2019, U+201C-201D, U+2026",
   "scripts": [
    "latn"
   ],
@@ -81,9 +81,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/work-sans-bold-latin-ext-bc4590c2a6.woff2",
-  "bytes": 2212,
-  "range": "U+0100-0101, U+011F-0120, U+012B, U+0130, U+015E-015F, U+0161, U+0163, U+016B, U+02BB-02BC, U+02BE-02BF, U+1E24-1E25, U+1E2A, U+1E62-1E63, U+1E6D",
+  "file": "text/work-sans-bold-latin-ext-7378e06760.woff2",
+  "bytes": 2436,
+  "range": "U+0100-0101, U+011F-0120, U+012A-012B, U+0130, U+015E-0161, U+0163, U+016A-016B, U+02BB-02BC, U+02BE-02BF, U+1E24-1E25, U+1E2A, U+1E62-1E63, U+1E6D-1E6E",
   "scripts": [
    "latn"
   ],
@@ -96,9 +96,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/two-stones-arabic-regular-arab-a5fb0c7a47.woff2",
-  "bytes": 13512,
-  "range": "U+0020, U+060C, U+0621-0623, U+0625-063A, U+0640-064A, U+064E-0652, U+0671, U+06CC, U+FE90, U+FEA3, U+FEE0",
+  "file": "text/two-stones-arabic-regular-arab-0c15ad7665.woff2",
+  "bytes": 14804,
+  "range": "U+0020, U+060C, U+061B, U+0621-063A, U+0640-064B, U+064E-0652, U+0660-0669, U+0671, U+06A9, U+06C1, U+06CC, U+FE90, U+FEA3, U+FEE0",
   "script": "arab",
   "scripts": [
    "arab"
@@ -113,9 +113,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/aref-ruqaa-regular-arab-b4c18b99b7.woff2",
-  "bytes": 29392,
-  "range": "U+0020, U+060C, U+0621-0623, U+0625-063A, U+0640-064A, U+064E-0652, U+0671, U+06CC",
+  "file": "text/aref-ruqaa-regular-arab-84cc0e8cb2.woff2",
+  "bytes": 31984,
+  "range": "U+0020, U+060C, U+061B, U+0621-063A, U+0640-064B, U+064E-0652, U+0660-0669, U+0671, U+06A9, U+06C1, U+06CC",
   "script": "arab",
   "scripts": [
    "arab"
@@ -270,9 +270,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/noto-naskh-arabic-regular-latin-ae42dd4218.woff2",
-  "bytes": 1116,
-  "range": "U+0020, U+0028-0029, U+002C, U+0038, U+003B, U+005F",
+  "file": "text/noto-naskh-arabic-regular-latin-9d072035de.woff2",
+  "bytes": 2288,
+  "range": "U+0020, U+0028-0029, U+002C-003B, U+005F, U+00AB, U+00BB, U+2013-2014",
   "scripts": [
    "arab"
   ],
@@ -285,9 +285,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/noto-naskh-arabic-regular-arab-3a8aa64535.woff2",
-  "bytes": 10120,
-  "range": "U+060C, U+0621-0623, U+0625-063A, U+0640-064A, U+064E-0652, U+0671, U+06CC, U+200C-200F, U+FE90, U+FEA3, U+FEE0",
+  "file": "text/noto-naskh-arabic-regular-arab-43b016ff05.woff2",
+  "bytes": 11876,
+  "range": "U+060C, U+061B, U+0621-063A, U+0640-064B, U+064E-0652, U+0660-0669, U+0671, U+06A9, U+06C1, U+06CC, U+200C-200F, U+FE90, U+FEA3, U+FEE0",
   "script": "arab",
   "scripts": [
    "arab"
@@ -301,9 +301,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/two-stones-text-regular-latin-4ebce5869a.woff2",
-  "bytes": 20436,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C7, U+00C9-00CA, U+00CE, U+00D6-00D7, U+00E1-00E2, U+00E6-00EB, U+00ED-00EF, U+00F6, U+00F9, U+00FB-00FC, U+0131, U+0331-0332, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/two-stones-text-regular-latin-d7b2bbfe04.woff2",
+  "bytes": 20668,
+  "range": "U+0020-007E, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00C2, U+00C7, U+00C9-00CA, U+00CE, U+00D6-00D7, U+00DB-00DC, U+00E1-00E2, U+00E4, U+00E6-00EB, U+00ED-00EF, U+00F6, U+00F9, U+00FB-00FC, U+0131, U+0331-0332, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2192",
   "scripts": [
    "grek",
    "latn"
@@ -318,9 +318,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/two-stones-text-regular-latin-ext-dcd233dfa6.woff2",
-  "bytes": 8404,
-  "range": "U+0100-0101, U+011F-0120, U+012B, U+0130, U+015E-015F, U+0161, U+0163, U+016B, U+02BB-02BF, U+1E24-1E25, U+1E29-1E2A, U+1E62-1E63, U+1E6D, U+1E94",
+  "file": "text/two-stones-text-regular-latin-ext-be976826c3.woff2",
+  "bytes": 8688,
+  "range": "U+0100-0101, U+011F-0120, U+012A-012B, U+0130, U+015E-0161, U+0163, U+016A-016B, U+02BB-02BF, U+1E24-1E25, U+1E29-1E2A, U+1E62-1E63, U+1E6D-1E6E, U+1E94",
   "scripts": [
    "grek",
    "latn"
@@ -370,9 +370,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/two-stones-text-bold-latin-7fb3e3faf2.woff2",
-  "bytes": 20644,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C7, U+00C9-00CA, U+00CE, U+00D6-00D7, U+00E1-00E2, U+00E6-00EB, U+00ED-00EF, U+00F6, U+00F9, U+00FB-00FC, U+0131, U+0331-0332, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/two-stones-text-bold-latin-5d13fa6c10.woff2",
+  "bytes": 20924,
+  "range": "U+0020-007E, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00C2, U+00C7, U+00C9-00CA, U+00CE, U+00D6-00D7, U+00DB-00DC, U+00E1-00E2, U+00E4, U+00E6-00EB, U+00ED-00EF, U+00F6, U+00F9, U+00FB-00FC, U+0131, U+0331-0332, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2192",
   "scripts": [
    "grek",
    "latn"
@@ -387,9 +387,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/two-stones-text-bold-latin-ext-21d1853648.woff2",
-  "bytes": 8468,
-  "range": "U+0100-0101, U+011F-0120, U+012B, U+0130, U+015E-015F, U+0161, U+0163, U+016B, U+02BB-02BF, U+1E24-1E25, U+1E29-1E2A, U+1E62-1E63, U+1E6D, U+1E94",
+  "file": "text/two-stones-text-bold-latin-ext-240a00224c.woff2",
+  "bytes": 8808,
+  "range": "U+0100-0101, U+011F-0120, U+012A-012B, U+0130, U+015E-0161, U+0163, U+016A-016B, U+02BB-02BF, U+1E24-1E25, U+1E29-1E2A, U+1E62-1E63, U+1E6D-1E6E, U+1E94",
   "scripts": [
    "grek",
    "latn"
@@ -439,9 +439,9 @@
   "weight": "400",
   "style": "italic",
   "subset": "latin",
-  "file": "text/two-stones-text-italic-latin-c8f048feea.woff2",
-  "bytes": 22948,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C7, U+00C9-00CA, U+00CE, U+00D6-00D7, U+00E1-00E2, U+00E6-00EB, U+00ED-00EF, U+00F6, U+00F9, U+00FB-00FC, U+0131, U+0331-0332, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/two-stones-text-italic-latin-4575ff8cb6.woff2",
+  "bytes": 23212,
+  "range": "U+0020-007E, U+00A9, U+00AB, U+00B0, U+00B7, U+00BB, U+00C2, U+00C7, U+00C9-00CA, U+00CE, U+00D6-00D7, U+00DB-00DC, U+00E1-00E2, U+00E4, U+00E6-00EB, U+00ED-00EF, U+00F6, U+00F9, U+00FB-00FC, U+0131, U+0331-0332, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2192",
   "scripts": [
    "grek",
    "latn"
@@ -456,9 +456,9 @@
   "weight": "400",
   "style": "italic",
   "subset": "latin-ext",
-  "file": "text/two-stones-text-italic-latin-ext-17f746bb87.woff2",
-  "bytes": 8760,
-  "range": "U+0100-0101, U+011F-0120, U+012B, U+0130, U+015E-015F, U+0161, U+0163, U+016B, U+02BB-02BF, U+1E24-1E25, U+1E29-1E2A, U+1E62-1E63, U+1E6D, U+1E94",
+  "file": "text/two-stones-text-italic-latin-ext-7079d251d9.woff2",
+  "bytes": 9120,
+  "range": "U+0100-0101, U+011F-0120, U+012A-012B, U+0130, U+015E-0161, U+0163, U+016A-016B, U+02BB-02BF, U+1E24-1E25, U+1E29-1E2A, U+1E62-1E63, U+1E6D-1E6E, U+1E94",
   "scripts": [
    "grek",
    "latn"
