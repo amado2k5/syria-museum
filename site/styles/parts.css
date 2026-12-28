@@ -95,7 +95,7 @@
 .points a { position: absolute; width: 44px; height: 44px; transform: translate(-50%, -50%); display: grid; place-items: center; }
 .points a::before { content: ""; width: 14px; height: 14px; background: var(--to); border: 2px solid var(--bg); border-radius: 50%; }
 .points a span { position: absolute; top: 34px; white-space: nowrap; font-family: var(--reading); font-size: 1rem; }
-.points[data-many] a span { clip-path: inset(50%); }
+.points[data-many] a span { width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .map-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-bottom: 12px; }
 .map-course .status { min-height: 1.6em; }
 
