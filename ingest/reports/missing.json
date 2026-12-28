@@ -67,20 +67,20 @@
    "no_second_source": 1
   },
   "place": {
-   "records": 4,
-   "no_date": 3,
-   "no_place": 0,
-   "no_picture": 4,
+   "records": 2021,
+   "no_date": 1928,
+   "no_place": 43,
+   "no_picture": 2021,
    "no_licence": 0,
-   "no_second_source": 0
+   "no_second_source": 1818
   },
   "source": {
-   "records": 75,
-   "no_date": 75,
-   "no_place": 75,
-   "no_picture": 75,
+   "records": 76,
+   "no_date": 76,
+   "no_place": 76,
+   "no_picture": 76,
    "no_licence": 0,
-   "no_second_source": 75
+   "no_second_source": 76
   },
   "state": {
    "records": 1,

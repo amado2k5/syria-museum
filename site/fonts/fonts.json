@@ -3,80 +3,15 @@
   "family": "Cardo",
   "weight": "400",
   "style": "normal",
-  "subset": "latin",
-  "file": "text/cardo-regular-latin-9437a2cba6.woff2",
-  "bytes": 9952,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+00FC, U+2013, U+2019, U+201C-201D",
-  "scripts": [
-   "grek",
-   "latn"
-  ],
-  "source": "bb1dff8be01977e3",
-  "licence": "text/OFL-cardo.txt",
-  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
- },
- {
-  "family": "Cardo",
-  "weight": "400",
-  "style": "normal",
-  "subset": "latin-ext",
-  "file": "text/cardo-regular-latin-ext-a153a52aff.woff2",
-  "bytes": 604,
-  "range": "U+02BD-02BE",
-  "scripts": [
-   "grek",
-   "latn"
-  ],
-  "source": "bb1dff8be01977e3",
-  "licence": "text/OFL-cardo.txt",
-  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
- },
- {
-  "family": "Cardo",
-  "weight": "400",
-  "style": "normal",
   "subset": "grek",
-  "file": "text/cardo-regular-grek-a54502a198.woff2",
-  "bytes": 1712,
-  "range": "U+0396, U+03A3, U+03AF, U+03B1-03B2, U+03B5, U+03B7, U+03B9, U+03BC-03BD, U+03BF-03C0, U+03C4",
+  "file": "text/cardo-regular-grek-53a5a147ef.woff2",
+  "bytes": 6068,
+  "range": "U+0020, U+0390-0396, U+0398-039D, U+03A0, U+03A3-03A4, U+03A6-03A7, U+03AC-03AF, U+03B1-03C7, U+03C9, U+03CC-03CE, U+1F08, U+1F0C, U+1F10, U+1F18, U+1F1C, U+1F21, U+1F29, U+1F30, U+1F34, U+1F38-1F39, U+1F44, U+1F48-1F49, U+1F50, U+1F76, U+1F78, U+1FB3, U+1FC3, U+1FC6, U+1FD6, U+1FE1, U+1FEC, U+1FF6",
   "script": "grek",
   "scripts": [
-   "grek",
-   "latn"
+   "grek"
   ],
-  "source": "bb1dff8be01977e3",
-  "licence": "text/OFL-cardo.txt",
-  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
- },
- {
-  "family": "Cardo",
-  "weight": "700",
-  "style": "normal",
-  "subset": "latin",
-  "file": "text/cardo-bold-latin-4f1af18fce.woff2",
-  "bytes": 13304,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+00FC, U+2013, U+2019, U+201C-201D",
-  "scripts": [
-   "grek",
-   "latn"
-  ],
-  "source": "1224ea5ee6432ae0",
-  "licence": "text/OFL-cardo.txt",
-  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
- },
- {
-  "family": "Cardo",
-  "weight": "700",
-  "style": "normal",
-  "subset": "latin-ext",
-  "file": "text/cardo-bold-latin-ext-fafb8aa32e.woff2",
-  "bytes": 648,
-  "range": "U+02BD-02BE",
-  "scripts": [
-   "grek",
-   "latn"
-  ],
-  "source": "1224ea5ee6432ae0",
+  "source": "5839bfb4433461c9",
   "licence": "text/OFL-cardo.txt",
   "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
  },
@@ -85,47 +20,14 @@
   "weight": "700",
   "style": "normal",
   "subset": "grek",
-  "file": "text/cardo-bold-grek-2651af7c50.woff2",
-  "bytes": 2136,
-  "range": "U+0396, U+03A3, U+03AF, U+03B1-03B2, U+03B5, U+03B7, U+03B9, U+03BC-03BD, U+03BF-03C0, U+03C4",
+  "file": "text/cardo-bold-grek-ae0fa199d3.woff2",
+  "bytes": 7772,
+  "range": "U+0020, U+0390-0396, U+0398-039D, U+03A0, U+03A3-03A4, U+03A6-03A7, U+03AC-03AF, U+03B1-03C7, U+03C9, U+03CC-03CE, U+1F08, U+1F0C, U+1F10, U+1F18, U+1F1C, U+1F21, U+1F29, U+1F30, U+1F34, U+1F38-1F39, U+1F44, U+1F48-1F49, U+1F50, U+1F76, U+1F78, U+1FB3, U+1FC3, U+1FC6, U+1FD6, U+1FE1, U+1FEC, U+1FF6",
   "script": "grek",
   "scripts": [
-   "grek",
-   "latn"
+   "grek"
   ],
-  "source": "1224ea5ee6432ae0",
-  "licence": "text/OFL-cardo.txt",
-  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
- },
- {
-  "family": "Cardo",
-  "weight": "400",
-  "style": "italic",
-  "subset": "latin",
-  "file": "text/cardo-italic-latin-965200932b.woff2",
-  "bytes": 13108,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+00FC, U+2013, U+2019, U+201C-201D",
-  "scripts": [
-   "grek",
-   "latn"
-  ],
-  "source": "a2a5eef38f9e2b77",
-  "licence": "text/OFL-cardo.txt",
-  "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
- },
- {
-  "family": "Cardo",
-  "weight": "400",
-  "style": "italic",
-  "subset": "latin-ext",
-  "file": "text/cardo-italic-latin-ext-ab4f8b1a1b.woff2",
-  "bytes": 620,
-  "range": "U+02BD-02BE",
-  "scripts": [
-   "grek",
-   "latn"
-  ],
-  "source": "a2a5eef38f9e2b77",
+  "source": "acf5433a5c01caaa",
   "licence": "text/OFL-cardo.txt",
   "copyright": "Copyright (c) 2002-2011, David J. Perry (hospes02@scholarsfonts.net)"
  },
@@ -134,9 +36,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/work-sans-regular-latin-dc3e8b11b8.woff2",
-  "bytes": 10204,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+00FC, U+2013, U+2019, U+201C-201D",
+  "file": "text/work-sans-regular-latin-e65b51f3aa.woff2",
+  "bytes": 11036,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C7, U+00C9-00CA, U+00CE, U+00D6-00D7, U+00E1-00E2, U+00E6-00EB, U+00ED-00EF, U+00F6, U+00F9, U+00FB-00FC, U+0131, U+2013, U+2018-2019, U+201C-201D, U+2026",
   "scripts": [
    "latn"
   ],
@@ -149,9 +51,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/work-sans-regular-latin-ext-bb3831b913.woff2",
-  "bytes": 544,
-  "range": "U+02BE",
+  "file": "text/work-sans-regular-latin-ext-04538877a0.woff2",
+  "bytes": 2172,
+  "range": "U+0100-0101, U+011F-0120, U+012B, U+0130, U+015E-015F, U+0161, U+0163, U+016B, U+02BB-02BC, U+02BE-02BF, U+1E24-1E25, U+1E2A, U+1E62-1E63, U+1E6D",
   "scripts": [
    "latn"
   ],
@@ -164,9 +66,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin",
-  "file": "text/work-sans-bold-latin-ecda9edea1.woff2",
-  "bytes": 10440,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C9, U+00D7, U+00E2, U+00E8-00E9, U+00EE, U+00FC, U+2013, U+2019, U+201C-201D",
+  "file": "text/work-sans-bold-latin-11fec8b38a.woff2",
+  "bytes": 11304,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C7, U+00C9-00CA, U+00CE, U+00D6-00D7, U+00E1-00E2, U+00E6-00EB, U+00ED-00EF, U+00F6, U+00F9, U+00FB-00FC, U+0131, U+2013, U+2018-2019, U+201C-201D, U+2026",
   "scripts": [
    "latn"
   ],
@@ -179,9 +81,9 @@
   "weight": "700",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/work-sans-bold-latin-ext-3c6491db83.woff2",
-  "bytes": 544,
-  "range": "U+02BE",
+  "file": "text/work-sans-bold-latin-ext-bc4590c2a6.woff2",
+  "bytes": 2212,
+  "range": "U+0100-0101, U+011F-0120, U+012B, U+0130, U+015E-015F, U+0161, U+0163, U+016B, U+02BB-02BC, U+02BE-02BF, U+1E24-1E25, U+1E2A, U+1E62-1E63, U+1E6D",
   "scripts": [
    "latn"
   ],
@@ -194,9 +96,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/two-stones-arabic-regular-arab-c4a3ed3d5d.woff2",
-  "bytes": 7520,
-  "range": "U+0020, U+0623, U+0627-062A, U+062F-0633, U+0635, U+0641, U+0643-0648, U+064A",
+  "file": "text/two-stones-arabic-regular-arab-a5fb0c7a47.woff2",
+  "bytes": 13512,
+  "range": "U+0020, U+060C, U+0621-0623, U+0625-063A, U+0640-064A, U+064E-0652, U+0671, U+06CC, U+FE90, U+FEA3, U+FEE0",
   "script": "arab",
   "scripts": [
    "arab"
@@ -211,9 +113,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/aref-ruqaa-regular-arab-ed37859f98.woff2",
-  "bytes": 18420,
-  "range": "U+0020, U+0623, U+0627-062A, U+062F-0633, U+0635, U+0641, U+0643-0648, U+064A",
+  "file": "text/aref-ruqaa-regular-arab-b4c18b99b7.woff2",
+  "bytes": 29392,
+  "range": "U+0020, U+060C, U+0621-0623, U+0625-063A, U+0640-064A, U+064E-0652, U+0671, U+06CC",
   "script": "arab",
   "scripts": [
    "arab"
@@ -237,5 +139,368 @@
   "source": "dc1af10e1eb65b05",
   "licence": "text/OFL-notosanspalmyrene.txt",
   "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/palmyrene)"
+ },
+ {
+  "family": "Noto Serif Armenian",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/noto-serif-armenian-regular-latin-d96433ed8a.woff2",
+  "bytes": 728,
+  "range": "U+0020, U+002D",
+  "scripts": [
+   "armn"
+  ],
+  "source": "80831929165619b1",
+  "licence": "text/OFL-notoserifarmenian.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/armenian)"
+ },
+ {
+  "family": "Noto Serif Armenian",
+  "weight": "400",
+  "style": "normal",
+  "subset": "armn",
+  "file": "text/noto-serif-armenian-regular-armn-66576bc9fe.woff2",
+  "bytes": 6944,
+  "range": "U+0531-0537, U+0539-0540, U+0542-054F, U+0551, U+0553-0556, U+0561-0587",
+  "script": "armn",
+  "scripts": [
+   "armn"
+  ],
+  "source": "80831929165619b1",
+  "licence": "text/OFL-notoserifarmenian.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/armenian)"
+ },
+ {
+  "family": "Noto Serif Hebrew",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/noto-serif-hebrew-regular-latin-fd261d6361.woff2",
+  "bytes": 796,
+  "range": "U+0020, U+0027, U+002D",
+  "scripts": [
+   "hebr"
+  ],
+  "source": "e3705be1f8caf56c",
+  "licence": "text/OFL-notoserifhebrew.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew)"
+ },
+ {
+  "family": "Noto Serif Hebrew",
+  "weight": "400",
+  "style": "normal",
+  "subset": "hebr",
+  "file": "text/noto-serif-hebrew-regular-hebr-bc92b6542d.woff2",
+  "bytes": 4292,
+  "range": "U+05B0, U+05B4-05B9, U+05BB-05BC, U+05BE, U+05C1-05C2, U+05D0-05EA, U+200C-200F",
+  "script": "hebr",
+  "scripts": [
+   "hebr"
+  ],
+  "source": "e3705be1f8caf56c",
+  "licence": "text/OFL-notoserifhebrew.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew)"
+ },
+ {
+  "family": "Noto Sans Syriac",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/noto-sans-syriac-regular-latin-dccb42875e.woff2",
+  "bytes": 780,
+  "range": "U+0020, U+002C",
+  "scripts": [
+   "syrc"
+  ],
+  "source": "b6d165a1708312ee",
+  "licence": "text/OFL-notosanssyriac.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/syriac)"
+ },
+ {
+  "family": "Noto Sans Syriac",
+  "weight": "400",
+  "style": "normal",
+  "subset": "syrc",
+  "file": "text/noto-sans-syriac-regular-syrc-8b74362d79.woff2",
+  "bytes": 7400,
+  "range": "U+0308, U+0710, U+0712-0713, U+0715, U+0717-071B, U+071D, U+071F-0723, U+0725-0726, U+0728-072C, U+0730, U+073A, U+200C-200F",
+  "script": "syrc",
+  "scripts": [
+   "syrc"
+  ],
+  "source": "b6d165a1708312ee",
+  "licence": "text/OFL-notosanssyriac.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/syriac)"
+ },
+ {
+  "family": "Noto Sans Cuneiform",
+  "weight": "400",
+  "style": "normal",
+  "subset": "xsux",
+  "file": "text/noto-sans-cuneiform-regular-xsux-fc974bb101.woff2",
+  "bytes": 3516,
+  "range": "U+1208A, U+12197, U+122FC",
+  "script": "xsux",
+  "scripts": [
+   "xsux"
+  ],
+  "source": "07530afc08fc22da",
+  "licence": "text/OFL-notosanscuneiform.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/cuneiform)"
+ },
+ {
+  "family": "Noto Sans Ugaritic",
+  "weight": "400",
+  "style": "normal",
+  "subset": "ugar",
+  "file": "text/noto-sans-ugaritic-regular-ugar-20bbe34ee6.woff2",
+  "bytes": 2924,
+  "range": "U+10382, U+10397, U+1039A, U+1039C",
+  "script": "ugar",
+  "scripts": [
+   "ugar"
+  ],
+  "source": "a6d90e5d8270b495",
+  "licence": "text/OFL-notosansugaritic.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/ugaritic)"
+ },
+ {
+  "family": "Noto Naskh Arabic",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/noto-naskh-arabic-regular-latin-ae42dd4218.woff2",
+  "bytes": 1116,
+  "range": "U+0020, U+0028-0029, U+002C, U+0038, U+003B, U+005F",
+  "scripts": [
+   "arab"
+  ],
+  "source": "bea0ef991f22a3f8",
+  "licence": "text/OFL-notonaskharabic.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)"
+ },
+ {
+  "family": "Noto Naskh Arabic",
+  "weight": "400",
+  "style": "normal",
+  "subset": "arab",
+  "file": "text/noto-naskh-arabic-regular-arab-3a8aa64535.woff2",
+  "bytes": 10120,
+  "range": "U+060C, U+0621-0623, U+0625-063A, U+0640-064A, U+064E-0652, U+0671, U+06CC, U+200C-200F, U+FE90, U+FEA3, U+FEE0",
+  "script": "arab",
+  "scripts": [
+   "arab"
+  ],
+  "source": "bea0ef991f22a3f8",
+  "licence": "text/OFL-notonaskharabic.txt",
+  "copyright": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)"
+ },
+ {
+  "family": "Two Stones Text",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/two-stones-text-regular-latin-4ebce5869a.woff2",
+  "bytes": 20436,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C7, U+00C9-00CA, U+00CE, U+00D6-00D7, U+00E1-00E2, U+00E6-00EB, U+00ED-00EF, U+00F6, U+00F9, U+00FB-00FC, U+0131, U+0331-0332, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "4138bfa8bebe8503",
+  "cutFrom": "Gentium Plus",
+  "licence": "text/gentium-plus/OFL.txt",
+  "copyright": "Copyright (c) 2003-2022 SIL International (http://www.sil.org/), with Reserved Font Names \"Gentium\" and \"SIL\"."
+ },
+ {
+  "family": "Two Stones Text",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/two-stones-text-regular-latin-ext-dcd233dfa6.woff2",
+  "bytes": 8404,
+  "range": "U+0100-0101, U+011F-0120, U+012B, U+0130, U+015E-015F, U+0161, U+0163, U+016B, U+02BB-02BF, U+1E24-1E25, U+1E29-1E2A, U+1E62-1E63, U+1E6D, U+1E94",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "4138bfa8bebe8503",
+  "cutFrom": "Gentium Plus",
+  "licence": "text/gentium-plus/OFL.txt",
+  "copyright": "Copyright (c) 2003-2022 SIL International (http://www.sil.org/), with Reserved Font Names \"Gentium\" and \"SIL\"."
+ },
+ {
+  "family": "Two Stones Text",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-more",
+  "file": "text/two-stones-text-regular-latin-more-d19e6c3c42.woff2",
+  "bytes": 4624,
+  "range": "U+0295",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "4138bfa8bebe8503",
+  "cutFrom": "Gentium Plus",
+  "licence": "text/gentium-plus/OFL.txt",
+  "copyright": "Copyright (c) 2003-2022 SIL International (http://www.sil.org/), with Reserved Font Names \"Gentium\" and \"SIL\"."
+ },
+ {
+  "family": "Two Stones Text",
+  "weight": "400",
+  "style": "normal",
+  "subset": "grek",
+  "file": "text/two-stones-text-regular-grek-eb909dcf43.woff2",
+  "bytes": 12964,
+  "range": "U+0390-0396, U+0398-039D, U+03A0, U+03A3-03A4, U+03A6-03A7, U+03AC-03AF, U+03B1-03C7, U+03C9, U+03CC-03CE, U+1F08, U+1F0C, U+1F10, U+1F18, U+1F1C, U+1F21, U+1F29, U+1F30, U+1F34, U+1F38-1F39, U+1F44, U+1F48-1F49, U+1F50, U+1F76, U+1F78, U+1FB3, U+1FC3, U+1FC6, U+1FD6, U+1FE1, U+1FEC, U+1FF6, U+200C-200F",
+  "script": "grek",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "4138bfa8bebe8503",
+  "cutFrom": "Gentium Plus",
+  "licence": "text/gentium-plus/OFL.txt",
+  "copyright": "Copyright (c) 2003-2022 SIL International (http://www.sil.org/), with Reserved Font Names \"Gentium\" and \"SIL\"."
+ },
+ {
+  "family": "Two Stones Text",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin",
+  "file": "text/two-stones-text-bold-latin-7fb3e3faf2.woff2",
+  "bytes": 20644,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C7, U+00C9-00CA, U+00CE, U+00D6-00D7, U+00E1-00E2, U+00E6-00EB, U+00ED-00EF, U+00F6, U+00F9, U+00FB-00FC, U+0131, U+0331-0332, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "76056987a861a323",
+  "cutFrom": "Gentium Plus",
+  "licence": "text/gentium-plus/OFL.txt",
+  "copyright": "Copyright (c) 2003-2022 SIL International (http://www.sil.org/), with Reserved Font Names \"Gentium\" and \"SIL\"."
+ },
+ {
+  "family": "Two Stones Text",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/two-stones-text-bold-latin-ext-21d1853648.woff2",
+  "bytes": 8468,
+  "range": "U+0100-0101, U+011F-0120, U+012B, U+0130, U+015E-015F, U+0161, U+0163, U+016B, U+02BB-02BF, U+1E24-1E25, U+1E29-1E2A, U+1E62-1E63, U+1E6D, U+1E94",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "76056987a861a323",
+  "cutFrom": "Gentium Plus",
+  "licence": "text/gentium-plus/OFL.txt",
+  "copyright": "Copyright (c) 2003-2022 SIL International (http://www.sil.org/), with Reserved Font Names \"Gentium\" and \"SIL\"."
+ },
+ {
+  "family": "Two Stones Text",
+  "weight": "700",
+  "style": "normal",
+  "subset": "latin-more",
+  "file": "text/two-stones-text-bold-latin-more-9ca51e5c70.woff2",
+  "bytes": 4612,
+  "range": "U+0295",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "76056987a861a323",
+  "cutFrom": "Gentium Plus",
+  "licence": "text/gentium-plus/OFL.txt",
+  "copyright": "Copyright (c) 2003-2022 SIL International (http://www.sil.org/), with Reserved Font Names \"Gentium\" and \"SIL\"."
+ },
+ {
+  "family": "Two Stones Text",
+  "weight": "700",
+  "style": "normal",
+  "subset": "grek",
+  "file": "text/two-stones-text-bold-grek-4cee516666.woff2",
+  "bytes": 13248,
+  "range": "U+0390-0396, U+0398-039D, U+03A0, U+03A3-03A4, U+03A6-03A7, U+03AC-03AF, U+03B1-03C7, U+03C9, U+03CC-03CE, U+1F08, U+1F0C, U+1F10, U+1F18, U+1F1C, U+1F21, U+1F29, U+1F30, U+1F34, U+1F38-1F39, U+1F44, U+1F48-1F49, U+1F50, U+1F76, U+1F78, U+1FB3, U+1FC3, U+1FC6, U+1FD6, U+1FE1, U+1FEC, U+1FF6, U+200C-200F",
+  "script": "grek",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "76056987a861a323",
+  "cutFrom": "Gentium Plus",
+  "licence": "text/gentium-plus/OFL.txt",
+  "copyright": "Copyright (c) 2003-2022 SIL International (http://www.sil.org/), with Reserved Font Names \"Gentium\" and \"SIL\"."
+ },
+ {
+  "family": "Two Stones Text",
+  "weight": "400",
+  "style": "italic",
+  "subset": "latin",
+  "file": "text/two-stones-text-italic-latin-c8f048feea.woff2",
+  "bytes": 22948,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C7, U+00C9-00CA, U+00CE, U+00D6-00D7, U+00E1-00E2, U+00E6-00EB, U+00ED-00EF, U+00F6, U+00F9, U+00FB-00FC, U+0131, U+0331-0332, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "94fc9142b583f615",
+  "cutFrom": "Gentium Plus",
+  "licence": "text/gentium-plus/OFL.txt",
+  "copyright": "Copyright (c) 2003-2022 SIL International (http://www.sil.org/), with Reserved Font Names \"Gentium\" and \"SIL\"."
+ },
+ {
+  "family": "Two Stones Text",
+  "weight": "400",
+  "style": "italic",
+  "subset": "latin-ext",
+  "file": "text/two-stones-text-italic-latin-ext-17f746bb87.woff2",
+  "bytes": 8760,
+  "range": "U+0100-0101, U+011F-0120, U+012B, U+0130, U+015E-015F, U+0161, U+0163, U+016B, U+02BB-02BF, U+1E24-1E25, U+1E29-1E2A, U+1E62-1E63, U+1E6D, U+1E94",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "94fc9142b583f615",
+  "cutFrom": "Gentium Plus",
+  "licence": "text/gentium-plus/OFL.txt",
+  "copyright": "Copyright (c) 2003-2022 SIL International (http://www.sil.org/), with Reserved Font Names \"Gentium\" and \"SIL\"."
+ },
+ {
+  "family": "Two Stones Text",
+  "weight": "400",
+  "style": "italic",
+  "subset": "latin-more",
+  "file": "text/two-stones-text-italic-latin-more-cc178428b3.woff2",
+  "bytes": 4616,
+  "range": "U+0295",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "94fc9142b583f615",
+  "cutFrom": "Gentium Plus",
+  "licence": "text/gentium-plus/OFL.txt",
+  "copyright": "Copyright (c) 2003-2022 SIL International (http://www.sil.org/), with Reserved Font Names \"Gentium\" and \"SIL\"."
+ },
+ {
+  "family": "Two Stones Text",
+  "weight": "400",
+  "style": "italic",
+  "subset": "grek",
+  "file": "text/two-stones-text-italic-grek-c7add53051.woff2",
+  "bytes": 13024,
+  "range": "U+0390-0396, U+0398-039D, U+03A0, U+03A3-03A4, U+03A6-03A7, U+03AC-03AF, U+03B1-03C7, U+03C9, U+03CC-03CE, U+1F08, U+1F0C, U+1F10, U+1F18, U+1F1C, U+1F21, U+1F29, U+1F30, U+1F34, U+1F38-1F39, U+1F44, U+1F48-1F49, U+1F50, U+1F76, U+1F78, U+1FB3, U+1FC3, U+1FC6, U+1FD6, U+1FE1, U+1FEC, U+1FF6, U+200C-200F",
+  "script": "grek",
+  "scripts": [
+   "grek",
+   "latn"
+  ],
+  "source": "94fc9142b583f615",
+  "cutFrom": "Gentium Plus",
+  "licence": "text/gentium-plus/OFL.txt",
+  "copyright": "Copyright (c) 2003-2022 SIL International (http://www.sil.org/), with Reserved Font Names \"Gentium\" and \"SIL\"."
  }
 ]

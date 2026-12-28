@@ -1,0 +1,272 @@
+{
+ "v": 1,
+ "floor": "A",
+ "max_records": 6000,
+ "expect": {
+  "records": 1433,
+  "within": 0.15
+ },
+ "nature_wikipedias": 5,
+ "pleiades_only": true,
+ "join_km": {
+  "pleiades": 25,
+  "thurayya": 10,
+  "same_name": 3
+ },
+ "units": null,
+ "name_languages": {
+  "en": [
+   "Latn"
+  ],
+  "ku": [
+   "Latn"
+  ],
+  "ar": [
+   "Arab"
+  ],
+  "ota": [
+   "Arab"
+  ],
+  "grc": [
+   "Grek"
+  ],
+  "hy": [
+   "Armn"
+  ],
+  "hyw": [
+   "Armn"
+  ],
+  "he": [
+   "Hebr"
+  ],
+  "hbo": [
+   "Hebr"
+  ],
+  "syc": [
+   "Syrc"
+  ],
+  "uga": [
+   "Ugar"
+  ],
+  "phn": [
+   "Phnx"
+  ],
+  "arc": [
+   "Syrc",
+   "Hebr",
+   "Palm"
+  ],
+  "akk": [
+   "Latn",
+   "Xsux"
+  ]
+ },
+ "hold_types": [
+  [
+   "Q582706",
+   "waits for the frame page"
+  ]
+ ],
+ "contested": [
+  [
+   "Q83210",
+   "Golan Heights",
+   "The sovereignty of the Golan Heights is disputed."
+  ]
+ ],
+ "keep": [
+  [
+   "Q83210",
+   "Golan Heights",
+   "The Golan has its own frame and needs a place record."
+  ]
+ ],
+ "leave_out": [
+  [
+   "Q2918779",
+   "Shefa-Amr",
+   "The item wrongly places this town in Damascus."
+  ]
+ ],
+ "ocha": {
+  "ocha-humanitarian-locations-2020": "places/hdx/ocha-populated-places-2020/syr_humanitarian_locations_20200816.xlsx"
+ },
+ "hold_points": [
+  [
+   "Q35591",
+   "The Pleiades point is in Iraq, outside the frame. The river crosses more than one country."
+  ],
+  [
+   "Q4118360",
+   "The point is shared with al-Bab. The town keeps its point."
+  ],
+  [
+   "Q2278356",
+   "The point is shared with Al-Haffah. The town keeps its point."
+  ],
+  [
+   "Q2369490",
+   "The point is shared with Orthosia. The entries need separate positions."
+  ],
+  [
+   "Q111536915",
+   "The point is shared with Al-Hamidiyah. The entries need separate positions."
+  ],
+  [
+   "Q4120567",
+   "The point is shared with Al-Mukharram. The town keeps its point."
+  ],
+  [
+   "Q15178885",
+   "The point is shared with Diban. The entries need separate positions."
+  ],
+  [
+   "Q5272210",
+   "The point is shared with Al-Quriyah. The entries need separate positions."
+  ],
+  [
+   "Q4118370",
+   "The point is shared with Al-Qutayfah. The town keeps its point."
+  ],
+  [
+   "Q4115828",
+   "The point is shared with Al-Rastan. The town keeps its point."
+  ],
+  [
+   "Q4120579",
+   "The point is shared with Ariha. The town keeps its point."
+  ],
+  [
+   "Q4831511",
+   "The point is shared with Dweir Baabda. The entries need separate positions."
+  ],
+  [
+   "Q5318056",
+   "The point is shared with Ayn al-Tineh. The entries need separate positions."
+  ],
+  [
+   "Q4837177",
+   "The point is shared with Maryamin. The entries need separate positions."
+  ],
+  [
+   "Q6781105",
+   "The point is shared with Baarin. The entries need separate positions."
+  ],
+  [
+   "Q4120504",
+   "The point is shared with Baniyas. The town keeps its point."
+  ],
+  [
+   "Q4996087",
+   "The point is shared with Maabatli. The entries need separate positions."
+  ],
+  [
+   "Q12243773",
+   "The point is shared with Bulbul. The entries need separate positions."
+  ],
+  [
+   "Q2007044",
+   "The point is shared with Markaz Rif Dimashq. The entries need separate positions."
+  ],
+  [
+   "Q4118382",
+   "The point is shared with Damascus Governorate. The entries need separate positions."
+  ],
+  [
+   "Q5252527",
+   "The point is shared with Kafr Shams. The entries need separate positions."
+  ],
+  [
+   "Q4243751",
+   "The point is shared with Deir al-Adas. The entries need separate positions."
+  ],
+  [
+   "Q152237",
+   "The point is shared with Deir ez-Zor. The town keeps its point."
+  ],
+  [
+   "Q12212226",
+   "The point is shared with Junaynet Ruslan. The entries need separate positions."
+  ],
+  [
+   "Q12206293",
+   "The point is shared with Dweir Ruslan. The entries need separate positions."
+  ],
+  [
+   "Q4118374",
+   "The point is shared with Fiq. The town keeps its point."
+  ],
+  [
+   "Q4118365",
+   "The point is shared with Idlib. The town keeps its point."
+  ],
+  [
+   "Q65040944",
+   "The point is shared with Jubata al-Khashab. The town keeps its point."
+  ],
+  [
+   "Q12235385",
+   "The point is shared with Talaadah. The entries need separate positions."
+  ],
+  [
+   "Q15982279",
+   "The point is shared with Kafr Dariyan. The entries need separate positions."
+  ],
+  [
+   "Q4120577",
+   "The point is shared with Manbij. The town keeps its point."
+  ],
+  [
+   "Q129497",
+   "The point is shared with Qamishli. The town keeps its point."
+  ],
+  [
+   "Q4120498",
+   "The point is shared with Qatana. The town keeps its point."
+  ],
+  [
+   "Q12245696",
+   "The point is shared with Qudsayya. The town keeps its point."
+  ],
+  [
+   "Q4118367",
+   "The point is shared with Quneitra. The town keeps its point."
+  ],
+  [
+   "Q131589643",
+   "The point is shared with Salhab District. The entries need separate positions."
+  ],
+  [
+   "Q138680135",
+   "The point is shared with Salhab District. The entries need separate positions."
+  ],
+  [
+   "Q17070568",
+   "The point is shared with Wadi Barada. The entries need separate positions."
+  ],
+  [
+   "Q12250549",
+   "The point is shared with Souq Wadi Barada. The entries need separate positions."
+  ],
+  [
+   "Q3266216",
+   "The point is shared with Suwayda. The town keeps its point."
+  ],
+  [
+   "Q4120507",
+   "The point is shared with Tartus. The town keeps its point."
+  ],
+  [
+   "Q3079261",
+   "The three entries for Kafr Laha, Taldou and its district share a point. The positions need separate sources."
+  ],
+  [
+   "Q7679097",
+   "The three entries for Kafr Laha, Taldou and its district share a point. The positions need separate sources."
+  ],
+  [
+   "Q16979348",
+   "The three entries for Kafr Laha, Taldou and its district share a point. The positions need separate sources."
+  ]
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "frame": [
+  33.5,
+  30.7,
+  44.5,
+  38.9
+ ],
+ "units": [
+  "places/admin-divisions/geoBoundaries-SYR-ADM1-all.zip"
+ ],
+ "pairs": [
+  {
+   "shape": "Aleppo",
+   "place": "place/aleppo-governorate"
+  },
+  {
+   "shape": "Idleb",
+   "place": "place/idlib-governorate"
+  },
+  {
+   "shape": "Lattakia",
+   "place": "place/latakia-governorate"
+  },
+  {
+   "shape": "Tartous",
+   "place": "place/tartus-governorate"
+  },
+  {
+   "shape": "Hama",
+   "place": "place/hama-governorate"
+  },
+  {
+   "shape": "Homs",
+   "place": "place/homs-governorate"
+  },
+  {
+   "shape": "Damascus",
+   "place": "place/damascus-governorate"
+  },
+  {
+   "shape": "Rural Damascus",
+   "place": "place/rif-dimashq-governorate"
+  },
+  {
+   "shape": "Dar'a",
+   "place": "place/daraa-governorate"
+  },
+  {
+   "shape": "As-Sweida",
+   "place": "place/suwayda-governorate"
+  },
+  {
+   "shape": "Quneitra",
+   "place": "place/quneitra-governorate"
+  },
+  {
+   "shape": "Ar-Raqqa",
+   "place": "place/raqqa-governorate"
+  },
+  {
+   "shape": "Deir-ez-Zor",
+   "place": "place/deir-ez-zor-governorate"
+  },
+  {
+   "shape": "Al-Hasakeh",
+   "place": "place/hasakah-governorate"
+  }
+ ]
+}

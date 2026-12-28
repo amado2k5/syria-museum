@@ -1,5 +1,5 @@
 {
- "about": "The typefaces of the museum and the files they are cut from (museum fonts:subset). The .woff2 files of src/ are the files of the Fontsource packages, one for each range of letters, joined again into one file for each weight by tools/join-fonts.py; Noto Sans Palmyrene is the full file of the Noto project. All stand under the SIL Open Font License 1.1.",
+ "about": "The typefaces of the museum and the files they are cut from (museum fonts:subset). The .woff2 files of src/ are the files of the Fontsource packages, one for each range of letters, joined again into one file for each weight by tools/join-fonts.py; Noto Sans Palmyrene is the full file of the Noto project. All stand under the SIL Open Font License 1.1. The Armenian, Hebrew and Syriac families and their licences are from the museum’s Google Fonts harvest. The Cuneiform and Ugaritic faces also come from that harvest. Gentium Plus from Google Fonts at d50d12f162efc7bde4ce60f64b03949c56c9f317 covers extended transliterations and Greek italics. Noto Naskh Arabic supplies punctuation from the Google Fonts harvest.",
  "faces": [
   {
    "family": "Cardo",
@@ -30,19 +30,6 @@
     "latin-more",
     "signs",
     "grek"
-   ],
-   "licence": "OFL-cardo.txt"
-  },
-  {
-   "family": "Cardo",
-   "file": "cardo-400-italic.woff2",
-   "weight": "400",
-   "style": "italic",
-   "subsets": [
-    "latin",
-    "latin-ext",
-    "latin-more",
-    "signs"
    ],
    "licence": "OFL-cardo.txt"
   },
@@ -87,6 +74,122 @@
     "palm"
    ],
    "licence": "OFL-notosanspalmyrene.txt"
+  },
+  {
+   "family": "Noto Serif Armenian",
+   "file": "NotoSerifArmenian-wdth-wght.ttf",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "armn"
+   ],
+   "licence": "OFL-notoserifarmenian.txt",
+   "axes": {
+    "wght": 400,
+    "wdth": 100
+   }
+  },
+  {
+   "family": "Noto Serif Hebrew",
+   "file": "NotoSerifHebrew-wdth-wght.ttf",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "hebr"
+   ],
+   "licence": "OFL-notoserifhebrew.txt",
+   "axes": {
+    "wght": 400,
+    "wdth": 100
+   }
+  },
+  {
+   "family": "Noto Sans Syriac",
+   "file": "NotoSansSyriac-wght.ttf",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "syrc"
+   ],
+   "licence": "OFL-notosanssyriac.txt",
+   "axes": {
+    "wght": 400
+   }
+  },
+  {
+   "family": "Noto Sans Cuneiform",
+   "file": "NotoSansCuneiform-Regular.ttf",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "xsux"
+   ],
+   "licence": "OFL-notosanscuneiform.txt"
+  },
+  {
+   "family": "Noto Sans Ugaritic",
+   "file": "NotoSansUgaritic-Regular.ttf",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "ugar"
+   ],
+   "licence": "OFL-notosansugaritic.txt"
+  },
+  {
+   "family": "Noto Naskh Arabic",
+   "file": "NotoNaskhArabic-wght.ttf",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "arab"
+   ],
+   "axes": {
+    "wght": 400
+   },
+   "licence": "OFL-notonaskharabic.txt"
+  },
+  {
+   "family": "Gentium Plus",
+   "file": "gentium-plus/GentiumPlus-Regular.ttf",
+   "style": "normal",
+   "weight": "400",
+   "subsets": [
+    "latin",
+    "latin-ext",
+    "latin-more",
+    "signs",
+    "grek"
+   ],
+   "licence": "gentium-plus/OFL.txt"
+  },
+  {
+   "family": "Gentium Plus",
+   "file": "gentium-plus/GentiumPlus-Bold.ttf",
+   "style": "normal",
+   "weight": "700",
+   "subsets": [
+    "latin",
+    "latin-ext",
+    "latin-more",
+    "signs",
+    "grek"
+   ],
+   "licence": "gentium-plus/OFL.txt"
+  },
+  {
+   "family": "Gentium Plus",
+   "file": "gentium-plus/GentiumPlus-Italic.ttf",
+   "style": "italic",
+   "weight": "400",
+   "subsets": [
+    "latin",
+    "latin-ext",
+    "latin-more",
+    "signs",
+    "grek"
+   ],
+   "licence": "gentium-plus/OFL.txt"
   }
  ]
 }

@@ -1,0 +1,369 @@
+{
+ "about": "For Tadmor and Sokhneh the administrative chain is confirmed by the OCHA community rows C2889 and C2893. For other entries the 2017 UN outline identifies the governorate containing the recorded point.",
+ "leftOut": [],
+ "labels": [],
+ "words": [],
+ "descs": [],
+ "dates": [],
+ "rels": [
+  {
+   "wikidata": "Q938457",
+   "label": "Tadmur",
+   "pred": "in_area",
+   "target": "area/east",
+   "targetLabel": "The east",
+   "alone": true,
+   "src": {
+    "id": "source/wikidata",
+    "loc": "Q938457 and Q12247318, P131"
+   },
+   "says": "The town lists Q12247318 as a parent. That subdistrict lists Tadmur District (Q4120562)."
+  },
+  {
+   "wikidata": "Q2053494",
+   "label": "Al-Sukhnah",
+   "pred": "in_area",
+   "target": "area/east",
+   "targetLabel": "The east",
+   "alone": true,
+   "src": {
+    "id": "source/wikidata",
+    "loc": "Q2053494 and Q12247054, P131"
+   },
+   "says": "The town lists Q12247054 as a parent. That subdistrict lists Tadmur District (Q4120562)."
+  },
+  {
+   "wikidata": "Q670612",
+   "label": "Majdal Shams",
+   "pred": "in_area",
+   "target": "area/south",
+   "targetLabel": "The south",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Quneitra, 2017"
+   },
+   "says": "The point 33.26917, 35.77056 falls inside the Quneitra shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q1261045",
+   "label": "Ghajar",
+   "pred": "in_area",
+   "target": "area/south",
+   "targetLabel": "The south",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Quneitra, 2017"
+   },
+   "says": "The point 33.27268, 35.62353 falls inside the Quneitra shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q83210",
+   "label": "Golan Heights",
+   "pred": "in_area",
+   "target": "area/south",
+   "targetLabel": "The south",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Quneitra, 2017"
+   },
+   "says": "The point 33, 35.75 falls inside the Quneitra shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q30974527",
+   "label": "Busan",
+   "pred": "in_area",
+   "target": "area/south",
+   "targetLabel": "The south",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, As-Sweida, 2017"
+   },
+   "says": "The point 32.6875, 36.79 falls inside the As-Sweida shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q136386208",
+   "label": "Chalybon",
+   "pred": "in_area",
+   "target": "area/south",
+   "targetLabel": "The south",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Rural Damascus, 2017"
+   },
+   "says": "The point 33.6703, 36.2576 falls inside the Rural Damascus shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q1092772",
+   "label": "Circesium",
+   "pred": "in_area",
+   "target": "area/east",
+   "targetLabel": "The east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Deir-ez-Zor, 2017"
+   },
+   "says": "The point 35.15583, 40.43 falls inside the Deir-ez-Zor shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q1400802",
+   "label": "Hierapolis Bambyke",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Aleppo, 2017"
+   },
+   "says": "The point 36.53017, 37.95888 falls inside the Aleppo shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q31207431",
+   "label": "Jebel Khalid",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Aleppo, 2017"
+   },
+   "says": "The point 36.35917, 38.17417 falls inside the Aleppo shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q12204609",
+   "label": "Jubata ez-Zeit",
+   "pred": "in_area",
+   "target": "area/south",
+   "targetLabel": "The south",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Quneitra, 2017"
+   },
+   "says": "The point 33.25, 35.73333 falls inside the Quneitra shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q55387337",
+   "label": "Marj Rahit",
+   "pred": "in_area",
+   "target": "area/south",
+   "targetLabel": "The south",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Rural Damascus, 2017"
+   },
+   "says": "The point 33.6, 36.5 falls inside the Rural Damascus shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q18432478",
+   "label": "Mutkīnu",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Aleppo, 2017"
+   },
+   "says": "The point 36.68246, 38.08814 falls inside the Aleppo shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q21592990",
+   "label": "ناحية الغوطة الغربية",
+   "pred": "in_area",
+   "target": "area/south",
+   "targetLabel": "The south",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Rural Damascus, 2017"
+   },
+   "says": "The point 33.43278, 36.29222 falls inside the Rural Damascus shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q21592991",
+   "label": "ناحية الغوطة الشرقية",
+   "pred": "in_area",
+   "target": "area/south",
+   "targetLabel": "The south",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Rural Damascus, 2017"
+   },
+   "says": "The point 33.49194, 36.36778 falls inside the Rural Damascus shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q126895074",
+   "label": "Oneuatha",
+   "pred": "in_area",
+   "target": "area/orontes",
+   "targetLabel": "The Orontes",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Homs, 2017"
+   },
+   "says": "The point 34.01883, 37.28313 falls inside the Homs shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q114722873",
+   "label": "Orsoua",
+   "pred": "in_area",
+   "target": "area/south",
+   "targetLabel": "The south",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, As-Sweida, 2017"
+   },
+   "says": "The point 32.64215, 36.57403 falls inside the As-Sweida shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q7199033",
+   "label": "Pitru",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Aleppo, 2017"
+   },
+   "says": "The point 36.65995, 38.0754 falls inside the Aleppo shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q69130677",
+   "label": "Rafniye",
+   "pred": "in_area",
+   "target": "area/orontes",
+   "targetLabel": "The Orontes",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Hama, 2017"
+   },
+   "says": "The point 34.96635, 36.39298 falls inside the Hama shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q111536866",
+   "label": "Rhesaena",
+   "pred": "in_area",
+   "target": "area/east",
+   "targetLabel": "The east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Al-Hasakeh, 2017"
+   },
+   "says": "The point 36.83299, 40.04964 falls inside the Al-Hasakeh shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q134713297",
+   "label": "Rumaylan Basha",
+   "pred": "in_area",
+   "target": "area/east",
+   "targetLabel": "The east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Al-Hasakeh, 2017"
+   },
+   "says": "The point 36.94659, 41.97116 falls inside the Al-Hasakeh shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q138338314",
+   "label": "Seleukobelos",
+   "pred": "in_area",
+   "target": "area/north",
+   "targetLabel": "The north",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Idleb, 2017"
+   },
+   "says": "The point 35.83691, 36.32801 falls inside the Idleb shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q69131305",
+   "label": "Shadikanni",
+   "pred": "in_area",
+   "target": "area/east",
+   "targetLabel": "The east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Al-Hasakeh, 2017"
+   },
+   "says": "The point 36.20952, 40.72045 falls inside the Al-Hasakeh shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q7491725",
+   "label": "Shayta",
+   "pred": "in_area",
+   "target": "area/south",
+   "targetLabel": "The south",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Quneitra, 2017"
+   },
+   "says": "The point 33.25, 35.76667 falls inside the Quneitra shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q15130851",
+   "label": "Sura",
+   "pred": "in_area",
+   "target": "area/east",
+   "targetLabel": "The east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Ar-Raqqa, 2017"
+   },
+   "says": "The point 35.89881, 38.77972 falls inside the Ar-Raqqa shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q3398568",
+   "label": "Tell Kazel",
+   "pred": "in_area",
+   "target": "area/coast",
+   "targetLabel": "The coast",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Tartous, 2017"
+   },
+   "says": "The point 34.70806, 35.98611 falls inside the Tartous shape on the 2017 UN map."
+  },
+  {
+   "wikidata": "Q1284954",
+   "label": "Thapsacus",
+   "pred": "in_area",
+   "target": "area/east",
+   "targetLabel": "The east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "Syria ADM1, Deir-ez-Zor, 2017"
+   },
+   "says": "The point 35.15593, 40.42789 falls inside the Deir-ez-Zor shape on the 2017 UN map."
+  }
+ ],
+ "names": [],
+ "notes": [],
+ "texts": [],
+ "wikidataOf": [],
+ "imSame": [],
+ "onePerson": [],
+ "pleiadesOf": [],
+ "former": []
+}

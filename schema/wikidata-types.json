@@ -1,0 +1,35 @@
+{
+ "about": "The types of Syrian places.",
+ "map": [
+  [
+   "Q12249051",
+   "subdistrict of Syria",
+   "place",
+   "subdistrict"
+  ],
+  [
+   "Q2915776",
+   "district of Syria",
+   "place",
+   "district"
+  ],
+  [
+   "Q16127605",
+   "populated place in Syria",
+   "place",
+   "settlement"
+  ],
+  [
+   "Q517351",
+   "governorate of Syria",
+   "place",
+   "governorate"
+  ],
+  [
+   "Q75520",
+   "plateau",
+   "place",
+   "plateau"
+  ]
+ ]
+}
